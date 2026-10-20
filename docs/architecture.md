@@ -67,7 +67,7 @@ A provider belongs to one or more families:
 
 ## Transparency index
 
-Six points a provider can publish: public docs, free test mode, signed
+Six points a provider can publish: public docs, self-serve test mode, signed
 notifications, official SDKs, public pricing, status page. Each point is
 read from the sourced `integration` fields. It measures transparency, not
 quality.
