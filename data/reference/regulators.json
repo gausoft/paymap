@@ -1,0 +1,16 @@
+[
+  {"id": "bceao", "name": "Central Bank of West African States (BCEAO)", "countries": ["BJ", "BF", "CI", "GW", "ML", "NE", "SN", "TG"], "website": "https://www.bceao.int"},
+  {"id": "beac", "name": "Bank of Central African States (BEAC)", "countries": ["CM", "CF", "TD", "CG", "GQ", "GA"], "website": "https://www.beac.int"},
+  {"id": "cbn", "name": "Central Bank of Nigeria", "countries": ["NG"], "website": "https://www.cbn.gov.ng"},
+  {"id": "bog", "name": "Bank of Ghana", "countries": ["GH"], "website": "https://www.bog.gov.gh"},
+  {"id": "cbk", "name": "Central Bank of Kenya", "countries": ["KE"], "website": "https://www.centralbank.go.ke"},
+  {"id": "sarb", "name": "South African Reserve Bank", "countries": ["ZA"], "website": "https://www.resbank.co.za"},
+  {"id": "cbe", "name": "Central Bank of Egypt", "countries": ["EG"], "website": "https://www.cbe.org.eg"},
+  {"id": "bam", "name": "Bank Al-Maghrib", "countries": ["MA"], "website": "https://www.bkam.ma"},
+  {"id": "bct", "name": "Central Bank of Tunisia", "countries": ["TN"], "website": "https://www.bct.gov.tn"},
+  {"id": "bnr", "name": "National Bank of Rwanda", "countries": ["RW"], "website": "https://www.bnr.rw"},
+  {"id": "bou", "name": "Bank of Uganda", "countries": ["UG"], "website": "https://www.bou.or.ug"},
+  {"id": "bot", "name": "Bank of Tanzania", "countries": ["TZ"], "website": "https://www.bot.go.tz"},
+  {"id": "bcrg", "name": "Central Bank of the Republic of Guinea", "countries": ["GN"], "website": "https://www.bcrg-guinee.org"},
+  {"id": "bcc", "name": "Central Bank of the Congo", "countries": ["CD"], "website": "https://www.bcc.cd"}
+]

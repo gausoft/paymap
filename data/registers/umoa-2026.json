@@ -1,0 +1,401 @@
+{
+  "register": "UMOA list of e-money and payment institutions",
+  "regulator": "bceao",
+  "source_url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+  "as_of": "2026-06-29",
+  "observed_at": "2026-10-20",
+  "entries": [
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.004/2026",
+      "holder": "FEDAPAY",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.001/2025",
+      "holder": "JULAYA BENIN",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.002/2025",
+      "holder": "OPEN SI",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "e_money_institution",
+      "number": "EME.BJ.018/2022",
+      "holder": "INTERNATIONAL DIGITAL MONEY",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "e_money_institution",
+      "number": "EME.BJ.016/2021",
+      "holder": "MOOV MONEY BENIN",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "e_money_institution",
+      "number": "EME.BJ.010/2016",
+      "holder": "MTN MOBILE MONEY BENIN",
+      "brand": null
+    },
+    {
+      "country": "BF",
+      "type": "payment_institution",
+      "number": "EP.BF.001/2025",
+      "holder": "INTOUCH BURKINA",
+      "brand": null
+    },
+    {
+      "country": "BF",
+      "type": "payment_institution",
+      "number": "EP.BF.002/2025",
+      "holder": "KERRY PAYMENTS BURKINA",
+      "brand": null
+    },
+    {
+      "country": "BF",
+      "type": "e_money_institution",
+      "number": "EME.BF.011/2016",
+      "holder": "ORANGE MONEY BURKINA FASO",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.007/2025",
+      "holder": "CINETPAY AFRICA",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.005/2025",
+      "holder": "DJAMO COTE D’IVORE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.008/2025",
+      "holder": "DUNYA DIGITAL PAYMENT CI",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.006/2025",
+      "holder": "FEEXPAY COTE D’IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.003/2025",
+      "holder": "FIRSTCOM GLOBAL PAYMENTS",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.004/2025",
+      "holder": "JULAYA COTE D’IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.009/2025",
+      "holder": "PAYMETRUST",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.001/2025",
+      "holder": "SYCA",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.002/2025",
+      "holder": "TOUCHPOINT FINANCIAL SERVICES",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "A 0261 D",
+      "holder": "NIGER TRANSFERT D’ARGENT (NITA), SUCCURSALE DE COTE D’IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "e_money_institution",
+      "number": "EME.CI.025/2025",
+      "holder": "DJOGANA PAY",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "e_money_institution",
+      "number": "EME.CI.013/2019",
+      "holder": "MOOV MONEY COTE D'IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "e_money_institution",
+      "number": "EME.CI.009/2016",
+      "holder": "MTN MOBILE FINANCIAL SERVICES COTE D’IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "e_money_institution",
+      "number": "EME.CI.007/2015",
+      "holder": "ORANGE MONEY COTE D'IVOIRE",
+      "brand": null
+    },
+    {
+      "country": "GW",
+      "type": "payment_institution",
+      "number": "EP.GB.001/2025",
+      "holder": "INTOUCH GUINEE-BISSAU",
+      "brand": null
+    },
+    {
+      "country": "GW",
+      "type": "e_money_institution",
+      "number": "EME.GB.021/2023",
+      "holder": "FINANCES MOBILES BISSAU",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "payment_institution",
+      "number": "EP.ML.001/2025",
+      "holder": "INTOUCH MALI",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "payment_institution",
+      "number": "EP.ML.002/2025",
+      "holder": "CAURIDOR",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "e_money_institution",
+      "number": "EME.ML.008/2015",
+      "holder": "ORANGE FINANCES MOBILES MALI",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "e_money_institution",
+      "number": "EME.ML.020/2023",
+      "holder": "SAMA MONEY MALI",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "H 0205 E",
+      "holder": "AL-IZZA-TRANSFERT D'ARGENT INTERNATIONAL",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "H 0251 K",
+      "holder": "AMANA TRANSFERT D'ARGENT ET FINANCE",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "H 0204 D",
+      "holder": "BUREAU NATIONAL D'INTERMEDIATION FINANCIERE (BNIF AFUWA)",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "H 0209 J",
+      "holder": "NIGER TRANSFERT D'ARGENT (NITA)",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "EP.NG.001/2025",
+      "holder": "iFUTUR",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "e_money_institution",
+      "number": "EME.NE.019/2022",
+      "holder": "AIRTEL MONEY NIGER",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.011/2025",
+      "holder": "AFRICAN FINANCIAL AGENT",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.003/2025",
+      "holder": "BICTORYS",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.007/2025",
+      "holder": "COPAY",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.010/2025",
+      "holder": "DJAMO SENEGAL",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.001/2025",
+      "holder": "DUNYA DIGITAL PAYMENT",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.004/2025",
+      "holder": "FLUTTERWAVE SENEGAL",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.009/2025",
+      "holder": "JULAYA SENEGAL",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.002/2025",
+      "holder": "MIKATY SN",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.005/2025",
+      "holder": "SAMIR MONEY",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.008/2025",
+      "holder": "SESA DIGITAL FINANCE",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.006/2025",
+      "holder": "VERSUS FINANCES TECH",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "K 0192 Y",
+      "holder": "WAFACASH WEST AFRICA",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "e_money_institution",
+      "number": "EME.SN.005/2014",
+      "holder": "MOBILE CASH",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "e_money_institution",
+      "number": "EME.SN.006/2015",
+      "holder": "ORANGE FINANCES MOBILES SENEGAL",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "e_money_institution",
+      "number": "EME.SN.023/2025",
+      "holder": "QUICKPAY",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "e_money_institution",
+      "number": "EME.SN.024/2025",
+      "holder": "TOUCHPOINT FINANCIAL SERVICES",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "e_money_institution",
+      "number": "EME.SN.017/2022",
+      "holder": "WAVE DIGITAL FINANCE",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.001/2025",
+      "holder": "INTOUCH TOGO",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.002/2025",
+      "holder": "OLLO AFRICA",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.003/2026",
+      "holder": "SEMOA",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "e_money_institution",
+      "number": "EME.TG.026/2025",
+      "holder": "TMONEY",
+      "brand": null
+    }
+  ]
+}

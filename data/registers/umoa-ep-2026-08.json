@@ -1,0 +1,247 @@
+{
+  "register": "UMOA list of licensed payment institutions",
+  "regulator": "bceao",
+  "source_url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+  "as_of": "2026-08-31",
+  "observed_at": "2026-10-20",
+  "entries": [
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.001/2025",
+      "holder": "JULAYA Bénin",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.002/2025",
+      "holder": "OPEN SI",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.004/2026",
+      "holder": "FEDAPAY Bénin",
+      "brand": null
+    },
+    {
+      "country": "BJ",
+      "type": "payment_institution",
+      "number": "EP.BN.003/2026",
+      "holder": "QOS INTEGRATED CENTER Bénin",
+      "brand": null
+    },
+    {
+      "country": "BF",
+      "type": "payment_institution",
+      "number": "EP.BF.001/2025",
+      "holder": "INTOUCH Burkina",
+      "brand": null
+    },
+    {
+      "country": "BF",
+      "type": "payment_institution",
+      "number": "EP.BF.002/2025",
+      "holder": "KERRY Payments Burkina",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.001/2025",
+      "holder": "SYCA",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.002/2025",
+      "holder": "TOUCHPOINT Financial Services",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.003/2025",
+      "holder": "FIRSTCOM Global Payments",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.004/2025",
+      "holder": "JULAYA Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.005/2025",
+      "holder": "DJAMO Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.006/2025",
+      "holder": "FEEXPAY Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.007/2025",
+      "holder": "CINETPAY AFRICA",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.008/2025",
+      "holder": "DUNYA Digital Payment Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.009/2025",
+      "holder": "PAYMETRUST Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "CI",
+      "type": "payment_institution",
+      "number": "EP.CI.010/2026",
+      "holder": "CONNEKT4 Côte d’Ivoire",
+      "brand": null
+    },
+    {
+      "country": "GW",
+      "type": "payment_institution",
+      "number": "EP.GB.001/2025",
+      "holder": "INTOUCH Guinée-Bissau",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "payment_institution",
+      "number": "EP.ML.001/2025",
+      "holder": "INTOUCH Mali",
+      "brand": null
+    },
+    {
+      "country": "ML",
+      "type": "payment_institution",
+      "number": "EP.ML.002/2025",
+      "holder": "CAURIDOR",
+      "brand": null
+    },
+    {
+      "country": "NE",
+      "type": "payment_institution",
+      "number": "EP.NG.001/2025",
+      "holder": "iFUTUR",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.001/2025",
+      "holder": "DUNYA Digital Payment Sénégal",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.002/2025",
+      "holder": "MIKATY",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.003/2025",
+      "holder": "BICTORYS",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.004/2025",
+      "holder": "FLUTTERWAVE Sénégal",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.005/2025",
+      "holder": "SAMIR Money",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.006/2025",
+      "holder": "VERSUS FINANCES TECH",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.007/2025",
+      "holder": "COPAY",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.008/2025",
+      "holder": "SESA DIGITAL FINANCE",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.009/2025",
+      "holder": "JULAYA Sénégal",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.010/2025",
+      "holder": "DJAMO Sénégal",
+      "brand": null
+    },
+    {
+      "country": "SN",
+      "type": "payment_institution",
+      "number": "EP.SN.011/2025",
+      "holder": "AFRICAN FINANCIAL AGENT",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.001/2025",
+      "holder": "INTOUCH Togo",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.002/2025",
+      "holder": "OLLO AFRICA",
+      "brand": null
+    },
+    {
+      "country": "TG",
+      "type": "payment_institution",
+      "number": "EP.TG.003/2026",
+      "holder": "SEMOA Togo",
+      "brand": null
+    }
+  ]
+}
