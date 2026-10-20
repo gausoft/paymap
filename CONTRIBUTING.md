@@ -1,0 +1,83 @@
+# Contributing to Paymap
+
+Thank you for helping. Paymap is only as good as its sources, so the rules
+below are about one thing: **every published fact can be checked by anyone.**
+
+## Three ways in, no code needed
+
+| You want to | Use |
+|---|---|
+| Add a missing provider | [Suggest a provider](../../issues/new?template=new-provider.yml) |
+| Fix a fee, a country, a licence | [Report outdated information](../../issues/new?template=correction.yml) |
+| Tell how it went with a provider | [Share your experience](../../issues/new?template=experience.yml) |
+
+Each form takes a few minutes. A maintainer reads it, checks the source and
+turns it into a change to the data. You are credited on the change.
+
+## Verify a draft
+
+All 93 records start as drafts. A draft becomes **verified** once each value
+has been checked against the page it cites. This is the most useful thing you
+can do right now.
+
+1. Pick an issue labelled `good first issue` and say you are on it.
+2. Open the record in `data/providers/<slug>.json`.
+3. For each value, open its source and compare.
+4. Comment with what matches, what changed (with the new link) and what you
+   could not find.
+
+## What counts as a source
+
+From strongest to weakest:
+
+1. **A regulator's register** (BCEAO, CBN, Bank of Ghana, CBK...).
+2. **The provider's official pages or docs** (pricing page, terms, API docs).
+3. **Press or public statements** from the provider.
+4. **Evidence from an integrator** (a screenshot, an invoice), redacted.
+5. **A third party** (blog, comparison site). Accepted, always flagged as such.
+
+Always give the exact URL and the date you looked at it. An archived copy
+(web.archive.org) is a plus.
+
+## Writing rules
+
+- **Describe, never judge.** No "best", "good", "bad", "reliable", "scam".
+- **An absence is not a fault.** Write "not found in the BCEAO register as of
+  2026-08-31", never "unlicensed" or "illegal".
+- **A summary states nothing that is not in a sourced field.**
+- **Logos are trademarks.** We do not add logo files without the provider's
+  permission.
+
+## Experience reviews
+
+A review is an opinion, so it lives apart from the facts. It must come from
+someone who actually used or integrated the provider, say when and for what,
+and include a proof of use (a redacted screenshot, a production URL). Never
+post API keys, customer data or personal phone numbers.
+
+## For developers: pull requests
+
+```bash
+npm install
+npm run verify   # must pass before you open a pull request
+```
+
+- One change per pull request, on its own branch. Never commit to `main`.
+- Conventional commits: `data:` for records, `feat:`, `fix:`, `docs:`,
+  `chore:`, `test:`. Subject in the imperative, 60 characters max.
+- Read [AGENTS.md](AGENTS.md) and [docs/architecture.md](docs/architecture.md)
+  first. Decisions live in [docs/adr/](docs/adr/).
+- CI runs the same checks on every pull request. A maintainer reviews and
+  merges. Nothing is merged automatically.
+
+## Neutrality
+
+Ratings and reviews cannot be bought. Providers may correct their own record
+with a source, and reply publicly to a review, like anyone else. They cannot
+remove a sourced fact or a review.
+
+## Code of conduct
+
+By taking part you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
+By contributing, you agree that your data contributions are published under
+[CC BY-SA 4.0](data/LICENSE) and your code under the [MIT licence](LICENSE).
