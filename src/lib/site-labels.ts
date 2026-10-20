@@ -44,7 +44,7 @@ export const SOURCE_LABELS: Record<string, string> = {
 };
 
 export const SANDBOX_LABELS: Record<string, string> = {
-  self_serve: 'Free, self-serve',
+  self_serve: 'Self-serve',
   after_kyc: 'After account verification',
   none: 'No test mode',
 };

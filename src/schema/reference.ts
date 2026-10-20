@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 import { MONETARY_UNIONS, REGIONS } from './constants';
-import { countryCodeSchema, currencyCodeSchema, slugSchema } from './primitives';
+import { countryCodeSchema, currencyCodeSchema, slugSchema, webUrlSchema } from './primitives';
 
 export const countrySchema = z.strictObject({
   code: countryCodeSchema,
@@ -40,7 +40,7 @@ export const regulatorSchema = z.strictObject({
   id: slugSchema,
   name: z.string().min(1),
   countries: z.array(countryCodeSchema).min(1),
-  website: z.url(),
+  website: webUrlSchema,
 });
 
 export type Regulator = z.infer<typeof regulatorSchema>;

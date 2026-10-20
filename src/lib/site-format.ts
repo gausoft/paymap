@@ -10,6 +10,9 @@ const DATE_FORMAT = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 's
 
 const NUMBER_FORMAT = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 2 });
 
+/** Percentages keep every published decimal: 1.875 stays 1.875. */
+const PERCENT_FORMAT = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 6 });
+
 /** `2026-10-20` as `20 Oct 2026`. */
 export function formatDate(iso: string): string {
   return DATE_FORMAT.format(new Date(`${iso}T00:00:00Z`));
@@ -39,7 +42,7 @@ export function formatMoney(money: Money): string {
 
 /** `1.8 % + 100 XOF, max 2,000 XOF` from the parts the source publishes. */
 export function feeText(fee: Fee): string {
-  const parts = [fee.percent === undefined ? undefined : `${NUMBER_FORMAT.format(fee.percent)} %`];
+  const parts = [fee.percent === undefined ? undefined : `${PERCENT_FORMAT.format(fee.percent)} %`];
   parts.push(fee.fixed === undefined ? undefined : formatMoney(fee.fixed));
 
   const free = (fee.percent ?? 0) === 0 && (fee.fixed?.amount ?? 0) === 0;
@@ -50,6 +53,29 @@ export function feeText(fee: Fee): string {
   ].filter((part) => part !== undefined);
 
   return limits.length === 0 ? base : `${base}, ${limits.join(', ')}`;
+}
+
+const CARD_ORIGIN_LABELS: Record<NonNullable<Fee['card_origin']>, string> = {
+  local: 'Local cards',
+  regional: 'Regional cards',
+  international: 'International cards',
+};
+
+const PAYER_LABELS: Record<NonNullable<Fee['payer']>, string> = {
+  merchant: 'Paid by the merchant',
+  customer: 'Paid by the customer',
+  configurable: 'Payer configurable',
+};
+
+/** Card origin, payer and VAT, when the source states them: `Local cards · Paid by the customer · VAT included`. */
+export function feeQualifiers(fee: Fee): string {
+  const parts = [
+    fee.card_origin === undefined ? undefined : CARD_ORIGIN_LABELS[fee.card_origin],
+    fee.payer === undefined ? undefined : PAYER_LABELS[fee.payer],
+    fee.vat_included === undefined ? undefined : fee.vat_included ? 'VAT included' : 'VAT excluded',
+  ];
+
+  return parts.filter((part) => part !== undefined).join(' · ');
 }
 
 /** The amount band of a tiered fee, or an empty string. */

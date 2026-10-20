@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { countryCodeSchema, isoDateSchema, slugSchema } from './primitives';
+import { countryCodeSchema, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 
 /**
  * A snapshot of an official register, as published by the regulator:
@@ -9,7 +9,7 @@ import { countryCodeSchema, isoDateSchema, slugSchema } from './primitives';
 export const registerSchema = z.strictObject({
   register: z.string().min(1),
   regulator: slugSchema,
-  source_url: z.url(),
+  source_url: webUrlSchema,
   as_of: isoDateSchema,
   observed_at: isoDateSchema,
   entries: z

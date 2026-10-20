@@ -10,7 +10,7 @@ import {
   SANDBOX_ACCESS,
   WEBHOOK_SIGNATURES,
 } from './constants';
-import { countryCodeSchema as countryCode, currencyCodeSchema as currencyCode, isoDateSchema, slugSchema } from './primitives';
+import { countryCodeSchema as countryCode, currencyCodeSchema as currencyCode, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 import { addRuleProblems, bandProblems, feeAmountProblems } from './rules';
 import { sourceKeySchema } from './source';
 import { sourcedFact } from './sourced-fact';
@@ -88,8 +88,8 @@ export const integrationSchema = z.strictObject({
   webhook_signature: sourcedFact(z.enum(WEBHOOK_SIGNATURES)).optional(),
   official_sdks: sourcedFact(z.array(z.string().min(1))).optional(),
   public_pricing: sourcedFact(z.boolean()).optional(),
-  status_page: sourcedFact(z.url().nullable()).optional(),
-  docs_url: z.url().optional(),
+  status_page: sourcedFact(webUrlSchema.nullable()).optional(),
+  docs_url: webUrlSchema.optional(),
 });
 
 export const onboardingSchema = z.strictObject({

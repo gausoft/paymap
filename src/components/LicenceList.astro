@@ -31,7 +31,7 @@ const { provider, lookups } = Astro.props;
       <li>
         <span class="licence-body">
           <span>
-            Not found in the {lookups.regulators.get(absence.regulator) ?? absence.regulator} register checked on{' '}
+            Not found in the {lookups.regulators.get(absence.regulator) ?? absence.regulator} register{absence.country !== undefined && ` for ${lookups.countries.get(absence.country) ?? absence.country}`}, checked on{' '}
             {formatDate(absence.checked_at)}. A provider can operate through a licensed partner.
           </span>
           <SourceRef provider={provider} source={absence.source} />

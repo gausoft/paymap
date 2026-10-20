@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 import { FAMILIES, LIFECYCLES, RECORD_STATUSES } from './constants';
-import { countryCodeSchema, isoDateSchema, slugSchema } from './primitives';
+import { countryCodeSchema, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 import {
   coverageSchema,
   feeSchema,
@@ -31,7 +31,7 @@ export const providerSchema = z
     /** Omitted means active. Any other state is a sourced claim. */
     lifecycle: sourcedFact(z.enum(LIFECYCLES).exclude(['active'])).optional(),
     families: z.array(z.enum(FAMILIES)).min(1),
-    website: z.url(),
+    website: webUrlSchema,
     headquarters: sourcedFact(countryCodeSchema).optional(),
     /** Slug of the provider that owns this one. */
     parent: sourcedFact(slugSchema).optional(),

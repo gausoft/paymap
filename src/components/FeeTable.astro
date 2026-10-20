@@ -1,7 +1,7 @@
 ---
 import type { Provider } from '../schema/provider';
 import { countryChanged, feeGroups } from '../lib/site-fees';
-import { bandText, feeText, methodName } from '../lib/site-format';
+import { bandText, feeQualifiers, feeText, methodName } from '../lib/site-format';
 import { DIRECTION_LABELS } from '../lib/site-labels';
 import type { Lookups } from '../lib/site-types';
 import SourceRef from './SourceRef.astro';
@@ -33,6 +33,7 @@ const groups = feeGroups(provider);
             <span>{methodName(fee.method, lookups)}{fee.plan !== undefined && <span class="muted fee-sub">Plan: {fee.plan}</span>}</span>
             <span>
               <strong>{feeText(fee)}</strong>
+              {feeQualifiers(fee) !== '' && <span class="muted fee-sub">{feeQualifiers(fee)}</span>}
               {fee.band !== undefined && <span class="muted fee-sub">{bandText(fee)}</span>}
               {fee.note !== undefined && <span class="muted fee-sub">{fee.note}</span>}
             </span>

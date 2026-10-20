@@ -35,7 +35,7 @@ export interface Fact {
 
 /** Fees of one direction (collection, payout...), with the source shown once when every row shares it. */
 export interface FeeGroup {
-  direction: string;
+  direction: Provider['fees'][number]['direction'];
   fees: Array<Provider['fees'][number]>;
   sharedSource: string | null;
 }

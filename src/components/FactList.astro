@@ -1,6 +1,5 @@
 ---
 import type { Provider } from '../schema/provider';
-import { formatDate } from '../lib/site-format';
 import type { Fact } from '../lib/site-types';
 import SourceRef from './SourceRef.astro';
 
@@ -10,7 +9,6 @@ interface Props {
 }
 
 const { provider, facts } = Astro.props;
-const checked = provider.verified_at === undefined ? '' : ` as of ${formatDate(provider.verified_at)}`;
 ---
 
 <dl class="facts">
@@ -20,7 +18,7 @@ const checked = provider.verified_at === undefined ? '' : ` as of ${formatDate(p
         <dt>{fact.label}</dt>
         <dd>
           {fact.value === null ? (
-            <span class="muted">Not published{checked}</span>
+            <span class="muted">No sourced value yet</span>
           ) : (
             <>
               <strong>{fact.value}</strong>
