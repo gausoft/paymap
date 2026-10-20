@@ -1,0 +1,36 @@
+{
+  "slug": "mtn-momo-api",
+  "name": "MTN MoMo Open API",
+  "status": "draft",
+  "families": [
+    "operator_api"
+  ],
+  "website": "https://momodeveloper.mtn.com",
+  "summary": "MTN developer portal and APIs for MTN Mobile Money (collections, disbursements, remittances), with a sandbox and country-level production access.",
+  "sources": {
+    "umoa-register-2026-06": {
+      "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-10-20",
+      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+    }
+  },
+  "licences": [
+    {
+      "country": "BJ",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.BJ.010/2016",
+      "holder": "MTN MOBILE MONEY BENIN",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.CI.009/2016",
+      "holder": "MTN MOBILE FINANCIAL SERVICES COTE D’IVOIRE",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}

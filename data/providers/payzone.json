@@ -1,0 +1,11 @@
+{
+  "slug": "payzone",
+  "name": "Payzone",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://payzone.ma",
+  "summary": "Online payment service provider for merchants.",
+  "sources": {}
+}

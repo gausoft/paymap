@@ -1,0 +1,22 @@
+{
+  "slug": "nibss",
+  "name": "NIBSS",
+  "status": "draft",
+  "families": [
+    "switch"
+  ],
+  "website": "https://nibss-plc.com.ng",
+  "headquarters": {
+    "value": "NG",
+    "source": "headquarters"
+  },
+  "summary": "Nigeria Inter-Bank Settlement System Plc, operator of national interbank payment and settlement infrastructure.",
+  "sources": {
+    "headquarters": {
+      "url": "https://academy.nibss-plc.com.ng/?p=1105",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "NIBSS Academy page giving the Victoria Island, Lagos address."
+    }
+  }
+}

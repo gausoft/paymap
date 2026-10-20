@@ -1,0 +1,22 @@
+{
+  "slug": "paytech",
+  "name": "PayTech",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://paytech.sn",
+  "headquarters": {
+    "value": "SN",
+    "source": "headquarters"
+  },
+  "summary": "Senegal-based online payment platform for sellers, accepting cards and local payment methods, with or without a website.",
+  "sources": {
+    "headquarters": {
+      "url": "https://paytech.sn/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Address in Dakar, Senegal."
+    }
+  }
+}

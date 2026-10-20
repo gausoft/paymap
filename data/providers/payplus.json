@@ -1,0 +1,22 @@
+{
+  "slug": "payplus",
+  "name": "PayPlus",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://payplus.africa",
+  "headquarters": {
+    "value": "BJ",
+    "source": "headquarters"
+  },
+  "summary": "Benin-based payment gateway that lets merchants collect online payments, including mobile money, through an API.",
+  "sources": {
+    "headquarters": {
+      "url": "https://payplus.africa/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Contact address in Cotonou, Benin."
+    }
+  }
+}

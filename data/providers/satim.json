@@ -1,0 +1,22 @@
+{
+  "slug": "satim",
+  "name": "SATIM",
+  "status": "draft",
+  "families": [
+    "switch"
+  ],
+  "website": "https://www.satim.dz/index.php/fr/",
+  "headquarters": {
+    "value": "DZ",
+    "source": "headquarters"
+  },
+  "summary": "Algerian company for the automation of interbank transactions and card payments, operating the interbank card system for its member banks.",
+  "sources": {
+    "headquarters": {
+      "url": "https://www.satim.dz/index.php/fr/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Address in Cheraga, Algiers."
+    }
+  }
+}

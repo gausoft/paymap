@@ -1,0 +1,222 @@
+{
+  "slug": "notchpay",
+  "name": "Notch Pay",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://notchpay.co",
+  "summary": "Payment platform focused on mobile money. Its docs list collection channels in Cameroon, Cote d'Ivoire, Senegal, Kenya, Uganda and Ghana, and mobile money transfers in Cameroon.",
+  "sources": {
+    "pricing": {
+      "url": "https://notchpay.co/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Single rate card with no country or currency named."
+    },
+    "docs-mobile-money": {
+      "url": "https://developer.notchpay.co/accept-payments/mobile-money",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20",
+      "note": "Channel code table; the docs point to the Channels API for the complete list. Cameroon payouts (cm.mtn, cm.orange) are described at https://developer.notchpay.co/send-money/transfers, read the same day."
+    },
+    "docs-webhooks-verify": {
+      "url": "https://developer.notchpay.co/get-started/webhooks/verify",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-sdks": {
+      "url": "https://developer.notchpay.co/sdks/index",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-testing": {
+      "url": "https://developer.notchpay.co/get-started/testing",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-compliance": {
+      "url": "https://developer.notchpay.co/security/compliance",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    }
+  },
+  "coverage": [
+    {
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "docs-mobile-money"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "docs-mobile-money"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "docs-mobile-money"
+    },
+    {
+      "country": "KE",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        }
+      ],
+      "currencies": [
+        "KES"
+      ],
+      "source": "docs-mobile-money"
+    },
+    {
+      "country": "UG",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "UGX"
+      ],
+      "source": "docs-mobile-money"
+    },
+    {
+      "country": "GH",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "GHS"
+      ],
+      "source": "docs-mobile-money"
+    }
+  ],
+  "fees": [
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "note": "Local payments. The pricing page names no country; recorded under Cameroon, the only country with payouts in the docs. Applicability elsewhere not verified.",
+      "source": "pricing"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "note": "Transfer to local operators, from the Notch Pay balance to an external mobile money account. The pricing page names no country; recorded under Cameroon, the only country with payouts in the docs. Applicability elsewhere not verified.",
+      "source": "pricing"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-sdks"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-testing",
+      "note": "Test mode with test API keys, selected from the dashboard."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks-verify",
+      "note": "HMAC SHA-256 in the x-notch-signature header."
+    },
+    "official_sdks": {
+      "value": [
+        "JavaScript",
+        "PHP",
+        "Python",
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter"
+      ],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing"
+    },
+    "status_page": {
+      "value": "https://status.notchpay.co",
+      "source": "pricing",
+      "note": "Linked as Services status from the pricing page."
+    },
+    "docs_url": "https://developer.notchpay.co"
+  },
+  "onboarding": {
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-compliance",
+      "note": "The KYC section lists requirements for individual accounts."
+    },
+    "documents": {
+      "value": [
+        "Business name and registration number",
+        "Business registration documents",
+        "Tax identification number",
+        "Ownership structure and beneficial owners",
+        "Director or officer information",
+        "Bank account information"
+      ],
+      "source": "docs-compliance",
+      "note": "Business accounts; requirements depend on account type and volume."
+    }
+  }
+}

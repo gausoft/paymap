@@ -1,0 +1,11 @@
+{
+  "slug": "kashier",
+  "name": "Kashier",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://www.kashier.io",
+  "summary": "Payment gateway accepting cards, wallets and installments online and in store.",
+  "sources": {}
+}

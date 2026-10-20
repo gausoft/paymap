@@ -1,0 +1,956 @@
+{
+  "slug": "fedapay",
+  "name": "FedaPay",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://www.fedapay.com",
+  "headquarters": {
+    "value": "BJ",
+    "source": "headquarters"
+  },
+  "summary": "Payment aggregator based in Benin. Collects mobile money in Benin, Togo, Cote d'Ivoire, Senegal and Niger, plus Visa and Mastercard cards, and offers payouts to mobile money in Benin, Togo and Cote d'Ivoire.",
+  "sources": {
+    "pricing": {
+      "url": "https://www.fedapay.com/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Per-country tables shown by the page's country selector (Benin, Cote d'Ivoire, Togo, Senegal, Niger); each country view was read."
+    },
+    "docs-payment-methods": {
+      "url": "https://docs.fedapay.com/fr/payment-methods",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20",
+      "note": "Lists Wave nowhere, while the pricing page lists Wave for Cote d'Ivoire. Senegal channel is called Free Senegal here and Yas Senegal on the pricing page."
+    },
+    "docs-intro": {
+      "url": "https://docs.fedapay.com/fr/introduction/fedapay",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-webhooks": {
+      "url": "https://docs.fedapay.com/fr/integration-api/webhooks",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-sdks": {
+      "url": "https://docs.fedapay.com/fr/sdks/overview",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-create-account": {
+      "url": "https://docs.fedapay.com/fr/introduction/createaccount",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "docs-account-types": {
+      "url": "https://docs.fedapay.com/fr/introduction/compte",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "umoa-ep-register-2026-08": {
+      "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-10-20",
+      "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+    },
+    "headquarters": {
+      "url": "https://vc4a.com/ventures/fedapay",
+      "kind": "third_party",
+      "observed_at": "2026-10-20",
+      "note": "Venture profile giving Cotonou, Benin. The official site states no address."
+    }
+  },
+  "coverage": [
+    {
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "celtiis-cash"
+        },
+        {
+          "kind": "wallet"
+        },
+        {
+          "kind": "card",
+          "brand": "visa"
+        },
+        {
+          "kind": "card",
+          "brand": "mastercard"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        },
+        {
+          "kind": "card",
+          "brand": "visa"
+        },
+        {
+          "kind": "card",
+          "brand": "mastercard"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mixx-by-yas"
+        },
+        {
+          "kind": "card",
+          "brand": "visa"
+        },
+        {
+          "kind": "card",
+          "brand": "mastercard"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mixx-by-yas"
+        },
+        {
+          "kind": "card",
+          "brand": "visa"
+        },
+        {
+          "kind": "card",
+          "brand": "mastercard"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "docs-payment-methods"
+    },
+    {
+      "country": "NE",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "card",
+          "brand": "visa"
+        },
+        {
+          "kind": "card",
+          "brand": "mastercard"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    }
+  ],
+  "fees": [
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 1.8,
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 1.8,
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "collection",
+      "percent": 1.8,
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "wallet"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "note": "BMO, listed by FedaPay as a mobile bank channel.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "wallet"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "note": "Coris Money, listed by FedaPay as a mobile bank channel.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "card",
+        "brand": "visa"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "card",
+        "brand": "mastercard"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card",
+        "brand": "visa"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card",
+        "brand": "mastercard"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "card",
+        "brand": "visa"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "card",
+        "brand": "mastercard"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "note": "Channel labelled Yas Senegal on the pricing page and Free Senegal in the docs.",
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "card",
+        "brand": "visa"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "card",
+        "brand": "mastercard"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "card",
+        "brand": "visa"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "card",
+        "brand": "mastercard"
+      },
+      "direction": "collection",
+      "percent": 3.6,
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 150,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 300,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 800,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2500,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 150,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 300,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 800,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2500,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 150,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 300,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 800,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "celtiis-cash"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2500,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 150,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 300,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 800,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2500,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 150,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 300,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 800,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2500,
+        "currency": "XOF"
+      },
+      "note": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 0,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 3500,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a bank account.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 0,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 3500,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a bank account.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 0,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 3500,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a bank account.",
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 0,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 3500,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a bank account.",
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 0,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "withdrawal",
+      "fixed": {
+        "amount": 3500,
+        "currency": "XOF"
+      },
+      "note": "Withdrawal of the balance to a bank account.",
+      "source": "pricing"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-intro"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-create-account",
+      "note": "Test mode is available right after sign-up."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Signature in the X-FEDAPAY-SIGNATURE header, checked with a per-endpoint secret key. The algorithm is not named in the docs."
+    },
+    "official_sdks": {
+      "value": [
+        "PHP",
+        "Node.js",
+        "Ruby",
+        "React",
+        "Angular"
+      ],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing"
+    },
+    "status_page": {
+      "value": "https://status.fedapay.com",
+      "source": "pricing",
+      "note": "Linked from the pricing page footer."
+    },
+    "docs_url": "https://docs.fedapay.com"
+  },
+  "onboarding": {
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-account-types",
+      "note": "Freelancer account, limited to 10 transactions a week of 100 to 300,000 XOF, and requires an IFU tax number."
+    },
+    "documents": {
+      "value": [
+        "Company registration number (RCCM) and its official document",
+        "Manager name",
+        "Identity document of the founder, manager or director",
+        "IFU tax number and its supporting document"
+      ],
+      "source": "docs-account-types",
+      "note": "Business account requirements."
+    }
+  },
+  "licences": [
+    {
+      "country": "BJ",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.BN.004/2026",
+      "holder": "FEDAPAY Bénin",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

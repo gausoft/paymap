@@ -1,0 +1,22 @@
+{
+  "slug": "lomi",
+  "name": "lomi.",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://lomi.africa",
+  "headquarters": {
+    "value": "CI",
+    "source": "headquarters"
+  },
+  "summary": "Abidjan-based payment processor offering merchants hosted checkout, mobile money, cards, payouts and APIs.",
+  "sources": {
+    "headquarters": {
+      "url": "https://lomi.africa/contact",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Registered office in Cocody, Abidjan."
+    }
+  }
+}

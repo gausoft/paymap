@@ -1,0 +1,11 @@
+{
+  "slug": "geniuspay",
+  "name": "GeniusPay",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://geniuspay.ci",
+  "summary": "Payment API that unifies mobile money and card payments behind a single integration.",
+  "sources": {}
+}

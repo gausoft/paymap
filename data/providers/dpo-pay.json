@@ -1,0 +1,27 @@
+{
+  "slug": "dpo-pay",
+  "name": "DPO Pay",
+  "status": "draft",
+  "lifecycle": {
+    "value": "acquired",
+    "source": "network-acquisition",
+    "note": "Acquired by Network International, completed in 2021."
+  },
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://dpogroup.com",
+  "parent": {
+    "value": "network-international",
+    "source": "network-acquisition"
+  },
+  "summary": "Online payment and POS provider accepting cards and mobile money, operating as DPO Pay by Network.",
+  "sources": {
+    "network-acquisition": {
+      "url": "https://payfast.io/blog/network-international-completes-acquisition-of-dpo/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Network International completed the acquisition of DPO Group in September 2021."
+    }
+  }
+}

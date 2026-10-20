@@ -1,0 +1,11 @@
+{
+  "slug": "onafriq",
+  "name": "Onafriq",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://onafriq.com",
+  "summary": "Digital payments network connecting mobile money wallets, bank accounts and cards for cross-border payments.",
+  "sources": {}
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "paydunya",
+  "name": "PayDunya",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://paydunya.com",
+  "summary": "Payment gateway offering online collection and bulk disbursement.",
+  "sources": {}
+}

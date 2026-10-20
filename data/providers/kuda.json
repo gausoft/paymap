@@ -1,0 +1,22 @@
+{
+  "slug": "kuda",
+  "name": "Kuda",
+  "status": "draft",
+  "families": [
+    "wallet"
+  ],
+  "website": "https://www.kuda.com",
+  "headquarters": {
+    "value": "NG",
+    "source": "headquarters"
+  },
+  "summary": "Nigeria-based digital bank app offering accounts, transfers and payments.",
+  "sources": {
+    "headquarters": {
+      "url": "https://kuda.com",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Footer: registered office in Yaba, Lagos, Nigeria."
+    }
+  }
+}

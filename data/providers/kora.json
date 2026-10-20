@@ -1,0 +1,11 @@
+{
+  "slug": "kora",
+  "name": "Kora",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://www.korahq.com",
+  "summary": "Pan-African payment infrastructure for pay-ins, payouts and settlements through a single integration.",
+  "sources": {}
+}

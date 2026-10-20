@@ -1,0 +1,23 @@
+{
+  "slug": "interswitch",
+  "name": "Interswitch",
+  "status": "draft",
+  "families": [
+    "switch",
+    "aggregator"
+  ],
+  "website": "https://interswitchgroup.com",
+  "headquarters": {
+    "value": "NG",
+    "source": "headquarters"
+  },
+  "summary": "Nigeria-based digital payments company operating switching and processing infrastructure, a card scheme and merchant payment gateways.",
+  "sources": {
+    "headquarters": {
+      "url": "https://en.wikipedia.org/wiki/Interswitch",
+      "kind": "third_party",
+      "observed_at": "2026-10-20",
+      "note": "Headquartered in Lagos. The official pages read state no address."
+    }
+  }
+}

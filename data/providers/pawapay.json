@@ -1,0 +1,11 @@
+{
+  "slug": "pawapay",
+  "name": "pawaPay",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://www.pawapay.io",
+  "summary": "Mobile money payments API to collect and send payments across African markets through direct connections to mobile network operators.",
+  "sources": {}
+}

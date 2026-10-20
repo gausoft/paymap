@@ -1,0 +1,28 @@
+{
+  "slug": "wave",
+  "name": "Wave",
+  "status": "draft",
+  "families": [
+    "wallet"
+  ],
+  "website": "https://www.wave.com",
+  "summary": "Mobile money service offering transfers, payments and a business offering for merchants.",
+  "sources": {
+    "umoa-register-2026-06": {
+      "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-10-20",
+      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+    }
+  },
+  "licences": [
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.SN.017/2022",
+      "holder": "WAVE DIGITAL FINANCE",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}

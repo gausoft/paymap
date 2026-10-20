@@ -1,0 +1,11 @@
+{
+  "slug": "chapa",
+  "name": "Chapa",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://chapa.co",
+  "summary": "Payment gateway letting businesses accept local and international payments online.",
+  "sources": {}
+}

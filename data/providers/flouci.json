@@ -1,0 +1,12 @@
+{
+  "slug": "flouci",
+  "name": "Flouci",
+  "status": "draft",
+  "families": [
+    "wallet",
+    "aggregator"
+  ],
+  "website": "https://flouci.com",
+  "summary": "Digital banking and wallet app with merchant payment services.",
+  "sources": {}
+}

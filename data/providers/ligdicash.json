@@ -1,0 +1,12 @@
+{
+  "slug": "ligdicash",
+  "name": "LigdiCash",
+  "status": "draft",
+  "families": [
+    "aggregator",
+    "wallet"
+  ],
+  "website": "https://ligdicash.com",
+  "summary": "Payment service offering a wallet and merchant payment collection, including mobile money.",
+  "sources": {}
+}

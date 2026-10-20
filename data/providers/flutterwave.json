@@ -1,0 +1,1139 @@
+{
+  "slug": "flutterwave",
+  "name": "Flutterwave",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://flutterwave.com",
+  "summary": "Payment gateway with public pricing for 12 African countries, including Nigeria, Ghana, Kenya, South Africa, Cameroon, Cote d'Ivoire and Senegal. Accepts cards, bank transfers and mobile money, and sends transfers to bank and mobile money accounts.",
+  "sources": {
+    "pricing-ng": {
+      "url": "https://flutterwave.com/ng/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-gh": {
+      "url": "https://flutterwave.com/gh/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-ke": {
+      "url": "https://flutterwave.com/ke/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-mw": {
+      "url": "https://flutterwave.com/mw/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-rw": {
+      "url": "https://flutterwave.com/rw/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-za": {
+      "url": "https://flutterwave.com/za/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-tz": {
+      "url": "https://flutterwave.com/tz/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-ug": {
+      "url": "https://flutterwave.com/ug/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-zm": {
+      "url": "https://flutterwave.com/zm/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-cm": {
+      "url": "https://flutterwave.com/cm/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-ci": {
+      "url": "https://flutterwave.com/ci/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "pricing-sn": {
+      "url": "https://flutterwave.com/sn/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-10-20"
+    },
+    "docs-directory": {
+      "url": "https://developer.flutterwave.com/docs/directory",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20",
+      "note": "Community-tagged libraries (Laravel, MCP) and no-code plugins excluded from official_sdks."
+    },
+    "docs-authentication": {
+      "url": "https://developer.flutterwave.com/docs/authentication",
+      "kind": "official_docs",
+      "observed_at": "2026-10-20"
+    },
+    "umoa-ep-register-2026-08": {
+      "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-10-20",
+      "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+    }
+  },
+  "coverage": [
+    {
+      "country": "NG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "bank_transfer"
+        }
+      ],
+      "currencies": [
+        "NGN"
+      ],
+      "source": "pricing-ng"
+    },
+    {
+      "country": "GH",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "bank_transfer"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "GHS"
+      ],
+      "source": "pricing-gh"
+    },
+    {
+      "country": "KE",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "KES"
+      ],
+      "source": "pricing-ke"
+    },
+    {
+      "country": "MW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "MWK"
+      ],
+      "source": "pricing-mw"
+    },
+    {
+      "country": "RW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "RWF"
+      ],
+      "source": "pricing-rw"
+    },
+    {
+      "country": "ZA",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "bank_transfer"
+        },
+        {
+          "kind": "wallet"
+        }
+      ],
+      "currencies": [
+        "ZAR"
+      ],
+      "source": "pricing-za"
+    },
+    {
+      "country": "TZ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "TZS"
+      ],
+      "source": "pricing-tz"
+    },
+    {
+      "country": "UG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "UGX"
+      ],
+      "source": "pricing-ug"
+    },
+    {
+      "country": "ZM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "ZMW"
+      ],
+      "source": "pricing-zm"
+    },
+    {
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing-ci"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "card"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing-sn"
+    }
+  ],
+  "fees": [
+    {
+      "country": "NG",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Local transactions, all payment methods: 1.4% transaction fee plus 0.6% platform fee. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Local transactions, all payment methods: 1.4% transaction fee plus 0.6% platform fee. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "note": "Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 10,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 10,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 25,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 25,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 50,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 50,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "note": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "source": "pricing-ng"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 2.6,
+      "vat_included": false,
+      "source": "pricing-gh"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "source": "pricing-gh"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-gh"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-gh"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 10,
+        "currency": "GHS"
+      },
+      "vat_included": false,
+      "source": "pricing-gh"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "source": "pricing-gh"
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 3.2,
+      "vat_included": false,
+      "source": "pricing-ke"
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.9,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-ke"
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-ke"
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 100,
+        "currency": "KES"
+      },
+      "vat_included": false,
+      "source": "pricing-ke"
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 100,
+        "currency": "KES"
+      },
+      "vat_included": false,
+      "source": "pricing-ke"
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-mw"
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-mw"
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "MWK"
+      },
+      "vat_included": false,
+      "source": "pricing-mw"
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "vat_included": false,
+      "source": "pricing-mw"
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-rw"
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-rw"
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-rw"
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2000,
+        "currency": "RWF"
+      },
+      "vat_included": false,
+      "source": "pricing-rw"
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 500,
+        "currency": "RWF"
+      },
+      "vat_included": false,
+      "source": "pricing-rw"
+    },
+    {
+      "country": "ZA",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 2.9,
+      "fixed": {
+        "amount": 1,
+        "currency": "ZAR"
+      },
+      "vat_included": false,
+      "source": "pricing-za"
+    },
+    {
+      "country": "ZA",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "note": "ACH/EFT.",
+      "source": "pricing-za"
+    },
+    {
+      "country": "ZA",
+      "method": {
+        "kind": "wallet"
+      },
+      "direction": "collection",
+      "percent": 5.0,
+      "vat_included": false,
+      "note": "Voucher, listed under wallets and mobile money.",
+      "source": "pricing-za"
+    },
+    {
+      "country": "ZA",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-za"
+    },
+    {
+      "country": "ZA",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 10,
+        "currency": "ZAR"
+      },
+      "vat_included": false,
+      "source": "pricing-za"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-tz"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-tz"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-tz"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 3000,
+        "currency": "TZS"
+      },
+      "vat_included": false,
+      "source": "pricing-tz"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 500,
+        "currency": "TZS"
+      },
+      "vat_included": false,
+      "note": "Transfers below TZS 40,000.",
+      "source": "pricing-tz"
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "note": "Transfers from TZS 40,000 and above.",
+      "source": "pricing-tz"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-ug"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-ug"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-ug"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 5000,
+        "currency": "UGX"
+      },
+      "vat_included": false,
+      "source": "pricing-ug"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 1000,
+        "currency": "UGX"
+      },
+      "vat_included": false,
+      "note": "Transfers below UGX 125,000.",
+      "source": "pricing-ug"
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.2,
+      "vat_included": false,
+      "note": "Transfers from UGX 125,000 and above.",
+      "source": "pricing-ug"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "source": "pricing-zm"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "source": "pricing-zm"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "note": "Zamtel Money.",
+      "source": "pricing-zm"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-zm"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "source": "pricing-zm"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 1500,
+        "currency": "XAF"
+      },
+      "vat_included": false,
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "source": "pricing-cm"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 3.5,
+      "vat_included": false,
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 1500,
+        "currency": "XOF"
+      },
+      "vat_included": false,
+      "note": "Transfers from XOF 1 to XOF 49.9 million.",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 4000,
+        "currency": "XOF"
+      },
+      "vat_included": false,
+      "note": "Transfers from XOF 50 million and above.",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "source": "pricing-ci"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 1500,
+        "currency": "XOF"
+      },
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "source": "pricing-sn"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-directory"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-authentication",
+      "note": "Test and live modes are switched from the dashboard settings."
+    },
+    "official_sdks": {
+      "value": [
+        "Node.js",
+        "PHP",
+        "Java",
+        "React",
+        "Vue",
+        "iOS",
+        "React Native"
+      ],
+      "source": "docs-directory"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing-ng"
+    },
+    "status_page": {
+      "value": "https://status.flutterwave.com",
+      "source": "pricing-ng",
+      "note": "Linked as API Status from the pricing page."
+    },
+    "docs_url": "https://developer.flutterwave.com/docs"
+  },
+  "licences": [
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.SN.004/2025",
+      "holder": "FLUTTERWAVE Sénégal",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

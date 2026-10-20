@@ -1,0 +1,11 @@
+{
+  "slug": "chariow",
+  "name": "Chariow",
+  "status": "draft",
+  "families": [
+    "merchant_of_record"
+  ],
+  "website": "https://chariow.com",
+  "summary": "Platform to create an online store and sell digital products, collecting payments on behalf of sellers and paying out earnings.",
+  "sources": {}
+}

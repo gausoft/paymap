@@ -1,0 +1,11 @@
+{
+  "slug": "pesapal",
+  "name": "Pesapal",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://www.pesapal.com",
+  "summary": "Payment gateway offering online and in-store payment acceptance, including mobile money and cards.",
+  "sources": {}
+}

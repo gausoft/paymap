@@ -1,0 +1,11 @@
+{
+  "slug": "paymob",
+  "name": "Paymob",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://paymob.com",
+  "summary": "Payment provider for businesses offering online and in-store payment acceptance.",
+  "sources": {}
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "gimac",
+  "name": "GIMAC",
+  "status": "draft",
+  "families": [
+    "switch"
+  ],
+  "website": "https://gimac-afr.com",
+  "headquarters": {
+    "value": "CM",
+    "source": "headquarters"
+  },
+  "summary": "Groupement Interbancaire Monetique de l'Afrique Centrale, an interbank payment network connecting banks and operators.",
+  "sources": {
+    "headquarters": {
+      "url": "https://gimac-afr.com/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Address in Yaounde, Cameroon."
+    }
+  }
+}

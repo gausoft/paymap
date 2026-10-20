@@ -1,0 +1,23 @@
+{
+  "slug": "telebirr",
+  "name": "telebirr",
+  "status": "draft",
+  "families": [
+    "wallet",
+    "operator_api"
+  ],
+  "website": "https://www.ethiotelecom.et/telebirr/",
+  "headquarters": {
+    "value": "ET",
+    "source": "headquarters"
+  },
+  "summary": "Mobile money service of Ethio telecom in Ethiopia, offering transfers, payments and merchant services in Ethiopian birr.",
+  "sources": {
+    "headquarters": {
+      "url": "https://www.ethiotelecom.et/contact-us/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Ethio telecom headquarters address in Addis Ababa. No separate address for telebirr."
+    }
+  }
+}

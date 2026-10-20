@@ -1,0 +1,11 @@
+{
+  "slug": "mpesa-daraja",
+  "name": "M-Pesa Daraja",
+  "status": "draft",
+  "families": [
+    "operator_api"
+  ],
+  "website": "https://developer.safaricom.co.ke",
+  "summary": "Safaricom developer portal and APIs for integrating M-Pesa, including customer-to-business, business-to-customer and STK push payments.",
+  "sources": {}
+}

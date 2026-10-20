@@ -1,0 +1,11 @@
+{
+  "slug": "stitch",
+  "name": "Stitch",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://stitch.money",
+  "summary": "Payments platform for pay-ins, payouts and in-store payments.",
+  "sources": {}
+}

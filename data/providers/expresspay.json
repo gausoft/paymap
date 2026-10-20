@@ -1,0 +1,11 @@
+{
+  "slug": "expresspay",
+  "name": "expressPay",
+  "status": "draft",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://expresspaygh.com",
+  "summary": "Online payment platform for bill payments and merchant collections.",
+  "sources": {}
+}
