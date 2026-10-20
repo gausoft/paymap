@@ -1,0 +1,82 @@
+# Architecture
+
+Status: living document. Settled decisions are in `adr/`.
+
+## Overview
+
+```
+data/
+  providers/<slug>.json   one file per provider, every claim sourced
+  reference/              countries, currencies, regulators, payment brands
+  registers/              official registers, extracted from the source PDF
+  LICENSE                 CC BY-SA 4.0
+src/
+  schema/                 zod schemas: the single definition of valid data
+  lib/                    loading and cross-file checks
+  pages/                  static site
+scripts/validate-data.ts  runs every check, used by CI
+tests/                    vitest
+.github/                  issue forms, pull request template, CI
+```
+
+The site is a static build of `data/`. Only `verified` records are published;
+drafts stay in the repository until a maintainer checks them.
+
+## How a contribution becomes a published fact
+
+1. Someone opens an issue form (new provider, correction, experience), or a
+   pull request.
+2. A maintainer checks each source and turns the issue into a pull request.
+3. CI runs `npm run verify`: type check, schema and cross-file checks, tests,
+   build.
+4. The maintainer merges. The site rebuilds from `main`.
+
+A private service for contributions without a GitHub account will sit in
+front of step 1 (ADR 0003). It never publishes anything itself.
+
+## Provider families
+
+A provider belongs to one or more families:
+
+| Code | Family |
+|---|---|
+| `switch` | Interbank switches and schemes |
+| `acquirer` | Acquiring banks and card processors |
+| `operator_api` | Direct mobile money operator APIs |
+| `wallet` | Wallets and neobanks with a merchant offer |
+| `aggregator` | One API for several payment methods |
+| `orchestrator` | Routing between several providers |
+| `merchant_of_record` | Platforms that sell on the merchant's behalf |
+
+## Data model
+
+- **provider**: identity, families, website, headquarters, lifecycle (omitted
+  when active), parent company, editorial summary.
+- **sources**: a map of named sources (URL, kind, observation date, optional
+  archive and confidence). Every claim points to one by its key.
+- **coverage**: per country, whether a local merchant can open an account,
+  collection, payout, payment methods, currencies.
+- **licences** and **not_found_in**: what a register lists, and where a
+  provider was looked for and not found, with the date.
+- **fees**: one row per country, method and direction, with percent, fixed
+  amount, cap, minimum, tiers, VAT, payer, plan.
+- **integration**: public docs, test mode, webhook signature, official SDKs,
+  public pricing, status page.
+- **onboarding**: individuals allowed, documents, delay, deposit.
+- **incidents**: dated and sourced outages, breaches, sanctions.
+
+## Transparency index
+
+Six points a provider can publish: public docs, free test mode, signed
+notifications, official SDKs, public pricing, status page. Each point is
+read from the sourced `integration` fields. It measures transparency, not
+quality.
+
+Experience reviews will be published apart from the facts, dated,
+attributed and backed by a proof of use. Their format is not settled yet.
+
+## Non-goals
+
+- Integration specs (endpoints, payloads, code samples).
+- A payment API or a routing service.
+- Accounts for readers.
