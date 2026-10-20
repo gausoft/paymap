@@ -1,0 +1,85 @@
+/** Kinds of actors a provider can be. A provider may belong to several. */
+export const FAMILIES = [
+  'switch',
+  'acquirer',
+  'operator_api',
+  'wallet',
+  'aggregator',
+  'orchestrator',
+  'merchant_of_record',
+] as const;
+
+/** Whether a record has been checked against its sources by a maintainer. */
+export const RECORD_STATUSES = ['draft', 'verified'] as const;
+
+/** The provider's own life cycle as a business. */
+export const LIFECYCLES = ['active', 'beta', 'acquired', 'merged', 'closed', 'suspended'] as const;
+
+export const SOURCE_KINDS = [
+  'regulator_register',
+  'official_page',
+  'official_docs',
+  'press',
+  'integrator_evidence',
+  'third_party',
+] as const;
+
+export const CONFIDENCE_LEVELS = ['high', 'medium', 'low'] as const;
+
+export const REGIONS = ['north', 'west', 'central', 'east', 'southern'] as const;
+
+export const MONETARY_UNIONS = ['uemoa', 'cemac'] as const;
+
+export const METHOD_KINDS = [
+  'card',
+  'mobile_money',
+  'wallet',
+  'bank_transfer',
+  'ussd',
+  'qr',
+  'virtual_account',
+  'direct_debit',
+  'cash',
+  'apple_pay',
+  'google_pay',
+] as const;
+
+export const FEE_DIRECTIONS = [
+  'collection',
+  'payout',
+  'withdrawal',
+  'refund',
+  'chargeback',
+  'fx',
+  'subscription',
+  'setup',
+] as const;
+
+export const CARD_ORIGINS = ['local', 'regional', 'international'] as const;
+
+export const FEE_PAYERS = ['merchant', 'customer', 'configurable'] as const;
+
+export const LICENCE_TYPES = [
+  'payment_institution',
+  'e_money_institution',
+  'bank',
+  'payment_service_provider',
+  'mobile_money_operator',
+  'switch',
+  'other',
+] as const;
+
+export const SANDBOX_ACCESS = ['self_serve', 'after_kyc', 'none'] as const;
+
+/** `shared_secret`: a static secret echoed in a header, not a signature of the payload. */
+export const WEBHOOK_SIGNATURES = ['hmac', 'asymmetric', 'shared_secret', 'ip_allowlist', 'none'] as const;
+
+export const INCIDENT_TYPES = ['outage', 'fraud', 'breach', 'sanction', 'payout_delay'] as const;
+
+export const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+export const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+export const COUNTRY_CODE = /^[A-Z]{2}$/;
+
+export const CURRENCY_CODE = /^[A-Z]{3}$/;

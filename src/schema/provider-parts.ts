@@ -1,0 +1,112 @@
+import { z } from 'zod';
+
+import {
+  CARD_ORIGINS,
+  FEE_DIRECTIONS,
+  FEE_PAYERS,
+  INCIDENT_TYPES,
+  LICENCE_TYPES,
+  METHOD_KINDS,
+  SANDBOX_ACCESS,
+  WEBHOOK_SIGNATURES,
+} from './constants';
+import { countryCodeSchema as countryCode, currencyCodeSchema as currencyCode, isoDateSchema, slugSchema } from './primitives';
+import { addRuleProblems, bandProblems, feeAmountProblems } from './rules';
+import { sourceKeySchema } from './source';
+import { sourcedFact } from './sourced-fact';
+
+export const moneySchema = z.strictObject({
+  amount: z.number().nonnegative(),
+  currency: currencyCode,
+});
+
+/** A way to pay, optionally narrowed to a brand from `data/reference/brands.json`. */
+export const methodSchema = z.strictObject({
+  kind: z.enum(METHOD_KINDS),
+  brand: slugSchema.optional(),
+});
+
+export const coverageSchema = z.strictObject({
+  country: countryCode,
+  /** A merchant registered in this country can open an account. */
+  merchant_onboarding: z.boolean().optional(),
+  /** Omitted when no source describes it either way. */
+  collection: z.boolean().optional(),
+  payout: z.boolean().optional(),
+  methods: z.array(methodSchema),
+  currencies: z.array(currencyCode).min(1),
+  source: sourceKeySchema,
+});
+
+export const licenceSchema = z.strictObject({
+  country: countryCode,
+  regulator: slugSchema,
+  type: z.enum(LICENCE_TYPES),
+  number: z.string().min(1).optional(),
+  /** The entity name exactly as it appears on the register. */
+  holder: z.string().min(1),
+  note: z.string().min(1).optional(),
+  source: sourceKeySchema,
+});
+
+/** The provider was looked for in a register and not found. Never read as "unlicensed". */
+export const registerAbsenceSchema = z.strictObject({
+  regulator: slugSchema,
+  country: countryCode.optional(),
+  checked_at: isoDateSchema,
+  source: sourceKeySchema,
+});
+
+/** Transaction amount band of a tiered fee: at least one bound, one currency, `from` <= `to`. */
+export const bandSchema = z
+  .strictObject({ from: moneySchema.optional(), to: moneySchema.optional() })
+  .superRefine((band, ctx) => addRuleProblems(bandProblems(band), ctx));
+
+export const feeSchema = z
+  .strictObject({
+    country: countryCode,
+    method: methodSchema,
+    direction: z.enum(FEE_DIRECTIONS),
+    card_origin: z.enum(CARD_ORIGINS).optional(),
+    percent: z.number().min(0).max(100).optional(),
+    fixed: moneySchema.optional(),
+    cap: moneySchema.optional(),
+    minimum: moneySchema.optional(),
+    /** Transaction amount band the fee applies to, for tiered pricing. */
+    band: bandSchema.optional(),
+    vat_included: z.boolean().optional(),
+    payer: z.enum(FEE_PAYERS).optional(),
+    plan: z.string().min(1).optional(),
+    note: z.string().min(1).optional(),
+    source: sourceKeySchema,
+  })
+  .superRefine((fee, ctx) => addRuleProblems(feeAmountProblems(fee), ctx));
+
+export const integrationSchema = z.strictObject({
+  public_docs: sourcedFact(z.boolean()).optional(),
+  sandbox: sourcedFact(z.enum(SANDBOX_ACCESS)).optional(),
+  webhook_signature: sourcedFact(z.enum(WEBHOOK_SIGNATURES)).optional(),
+  official_sdks: sourcedFact(z.array(z.string().min(1))).optional(),
+  public_pricing: sourcedFact(z.boolean()).optional(),
+  status_page: sourcedFact(z.url().nullable()).optional(),
+  docs_url: z.url().optional(),
+});
+
+export const onboardingSchema = z.strictObject({
+  individuals_allowed: sourcedFact(z.boolean()).optional(),
+  documents: sourcedFact(z.array(z.string().min(1))).optional(),
+  days: sourcedFact(
+    z
+      .strictObject({ min: z.number().int().nonnegative(), max: z.number().int().nonnegative() })
+      .refine((days) => days.min <= days.max, { message: 'Onboarding `min` must not exceed `max`', path: ['max'] }),
+  ).optional(),
+  security_deposit: sourcedFact(z.boolean()).optional(),
+});
+
+export const incidentSchema = z.strictObject({
+  date: isoDateSchema,
+  type: z.enum(INCIDENT_TYPES),
+  countries: z.array(countryCode),
+  summary: z.string().min(1),
+  source: sourceKeySchema,
+});

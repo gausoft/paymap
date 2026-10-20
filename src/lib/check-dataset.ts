@@ -1,0 +1,41 @@
+import type { Provider } from '../schema/provider';
+import { checkLicencesAgainstRegisters } from './check-licences';
+import { checkReferenceData, reporter } from './check-reference-data';
+import { checkReferences } from './check-references';
+import { checkSources } from './check-sources';
+import type { Dataset, Issue, KnownIds, Report } from './dataset-types';
+
+/** Cross-file checks the schema alone cannot express. */
+export function checkDataset(dataset: Dataset): Issue[] {
+  const known = collectKnownIds(dataset);
+  const issues: Issue[] = [];
+
+  checkReferenceData(dataset, known, issues);
+
+  for (const { file, provider } of dataset.providers) {
+    const report = reporter(issues, file);
+
+    checkSlug(file, provider, report);
+    checkSources(provider, report);
+    checkReferences(provider, { known, report });
+    checkLicencesAgainstRegisters(provider, dataset.registers, report);
+  }
+
+  return issues;
+}
+
+function collectKnownIds(dataset: Dataset): KnownIds {
+  return {
+    countries: new Set(dataset.countries.map((country) => country.code)),
+    currencies: new Set(dataset.currencies.map((currency) => currency.code)),
+    brands: new Set(dataset.brands.map((brand) => brand.id)),
+    regulators: new Set(dataset.regulators.map((regulator) => regulator.id)),
+    providers: new Set(dataset.providers.map(({ provider }) => provider.slug)),
+  };
+}
+
+function checkSlug(file: string, provider: Provider, report: Report): void {
+  if (!file.endsWith(`/${provider.slug}.json`)) {
+    report('slug', `Slug "${provider.slug}" must match the file name`);
+  }
+}
