@@ -1,0 +1,46 @@
+---
+import type { Provider } from '../schema/provider';
+import { flagUrl, methodName } from '../lib/site-format';
+import type { Lookups } from '../lib/site-types';
+import SourceRef from './SourceRef.astro';
+
+interface Props {
+  provider: Provider;
+  lookups: Lookups;
+}
+
+const { provider, lookups } = Astro.props;
+
+function flow(entry: Provider['coverage'][number]): string[] {
+  const parts = [entry.collection === true ? 'Collection' : '', entry.payout === true ? 'Payout' : ''];
+
+  return parts.filter((part) => part !== '');
+}
+---
+
+<ul class="coverage">
+  {
+    provider.coverage.map((entry) => (
+      <li>
+        <div class="coverage-country">
+          <img class="flag" src={flagUrl(entry.country)} alt={entry.country} />
+          <strong>{lookups.countries.get(entry.country) ?? entry.country}</strong>
+          <span class="muted">{entry.currencies.join(', ')}</span>
+          {flow(entry).map((label) => <span class="chip chip-ok">{label}</span>)}
+        </div>
+        <div class="coverage-methods">
+          {entry.methods.map((method) => <span class="chip">{methodName(method, lookups)}</span>)}
+        </div>
+        <SourceRef provider={provider} source={entry.source} />
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .coverage { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  .coverage li { display: flex; flex-direction: column; gap: 8px; padding: 16px 0; }
+  .coverage li + li { box-shadow: 0 -1px 0 var(--sable-creux); }
+  .coverage-country { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .coverage-methods { display: flex; gap: 6px; flex-wrap: wrap; }
+</style>

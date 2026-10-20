@@ -1,0 +1,14 @@
+---
+import type { Provider } from '../schema/provider';
+import { sourceLink } from '../lib/site-format';
+
+interface Props {
+  provider: Provider;
+  source: string;
+}
+
+const { provider, source } = Astro.props;
+const link = sourceLink(provider, source);
+---
+
+<span class="src"><a href={link.url} rel="nofollow noopener">{link.label}</a> · {link.observedAt}</span>

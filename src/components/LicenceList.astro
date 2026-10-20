@@ -1,0 +1,50 @@
+---
+import type { Provider } from '../schema/provider';
+import { flagUrl, formatDate } from '../lib/site-format';
+import { LICENCE_LABELS } from '../lib/site-labels';
+import type { Lookups } from '../lib/site-types';
+import SourceRef from './SourceRef.astro';
+
+interface Props {
+  provider: Provider;
+  lookups: Lookups;
+}
+
+const { provider, lookups } = Astro.props;
+---
+
+<ul class="licences">
+  {
+    provider.licences.map((licence) => (
+      <li>
+        <img class="flag" src={flagUrl(licence.country)} alt={licence.country} />
+        <span class="licence-body">
+          <strong>{LICENCE_LABELS[licence.type] ?? licence.type}{licence.number !== undefined && ` · ${licence.number}`}</strong>
+          <span class="muted">{lookups.regulators.get(licence.regulator) ?? licence.regulator} · holder: {licence.holder}</span>
+          <SourceRef provider={provider} source={licence.source} />
+        </span>
+      </li>
+    ))
+  }
+  {
+    provider.not_found_in.map((absence) => (
+      <li>
+        <span class="licence-body">
+          <span>
+            Not found in the {lookups.regulators.get(absence.regulator) ?? absence.regulator} register checked on{' '}
+            {formatDate(absence.checked_at)}. A provider can operate through a licensed partner.
+          </span>
+          <SourceRef provider={provider} source={absence.source} />
+        </span>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .licences { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  .licences li { display: flex; gap: 12px; padding: 14px 0; align-items: flex-start; }
+  .licences li + li { box-shadow: 0 -1px 0 var(--sable-creux); }
+  .licences .flag { margin-top: 3px; }
+  .licence-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+</style>

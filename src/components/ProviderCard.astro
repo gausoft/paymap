@@ -1,0 +1,32 @@
+---
+import type { Provider } from '../schema/provider';
+import { flagUrl, initial } from '../lib/site-format';
+import { FAMILY_LABELS } from '../lib/site-labels';
+
+interface Props {
+  provider: Provider;
+}
+
+const { provider } = Astro.props;
+const countries = provider.coverage.map((entry) => entry.country);
+const shown = countries.slice(0, 6);
+---
+
+<a class="card provider-card" href={`/providers/${provider.slug}`}>
+  <span class="badge" aria-hidden="true">{initial(provider.name)}</span>
+  <span class="provider-card-body">
+    <strong>{provider.name}</strong>
+    <span class="muted">{provider.families.map((family) => FAMILY_LABELS[family] ?? family).join(' · ')}</span>
+  </span>
+  <span class="provider-card-flags">
+    {shown.map((country) => <img class="flag" src={flagUrl(country)} alt={country} />)}
+    {countries.length > shown.length && <span class="muted">+{countries.length - shown.length}</span>}
+  </span>
+</a>
+
+<style>
+  .provider-card { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--ink); padding: 18px 20px; }
+  .provider-card-body { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+  .provider-card-body strong { font: 500 22px/1.2 var(--display); }
+  .provider-card-flags { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+</style>
