@@ -1,0 +1,78 @@
+name: Suggest a provider
+description: A payment service that is missing from Paymap.
+title: "Provider: "
+labels: ["new provider", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Fill in what you know; leave the rest empty. A maintainer checks every source before anything is published.
+  - type: input
+    id: name
+    attributes:
+      label: Name of the service
+      placeholder: e.g. FedaPay
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: What does it do?
+      options:
+        - It lets a business accept payments (aggregator, gateway)
+        - It sells on my behalf and pays me out (merchant of record, hosted shop)
+        - It is a mobile money operator API
+        - It is a wallet or a neobank with a merchant offer
+        - It routes payments between several providers (orchestrator)
+        - It is a bank or a card acquirer
+        - It is an interbank switch
+        - I am not sure
+    validations:
+      required: true
+  - type: input
+    id: countries
+    attributes:
+      label: Countries where a business can open an account
+      placeholder: e.g. Benin, Togo, Côte d'Ivoire
+  - type: checkboxes
+    id: methods
+    attributes:
+      label: Payment methods it accepts
+      options:
+        - label: Mobile money
+        - label: Cards
+        - label: Bank transfer
+        - label: USSD
+        - label: QR code
+        - label: Other or not sure
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to official pages (pricing, countries, licence, docs). One per line.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you linked to this service?
+      options:
+        - "No"
+        - Yes, I work for it or own it
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Publication
+      options:
+        - label: I agree that this information is published under CC BY-SA 4.0.
+          required: true

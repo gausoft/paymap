@@ -1,0 +1,107 @@
+name: Share your experience
+description: You used or integrated a provider. Tell how it went.
+title: "Experience: "
+labels: ["experience", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reviews are opinions: they are published apart from the facts, dated and attributed to your GitHub account.
+        **Everything here is public.** Never paste API keys, customer data, phone numbers or account numbers.
+  - type: input
+    id: provider
+    attributes:
+      label: Service
+      placeholder: e.g. FedaPay
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: You are
+      options:
+        - A seller who does not code
+        - A developer or a freelancer
+        - An agency or a software company
+        - A company operating in several countries
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country of your business
+      placeholder: e.g. Togo
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did you use it?
+      placeholder: e.g. since March 2025
+    validations:
+      required: true
+  - type: dropdown
+    id: onboarding
+    attributes:
+      label: Opening an account (1 very hard, 5 very easy)
+      options: ["5", "4", "3", "2", "1", "Not concerned"]
+    validations:
+      required: true
+  - type: dropdown
+    id: docs
+    attributes:
+      label: Documentation (1 very hard, 5 very easy)
+      options: ["5", "4", "3", "2", "1", "Not concerned"]
+    validations:
+      required: true
+  - type: dropdown
+    id: sandbox
+    attributes:
+      label: Test mode (1 very hard, 5 very easy)
+      options: ["5", "4", "3", "2", "1", "Not concerned"]
+    validations:
+      required: true
+  - type: dropdown
+    id: support
+    attributes:
+      label: Support (1 very poor, 5 very good)
+      options: ["5", "4", "3", "2", "1", "Not concerned"]
+    validations:
+      required: true
+  - type: dropdown
+    id: payouts
+    attributes:
+      label: Getting your money (1 very hard, 5 very easy)
+      options: ["5", "4", "3", "2", "1", "Not concerned"]
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: What happened
+      description: Facts first. What you needed, what worked, what did not, how long it took.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof of use
+      description: A production URL that uses the service, or a screenshot with every personal detail hidden. It will be public.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you linked to this service or a competitor?
+      options:
+        - "No"
+        - Yes (say how in the text above)
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Publication
+      options:
+        - label: This is my own experience and I agree it is published under CC BY-SA 4.0.
+          required: true

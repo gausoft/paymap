@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/gausoft/paymap/blob/main/CONTRIBUTING.md
+    about: The rules for sources, wording and reviews, in 2 minutes.

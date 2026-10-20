@@ -1,0 +1,70 @@
+name: Report outdated information
+description: A fee, a country, a licence or any value that is wrong or has changed.
+title: "Correction: "
+labels: ["correction", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The most useful part is the link to the official page that shows the right value.
+  - type: input
+    id: provider
+    attributes:
+      label: Service
+      placeholder: e.g. FedaPay
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is it about?
+      options:
+        - Fees
+        - Countries or payment methods
+        - Licence or registration
+        - Opening an account (documents, delays, individuals)
+        - Developer tools (docs, test mode, notifications, SDKs, status page)
+        - The service has closed, merged or been acquired
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What Paymap shows now
+      placeholder: e.g. Mobile money, Côte d'Ivoire, 4%
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should be
+      placeholder: e.g. 3.5% since 1 October
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official source
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: observed
+    attributes:
+      label: When did you check it?
+      placeholder: YYYY-MM-DD
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you linked to this service?
+      options:
+        - "No"
+        - Yes, I work for it or own it
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Publication
+      options:
+        - label: I agree that this information is published under CC BY-SA 4.0.
+          required: true
