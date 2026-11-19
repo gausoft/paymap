@@ -1,5 +1,5 @@
+import type { ProviderStrings } from '../i18n/provider-types';
 import type { Provider } from '../schema/provider';
-import { SANDBOX_LABELS, SIGNATURE_LABELS } from './site-labels';
 import type { Fact } from './site-types';
 
 interface Sourced<T> {
@@ -9,27 +9,29 @@ interface Sourced<T> {
 }
 
 /** The six points of the transparency index, in the order the method page lists them. */
-export function integrationFacts(provider: Provider): Fact[] {
+export function integrationFacts(provider: Provider, strings: ProviderStrings): Fact[] {
   const { integration } = provider;
+  const { facts } = strings;
 
   return [
-    fact('Public documentation', integration.public_docs, yesNo),
-    fact('Test mode', integration.sandbox, (value) => SANDBOX_LABELS[value] ?? value),
-    fact('Webhook security', integration.webhook_signature, (value) => SIGNATURE_LABELS[value] ?? value),
-    fact('Official SDKs', integration.official_sdks, (value) => (value.length === 0 ? 'None' : value.join(', '))),
-    fact('Published pricing', integration.public_pricing, yesNo),
-    fact('Status page', integration.status_page, (value) => value ?? 'None'),
+    fact(facts.publicDocs, integration.public_docs, (value) => yesNo(value, strings)),
+    fact(facts.testMode, integration.sandbox, (value) => strings.sandbox[value]),
+    fact(facts.webhookSecurity, integration.webhook_signature, (value) => strings.signatures[value]),
+    fact(facts.sdks, integration.official_sdks, (value) => (value.length === 0 ? strings.none : value.join(', '))),
+    fact(facts.publicPricing, integration.public_pricing, (value) => yesNo(value, strings)),
+    fact(facts.statusPage, integration.status_page, (value) => value ?? strings.none),
   ];
 }
 
-export function onboardingFacts(provider: Provider): Fact[] {
+export function onboardingFacts(provider: Provider, strings: ProviderStrings): Fact[] {
   const { onboarding } = provider;
+  const { facts } = strings;
 
   return [
-    fact('Open to individuals, without a company', onboarding.individuals_allowed, yesNo),
-    fact('Documents asked', onboarding.documents, (value) => value.join(', ')),
-    fact('Time to open an account', onboarding.days, ({ min, max }) => (min === max ? `${min} days` : `${min} to ${max} days`)),
-    fact('Security deposit', onboarding.security_deposit, yesNo),
+    fact(facts.individuals, onboarding.individuals_allowed, (value) => yesNo(value, strings)),
+    fact(facts.documents, onboarding.documents, (value) => value.join(', ')),
+    fact(facts.timeToOpen, onboarding.days, ({ min, max }) => strings.days(min, max)),
+    fact(facts.securityDeposit, onboarding.security_deposit, (value) => yesNo(value, strings)),
   ];
 }
 
@@ -43,6 +45,6 @@ function fact<T>(label: string, sourced: Sourced<T> | undefined, show: (value: T
   return sourced.note === undefined ? shown : { ...shown, note: sourced.note };
 }
 
-function yesNo(value: boolean): string {
-  return value ? 'Yes' : 'No';
+function yesNo(value: boolean, strings: ProviderStrings): string {
+  return value ? strings.yes : strings.no;
 }

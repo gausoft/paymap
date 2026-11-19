@@ -1,18 +1,23 @@
 ---
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { flagUrl, methodName } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 import SourceRef from './SourceRef.astro';
 
 interface Props {
+  locale: Locale;
   provider: Provider;
   lookups: Lookups;
 }
 
-const { provider, lookups } = Astro.props;
+const { locale, provider, lookups } = Astro.props;
+const strings = providerStrings(locale);
 
 function flow(entry: Provider['coverage'][number]): string[] {
-  const parts = [entry.collection === true ? 'Collection' : '', entry.payout === true ? 'Payout' : ''];
+  const parts = [entry.collection === true ? strings.collection : '', entry.payout === true ? strings.payout : ''];
 
   return parts.filter((part) => part !== '');
 }
@@ -23,15 +28,15 @@ function flow(entry: Provider['coverage'][number]): string[] {
     provider.coverage.map((entry) => (
       <li>
         <div class="coverage-country">
-          <img class="flag" src={flagUrl(entry.country)} alt={entry.country} />
-          <strong>{lookups.countries.get(entry.country) ?? entry.country}</strong>
+          <img class="flag" src={flagUrl(entry.country)} alt="" />
+          <strong>{countryName(locale, entry.country)}</strong>
           <span class="muted">{entry.currencies.join(', ')}</span>
           {flow(entry).map((label) => <span class="chip chip-ok">{label}</span>)}
         </div>
         <div class="coverage-methods">
-          {entry.methods.map((method) => <span class="chip">{methodName(method, lookups)}</span>)}
+          {entry.methods.map((method) => <span class="chip">{methodName(method, lookups, strings)}</span>)}
         </div>
-        <SourceRef provider={provider} source={entry.source} />
+        <SourceRef locale={locale} provider={provider} source={entry.source} />
       </li>
     ))
   }

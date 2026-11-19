@@ -1,0 +1,104 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/translate';
+import { CONTRIBUTING_URL, REPOSITORY_URL } from '../../lib/site-links';
+import SoonLink from '../SoonLink.astro';
+
+/** The two ways to contribute: a guided form for everyone, GitHub for developers. */
+interface Props {
+  locale: Locale;
+  /** `cards` in the header menu, `rows` in the mobile menu. */
+  layout: 'cards' | 'rows';
+}
+
+const { locale, layout } = Astro.props;
+const t = ui(locale).contribute;
+const repository = REPOSITORY_URL.replace(/^https:\/\//, '');
+---
+
+<div class:list={['paths', layout]}>
+  <SoonLink locale={locale} href="/contribute" class="path guided">
+    <span class="top">
+      <span class="icon">
+        <svg width="40" height="36" viewBox="0 0 40 36" fill="none" aria-hidden="true">
+          <rect x="4" y="2.5" width="22" height="29" rx="4" fill="var(--surface)" stroke="var(--lagune)" stroke-width="1.6"></rect>
+          <path d="M9 9.5h12M9 14h12M9 18.5h7" stroke="var(--lagune)" stroke-width="1.6" stroke-linecap="round"></path>
+          <g transform="rotate(-14 28 25)">
+            <circle cx="28" cy="25" r="9" fill="var(--safran)"></circle>
+            <circle cx="28" cy="25" r="6.6" stroke="var(--safran-text)" stroke-width="1" stroke-dasharray="1.6 1.6"></circle>
+            <path d="M24.8 25.2l2.2 2.2 4.2-4.6" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </g>
+        </svg>
+      </span>
+      <span class="eyebrow">{t.guided.eyebrow}</span>
+    </span>
+    <span class="text">
+      <strong>{t.guided.title}</strong>
+      <span>{t.guided.text}</span>
+    </span>
+    <span class="cta">{t.start} →</span>
+  </SoonLink>
+
+  <a class="path github" href={CONTRIBUTING_URL}>
+    <span class="top">
+      <span class="icon">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"></path>
+        </svg>
+      </span>
+      <span class="eyebrow">{t.github.eyebrow}</span>
+    </span>
+    <span class="text">
+      <strong>{t.github.title}</strong>
+      <span>{t.github.text}</span>
+    </span>
+    <span class="cta">{repository} →</span>
+  </a>
+</div>
+
+<style>
+  .paths :global(.path) { display: flex; color: var(--ink); text-decoration: none; }
+  .text { display: flex; flex-direction: column; gap: 4px; }
+  .text span { line-height: 1.45; }
+  .icon { flex: none; display: inline-flex; align-items: center; justify-content: center; }
+  .eyebrow { font: 400 11px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .paths :global(.guided) { background: var(--lagune-50); }
+  .paths :global(.guided) .icon { background: var(--surface); }
+  .paths :global(.guided) .eyebrow, .paths :global(.guided) .cta { color: var(--lagune); }
+  .paths :global(.guided) .text span { color: var(--ink-2); }
+
+  .paths :global(.github) { background: var(--ink); color: var(--sable); }
+  .paths :global(.github) .icon { background: var(--ink-raised); }
+  .paths :global(.github) .eyebrow { color: var(--on-ink-muted); }
+  .paths :global(.github) .text span { color: var(--on-ink-soft); }
+  .paths :global(.github) .cta { font: 400 13px var(--mono); color: var(--safran); }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cards :global(.path) { flex-direction: column; gap: 10px; padding: 18px; border-radius: 18px; }
+  .cards .top { display: flex; align-items: center; justify-content: space-between; }
+  .cards :global(.guided) .icon { width: 52px; height: 46px; border-radius: 14px; }
+  .cards :global(.github) .icon { width: 36px; height: 36px; border-radius: 12px; }
+  .cards strong { font: 400 24px/1.1 var(--display); }
+  .cards .text { gap: 10px; font-size: 14px; }
+  .cards .cta { font-size: 14px; font-weight: 600; }
+  .cards :global(.github) .cta { font-weight: 400; }
+  .paths :global(.path):hover { filter: brightness(0.97); }
+  .paths :global(.github):hover { filter: brightness(1.15); }
+
+  .rows { display: flex; flex-direction: column; gap: 10px; }
+  .rows :global(.path) { align-items: center; gap: 12px; padding: 14px; border-radius: 20px; box-shadow: var(--shadow-pill); }
+  .rows .top { display: contents; }
+  .rows .icon { width: 44px; height: 44px; border-radius: 14px; }
+  .rows :global(.guided) .icon svg { width: 32px; }
+  .rows .eyebrow, .rows .cta { display: none; }
+  .rows strong { font-size: 16px; font-weight: 600; }
+  .rows .text { gap: 2px; font-size: 13px; }
+
+  .paths :global(.guided.soon-link) { color: var(--ink-3); cursor: default; }
+  .paths :global(.guided.soon-link):hover { filter: none; }
+  .paths :global(.guided.soon-link) .cta { display: none; }
+  .paths :global(.guided.soon-link) .text span, .paths :global(.guided.soon-link) .eyebrow { color: var(--ink-3); }
+  .paths :global(.guided.soon-link) > :global(.soon-tag) { align-self: flex-start; margin-left: 0; }
+  .rows :global(.guided.soon-link) > :global(.soon-tag) { align-self: center; margin-left: auto; }
+</style>

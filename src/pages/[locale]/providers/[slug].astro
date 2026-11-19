@@ -1,0 +1,17 @@
+---
+import ProviderPage from '../../../components/provider/ProviderPage.astro';
+import { LOCALES } from '../../../i18n/locales';
+import { dataRoot, loadSite } from '../../../lib/site-data';
+
+export function getStaticPaths() {
+  const site = loadSite(dataRoot());
+
+  return LOCALES.flatMap((locale) =>
+    site.published.map((provider) => ({ params: { locale, slug: provider.slug }, props: { locale, provider, lookups: site.lookups } })),
+  );
+}
+
+const { locale, provider, lookups } = Astro.props;
+---
+
+<ProviderPage locale={locale} provider={provider} lookups={lookups} />

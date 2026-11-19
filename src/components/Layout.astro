@@ -1,47 +1,45 @@
 ---
+import { Font } from 'astro:assets';
 import '../styles/site.css';
-import { REPOSITORY_URL, CONTRIBUTING_URL } from '../lib/site-links';
+import '../styles/tooltip.css';
+import type { Locale } from '../i18n/locales';
+import { localeOf } from '../i18n/translate';
+import SiteFooter from './SiteFooter.astro';
+import SiteHeader from './SiteHeader.astro';
 
 interface Props {
   title: string;
   description: string;
+  /** The page ends on a full-width band that carries its own spacing: no extra room before the footer. */
+  flush?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, flush = false } = Astro.props;
+const locale: Locale = localeOf(Astro.url.pathname);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={locale}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
-    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <Font cssVariable="--display" preload />
+    <Font cssVariable="--ui" preload />
+    <Font cssVariable="--mono" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="wrap">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span><span>Pay<b>map</b></span></a>
-        <nav aria-label="Main">
-          <a class="hide-sm" href={CONTRIBUTING_URL}>Contribute</a>
-          <a href={REPOSITORY_URL}>GitHub</a>
-        </nav>
-      </div>
-    </header>
-    <main>
+    <SiteHeader locale={locale} />
+    <main class:list={{ flush }}>
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <span>Data CC BY-SA 4.0 · Code MIT · Ratings are never for sale.</span>
-        <a href={REPOSITORY_URL}>Source and data on GitHub</a>
-      </div>
-    </footer>
+    <SiteFooter locale={locale} />
+    <script>
+      import { bindTooltipDismiss } from '../lib/tooltips';
+
+      bindTooltipDismiss();
+    </script>
   </body>
 </html>

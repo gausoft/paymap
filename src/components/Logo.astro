@@ -1,0 +1,39 @@
+---
+/** Paymap mark and wordmark. `dark` is the variant for the dark lagoon footer. */
+interface Props {
+  tone?: 'light' | 'dark';
+  size?: 'header' | 'footer';
+}
+
+const { tone = 'light', size = 'header' } = Astro.props;
+---
+
+<span class:list={['logo', `logo-${tone}`, `logo-${size}`]}>
+  <span class="logo-mark" aria-hidden="true"><span class="logo-dot"></span></span>
+  <span class="logo-word">Pay<span class="logo-accent">map</span></span>
+</span>
+
+<style>
+  .logo { display: inline-flex; align-items: center; gap: 12px; }
+  .logo-mark { position: relative; flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--lagune); }
+  .logo-dot { position: absolute; right: 6px; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: var(--safran); }
+  .logo-word { font-family: var(--display); font-weight: 500; font-size: 26px; letter-spacing: -0.01em; line-height: 1.5; color: var(--ink); }
+  .logo-accent { color: var(--lagune); }
+
+  .logo-dark .logo-mark { background: var(--glow); }
+  .logo-dark .logo-dot { background: var(--night); }
+  .logo-dark .logo-word { color: var(--on-dark); }
+  .logo-dark .logo-accent { color: var(--glow); }
+
+  .logo-footer .logo-word { font-size: 24px; }
+
+  @media (max-width: 899px) {
+    .logo { gap: 8px; }
+    .logo-mark { width: 30px; height: 30px; border-radius: 9px; }
+    .logo-dot { right: 5px; top: 6px; width: 7px; height: 7px; }
+    .logo-word { font-size: 21px; line-height: 1.4; }
+    .logo-footer { gap: 10px; }
+    .logo-footer .logo-mark { width: 28px; height: 28px; border-radius: 8px; }
+    .logo-footer .logo-word { font-size: 20px; }
+  }
+</style>

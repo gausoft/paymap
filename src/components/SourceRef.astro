@@ -1,14 +1,17 @@
 ---
 import type { Provider } from '../schema/provider';
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
 import { sourceLink } from '../lib/site-format';
 
 interface Props {
+  locale: Locale;
   provider: Provider;
   source: string;
 }
 
-const { provider, source } = Astro.props;
-const link = sourceLink(provider, source);
+const { locale, provider, source } = Astro.props;
+const link = sourceLink(provider, source, providerStrings(locale));
 ---
 
 <span class="src"><a href={link.url} rel="nofollow noopener">{link.label}</a> · {link.observedAt}</span>

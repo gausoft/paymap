@@ -1,0 +1,89 @@
+---
+/**
+ * Trail from the home page to the current page. The last item is the current page and has no link.
+ * On phones a "Back" pill leads to the previous page of the trail, and the home icon is dropped.
+ */
+interface Props {
+  label: string;
+  back: string;
+  items: readonly BreadcrumbItem[];
+}
+
+interface BreadcrumbItem {
+  label: string;
+  href?: string;
+}
+
+const { label, back, items } = Astro.props;
+const previous = items.findLast((item) => item.href !== undefined)?.href;
+---
+
+<div class="breadcrumb">
+  {
+    previous !== undefined && (
+      <a class="back" href={previous}>
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 8H3M6.5 4.5 3 8l3.5 3.5" />
+        </svg>
+        {back}
+      </a>
+    )
+  }
+
+  <nav aria-label={label}>
+    <ol>
+      {
+        items.map((item, index) =>
+          item.href === undefined ? (
+            <li><span aria-current="page">{item.label}</span></li>
+          ) : (
+            <li>
+              <a class="step" href={item.href}>
+                {index === 0 && (
+                  <svg class="home" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.5 7.2 8 2.8l5.5 4.4V13a.8.8 0 0 1-.8.8H9.6V10H6.4v3.8H3.3a.8.8 0 0 1-.8-.8Z" />
+                  </svg>
+                )}
+                {item.label}
+              </a>
+              <svg class="sep" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9.5 4.5 13 8l-3.5 3.5" />
+              </svg>
+            </li>
+          ),
+        )
+      }
+    </ol>
+  </nav>
+</div>
+
+<style>
+  .breadcrumb { display: flex; align-items: center; gap: 14px; }
+
+  .back { display: none; }
+
+  ol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.4; }
+  li { display: inline-flex; align-items: center; gap: 6px; }
+  .step {
+    display: inline-flex; align-items: center; gap: 6px; font-weight: 500;
+    text-decoration: underline; text-decoration-color: rgba(14, 107, 102, 0.35); text-underline-offset: 4px;
+  }
+  .sep { color: var(--ink-3); }
+  [aria-current='page'] { font-weight: 600; color: var(--ink); }
+
+  @media (max-width: 899px) {
+    .breadcrumb { gap: 10px; }
+
+    .back {
+      display: inline-flex; flex: none; align-items: center; gap: 6px; height: 36px; padding: 0 14px 0 10px;
+      border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill);
+      font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap;
+    }
+
+    nav { min-width: 0; overflow: hidden; }
+    ol { flex-wrap: nowrap; gap: 4px; font-size: 13px; line-height: normal; }
+    li { gap: 4px; white-space: nowrap; }
+    .step { text-underline-offset: 3px; }
+    .home { display: none; }
+  }
+</style>

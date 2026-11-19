@@ -1,0 +1,100 @@
+---
+import type { Locale } from '../i18n/locales';
+import { localePath, ui } from '../i18n/translate';
+import ContributeMenu from './header/ContributeMenu.astro';
+import MobileMenu from './header/MobileMenu.astro';
+import SearchDialog from './header/SearchDialog.astro';
+import LanguageSwitch from './LanguageSwitch.astro';
+import Logo from './Logo.astro';
+import SoonLink from './SoonLink.astro';
+
+/** Same header on every page: search, three links, language, Contribute. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui(locale).header;
+const path = (target: string): string => localePath(locale, target);
+---
+
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="home" href={path('/')} aria-label={t.homeLabel}><Logo /></a>
+
+    <button class="search" type="button" aria-label={t.searchLabel} aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K" data-search-open>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="8" cy="8" r="5.5"></circle><path d="M12.2 12.2L16 16"></path>
+      </svg>
+      <span class="placeholder">{t.searchPlaceholder}</span>
+      <kbd aria-hidden="true" data-search-shortcut>{t.searchShortcut}</kbd>
+    </button>
+
+    <div class="actions">
+      <nav class="links" aria-label={t.mainNavLabel}>
+        <a href={path('/providers')}>{t.providers}</a>
+        <SoonLink locale={locale} href="/compare">{t.compare}</SoonLink>
+        <SoonLink locale={locale} href="/method">{t.method}</SoonLink>
+      </nav>
+      <LanguageSwitch locale={locale} />
+      <ContributeMenu locale={locale} />
+    </div>
+
+    <div class="compact">
+      <button class="round" type="button" aria-label={t.searchLabel} aria-haspopup="dialog" data-search-open>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="var(--ink-3)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="8" cy="8" r="5.5"></circle><path d="M12.2 12.2L16 16"></path>
+        </svg>
+      </button>
+      <MobileMenu locale={locale} />
+    </div>
+  </div>
+</header>
+
+<SearchDialog locale={locale} />
+
+<style>
+  .header-row { display: flex; align-items: center; gap: 28px; height: 92px; }
+  .home { display: flex; color: inherit; text-decoration: none; }
+
+  .search {
+    display: flex; align-items: center; gap: 10px;
+    flex: 0 1 460px; min-width: 220px; height: 48px; padding: 0 8px 0 16px;
+    border: 0; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill);
+    color: var(--ink-3); font: inherit; font-size: 15px; text-align: left; cursor: pointer;
+  }
+  .search svg { flex: none; }
+  .placeholder { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .search:hover, .search:focus-visible { outline: none; box-shadow: var(--shadow-pill), 0 0 0 2px var(--lagune); }
+  .search kbd { font: 400 12px/1.5 var(--mono); color: var(--ink-2); background: var(--sable-creux); border-radius: 8px; padding: 4px 8px; }
+
+  .actions { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+  .links { display: flex; gap: 2px; }
+  .links a, .links :global(.soon-link) {
+    display: inline-flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 999px;
+    font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; white-space: nowrap;
+  }
+  .links a:hover { background: var(--sable-creux); }
+  .links :global(.soon-link) { color: var(--ink-3); }
+  /* In the pill row the tag hangs over the end of the name, outside the text flow. */
+  .links :global(.soon-tag) { position: absolute; top: 1px; right: 0; margin: 0; transform: none; }
+
+  .compact { display: none; }
+
+  @media (max-width: 1179px) {
+    .header-row { gap: 20px; }
+    .search { min-width: 160px; }
+    .search kbd { display: none; }
+  }
+
+  @media (max-width: 899px) {
+    .header-row { gap: 10px; height: 68px; }
+    .home { margin-right: auto; }
+    .search, .actions { display: none; }
+    .compact { display: flex; gap: 10px; }
+    .compact :global(.round) {
+      display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+      border: 0; border-radius: 50%; background: var(--surface); box-shadow: var(--shadow-pill); cursor: pointer;
+    }
+  }
+</style>

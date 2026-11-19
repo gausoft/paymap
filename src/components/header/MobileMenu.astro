@@ -1,0 +1,101 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { localePath, ui } from '../../i18n/translate';
+import { isLive } from '../../lib/live-pages';
+import LanguageSwitch from '../LanguageSwitch.astro';
+import SoonLink from '../SoonLink.astro';
+import ContributePaths from './ContributePaths.astro';
+
+/** Menu button of the mobile header: the three links, the language and the two ways to contribute. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui(locale).header;
+const links = [
+  { label: t.providers, href: '/providers' },
+  { label: t.compare, href: '/compare' },
+  { label: t.method, href: '/method' },
+];
+---
+
+<div class="mobile-menu" data-disclosure>
+  <button class="round toggle" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label={t.menuLabel}>
+    <svg class="burger" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M3 6h14M3 10h14M3 14h9"></path>
+    </svg>
+    <svg class="cross" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M4 4l10 10M14 4L4 14"></path>
+    </svg>
+  </button>
+
+  <div class="sheet" id="mobile-menu-panel" hidden>
+    <nav aria-label={t.mainNavLabel}>
+      {
+        links.map((link) => (
+          <SoonLink locale={locale} href={link.href} class="row">
+            {link.label}
+            {isLive(localePath(locale, link.href)) && <span aria-hidden="true">→</span>}
+          </SoonLink>
+        ))
+      }
+    </nav>
+
+    <div class="language">
+      <span>{t.languageLabel}</span>
+      <LanguageSwitch locale={locale} />
+    </div>
+
+    <div class="contribute">
+      <span class="eyebrow">{t.contribute}</span>
+      <ContributePaths locale={locale} layout="rows" />
+    </div>
+  </div>
+</div>
+
+<script>
+  import { Disclosure } from '../../lib/disclosure';
+
+  const DESKTOP = window.matchMedia('(min-width: 900px)');
+
+  /** While the sheet covers the page, the page behind it is out of reach of the keyboard and screen readers. */
+  function setPageInert(inert: boolean): void {
+    document.querySelectorAll<HTMLElement>('body > main, .site-footer').forEach((element) => (element.inert = inert));
+  }
+
+  document.querySelectorAll<HTMLElement>('.mobile-menu[data-disclosure]').forEach((root) => {
+    const menu = new Disclosure(root, setPageInert);
+
+    DESKTOP.addEventListener('change', (event) => {
+      if (event.matches) menu.close();
+    });
+  });
+</script>
+
+<style>
+  :global(html:has(#mobile-menu-panel:not([hidden]))) { overflow: hidden; }
+
+  .toggle { border: 0; color: var(--ink); cursor: pointer; }
+  .toggle[aria-expanded='true'] { background: var(--sable-creux); }
+  .cross, .toggle[aria-expanded='true'] .burger { display: none; }
+  .toggle[aria-expanded='true'] .cross { display: block; }
+
+  .sheet {
+    position: fixed; z-index: 20; inset: 68px 0 0; overflow-y: auto;
+    display: flex; flex-direction: column; gap: 20px; padding: 8px 20px 24px; background: var(--sable);
+  }
+
+  nav { display: flex; flex-direction: column; }
+  nav :global(.row) {
+    display: flex; align-items: center; justify-content: space-between; height: 56px;
+    border-bottom: 1px solid var(--sable-creux); font: 400 28px var(--display); color: var(--ink); text-decoration: none;
+  }
+  nav :global(a.row) > span { font-size: 20px; color: var(--ink-3); }
+  nav :global(.soon-link) { color: var(--ink-3); }
+
+  .language { display: flex; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 600; }
+
+  .contribute { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+  .eyebrow { font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+</style>

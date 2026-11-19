@@ -1,0 +1,41 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { homeStrings, localePath } from '../../i18n/translate';
+import type { Provider } from '../../schema/provider';
+import ProviderCard from '../ProviderCard.astro';
+
+/** A hand-picked first look at verified providers: payment services, a wallet and a merchant of record. */
+interface Props {
+  locale: Locale;
+  providers: readonly Provider[];
+  /** Square logos by provider slug. */
+  marks: ReadonlyMap<string, string>;
+}
+
+/** In display order. A slug that is not published is skipped. */
+const FEATURED = ['flutterwave', 'paystack', 'fedapay', 'kkiapay', 'wave', 'chariow'];
+
+const { locale, providers, marks } = Astro.props;
+const shown = FEATURED.flatMap((slug) => providers.find((provider) => provider.slug === slug) ?? []);
+const t = homeStrings(locale).providers;
+---
+
+<div class="head">
+  <h2 id="home-providers">{t.title}</h2>
+  <a href={localePath(locale, '/providers')}>{t.all} →</a>
+</div>
+<div class="grid">
+  {shown.map((provider) => <ProviderCard locale={locale} provider={provider} href={localePath(locale, `/providers/${provider.slug}`)} mark={marks.get(provider.slug)} />)}
+</div>
+
+<style>
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+  h2 { font-size: 52px; line-height: 1.05; }
+  .head a { font-weight: 600; text-decoration: none; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-top: 28px; }
+
+  @media (max-width: 899px) {
+    h2 { font-size: 34px; }
+    .grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

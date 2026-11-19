@@ -1,0 +1,43 @@
+---
+import type { Locale } from '../i18n/locales';
+import { localePath, ui } from '../i18n/translate';
+import { isLive } from '../lib/live-pages';
+
+/**
+ * A link while its page exists; until then, the same content as greyed text with a
+ * "Soon" tag, so no visitor lands on a missing page.
+ */
+interface Props {
+  locale: Locale;
+  /** Site path without locale prefix (`/method`), or an absolute URL. */
+  href: string;
+  class?: string;
+}
+
+const { locale, href, class: className } = Astro.props;
+const target = localePath(locale, href);
+const live = isLive(target);
+---
+
+{
+  live ? (
+    <a href={target} class={className}>
+      <slot />
+    </a>
+  ) : (
+    <span class:list={[className, 'soon-link']} aria-disabled="true">
+      <slot />
+      <span class="soon-tag">{ui(locale).soon}</span>
+    </span>
+  )
+}
+
+<style>
+  /* The tag sits raised after the name, small, so the menu keeps its width. */
+  .soon-link { position: relative; color: var(--ink-3); cursor: default; }
+  .soon-tag {
+    display: inline-block; margin-left: 3px; padding: 1px 4px; border-radius: 4px; background: var(--sable-creux);
+    font: 500 8px/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
+    white-space: nowrap; vertical-align: super; transform: translateY(-2px);
+  }
+</style>

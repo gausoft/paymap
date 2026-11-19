@@ -1,0 +1,22 @@
+---
+import { formatAmount } from '../../lib/hero-format';
+import type { FeeRow } from '../../lib/hero-types';
+import HeroTile from './HeroTile.astro';
+
+/** One line of the fee card. The browser script draws the same markup when the choice changes. */
+interface Props {
+  row: FeeRow;
+  width: number;
+  cheapest: boolean;
+  numbers: string;
+}
+
+const { row, width, cheapest, numbers } = Astro.props;
+---
+
+<div class="hero-fee">
+  <HeroTile provider={row.provider} />
+  <span class="hero-fee-name">{row.provider.name}</span>
+  <span class="hero-fee-track"><i class:list={['hero-fee-bar', { 'is-cheapest': cheapest }]} style={`width:${width}%`}></i></span>
+  <span class="hero-fee-value">{formatAmount(row.fee, '', numbers)}</span>
+</div>

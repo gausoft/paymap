@@ -83,3 +83,14 @@ export const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const COUNTRY_CODE = /^[A-Z]{2}$/;
 
 export const CURRENCY_CODE = /^[A-Z]{3}$/;
+
+export const LOGO_VARIANTS = ['mark', 'wordmark'] as const;
+
+/** `logos/<slug>-<variant>.<ext>`, raster or vector formats every browser shows. */
+export const LOGO_FILE = /^logos\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;
+
+/** `logos/brands/<brand>-<variant>.<ext>`, same formats. */
+export const BRAND_LOGO_FILE = /^logos\/brands\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;
+
+/** `logos/methods/<kind>-<variant>.<ext>`, the kind spelt with hyphens, same formats. */
+export const METHOD_LOGO_FILE = /^logos\/methods\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;

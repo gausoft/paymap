@@ -1,0 +1,77 @@
+---
+import type { AddStrings } from '../../i18n/catalogue-types';
+
+/**
+ * "Add a country" in the catalogue toolbar (see lib/catalogue-add.ts): a button, then a row
+ * with a country list, a method list and "Add". Shown by the script only, like the toolbar.
+ */
+interface Props {
+  strings: AddStrings;
+}
+
+const { strings } = Astro.props;
+---
+
+<div class="add" data-catalogue-add data-any={strings.any} data-hint={strings.upTo} hidden>
+  <button type="button" class="open" data-add-open aria-expanded="false" aria-controls="catalogue-add-panel">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <path d="M8 3v10M3 8h10" />
+    </svg>
+    {strings.open}
+  </button>
+
+  <div class="panel" id="catalogue-add-panel" data-add-panel hidden>
+    <div class="pick" data-add-country>
+      <button type="button" class="pill" data-listbox-trigger title={strings.country}>
+        <img class="flag" data-add-flag alt="" width="28" height="28" />
+        <span data-add-country-name></span>
+        <span class="caret" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 12 12"><path d="M3 4.5l3 3 3-3" /></svg></span>
+      </button>
+      <div class="listbox" data-listbox-list aria-label={strings.country}></div>
+    </div>
+
+    <div class="pick" data-add-methods>
+      <button type="button" class="pill is-text" data-listbox-trigger title={strings.methods}>
+        <span data-add-methods-name>{strings.any}</span>
+        <span class="caret" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 12 12"><path d="M3 4.5l3 3 3-3" /></svg></span>
+      </button>
+      <div class="listbox" data-listbox-list aria-label={strings.methods}></div>
+    </div>
+
+    <button type="button" class="btn btn-primary submit" data-add-submit>{strings.submit}</button>
+    <button type="button" class="cancel" data-add-cancel>{strings.cancel}</button>
+  </div>
+</div>
+
+<style>
+  .add { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .add[hidden], .add [hidden] { display: none; }
+
+  .open {
+    display: inline-flex; flex: none; align-items: center; gap: 8px; height: 44px; padding: 0 16px 0 12px;
+    border: 0; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill); cursor: pointer;
+    font: 600 15px var(--ui); color: var(--lagune); white-space: nowrap;
+  }
+  .open:hover { background: var(--lagune-50); }
+
+  .panel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .pick { position: relative; display: inline-flex; }
+
+  .pill {
+    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 10px 0 8px;
+    border: 0; border-radius: 999px; background: var(--surface); cursor: pointer;
+    box-shadow: 0 0 0 1px rgba(20, 17, 15, 0.08), 0 6px 16px rgba(20, 17, 15, 0.08);
+    font: 600 15px var(--ui); color: var(--ink); white-space: nowrap;
+  }
+  .pill.is-text { padding-left: 16px; }
+  .pill:hover, .pill:focus-visible, .pill[aria-expanded='true'] { outline: none; box-shadow: 0 0 0 2px var(--lagune), 0 8px 20px rgba(14, 107, 102, 0.18); }
+  .pill[aria-expanded='true'] .caret svg { transform: rotate(180deg); }
+
+  .flag { flex: none; width: 28px; height: 28px; border-radius: 50%; }
+  .caret { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--lagune-50); }
+  .caret svg { fill: none; stroke: var(--lagune); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.15s; }
+
+  .submit { min-height: 44px; border: 0; border-radius: 999px; cursor: pointer; }
+  .cancel { height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: none; cursor: pointer; font: 600 15px var(--ui); color: var(--ink-2); }
+  .cancel:hover { background: var(--sable-creux); color: var(--ink); }
+</style>

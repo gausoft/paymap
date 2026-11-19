@@ -1,0 +1,77 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { homeStrings, localePath } from '../../i18n/translate';
+import { isLive } from '../../lib/live-pages';
+import { EXPERIENCE_URL, NEW_PROVIDER_URL } from '../../lib/site-links';
+import SoonLink from '../SoonLink.astro';
+
+/** How a value is published, then the invitation to contribute. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { method, contribute } = homeStrings(locale);
+---
+
+<div class="head">
+  <h2 id="home-method">{method.title}</h2>
+  <SoonLink locale={locale} href="/method" class="more">{method.more}{isLive(localePath(locale, '/method')) && ' →'}</SoonLink>
+</div>
+<ol class="steps">
+  {
+    method.steps.map((step, index) => (
+      <li class="step">
+        <span class="number">{index + 1}</span>
+        <h3>{step.title}</h3>
+        <p>{step.text}</p>
+      </li>
+    ))
+  }
+</ol>
+<div class="contribute">
+  <div>
+    <h3>{contribute.title}</h3>
+    <p>{contribute.text}</p>
+  </div>
+  <div class="actions">
+    <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{contribute.suggest}</a>
+    <a class="btn btn-ghost" href={EXPERIENCE_URL}>{contribute.review}</a>
+  </div>
+</div>
+
+<style>
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+  h2 { font-size: 52px; line-height: 1.05; }
+  .head :global(.more) { font-weight: 600; text-decoration: none; }
+
+  .steps { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .step { padding: 32px; border-radius: 28px; background: var(--surface); }
+  .number {
+    display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--safran-50); color: var(--safran-text); font: 500 15px/1 var(--mono);
+  }
+  .step h3 { margin-top: 20px; font-size: 26px; line-height: 1.15; }
+  .step p { margin: 8px 0 0; color: var(--ink-2); line-height: 1.5; }
+
+  .contribute {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    margin-top: 20px; padding: 32px 36px; border-radius: 28px;
+    color: var(--on-dark); background-color: var(--lagune-deep);
+    background-image: radial-gradient(circle at 9px 9px, rgba(246, 241, 231, 0.06) 2.1px, transparent 2.2px);
+    background-size: 18px 18px;
+  }
+  .contribute h3 { font-size: 32px; line-height: 1.1; }
+  .contribute p { margin: 6px 0 0; color: var(--on-dark-muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 899px) {
+    h2 { font-size: 34px; }
+    .steps { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 20px; }
+    .step { padding: 22px; border-radius: 22px; }
+    .step h3 { margin-top: 14px; font-size: 22px; }
+    .contribute { padding: 24px; border-radius: 22px; }
+    .contribute h3 { font-size: 26px; }
+    .actions .btn { flex: 1 1 100%; }
+  }
+</style>

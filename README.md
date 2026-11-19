@@ -158,4 +158,5 @@ changed.
   Paymap, share your improvements under the same licence.
 - **Code**: [MIT](LICENSE).
 
-Provider names and logos belong to their owners.
+Provider names and logos belong to their owners. Logo files (`public/logos/`)
+are not covered by these licences and are removed on request.

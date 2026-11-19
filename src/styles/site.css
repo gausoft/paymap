@@ -16,29 +16,76 @@
   --ok-bg: #e3eed8;
   --on-dark: #f6f1e7;
   --on-dark-muted: #a9c9c4;
+  --night: #072826;
+  --ink-raised: #2a2620;
+  --on-ink-muted: #a9a091;
+  --on-ink-soft: #cfc8ba;
+  --line: #e2d9c8;
   --shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 10px 28px rgba(20, 17, 15, 0.07);
-  --display: 'Newsreader', Georgia, serif;
-  --mono: 'DM Mono', ui-monospace, monospace;
-  --ui: 'Hanken Grotesk', system-ui, sans-serif;
+  --shadow-pill: 0 1px 2px rgba(20, 17, 15, 0.05), 0 6px 16px rgba(20, 17, 15, 0.07);
+  --shadow-switch: 0 1px 2px rgba(20, 17, 15, 0.08), 0 3px 8px rgba(20, 17, 15, 0.08);
+  --shadow-float: 0 1px 2px rgba(20, 17, 15, 0.06), 0 24px 60px rgba(8, 40, 38, 0.18);
+  --gutter: 64px;
+  /* --display, --ui and --mono are defined by the font configuration in astro.config.mjs. */
 }
 
-* { box-sizing: border-box; }
+@media (max-width: 1179px) {
+  :root { --gutter: 32px; }
+}
+
+@media (max-width: 899px) {
+  :root { --gutter: 16px; }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+/* Keyboard focus in the brand colour, never the browser's own blue or orange. */
+:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+
+[hidden] { display: none !important; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
 
 html { -webkit-text-size-adjust: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+html:has(dialog[open]) { overflow: hidden; }
 
 body {
   margin: 0;
   background: var(--sable);
   color: var(--ink);
-  font: 16px/1.5 var(--ui);
+  font: 16px/normal var(--ui);
   overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
+
+/* Air between the last block of a page and the footer, on every page. */
+body > main {
+  flex: 1;
+  padding-bottom: 96px;
+}
+
+@media (max-width: 640px) {
+  body > main { padding-bottom: 56px; }
+}
+
+body > main.flush { padding-bottom: 0; }
 
 a { color: var(--lagune); text-underline-offset: 3px; }
 
 h1, h2, h3 { font-family: var(--display); font-weight: 500; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
 
 p { text-wrap: pretty; }
+
+.shell { width: 100%; max-width: 1440px; margin: 0 auto; padding-inline: var(--gutter); }
 
 .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
 
@@ -85,22 +132,6 @@ p { text-wrap: pretty; }
   background-size: 22px 22px;
 }
 
-/* Header */
-.site-header { padding: 18px 0; }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font: 500 22px/1 var(--display); }
-.logo-mark { position: relative; width: 30px; height: 30px; border-radius: 9px; background: var(--lagune); }
-.logo-mark::after { content: ''; position: absolute; top: 5px; right: 5px; width: 8px; height: 8px; border-radius: 50%; background: var(--safran); }
-.logo b { font-weight: 500; color: var(--lagune); }
-.site-header nav { display: flex; gap: 20px; font-weight: 600; font-size: 15px; }
-.site-header nav a { color: var(--ink); text-decoration: none; }
-
-/* Footer */
-.site-footer { margin-top: 96px; padding: 40px 0 48px; background: var(--lagune-deep); color: var(--on-dark-muted); font-size: 14px; }
-.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
-.site-footer a { color: var(--on-dark); }
-
 @media (max-width: 640px) {
-  .site-header nav a.hide-sm { display: none; }
   .card { padding: 20px; border-radius: 20px; }
 }

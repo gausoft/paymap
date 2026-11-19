@@ -1,0 +1,30 @@
+/*
+ * Drop-down list drawn by the site in place of the browser one (lib/listbox.ts), shared by
+ * the home picker and the catalogue. Global: the list is drawn by the browser script.
+ */
+
+.listbox {
+  position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: max(100%, 240px); max-width: calc(100vw - 32px); max-height: 320px;
+  overflow-y: auto; padding: 6px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-float);
+  outline: none; overscroll-behavior: contain;
+}
+.listbox:focus-visible { box-shadow: 0 0 0 2px var(--lagune), var(--shadow-float); }
+.listbox-group + .listbox-group { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); }
+.listbox-option {
+  display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 6px 10px; border-radius: 12px;
+  font-size: 15px; font-weight: 500; color: var(--ink); cursor: pointer; white-space: nowrap;
+}
+.listbox-option:hover, .listbox-option.is-active { background: var(--lagune-50); }
+.listbox-option[aria-selected='true'] { color: var(--lagune); font-weight: 600; }
+.listbox-option[aria-selected='true']::after { content: '✓'; margin-left: auto; padding-left: 12px; color: var(--lagune); }
+.listbox-option[aria-disabled='true'] { color: var(--ink-3); cursor: default; }
+.listbox-option[aria-disabled='true'] .listbox-badge { opacity: 0.5; }
+.listbox-hint { margin: 0; padding: 6px 10px 8px; font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.listbox-image { flex: none; width: 24px; height: 24px; border-radius: 50%; }
+.listbox-badge {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--surface); box-shadow: inset 0 0 0 1px rgba(20, 17, 15, 0.08); color: var(--lagune); font: 500 12px/1 var(--display);
+}
+.listbox-badge { overflow: hidden; }
+.listbox-badge img { width: 100%; height: 100%; object-fit: contain; }
+.listbox-badge img.is-wide { padding: 18%; }

@@ -1,0 +1,76 @@
+import type { FeeRule } from './fee-quote-types';
+import type { MethodKind, Profile } from './offer-types';
+import type { BadgeLogo } from './site-types';
+import type { PointLevel, TransparencyPoint } from './transparency-types';
+
+/** A verified provider as the home picker needs it, prepared at build time and shipped to the browser. */
+export interface HeroProvider {
+  slug: string;
+  name: string;
+  href: string;
+  initial: string;
+  tone: number;
+  mark?: string;
+  /** First regulator that lists the provider, upper-cased, for the licence badge. */
+  regulator?: string;
+  score: number;
+  points: Record<TransparencyPoint, PointLevel>;
+  offers: string[];
+  individuals: boolean;
+  fees: FeeRule[];
+}
+
+export interface HeroCountry {
+  code: string;
+  name: string;
+  currency: string;
+}
+
+/** A method a visitor can pick: a brand when the data names one, otherwise a whole kind. */
+export interface HeroMethod {
+  /** `mobile_money.orange-money` or `card`. */
+  key: string;
+  kind: MethodKind;
+  name: string;
+  /** Logo of the brand, or of the method itself (Apple Pay), when one is published. */
+  logo?: BadgeLogo;
+}
+
+export interface HeroData {
+  providers: HeroProvider[];
+  /** Countries where at least one provider collects, by name. */
+  countries: HeroCountry[];
+  methods: HeroMethod[];
+  /** Short name of each kind, for the fee card subtitle: `CI · mobile money`. */
+  kinds: Record<MethodKind, string>;
+  initial: HeroState;
+}
+
+/** What the method lists need: the methods with their names, and who collects with what. */
+export type MethodSource = Pick<HeroData, 'methods' | 'kinds'> & { providers: ReadonlyArray<{ offers: readonly string[] }> };
+
+/** What the visitor has picked. */
+export interface HeroState {
+  country: string;
+  /** One to `MAX_METHODS` method keys, in the order they were ticked; the first prices the fee card. */
+  methods: string[];
+  amount: number;
+  profile: Profile;
+}
+
+/** One row of the fee card. */
+export interface FeeRow {
+  provider: HeroProvider;
+  fee: number;
+}
+
+/** Everything the picker shows for a state. */
+export interface HeroView {
+  /** Providers taking every method, or else the most of them (see `answered`). */
+  matches: HeroProvider[];
+  /** How many of the chosen methods the matches take: below the number chosen, the answer is partial. */
+  answered: number;
+  featured: HeroProvider | null;
+  /** Lowest fees first, four at most. */
+  fees: FeeRow[];
+}

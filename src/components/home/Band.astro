@@ -1,0 +1,28 @@
+---
+/** Full-width section with its background tone and the dotted texture of the site. */
+interface Props {
+  tone: 'sable' | 'surface' | 'creux';
+  labelledby?: string;
+}
+
+const { tone, labelledby } = Astro.props;
+---
+
+<section class:list={['band', `band-${tone}`]} aria-labelledby={labelledby}>
+  <div class="shell"><slot /></div>
+</section>
+
+<style>
+  .band {
+    padding: 96px 0 104px;
+    background-image: radial-gradient(circle at 9px 9px, rgba(20, 17, 15, 0.05) 2.1px, transparent 2.2px);
+    background-size: 18px 18px;
+  }
+  .band-sable { background-color: var(--sable); }
+  .band-surface { background-color: var(--surface); }
+  .band-creux { background-color: var(--sable-creux); }
+
+  @media (max-width: 899px) {
+    .band { padding: 56px 0 64px; }
+  }
+</style>

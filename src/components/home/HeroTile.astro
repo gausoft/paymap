@@ -1,0 +1,18 @@
+---
+import type { HeroProvider } from '../../lib/hero-types';
+
+/** A provider logo, or its initial on a tone when there is no logo. The browser script draws the same markup. */
+interface Props {
+  provider: HeroProvider;
+}
+
+const { provider } = Astro.props;
+---
+
+{
+  provider.mark === undefined ? (
+    <span class={`hero-tile tone-${provider.tone}`} aria-hidden="true">{provider.initial}</span>
+  ) : (
+    <span class="hero-tile" aria-hidden="true"><img src={provider.mark} alt="" loading="lazy" decoding="async" /></span>
+  )
+}

@@ -1,0 +1,238 @@
+---
+import '../../styles/listbox.css';
+import { countryName } from '../../i18n/country-names';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, localePath } from '../../i18n/translate';
+import { catalogueEntries, catalogueFamilies } from '../../lib/catalogue';
+import type { CatalogueItem, CatalogueLabels, CatalogueOffers } from '../../lib/catalogue-types';
+import { heroData } from '../../lib/hero-data';
+import { inlineJson } from '../../lib/inline-json';
+import { currentSite } from '../../lib/site-data';
+import { NEW_PROVIDER_URL } from '../../lib/site-links';
+import Breadcrumb from '../Breadcrumb.astro';
+import Layout from '../Layout.astro';
+import CatalogueAdd from './CatalogueAdd.astro';
+import CatalogueCard from './CatalogueCard.astro';
+
+/**
+ * Every verified provider, identical in every locale. All cards are in the page;
+ * the toolbar appears once the script runs, so the full list stays readable without it.
+ */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = catalogueStrings(locale);
+const site = currentSite();
+const entries = catalogueEntries(site.published, site.lookups.marks, (slug) => localePath(locale, `/providers/${slug}`));
+const families = catalogueFamilies(entries);
+const items: CatalogueItem[] = entries.map(({ slug, name, families, countries, terms, offers, individuals }) => ({
+  slug,
+  name,
+  families,
+  countries,
+  terms,
+  offers,
+  individuals,
+}));
+const labels: CatalogueLabels = { brands: Object.fromEntries(site.lookups.brands), methods: t.methods, individual: t.individual };
+const methodData = heroData(site, {
+  countryName: (code) => countryName(locale, code),
+  kinds: t.methods,
+  providerHref: (slug) => localePath(locale, `/providers/${slug}`),
+});
+const offers: CatalogueOffers = {
+  countries: methodData.countries.map(({ code, name }) => ({ code, name })),
+  methods: methodData.methods,
+  kinds: methodData.kinds,
+};
+---
+
+<Layout title={t.title} description={t.description}>
+  <div class="shell catalogue" data-catalogue>
+    <Breadcrumb label={t.breadcrumbLabel} back={t.back} items={[{ label: t.home, href: localePath(locale, '/') }, { label: t.heading }]} />
+
+    <header class="intro">
+      <span class="label">{t.eyebrow}</span>
+      <h1>{t.heading}</h1>
+      <p>{t.intro}</p>
+    </header>
+
+    {
+      entries.length === 0 ? (
+        <section class="none">
+          <h2>{t.empty.title}</h2>
+          <p>{t.empty.text(site.draftCount)}</p>
+          <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{t.suggest}</a>
+        </section>
+      ) : (
+        <>
+          <div class="tools" data-catalogue-tools hidden>
+            <div class="top">
+              <label class="search">
+                <svg width="20" height="20" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="8" cy="8" r="5.5" />
+                  <path d="M12.2 12.2L16 16" />
+                </svg>
+                <span class="visually-hidden">{t.searchLabel}</span>
+                <input type="text" enterkeyhint="search" name="q" placeholder={t.searchPlaceholder} autocomplete="off" spellcheck="false" data-catalogue-search />
+              </label>
+
+              <div class="sort" role="group" aria-label={t.sortLabel}>
+                <button type="button" aria-pressed="true" data-sort="name">{t.sort.name}</button>
+                <button type="button" aria-pressed="false" data-sort="countries">{t.sort.countries}</button>
+              </div>
+            </div>
+
+            <div class="families" role="group" aria-label={t.familiesLabel}>
+              <button type="button" aria-pressed="true" data-family="">{t.all}</button>
+              {families.map((family) => <button type="button" aria-pressed="false" data-family={family}>{t.families[family].plural}</button>)}
+            </div>
+
+            <div class="filters">
+              <div class="chips" role="group" aria-label={t.chipsLabel} data-remove={t.removeFilter} data-catalogue-chips hidden />
+              <CatalogueAdd strings={t.add} />
+            </div>
+          </div>
+
+          <section class="results" aria-labelledby="catalogue-heading">
+            <h2 class="visually-hidden" id="catalogue-heading">{t.heading}</h2>
+            <p class="visually-hidden" role="status" data-one={t.found.one} data-other={t.found.other} data-catalogue-status />
+            <p class="partial" data-template={t.partial} data-catalogue-partial hidden />
+
+            <ul class="grid" data-catalogue-list>
+              {entries.map((entry) => (
+                <li data-slug={entry.slug}>
+                  <CatalogueCard entry={entry} locale={locale} regulators={site.lookups.regulators} />
+                </li>
+              ))}
+            </ul>
+
+            <div class="none" data-catalogue-none hidden>
+              <h2 data-template={t.noResult} data-filters={t.noFilterResult} data-catalogue-none-title />
+              <p>{t.noResultHint}</p>
+              <div class="actions">
+                <button class="btn btn-light" type="button" data-catalogue-reset>{t.reset}</button>
+                <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{t.suggest}</a>
+              </div>
+            </div>
+
+            <button class="more" type="button" data-catalogue-more hidden>
+              {t.more}
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 4v10M5 10l4 4 4-4" />
+              </svg>
+            </button>
+          </section>
+
+          <script type="application/json" data-catalogue-items set:html={inlineJson(items)} />
+          <script type="application/json" data-catalogue-labels set:html={inlineJson(labels)} />
+          <script type="application/json" data-catalogue-offers set:html={inlineJson(offers)} />
+        </>
+      )
+    }
+  </div>
+</Layout>
+
+<script>
+  import { CatalogueView } from '../../lib/catalogue-view';
+
+  document.querySelectorAll<HTMLElement>('[data-catalogue]').forEach((root) => {
+    if (root.querySelector('[data-catalogue-list]')) new CatalogueView(root);
+  });
+</script>
+
+<style>
+  .catalogue { display: flex; flex-direction: column; gap: 56px; padding-top: 6px; }
+  .catalogue > :global(.breadcrumb) { margin-bottom: -38px; }
+
+  .intro {
+    display: flex; flex-direction: column; gap: 14px; padding: 40px 48px; border-radius: 32px; background: var(--sable-creux);
+  }
+  .intro .label { font-weight: 400; line-height: 1.45; }
+  .intro h1 { font-size: 60px; line-height: 1.02; letter-spacing: -0.025em; }
+  .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
+
+  .tools { display: flex; flex-direction: column; gap: 16px; margin-bottom: -16px; }
+  .top { display: flex; align-items: center; gap: 12px; }
+
+  .search {
+    display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; height: 50px; padding: 0 16px;
+    border-radius: 16px; background: var(--surface); color: var(--ink-3);
+    box-shadow: 0 1px 2px rgba(20, 17, 15, 0.06), 0 8px 20px rgba(20, 17, 15, 0.08);
+  }
+  .search:focus-within { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .search input { flex: 1; min-width: 0; border: 0; background: none; font: 16px var(--ui); color: var(--ink); outline: none; }
+  .search input::placeholder { color: var(--ink-2); }
+
+  .sort { display: inline-flex; flex: none; padding: 5px; border-radius: 999px; background: var(--sable-creux); }
+  .sort button {
+    height: 38px; padding: 0 18px; border: 0; border-radius: 999px; background: none;
+    font: 600 14px var(--ui); color: var(--ink-2); white-space: nowrap; cursor: pointer;
+  }
+  .sort button[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.08), 0 4px 10px rgba(20, 17, 15, 0.06); }
+
+  .families { display: flex; flex-wrap: wrap; gap: 10px; }
+  .families button {
+    flex: none; height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--surface);
+    box-shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 6px 16px rgba(20, 17, 15, 0.06); font: 600 15px var(--ui); color: var(--ink); white-space: nowrap; cursor: pointer;
+  }
+  .families button[aria-pressed='true'] { background: var(--lagune-deep); color: var(--on-dark); }
+
+  .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chips[hidden] { display: none; }
+  .chips :global(button) {
+    display: inline-flex; flex: none; align-items: center; gap: 8px; height: 44px; padding: 0 12px 0 16px;
+    border: 0; border-radius: 999px; background: var(--lagune-50); cursor: pointer;
+    font: 600 15px var(--ui); color: var(--lagune-deep); white-space: nowrap;
+  }
+  .chips :global(button:has(img)) { padding-left: 8px; }
+  .chips :global(img) { width: 28px; height: 28px; border-radius: 50%; }
+  .chips :global(.cross) { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 18px; line-height: 1; }
+  .chips :global(button:hover .cross) { background: var(--surface); }
+
+  .results { display: flex; flex-direction: column; gap: 18px; }
+  .partial { margin: 0; padding: 12px 16px; border-radius: 14px; background: var(--safran-50); color: var(--safran-text); font-size: 15px; line-height: 1.45; }
+  .partial[hidden] { display: none; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+
+  .more {
+    display: inline-flex; align-items: center; gap: 8px; align-self: center; height: 48px; padding: 0 20px;
+    border: 0; border-radius: 999px; background: none; cursor: pointer;
+    font: 600 15px var(--ui); color: var(--lagune); white-space: nowrap;
+  }
+  .more:hover { background: var(--lagune-50); }
+  .more[hidden] { display: none; }
+
+  .none {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 40px 48px;
+    border-radius: 24px; background: var(--surface); box-shadow: var(--shadow);
+  }
+  .none h2 { font-size: 30px; line-height: 1.1; }
+  .none p { max-width: 560px; margin: 0; color: var(--ink-2); }
+  .none .btn { margin-top: 8px; }
+  .none .btn-light { border: 0; cursor: pointer; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  @media (max-width: 899px) {
+    .catalogue { gap: 36px; padding-top: 2px; }
+    .catalogue > :global(.breadcrumb) { margin-bottom: -18px; }
+
+    .intro { gap: 12px; padding: 22px 20px; border-radius: 28px; }
+    .intro h1 { font-size: 38px; }
+
+    .tools { gap: 12px; margin-bottom: -12px; }
+    .top { flex-direction: column; align-items: stretch; }
+    .search { flex: none; }
+    .sort { align-self: flex-start; }
+
+    .families { flex-wrap: nowrap; gap: 8px; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 10px; scrollbar-width: none; }
+    .families::-webkit-scrollbar { display: none; }
+
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .none { padding: 24px 20px; }
+    .none h2 { font-size: 26px; }
+  }
+</style>

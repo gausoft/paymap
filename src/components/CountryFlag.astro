@@ -1,0 +1,27 @@
+---
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import { flagUrl } from '../lib/site-format';
+
+interface Props {
+  locale: Locale;
+  /** ISO 3166-1 alpha-2 code, upper case. */
+  code: string;
+  /** Pixel size of the round flag. */
+  size?: number;
+  /**
+   * False inside a link or a button: the flag then takes no tab stop of its own and the
+   * name is still read with the control.
+   */
+  focusable?: boolean;
+}
+
+/** A round flag that names its country: read by screen readers, shown in a tooltip on hover and focus. */
+const { locale, code, size = 20, focusable = true } = Astro.props;
+const name = countryName(locale, code);
+---
+
+<span class="tip-host" role="img" aria-label={name} tabindex={focusable ? 0 : undefined}>
+  <img class="flag" src={flagUrl(code)} alt="" width={size} height={size} style={`width:${size}px;height:${size}px`} />
+  <span class="tip" aria-hidden="true">{name}</span>
+</span>

@@ -1,17 +1,21 @@
 ---
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { countryChanged, feeGroups } from '../lib/site-fees';
 import { bandText, feeQualifiers, feeText, methodName } from '../lib/site-format';
-import { DIRECTION_LABELS } from '../lib/site-labels';
 import type { Lookups } from '../lib/site-types';
 import SourceRef from './SourceRef.astro';
 
 interface Props {
+  locale: Locale;
   provider: Provider;
   lookups: Lookups;
 }
 
-const { provider, lookups } = Astro.props;
+const { locale, provider, lookups } = Astro.props;
+const strings = providerStrings(locale);
 const groups = feeGroups(provider);
 ---
 
@@ -19,25 +23,25 @@ const groups = feeGroups(provider);
   groups.map((group, g) => (
     <details class="fee-group" open={g === 0}>
       <summary>
-        <span class="fee-group-title">{DIRECTION_LABELS[group.direction] ?? group.direction}</span>
-        <span class="chip">{group.fees.length} {group.fees.length === 1 ? 'fee' : 'fees'}</span>
-        {group.sharedSource !== null && <SourceRef provider={provider} source={group.sharedSource} />}
+        <span class="fee-group-title">{strings.directions[group.direction]}</span>
+        <span class="chip">{strings.fees.count(group.fees.length)}</span>
+        {group.sharedSource !== null && <SourceRef locale={locale} provider={provider} source={group.sharedSource} />}
       </summary>
       <div class:list={['fees', { 'fees-no-source': group.sharedSource !== null }]}>
         <div class="fee fee-head" aria-hidden="true">
-          <span>Country</span><span>Method</span><span>Fee</span>{group.sharedSource === null && <span>Source</span>}
+          <span>{strings.fees.country}</span><span>{strings.fees.method}</span><span>{strings.fees.fee}</span>{group.sharedSource === null && <span>{strings.fees.source}</span>}
         </div>
         {group.fees.map((fee, i) => (
           <div class:list={['fee', { 'fee-first': countryChanged(group.fees, i) }]}>
-            <span class="fee-country">{countryChanged(group.fees, i) && (lookups.countries.get(fee.country) ?? fee.country)}</span>
-            <span>{methodName(fee.method, lookups)}{fee.plan !== undefined && <span class="muted fee-sub">Plan: {fee.plan}</span>}</span>
+            <span class="fee-country">{countryChanged(group.fees, i) && countryName(locale, fee.country)}</span>
+            <span>{methodName(fee.method, lookups, strings)}{fee.plan !== undefined && <span class="muted fee-sub">{strings.fees.plan(fee.plan)}</span>}</span>
             <span>
-              <strong>{feeText(fee)}</strong>
-              {feeQualifiers(fee) !== '' && <span class="muted fee-sub">{feeQualifiers(fee)}</span>}
-              {fee.band !== undefined && <span class="muted fee-sub">{bandText(fee)}</span>}
+              <strong>{feeText(fee, strings)}</strong>
+              {feeQualifiers(fee, strings) !== '' && <span class="muted fee-sub">{feeQualifiers(fee, strings)}</span>}
+              {fee.band !== undefined && <span class="muted fee-sub">{bandText(fee, strings)}</span>}
               {fee.note !== undefined && <span class="muted fee-sub">{fee.note}</span>}
             </span>
-            {group.sharedSource === null && <SourceRef provider={provider} source={fee.source} />}
+            {group.sharedSource === null && <SourceRef locale={locale} provider={provider} source={fee.source} />}
           </div>
         ))}
       </div>

@@ -1,0 +1,67 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { homeStrings } from '../../i18n/translate';
+import { activeCountries } from '../../lib/site-countries';
+import { currentSite } from '../../lib/site-data';
+import Layout from '../Layout.astro';
+import Band from './Band.astro';
+import HomeCountries from './HomeCountries.astro';
+import HomeDoors from './HomeDoors.astro';
+import HomeHero from './HomeHero.astro';
+import HomeMethod from './HomeMethod.astro';
+import HomeProviders from './HomeProviders.astro';
+
+/** The home page, identical in every locale. Sections fed by data appear once verified providers exist. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = homeStrings(locale);
+const site = currentSite();
+const countries = activeCountries(site.published);
+---
+
+<Layout title={t.title} description={t.description} flush>
+  <section class="opening">
+    <div class="shell">
+      <HomeHero locale={locale} />
+    </div>
+  </section>
+
+  <Band tone="sable">
+    <HomeDoors locale={locale} />
+  </Band>
+
+  {
+    site.published.length > 0 && (
+      <Band tone="surface" labelledby="home-providers">
+        <HomeProviders locale={locale} providers={site.published} marks={site.lookups.marks} />
+      </Band>
+    )
+  }
+
+  <Band tone="creux" labelledby="home-method">
+    <HomeMethod locale={locale} />
+  </Band>
+
+  {
+    countries.length > 0 && (
+      <Band tone="surface" labelledby="home-countries">
+        <HomeCountries locale={locale} countries={countries} />
+      </Band>
+    )
+  }
+</Layout>
+
+<style>
+  .opening {
+    padding: 24px 0 48px;
+    background-image: radial-gradient(circle at 9px 9px, rgba(20, 17, 15, 0.05) 2.1px, transparent 2.2px);
+    background-size: 18px 18px;
+  }
+
+  @media (max-width: 899px) {
+    .opening { padding: 16px 0 40px; }
+  }
+</style>
