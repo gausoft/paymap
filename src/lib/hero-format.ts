@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import type { FeeRow, HeroMethod, HeroState, HeroView } from './hero-types';
+import type { FeeRow, HeroMethod, HeroProvider, HeroState, HeroView } from './hero-types';
 import { offerParam } from './offer-address';
 
 /** Non-breaking space: `10 000 XOF` never splits across two lines. */
@@ -59,4 +59,34 @@ export function barWidths(rows: readonly FeeRow[]): number[] {
   const highest = Math.max(0, ...rows.map((row) => row.fee));
 
   return rows.map((row) => (highest === 0 ? 0 : Math.round((row.fee / highest) * 1000) / 10));
+}
+
+/**
+ * Licence badge of the featured provider: the licence granted in the chosen country, else the
+ * first one with its country named, so a Senegal licence never reads as one for Côte d'Ivoire.
+ */
+export function licenceLabel(strings: HeroPickerStrings, provider: HeroProvider, country: string): string {
+  const local = provider.licences.find((licence) => licence.country === country);
+  if (local !== undefined) return fill(strings.licensed, { regulator: local.regulator });
+
+  const other = provider.licences[0];
+
+  return other === undefined ? '' : fill(strings.licensedIn, { regulator: other.regulator, country: other.countryName });
+}
+
+/** Under the fee rows: the day the pricing was read, or the oldest and newest days when they differ. */
+export function pricedLabel(strings: HeroPickerStrings, rows: readonly FeeRow[]): string {
+  const days = [...new Set(rows.map((row) => row.observed))].sort();
+  const first = days[0];
+  const last = days.at(-1);
+  if (first === undefined || last === undefined) return '';
+
+  const format = (iso: string): string => formatDay(iso, strings.numbers);
+
+  return first === last ? fill(strings.pricedOn, { date: format(first) }) : fill(strings.pricedBetween, { from: format(first), to: format(last) });
+}
+
+/** `2026-11-04` as `04/11/2026`, in French and British English alike. */
+function formatDay(iso: string, numbers: string): string {
+  return new Intl.DateTimeFormat(numbers, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
 }

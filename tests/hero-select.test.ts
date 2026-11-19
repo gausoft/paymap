@@ -8,7 +8,7 @@ import { TRANSPARENCY_POINTS } from '../src/lib/transparency-types';
 const POINTS = Object.fromEntries(TRANSPARENCY_POINTS.map((point) => [point, 'no'])) as Record<TransparencyPoint, PointLevel>;
 
 function provider(slug: string, offers: string[]): HeroProvider {
-  return { slug, name: slug, href: `/${slug}`, initial: 'A', tone: 0, score: 0, points: POINTS, offers, individuals: true, fees: [] };
+  return { slug, name: slug, href: `/${slug}`, initial: 'A', tone: 0, score: 0, points: POINTS, offers, individuals: true, fees: [], licences: [] };
 }
 
 const DATA: HeroData = {

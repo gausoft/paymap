@@ -37,7 +37,11 @@ export function heroData(site: SiteData, labels: HeroLabels): HeroData {
 function heroProvider(provider: Provider, site: SiteData, labels: HeroLabels): HeroProvider {
   const { points, score } = transparency(provider);
   const mark = site.lookups.marks.get(provider.slug);
-  const regulator = provider.licences[0]?.regulator.toUpperCase();
+  const licences = provider.licences.map((licence) => ({
+    country: licence.country,
+    countryName: labels.countryName(licence.country),
+    regulator: licence.regulator.toUpperCase(),
+  }));
 
   return {
     slug: provider.slug,
@@ -46,7 +50,7 @@ function heroProvider(provider: Provider, site: SiteData, labels: HeroLabels): H
     initial: initial(provider.name),
     tone: badgeTone(provider.name),
     ...(mark === undefined ? {} : { mark }),
-    ...(regulator === undefined ? {} : { regulator }),
+    licences,
     score,
     points,
     offers: offerKeys(provider),
