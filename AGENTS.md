@@ -71,8 +71,9 @@ See `docs/adr/0002-every-value-is-sourced.md`.
 - **Facts, not opinions, in data.** Reviews are opinions and are stored
   separately, attributed, dated and backed by evidence of a real integration.
 - **Logos are trademarks.** Default to a colour badge with the provider's
-  initial. A logo is added only from a domain of the provider, with its URL
-  and date in `data/reference/logos.json`, and removed on request. See
+  initial. A logo is added only from a domain or an official social media
+  page of the provider, with its URL and date in `data/reference/logos.json`,
+  and removed on request. See
   `docs/adr/0004-provider-logos.md`.
 
 ---
