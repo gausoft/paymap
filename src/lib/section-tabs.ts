@@ -37,6 +37,7 @@ export class SectionTabs {
 
     this.locked = false;
     window.clearTimeout(this.unlock);
+    this.update();
   }
 
   private schedule(): void {
@@ -51,7 +52,8 @@ export class SectionTabs {
 
   /** The last section whose top has passed the tab row; the last one once the page bottom is reached. */
   private update(): void {
-    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    const { scrollHeight } = document.documentElement;
+    const atBottom = scrollHeight > window.innerHeight && window.innerHeight + window.scrollY >= scrollHeight - 2;
     const passed = this.sections.filter((section) => section.getBoundingClientRect().top <= ACTIVE_OFFSET);
     const current = atBottom ? this.sections.at(-1) : passed.at(-1);
 

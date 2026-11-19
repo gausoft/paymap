@@ -97,7 +97,15 @@ export class CatalogueAdd {
     this.toggle(false);
     this.onAdd(this.country, methods);
 
-    if (!this.root.hidden) this.open.focus();
+    if (this.root.hidden) this.focusOutside();
+    else this.open.focus();
+  }
+
+  /** The row is gone once the last country fits: focus the newest chip instead of losing it to the page. */
+  private focusOutside(): void {
+    const chips = this.root.parentElement?.querySelectorAll<HTMLButtonElement>('[data-catalogue-chips] button');
+
+    chips?.[chips.length - 1]?.focus();
   }
 
   private text(name: 'any' | 'hint'): string {
