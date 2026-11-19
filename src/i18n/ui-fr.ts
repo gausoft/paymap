@@ -7,6 +7,7 @@ export const UI_FR: UiStrings = {
   header: {
     homeLabel: 'Paymap, accueil',
     mainNavLabel: 'Navigation principale',
+    skipLabel: 'Aller au contenu',
     searchLabel: 'Rechercher',
     searchPlaceholder: 'Un service, un pays, Orange Money…',
     searchShortcut: '⌘K',

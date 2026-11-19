@@ -6,6 +6,8 @@ export interface UiStrings {
   readonly header: {
     readonly homeLabel: string;
     readonly mainNavLabel: string;
+    /** First stop of the keyboard: straight to the page content, past the header. */
+    readonly skipLabel: string;
     readonly searchLabel: string;
     readonly searchPlaceholder: string;
     readonly searchShortcut: string;
