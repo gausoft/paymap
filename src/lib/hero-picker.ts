@@ -182,8 +182,9 @@ export class HeroPicker {
     if (kind !== undefined) kindLabel.append(this.data.kinds[kind]);
     this.find('[data-hero-fee-rows]').replaceChildren(...fees.map((row, index) => this.feeRow(row, widths[index] ?? 0, index === 0)));
     this.find('[data-hero-fees-empty]').hidden = fees.length > 0;
-    this.find('[data-hero-fees-priced]').textContent = pricedLabel(this.strings, fees);
-    this.find('[data-hero-fees-priced]').hidden = fees.length === 0;
+    const priced = this.find('[data-hero-fees-priced]');
+    priced.textContent = pricedLabel(this.strings, fees);
+    priced.hidden = fees.length === 0;
   }
 
   /** The flag of the fee card names its country for screen readers and in its tooltip. */

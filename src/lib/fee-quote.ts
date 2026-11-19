@@ -38,7 +38,7 @@ export function quoteFee(rules: readonly FeeRule[], country: string, method: Met
   const quotes = rules
     .filter((rule) => appliesTo(rule, country, method, payment))
     .map((rule) => ({ fee: ruleFee(rule, payment.amount), observed: rule.observed }))
-    .sort((a, b) => a.fee - b.fee);
+    .sort((a, b) => a.fee - b.fee || b.observed.localeCompare(a.observed));
 
   return quotes[0] ?? null;
 }

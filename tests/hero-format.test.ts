@@ -59,6 +59,15 @@ describe('quoteFee', () => {
     expect(quoteFee(rules, 'CI', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toEqual({ fee: 200, observed: '2026-11-04' });
   });
 
+  it('keeps the latest day when two rules cost the same', () => {
+    const tied: FeeRule[] = [
+      { country: 'CI', kind: 'card', percent: 2, observed: '2026-10-20' },
+      { country: 'CI', kind: 'card', percent: 2, observed: '2026-11-04' },
+    ];
+
+    expect(quoteFee(tied, 'CI', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })?.observed).toBe('2026-11-04');
+  });
+
   it('is null when no rule applies', () => {
     expect(quoteFee(rules, 'SN', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toBeNull();
   });
