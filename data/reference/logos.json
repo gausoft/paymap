@@ -17,6 +17,7 @@
   {"provider": "dpo-pay", "variant": "mark", "file": "logos/dpo-pay-mark.webp", "url": "https://dpogroup.com/wp-content/uploads/2024/10/Network_Favicon-150x150.webp", "observed_at": "2026-11-19"},
   {"provider": "ecobank", "variant": "mark", "file": "logos/ecobank-mark.png", "url": "https://ecobank.com/img/eco/apple-touch-icon.png", "observed_at": "2026-11-19"},
   {"provider": "etranzact", "variant": "mark", "file": "logos/etranzact-mark.png", "url": "https://etranzact.com/apple-touch-icon.png", "observed_at": "2026-11-19"},
+  {"provider": "expresspay", "variant": "mark", "file": "logos/expresspay-mark.png", "url": "https://expresspaygh.com/img/favicon.ico", "observed_at": "2026-11-19"},
   {"provider": "expresspay", "variant": "wordmark", "file": "logos/expresspay-wordmark.png", "url": "https://expresspaygh.com/img/logo.png", "observed_at": "2026-11-19"},
   {"provider": "fawry", "variant": "mark", "file": "logos/fawry-mark.png", "url": "https://www.fawry.com/wp-content/uploads/2026/09/cropped-icon-fawry-1-192x192.png", "observed_at": "2026-11-19"},
   {"provider": "fedapay", "variant": "mark", "file": "logos/fedapay-mark.svg", "url": "https://docs.fedapay.com/favicon.svg", "observed_at": "2026-11-19"},
