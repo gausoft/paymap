@@ -1,0 +1,51 @@
+---
+import { countryName } from '../../i18n/country-names';
+import '../../styles/listbox.css';
+import '../../styles/hero.css';
+import type { Locale } from '../../i18n/locales';
+import { homeStrings, localePath } from '../../i18n/translate';
+import { heroData } from '../../lib/hero-data';
+import { heroView } from '../../lib/hero-select';
+import { inlineJson } from '../../lib/inline-json';
+import { currentSite } from '../../lib/site-data';
+import HeroPicker from './HeroPicker.astro';
+import HeroStage from './HeroStage.astro';
+
+/**
+ * Opening of the home page: the question "I want to collect X in Y" on the left, the
+ * answer on the right. Without verified providers, only the title and the map remain.
+ */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = homeStrings(locale).hero;
+const data = heroData(currentSite(), {
+  countryName: (code) => countryName(locale, code),
+  kinds: t.picker.kinds,
+  providerHref: (slug) => localePath(locale, `/providers/${slug}`),
+});
+const view = heroView(data, data.initial);
+const catalogue = localePath(locale, '/providers');
+const live = data.countries.length > 0;
+---
+
+<div class="hero" data-hero={live ? '' : undefined} data-hero-catalogue={catalogue}>
+  <HeroPicker strings={t} data={data} view={view} catalogue={catalogue} />
+  {live && <HeroStage strings={t.picker} data={data} view={view} />}
+  {
+    live && (
+      <>
+        <script type="application/json" data-hero-data set:html={inlineJson(data)} />
+        <script type="application/json" data-hero-strings set:html={inlineJson(t.picker)} />
+      </>
+    )
+  }
+</div>
+
+<script>
+  import { HeroPicker } from '../../lib/hero-picker';
+
+  document.querySelectorAll<HTMLElement>('[data-hero]').forEach((root) => new HeroPicker(root));
+</script>

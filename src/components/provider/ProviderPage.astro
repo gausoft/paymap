@@ -1,0 +1,136 @@
+---
+import { countryName } from '../../i18n/country-names';
+import CoverageList from '../CoverageList.astro';
+import FactList from '../FactList.astro';
+import FeeTable from '../FeeTable.astro';
+import Layout from '../Layout.astro';
+import LicenceList from '../LicenceList.astro';
+import SourceRef from '../SourceRef.astro';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, localePath, providerStrings } from '../../i18n/translate';
+import type { Provider } from '../../schema/provider';
+import { correctionUrl } from '../../lib/site-data';
+import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
+import { flagUrl, formatDate, initial } from '../../lib/site-format';
+import { EXPERIENCE_URL } from '../../lib/site-links';
+import type { Lookups } from '../../lib/site-types';
+
+/** A provider sheet, in the language of `locale`. */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  lookups: Lookups;
+}
+
+const { locale, provider, lookups } = Astro.props;
+const strings = providerStrings(locale);
+const families = catalogueStrings(locale).families;
+const mark = lookups.marks.get(provider.slug);
+const hq = provider.headquarters;
+const transparency = integrationFacts(provider, strings);
+const sections = [
+  { id: 'coverage', title: strings.sections.coverage, show: provider.coverage.length > 0 },
+  { id: 'fees', title: strings.sections.fees, show: provider.fees.length > 0 },
+  { id: 'integration', title: strings.sections.integration, show: true },
+  { id: 'onboarding', title: strings.sections.onboarding, show: true },
+  { id: 'licences', title: strings.sections.licences, show: provider.licences.length + provider.not_found_in.length > 0 },
+].filter((section) => section.show);
+---
+
+<Layout title={strings.title(provider.name)} description={provider.summary ?? strings.descriptionFallback(provider.name)}>
+  <div class="wrap">
+    <nav class="crumbs label" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
+
+    <header class="card identity">
+      {
+        mark === undefined ? (
+          <span class="badge badge-lg" aria-hidden="true">{initial(provider.name)}</span>
+        ) : (
+          <span class="badge badge-lg badge-mark" aria-hidden="true"><img src={mark} alt="" width="56" height="56" /></span>
+        )
+      }
+      <div class="identity-body">
+        <h1>{provider.name}</h1>
+        <p class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</p>
+        <p class="identity-meta">
+          <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
+          {
+            hq !== undefined && (
+              <span class="hq">
+                <img class="flag" src={flagUrl(hq.value)} alt="" /> {strings.basedIn(countryName(locale, hq.value))}
+                <SourceRef locale={locale} provider={provider} source={hq.source} />
+              </span>
+            )
+          }
+        </p>
+        {provider.verified_at !== undefined && <p class="src">{strings.checkedOn(formatDate(provider.verified_at, locale))}</p>}
+      </div>
+      <div class="identity-actions">
+        <a class="btn btn-light" href={correctionUrl(provider.slug)}>{strings.reportOutdated}</a>
+        <a class="btn btn-primary" href={EXPERIENCE_URL}>{strings.shareExperience}</a>
+      </div>
+    </header>
+
+    <nav class="toc" data-section-tabs aria-label={strings.sectionsLabel}>{sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.title}</a>)}</nav>
+
+    {provider.coverage.length > 0 && (
+      <section id="coverage" class="card"><h2>{strings.sections.coverage}</h2><CoverageList locale={locale} provider={provider} lookups={lookups} /></section>
+    )}
+    {provider.fees.length > 0 && (
+      <section id="fees" class="card"><h2>{strings.sections.fees}</h2><FeeTable locale={locale} provider={provider} lookups={lookups} /></section>
+    )}
+    <section id="integration" class="card">
+      <h2>{strings.sections.integration}</h2>
+      <p class="muted section-sub">{strings.integrationIntro}</p>
+      <FactList locale={locale} provider={provider} facts={transparency} />
+    </section>
+    <section id="onboarding" class="card"><h2>{strings.sections.onboarding}</h2><FactList locale={locale} provider={provider} facts={onboardingFacts(provider, strings)} /></section>
+    {provider.licences.length + provider.not_found_in.length > 0 && (
+      <section id="licences" class="card"><h2>{strings.sections.licences}</h2><LicenceList locale={locale} provider={provider} lookups={lookups} /></section>
+    )}
+  </div>
+</Layout>
+
+<script>
+  import { SectionTabs } from '../../lib/section-tabs';
+
+  document.querySelectorAll<HTMLElement>('[data-section-tabs]').forEach((root) => new SectionTabs(root));
+</script>
+
+<style>
+  .crumbs { margin: 8px 0 20px; }
+  .crumbs a { color: var(--ink-2); }
+  .identity { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; padding: 32px; }
+  .badge-lg { width: 72px; height: 72px; border-radius: 20px; font-size: 36px; }
+  .badge-mark { overflow: hidden; padding: 8px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+  .badge-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 14px; }
+  .identity-body { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .identity-body h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; }
+  .identity-body p { margin: 0; }
+  .identity-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+  .hq { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .identity-actions { display: flex; flex-direction: column; gap: 10px; flex: 0 0 auto; }
+  .toc {
+    position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap;
+    margin: 12px 0 0; padding: 12px 0; background: var(--sable);
+  }
+  .toc .chip {
+    text-decoration: none; background: var(--surface); box-shadow: var(--shadow); padding: 8px 14px; font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  .toc .chip:hover { background: var(--lagune-50); color: var(--lagune); }
+  .toc .chip[aria-current] { background: var(--lagune); color: var(--on-dark); }
+  section.card { margin-top: 16px; scroll-margin-top: 88px; }
+  section.card h2 { font-size: 30px; margin-bottom: 8px; }
+  .section-sub { margin: 0 0 8px; }
+
+  @media (max-width: 640px) {
+    .identity { padding: 20px; gap: 16px; }
+    .toc { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+    .toc .chip { flex: none; }
+    .badge-lg { width: 56px; height: 56px; font-size: 28px; border-radius: 16px; }
+    .identity-actions { flex-direction: column; width: 100%; }
+    .identity-actions .btn { width: 100%; }
+    section.card h2 { font-size: 26px; }
+  }
+</style>

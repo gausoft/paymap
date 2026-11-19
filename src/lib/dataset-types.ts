@@ -1,3 +1,4 @@
+import type { BrandLogo, Logo, MethodLogo } from '../schema/logo';
 import type { Brand, Country, Currency, Regulator } from '../schema/reference';
 import type { Register } from '../schema/register';
 import type { Provider } from '../schema/provider';
@@ -20,6 +21,9 @@ export interface Dataset {
   brands: Brand[];
   regulators: Regulator[];
   registers: RegisterFile[];
+  logos: Logo[];
+  brandLogos: BrandLogo[];
+  methodLogos: MethodLogo[];
 }
 
 export interface Issue {

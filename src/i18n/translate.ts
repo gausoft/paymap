@@ -1,0 +1,66 @@
+import { CATALOGUE_EN } from './catalogue-en';
+import { CATALOGUE_FR } from './catalogue-fr';
+import type { CatalogueStrings } from './catalogue-types';
+import { HOME_EN } from './home-en';
+import { HOME_FR } from './home-fr';
+import type { HomeStrings } from './home-types';
+import { PROVIDER_EN } from './provider-en';
+import { PROVIDER_FR } from './provider-fr';
+import type { ProviderStrings } from './provider-types';
+import { DEFAULT_LOCALE, LOCALES, type Locale } from './locales';
+import { UI_EN } from './ui-en';
+import { UI_FR } from './ui-fr';
+import type { UiStrings } from './ui-types';
+
+const DICTIONARIES: Record<Locale, UiStrings> = { en: UI_EN, fr: UI_FR };
+const HOME: Record<Locale, HomeStrings> = { en: HOME_EN, fr: HOME_FR };
+const CATALOGUE: Record<Locale, CatalogueStrings> = { en: CATALOGUE_EN, fr: CATALOGUE_FR };
+const PROVIDER: Record<Locale, ProviderStrings> = { en: PROVIDER_EN, fr: PROVIDER_FR };
+
+/** Interface strings for a locale. */
+export function ui(locale: Locale): UiStrings {
+  return DICTIONARIES[locale];
+}
+
+/** Home page strings for a locale. */
+export function homeStrings(locale: Locale): HomeStrings {
+  return HOME[locale];
+}
+
+/** Catalogue page strings for a locale. */
+export function catalogueStrings(locale: Locale): CatalogueStrings {
+  return CATALOGUE[locale];
+}
+
+/** Provider sheet strings for a locale. */
+export function providerStrings(locale: Locale): ProviderStrings {
+  return PROVIDER[locale];
+}
+
+/** Locale of a request path: `/fr/...` is French, `/en/...` English, anything else the default. */
+export function localeOf(pathname: string): Locale {
+  const first = pathname.split('/')[1] ?? '';
+
+  return isLocale(first) ? first : DEFAULT_LOCALE;
+}
+
+export function isLocale(value: string): value is Locale {
+  return (LOCALES as readonly string[]).includes(value);
+}
+
+/** Site path in a locale: every page carries its language (`/en`, `/fr/providers`). Absolute URLs and anchors are returned unchanged. */
+export function localePath(locale: Locale, path: string): string {
+  if (!path.startsWith('/')) {
+    return path;
+  }
+
+  return path === '/' ? `/${locale}` : `/${locale}${path}`;
+}
+
+/** The same page in another locale. A path without language is taken as the bare page. */
+export function switchLocale(pathname: string, target: Locale): string {
+  const first = pathname.split('/')[1] ?? '';
+  const bare = isLocale(first) ? pathname.slice(first.length + 1) : pathname;
+
+  return localePath(target, bare === '' || bare === '/' ? '/' : bare);
+}

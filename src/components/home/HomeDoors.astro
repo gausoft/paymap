@@ -1,0 +1,57 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { homeStrings, localePath } from '../../i18n/translate';
+
+/** The two ways in: integrating an API, or selling without code. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = homeStrings(locale).doors;
+const providers = localePath(locale, '/providers');
+---
+
+<div class="doors">
+  <a class="door door-light" href={providers}>
+    <span class="eyebrow">{t.integrate.eyebrow}</span>
+    <span class="title">{t.integrate.title}</span>
+    <span class="text">{t.integrate.text}</span>
+    <span class="more">{t.integrate.link} →</span>
+  </a>
+  <a class="door door-dark" href={providers}>
+    <span class="eyebrow">{t.noCode.eyebrow}</span>
+    <span class="title">{t.noCode.title}</span>
+    <span class="text">{t.noCode.text}</span>
+    <span class="more">{t.noCode.link} →</span>
+  </a>
+</div>
+
+<style>
+  .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .door {
+    display: flex; flex-direction: column; gap: 18px; padding: 36px; border-radius: 32px;
+    text-decoration: none;
+  }
+  .door-light { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 18px 44px rgba(20, 17, 15, 0.1); }
+  .door-dark {
+    color: var(--on-dark); background-color: var(--lagune-deep);
+    background-image: radial-gradient(circle at 9px 9px, rgba(246, 241, 231, 0.06) 2.1px, transparent 2.2px);
+    background-size: 18px 18px;
+  }
+  .eyebrow { font: 400 12px/1.5 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--lagune); }
+  .door-dark .eyebrow { color: var(--glow); }
+  .title { font: 500 44px/1.05 var(--display); letter-spacing: -0.02em; }
+  .text { max-width: 470px; font-size: 17px; line-height: 1.5; color: var(--ink-2); }
+  .door-dark .text { color: var(--on-dark-muted); }
+  .more { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--lagune); }
+  .door-dark .more { color: var(--safran); }
+  .door:hover .more { text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 899px) {
+    .doors { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .door { gap: 12px; padding: 24px; border-radius: 24px; }
+    .title { font-size: 32px; }
+    .text { font-size: 16px; }
+  }
+</style>

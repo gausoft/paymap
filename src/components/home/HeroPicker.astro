@@ -1,0 +1,102 @@
+---
+import type { HomeStrings } from '../../i18n/home-types';
+import { catalogueHref, formatAmount, methodsLabel, seeLabel } from '../../lib/hero-format';
+import type { HeroData, HeroView } from '../../lib/hero-types';
+import { PROFILES } from '../../lib/offer-types';
+import { pillIconsHtml } from '../../lib/method-badge';
+import { flagUrl } from '../../lib/site-format';
+import Caret from './HeroCaret.astro';
+
+/**
+ * Left column of the home opening: the title, then the question "I want to collect X in Y".
+ * Each pill opens a list drawn by the site (see lib/listbox.ts), usable with the keyboard.
+ */
+interface Props {
+  strings: HomeStrings['hero'];
+  data: HeroData;
+  view: HeroView;
+  catalogue: string;
+}
+
+const { strings, data, view, catalogue } = Astro.props;
+const p = strings.picker;
+const state = data.initial;
+const country = data.countries.find((entry) => entry.code === state.country);
+const methods = data.methods.filter((entry) => state.methods.includes(entry.key));
+const currency = country?.currency ?? '';
+---
+
+<div class="hero-text">
+  <h1>{strings.lead} <i class="hero-accent">{strings.accent}</i></h1>
+  <p class="hero-sub">{strings.sub}</p>
+
+  {
+    country !== undefined && methods.length > 0 && (
+      <div class="hero-card">
+        <div class="hero-sentence">
+          <span>{p.collect}</span>
+          <div class="hero-select" data-hero-method-box>
+            <button type="button" class="hero-pill" data-listbox-trigger title={p.changeMethod}>
+              <span class="hero-pill-icons" data-hero-method-initial aria-hidden="true" set:html={pillIconsHtml(methods, 30)} />
+              <span data-hero-method-name>{methodsLabel(methods)}</span>
+              <Caret />
+            </button>
+            <div class="listbox" data-listbox-list aria-label={p.changeMethod}></div>
+          </div>
+          <div class="hero-in">
+            <span>{p.in}</span>
+            <div class="hero-select" data-hero-country-box>
+              <button type="button" class="hero-pill" data-listbox-trigger title={p.changeCountry}>
+                <img class="hero-flag" data-hero-flag src={flagUrl(country.code)} alt="" width="28" height="28" />
+                <span data-hero-country-name>{country.name}</span>
+                <Caret />
+              </button>
+              <div class="listbox" data-listbox-list aria-label={p.changeCountry}></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <p class="hero-settings">
+            {p.payment} <b class="hero-amount" data-hero-amount>{formatAmount(state.amount, currency, p.numbers)}</b> · {p.iAm}{' '}
+            <b data-hero-profile>{p.profiles[state.profile]}</b> ·{' '}
+            <button type="button" class="hero-edit" data-hero-edit aria-expanded="false" aria-controls="hero-panel">{p.edit}</button>
+          </p>
+
+          <form class="hero-panel" id="hero-panel" data-hero-panel hidden>
+            <label class="hero-field">
+              <span class="hero-field-label">{p.amount}</span>
+              <span class="hero-input">
+                <input type="text" name="amount" inputmode="numeric" autocomplete="off" value={state.amount} required />
+                <span data-hero-currency>{currency}</span>
+              </span>
+            </label>
+            <div class="hero-field">
+              <span class="hero-field-label" id="hero-profile-label">{p.profile}</span>
+              <span class="hero-choices" role="radiogroup" aria-labelledby="hero-profile-label" data-hero-profiles>
+                {PROFILES.map((profile) => (
+                  <button
+                    type="button"
+                    class="hero-choice"
+                    role="radio"
+                    data-value={profile}
+                    aria-checked={profile === state.profile ? "true" : "false"}
+                    tabindex={profile === state.profile ? 0 : -1}
+                  >
+                    {p.profiles[profile]}
+                  </button>
+                ))}
+              </span>
+            </div>
+            <button type="submit" class="hero-done">{p.done}</button>
+          </form>
+
+          <a class="hero-cta" data-hero-cta href={catalogueHref(catalogue, state)}>
+            <span data-hero-see>{seeLabel(p, view, state.methods.length)}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    )
+  }
+</div>

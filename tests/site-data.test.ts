@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { providerSchema } from '../src/schema/provider';
 import type { Dataset } from '../src/lib/dataset-types';
+import { providerStrings } from '../src/i18n/translate';
 import { correctionUrl, selectSite } from '../src/lib/site-data';
 import { feeText, formatDate } from '../src/lib/site-format';
 import { provider } from './fixtures/build';
@@ -62,11 +63,18 @@ describe('site formatting', () => {
   it('writes fees from the parts the source publishes', () => {
     const fee = providerSchema.parse(provider({ sources: { evidence: SOURCE }, fees: [FEE] })).fees[0];
 
-    expect(fee === undefined ? '' : feeText(fee)).toBe('1.8 %');
+    expect(fee === undefined ? '' : feeText(fee, providerStrings('en'))).toBe('1.8 %');
   });
 
-  it('formats dates in UTC', () => {
-    expect(formatDate('2026-10-20')).toBe('20 Oct 2026');
+  it('formats dates in UTC, in the language of the page', () => {
+    expect(formatDate('2026-10-20', 'en')).toBe('20 Oct 2026');
+    expect(formatDate('2026-10-28', 'fr')).toBe('28 octobre 2026');
+  });
+
+  it('writes the same fee in French', () => {
+    const fee = providerSchema.parse(provider({ sources: { evidence: SOURCE }, fees: [FEE] })).fees[0];
+
+    expect(fee === undefined ? '' : feeText(fee, providerStrings('fr'))).toBe('1,8 %');
   });
 
   it('prefills the correction form with the provider', () => {

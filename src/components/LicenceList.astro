@@ -1,27 +1,32 @@
 ---
+import CountryFlag from './CountryFlag.astro';
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { flagUrl, formatDate } from '../lib/site-format';
-import { LICENCE_LABELS } from '../lib/site-labels';
+import { formatDate } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 import SourceRef from './SourceRef.astro';
 
 interface Props {
+  locale: Locale;
   provider: Provider;
   lookups: Lookups;
 }
 
-const { provider, lookups } = Astro.props;
+const { locale, provider, lookups } = Astro.props;
+const strings = providerStrings(locale);
 ---
 
 <ul class="licences">
   {
     provider.licences.map((licence) => (
       <li>
-        <img class="flag" src={flagUrl(licence.country)} alt={licence.country} />
+        <CountryFlag locale={locale} code={licence.country} />
         <span class="licence-body">
-          <strong>{LICENCE_LABELS[licence.type] ?? licence.type}{licence.number !== undefined && ` · ${licence.number}`}</strong>
-          <span class="muted">{lookups.regulators.get(licence.regulator) ?? licence.regulator} · holder: {licence.holder}</span>
-          <SourceRef provider={provider} source={licence.source} />
+          <strong>{strings.licenceTypes[licence.type]}{licence.number !== undefined && ` · ${licence.number}`}</strong>
+          <span class="muted">{lookups.regulators.get(licence.regulator) ?? licence.regulator} · {strings.licences.holder(licence.holder)}</span>
+          <SourceRef locale={locale} provider={provider} source={licence.source} />
         </span>
       </li>
     ))
@@ -31,10 +36,13 @@ const { provider, lookups } = Astro.props;
       <li>
         <span class="licence-body">
           <span>
-            Not found in the {lookups.regulators.get(absence.regulator) ?? absence.regulator} register{absence.country !== undefined && ` for ${lookups.countries.get(absence.country) ?? absence.country}`}, checked on{' '}
-            {formatDate(absence.checked_at)}. A provider can operate through a licensed partner.
+            {strings.licences.notFound(
+              lookups.regulators.get(absence.regulator) ?? absence.regulator,
+              absence.country === undefined ? undefined : countryName(locale, absence.country),
+              formatDate(absence.checked_at, locale),
+            )}
           </span>
-          <SourceRef provider={provider} source={absence.source} />
+          <SourceRef locale={locale} provider={provider} source={absence.source} />
         </span>
       </li>
     ))
@@ -45,6 +53,6 @@ const { provider, lookups } = Astro.props;
   .licences { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
   .licences li { display: flex; gap: 12px; padding: 14px 0; align-items: flex-start; }
   .licences li + li { box-shadow: 0 -1px 0 var(--sable-creux); }
-  .licences .flag { margin-top: 3px; }
+  .licences :global(.tip-host) { margin-top: 3px; }
   .licence-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
 </style>

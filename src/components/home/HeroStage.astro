@@ -1,0 +1,94 @@
+---
+import AfricaMap from '../../assets/footer-map.svg';
+import type { HeroPickerStrings } from '../../i18n/home-types';
+import { barWidths, fill, formatAmount, formatScore } from '../../lib/hero-format';
+import { flagUrl } from '../../lib/site-format';
+import { methodIconSvg } from '../../lib/method-icons';
+import { POINT_MARKS } from '../../lib/hero-marks';
+import type { HeroData, HeroView } from '../../lib/hero-types';
+import { TRANSPARENCY_POINTS } from '../../lib/transparency-types';
+import HeroFeeRow from './HeroFeeRow.astro';
+import HeroTile from './HeroTile.astro';
+
+/** LOGO_COUNT logos of the matching providers sit on top of the stage. */
+const LOGO_COUNT = 5;
+
+/**
+ * Right column of the home opening: the providers that answer the choice, the most
+ * transparent one with its six points, and the lowest fees on the amount.
+ */
+interface Props {
+  strings: HeroPickerStrings;
+  data: HeroData;
+  view: HeroView;
+}
+
+const { strings, data, view } = Astro.props;
+const state = data.initial;
+const featured = view.featured;
+const country = data.countries.find((entry) => entry.code === state.country);
+const currency = country?.currency ?? '';
+const countryLabel = country?.name ?? state.country;
+const kind = data.methods.find((entry) => entry.key === state.methods[0])?.kind;
+const widths = barWidths(view.fees);
+---
+
+<div class="hero-stage">
+  <AfricaMap class="hero-map" aria-hidden="true" />
+
+  <div class="hero-logos hero-float" data-hero-logos aria-hidden="true" hidden={view.matches.length === 0}>
+    {view.matches.slice(0, LOGO_COUNT).map((provider) => <HeroTile provider={provider} />)}
+  </div>
+
+  <article class="hero-featured hero-float" data-hero-featured hidden={featured === null}>
+    <div class="hero-featured-head">
+      <span data-hero-featured-tile>{featured !== null && <HeroTile provider={featured} />}</span>
+      <div class="hero-ident">
+        <a class="hero-name" data-hero-featured-name href={featured?.href}>{featured?.name}</a>
+        <span class="hero-licence" data-hero-licence hidden={featured?.regulator === undefined}>
+          {fill(strings.licensed, { regulator: featured?.regulator ?? '' })}
+        </span>
+      </div>
+    </div>
+    <div class="hero-score-box">
+      <span class="hero-score">
+        <b data-hero-score>{formatScore(featured?.score ?? 0, strings.numbers)}</b>
+        <span>{strings.outOf}</span>
+      </span>
+      <span class="hero-score-label">{strings.short}</span>
+    </div>
+    <span class="hero-eyebrow">{strings.index}</span>
+    <ul class="hero-points">
+      {
+        TRANSPARENCY_POINTS.map((point) => {
+          const level = featured?.points[point] ?? 'no';
+
+          return (
+            <li class={`hero-point is-${level}`} data-hero-point={point} title={`${strings.points[point]}, ${strings.levels[level]}`}>
+              <span class="hero-point-mark" aria-hidden="true">{POINT_MARKS[level]}</span>
+              <span class="hero-point-label">{strings.points[point]}</span>
+              <span class="visually-hidden" data-hero-point-level>{strings.levels[level]}</span>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </article>
+
+  <article class="hero-fees hero-float" data-hero-fees>
+    <header class="hero-fees-head">
+      <span class="hero-fees-title" data-hero-fees-title>{fill(strings.feesOn, { amount: formatAmount(state.amount, currency, strings.numbers) })}</span>
+      <span class="hero-fees-sub">
+        <span class="tip-host" role="img" tabindex="0" aria-label={countryLabel} data-hero-fees-country>
+          <img class="flag hero-fees-flag" src={flagUrl(state.country)} alt="" width="16" height="16" />
+          <span class="tip" aria-hidden="true">{countryLabel}</span>
+        </span>
+        <span class="hero-fees-kind" data-hero-fees-kind>{kind !== undefined && <Fragment set:html={`${methodIconSvg(kind, 14)}${data.kinds[kind]}`} />}</span>
+      </span>
+    </header>
+    <div class="hero-fee-rows" data-hero-fee-rows>
+      {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} numbers={strings.numbers} />)}
+    </div>
+    <p class="hero-fees-empty" data-hero-fees-empty hidden={view.fees.length > 0}>{strings.noFees}</p>
+  </article>
+</div>

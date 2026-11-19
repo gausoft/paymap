@@ -1,0 +1,54 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/translate';
+import ContributePaths from './ContributePaths.astro';
+
+/** "Contribute" button of the desktop header and the panel it opens. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui(locale).header;
+---
+
+<div class="contribute-menu" data-disclosure>
+  <button class="contribute" type="button" aria-expanded="false" aria-controls="contribute-panel">
+    <span class="plus" aria-hidden="true">+</span>{t.contribute}
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 4.5l3 3 3-3"></path>
+    </svg>
+  </button>
+
+  <div class="panel" id="contribute-panel" hidden>
+    <ContributePaths locale={locale} layout="cards" />
+  </div>
+</div>
+
+<script>
+  import { Disclosure } from '../../lib/disclosure';
+
+  document.querySelectorAll<HTMLElement>('.contribute-menu[data-disclosure]').forEach((root) => new Disclosure(root));
+</script>
+
+<style>
+  .contribute-menu { position: relative; }
+
+  .contribute {
+    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px 0 18px;
+    border: 0; border-radius: 999px; background: var(--ink); color: var(--sable); cursor: pointer;
+    font: 600 15px var(--ui); white-space: nowrap;
+  }
+  .contribute[aria-expanded='true'] { background: var(--lagune-deep); }
+  .contribute svg { color: var(--on-dark-muted); transition: transform 0.15s; }
+  .contribute[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .plus {
+    display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px;
+    border-radius: 50%; background: var(--safran); color: var(--ink); font-size: 15px; line-height: 1;
+  }
+
+  .panel {
+    position: absolute; z-index: 20; top: calc(100% + 16px); right: 0; width: 600px; padding: 12px;
+    border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-float);
+  }
+</style>

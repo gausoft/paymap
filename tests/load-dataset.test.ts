@@ -27,6 +27,9 @@ const REFERENCE_FILES = {
   'data/reference/currencies.json': JSON.stringify(REFERENCE_DATA.currencies),
   'data/reference/brands.json': JSON.stringify(REFERENCE_DATA.brands),
   'data/reference/regulators.json': JSON.stringify(REFERENCE_DATA.regulators),
+  'data/reference/logos.json': '[]',
+  'data/reference/brand-logos.json': '[]',
+  'data/reference/method-logos.json': '[]',
 };
 
 afterEach(() => {
@@ -57,6 +60,32 @@ describe('loadDataset', () => {
 
     expect(issues.map((issue) => issue.file)).toEqual(['data/reference/currencies.json']);
     expect(dataset.currencies).toEqual([]);
+  });
+
+  it('reports a logo whose file is missing from public/', () => {
+    const logo = { provider: 'acme-pay', variant: 'mark', file: 'logos/acme-pay-mark.svg', url: 'https://acme.example/icon.svg', observed_at: '2026-11-19' };
+    const files = { ...REFERENCE_FILES, 'data/providers/.keep': '', 'data/reference/logos.json': JSON.stringify([logo, { ...logo, variant: 'wordmark', file: 'logos/acme-pay-wordmark.png' }]) };
+    const root = repository({ ...files, 'public/logos/acme-pay-mark.svg': '<svg/>' });
+
+    expect(loadDataset(root).issues).toEqual([
+      { file: 'data/reference/logos.json', path: '1.file', message: 'File "public/logos/acme-pay-wordmark.png" is missing' },
+    ]);
+  });
+
+  it('reports a logo file that has no entry', () => {
+    const root = repository({ ...REFERENCE_FILES, 'data/providers/.keep': '', 'public/logos/stray-mark.png': 'x' });
+
+    expect(loadDataset(root).issues).toEqual([
+      { file: 'data/reference/logos.json', path: '', message: 'File "public/logos/stray-mark.png" has no entry' },
+    ]);
+  });
+
+  it('checks brand logo files in their own folder, apart from provider logos', () => {
+    const root = repository({ ...REFERENCE_FILES, 'data/providers/.keep': '', 'public/logos/brands/stray-mark.png': 'x' });
+
+    expect(loadDataset(root).issues).toEqual([
+      { file: 'data/reference/brand-logos.json', path: '', message: 'File "public/logos/brands/stray-mark.png" has no entry' },
+    ]);
   });
 
   it('reports a malformed register file', () => {

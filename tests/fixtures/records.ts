@@ -62,6 +62,9 @@ export const REFERENCE_DATA: Omit<Dataset, 'providers' | 'registers'> = {
     { id: 'bceao', name: 'BCEAO', countries: ['TG'], website: 'https://www.bceao.int' },
     { id: 'beac', name: 'BEAC', countries: ['CM'], website: 'https://www.beac.int' },
   ],
+  logos: [],
+  brandLogos: [],
+  methodLogos: [],
 };
 
 export const REGISTER: RegisterFile = {

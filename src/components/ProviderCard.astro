@@ -1,25 +1,39 @@
 ---
 import type { Provider } from '../schema/provider';
-import { flagUrl, initial } from '../lib/site-format';
-import { FAMILY_LABELS } from '../lib/site-labels';
+import type { Locale } from '../i18n/locales';
+import { catalogueStrings } from '../i18n/translate';
+import { initial } from '../lib/site-format';
+import CountryFlag from './CountryFlag.astro';
 
 interface Props {
+  locale: Locale;
   provider: Provider;
+  /** The provider sheet in the page language. */
+  href: string;
+  /** Square logo as a site path, when one is published; the initial otherwise. */
+  mark?: string | undefined;
 }
 
-const { provider } = Astro.props;
+const { locale, provider, href, mark } = Astro.props;
+const families = catalogueStrings(locale).families;
 const countries = provider.coverage.map((entry) => entry.country);
 const shown = countries.slice(0, 6);
 ---
 
-<a class="card provider-card" href={`/providers/${provider.slug}`}>
-  <span class="badge" aria-hidden="true">{initial(provider.name)}</span>
+<a class="card provider-card" href={href}>
+  {
+    mark === undefined ? (
+      <span class="badge" aria-hidden="true">{initial(provider.name)}</span>
+    ) : (
+      <span class="badge logo" aria-hidden="true"><img src={mark} alt="" width="40" height="40" loading="lazy" decoding="async" /></span>
+    )
+  }
   <span class="provider-card-body">
     <strong>{provider.name}</strong>
-    <span class="muted">{provider.families.map((family) => FAMILY_LABELS[family] ?? family).join(' · ')}</span>
+    <span class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</span>
   </span>
   <span class="provider-card-flags">
-    {shown.map((country) => <img class="flag" src={flagUrl(country)} alt={country} />)}
+    {shown.map((country) => <CountryFlag locale={locale} code={country} focusable={false} />)}
     {countries.length > shown.length && <span class="muted">+{countries.length - shown.length}</span>}
   </span>
 </a>
@@ -28,5 +42,8 @@ const shown = countries.slice(0, 6);
   .provider-card { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--ink); padding: 18px 20px; }
   .provider-card-body { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
   .provider-card-body strong { font: 500 22px/1.2 var(--display); }
+  /* A logo sits on the card surface, inside the same rounded square as the letter. */
+  .logo { overflow: hidden; padding: 4px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+  .logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 10px; }
   .provider-card-flags { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
 </style>

@@ -1,0 +1,52 @@
+---
+import { SWITCH_ORDER, type Locale } from '../i18n/locales';
+import { switchLocale, ui } from '../i18n/translate';
+import { isLive } from '../lib/live-pages';
+
+/** FR | EN pill. `dark` is the variant for the footer. A language whose page is not built yet is greyed out. */
+interface Props {
+  locale: Locale;
+  tone?: 'light' | 'dark';
+}
+
+const { locale, tone = 'light' } = Astro.props;
+const strings = ui(locale);
+
+const options = SWITCH_ORDER.map((code) => {
+  const href = switchLocale(Astro.url.pathname, code);
+  const name = ui(code).languageName;
+
+  return { code, href, name, current: code === locale, live: isLive(href) };
+});
+---
+
+<span class:list={['switch', `switch-${tone}`]} role="group" aria-label={strings.header.languageLabel}>
+  {
+    options.map((option) => (
+      option.live ? (
+        <a class="option" href={option.href} hreflang={option.code} lang={option.code} aria-current={option.current ? 'true' : undefined} aria-label={option.name} title={option.name}>
+          {option.code.toUpperCase()}
+        </a>
+      ) : (
+        <span class="option off" lang={option.code} aria-disabled="true" aria-label={`${option.name}, ${strings.soon}`} title={`${option.name}, ${strings.soon}`}>
+          {option.code.toUpperCase()}
+        </span>
+      )
+    ))
+  }
+</span>
+
+<style>
+  .switch { display: inline-flex; gap: 2px; padding: 4px; border-radius: 999px; background: var(--sable-creux); }
+  .option {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 36px; border-radius: 999px;
+    font: 500 13px var(--mono); text-decoration: none; color: var(--ink-3);
+  }
+  .option[aria-current='true'] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-switch); }
+
+  .switch-dark { gap: 0; padding: 3px; background: rgba(246, 241, 231, 0.08); }
+  .switch-dark .option { height: 34px; font-weight: 400; color: var(--on-dark-muted); }
+  .switch-dark .option[aria-current='true'] { background: var(--sable); color: var(--night); box-shadow: none; }
+  .off { opacity: 0.45; cursor: default; }
+</style>

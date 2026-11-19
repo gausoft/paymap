@@ -1,14 +1,29 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 import type { z } from 'zod';
 
+import { brandLogosFileSchema, logosFileSchema, methodLogosFileSchema } from '../schema/logo';
 import { providerSchema } from '../schema/provider';
 import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, regulatorsFileSchema } from '../schema/reference';
 import { registerSchema } from '../schema/register';
-import { BRANDS_FILE, COUNTRIES_FILE, CURRENCIES_FILE, PROVIDERS_DIR, REGISTERS_DIR, REGULATORS_FILE } from './data-paths';
+import {
+  BRAND_LOGOS_DIR,
+  BRAND_LOGOS_FILE,
+  BRANDS_FILE,
+  COUNTRIES_FILE,
+  CURRENCIES_FILE,
+  LOGOS_DIR,
+  LOGOS_FILE,
+  METHOD_LOGOS_DIR,
+  METHOD_LOGOS_FILE,
+  PROVIDERS_DIR,
+  PUBLIC_DIR,
+  REGISTERS_DIR,
+  REGULATORS_FILE,
+} from './data-paths';
 import type { LoadResult, ProviderFile, RegisterFile } from './dataset-types';
-import type { LoadContext } from './load-types';
+import type { LoadContext, LogoList } from './load-types';
 
 /** Reads and parses every data file. Unreadable files and schema errors are returned, never thrown. */
 export function loadDataset(root: string): LoadResult {
@@ -20,8 +35,14 @@ export function loadDataset(root: string): LoadResult {
   const regulators = parseFile(ctx, REGULATORS_FILE, regulatorsFileSchema) ?? [];
   const providers = loadProviders(ctx);
   const registers = loadRegisters(ctx);
+  const logos = loadLogos(ctx, { file: LOGOS_FILE, dir: LOGOS_DIR, schema: logosFileSchema });
+  const brandLogos = loadLogos(ctx, { file: BRAND_LOGOS_FILE, dir: BRAND_LOGOS_DIR, schema: brandLogosFileSchema });
+  const methodLogos = loadLogos(ctx, { file: METHOD_LOGOS_FILE, dir: METHOD_LOGOS_DIR, schema: methodLogosFileSchema });
 
-  return { dataset: { providers, countries, currencies, brands, regulators, registers }, issues: ctx.issues };
+  return {
+    dataset: { providers, countries, currencies, brands, regulators, registers, logos, brandLogos, methodLogos },
+    issues: ctx.issues,
+  };
 }
 
 function parseFile<T extends z.ZodType>(ctx: LoadContext, file: string, schema: T): z.infer<T> | undefined {
@@ -83,6 +104,42 @@ function loadRegisters(ctx: LoadContext): RegisterFile[] {
   }
 
   return registers;
+}
+
+/** Logo entries of one list, each pointing to a file that exists under `public/`. */
+function loadLogos<T extends { file: string }>(ctx: LoadContext, list: LogoList<T>): T[] {
+  const logos: T[] = parseFile(ctx, list.file, list.schema) ?? [];
+
+  logos.forEach((logo, i) => {
+    if (!isFile(join(ctx.root, PUBLIC_DIR, logo.file))) {
+      ctx.issues.push({ file: list.file, path: `${i}.file`, message: `File "${PUBLIC_DIR}/${logo.file}" is missing` });
+    }
+  });
+
+  reportUnlistedLogos(ctx, list, new Set(logos.map((logo) => logo.file)));
+
+  return logos;
+}
+
+function isFile(path: string): boolean {
+  return existsSync(path) && statSync(path).isFile();
+}
+
+/** A logo file without an entry would be served with no source: each one must be listed. */
+function reportUnlistedLogos<T>(ctx: LoadContext, list: LogoList<T>, listed: ReadonlySet<string>): void {
+  const dir = join(ctx.root, PUBLIC_DIR, list.dir);
+
+  if (!existsSync(dir)) {
+    return;
+  }
+
+  for (const name of readdirSync(dir).sort()) {
+    const file = `${list.dir}/${name}`;
+
+    if (isFile(join(dir, name)) && !listed.has(file)) {
+      ctx.issues.push({ file: list.file, path: '', message: `File "${PUBLIC_DIR}/${file}" has no entry` });
+    }
+  }
 }
 
 /** JSON files of a data directory, relative to the root, sorted. A missing required directory is an issue. */

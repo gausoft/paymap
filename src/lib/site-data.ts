@@ -2,11 +2,21 @@ import type { Dataset } from './dataset-types';
 import { checkDataset } from './check-dataset';
 import { loadDataset } from './load-dataset';
 import { CORRECTION_URL } from './site-links';
-import type { Lookups, SiteData } from './site-types';
+import type { LogoVariant } from '../schema/logo';
+import type { BadgeLogo, Lookups, SiteData } from './site-types';
 
 /** Repository root to read data from. `PAYMAP_DATA_ROOT` points a build at another copy, for previews. */
 export function dataRoot(): string {
   return process.env['PAYMAP_DATA_ROOT'] ?? process.cwd();
+}
+
+let cached: SiteData | undefined;
+
+/** Site data of this build, loaded once and shared by every page. */
+export function currentSite(): SiteData {
+  cached ??= loadSite(dataRoot());
+
+  return cached;
 }
 
 /** Loads the data for the site. Invalid data stops the build: nothing unchecked is published. */
@@ -43,10 +53,26 @@ export function selectSite(dataset: Dataset): SiteData {
 
 function lookups(dataset: Dataset): Lookups {
   return {
-    countries: new Map(dataset.countries.map((country) => [country.code, country.name_en])),
+    currencies: new Map(dataset.countries.map((country) => [country.code, country.currency])),
     brands: new Map(dataset.brands.map((brand) => [brand.id, brand.name])),
     regulators: new Map(dataset.regulators.map((regulator) => [regulator.id, regulator.name])),
+    marks: new Map(dataset.logos.filter((logo) => logo.variant === 'mark').map((logo) => [logo.provider, `/${logo.file}`])),
+    brandBadges: badgeLogos(dataset.brandLogos.map((logo) => ({ ...logo, owner: logo.brand }))),
+    methodBadges: badgeLogos(dataset.methodLogos.map((logo) => ({ ...logo, owner: logo.kind }))),
   };
+}
+
+/** One badge logo per owner: the square mark when there is one, the logo with the name otherwise. */
+function badgeLogos<K>(logos: ReadonlyArray<{ owner: K; variant: LogoVariant; file: string }>): Map<K, BadgeLogo> {
+  const badges = new Map<K, BadgeLogo>();
+
+  for (const logo of logos) {
+    if (logo.variant === 'mark' || !badges.has(logo.owner)) {
+      badges.set(logo.owner, { src: `/${logo.file}`, wide: logo.variant === 'wordmark' });
+    }
+  }
+
+  return badges;
 }
 
 /** Prefilled correction form for one provider. */
