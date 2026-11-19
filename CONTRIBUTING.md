@@ -45,9 +45,9 @@ Always give the exact URL and the date you looked at it. An archived copy
 - **An absence is not a fault.** Write "not found in the BCEAO register as of
   2026-08-31", never "unlicensed" or "illegal".
 - **A summary states nothing that is not in a sourced field.**
-- **Logos are trademarks.** A logo comes from the provider's own website or
-  press kit, with the exact URL and date, never from a third-party logo site.
-  Owners can have it removed at any time.
+- **Logos are trademarks.** A logo comes from the provider's own website,
+  press kit or official social media page, with the exact URL and date, never
+  from a third-party logo site. Owners can have it removed at any time.
 
 ## Experience reviews
 

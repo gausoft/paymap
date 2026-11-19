@@ -5,7 +5,7 @@ import { isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 
 /**
  * A provider logo served by the site. Logos are trademarks of their owners: each one comes from
- * the provider's own website or press kit, identifies the provider only, and is removed on request.
+ * the provider's own website, press kit or official social media page, identifies the provider only, and is removed on request.
  */
 export const logoSchema = z.strictObject({
   provider: slugSchema,
@@ -13,7 +13,7 @@ export const logoSchema = z.strictObject({
   variant: z.enum(LOGO_VARIANTS),
   /** Path under `public/`, named `logos/<provider>-<variant>.<ext>`. */
   file: z.string().regex(LOGO_FILE),
-  /** The exact URL the file was downloaded from, on a domain of the provider. */
+  /** The exact URL the file was downloaded from, on a domain of the provider, or its official social media page. */
   url: webUrlSchema,
   observed_at: isoDateSchema,
 });
