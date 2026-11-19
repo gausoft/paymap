@@ -1,19 +1,44 @@
 {
   "slug": "wave",
   "name": "Wave",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-11-19",
   "families": [
     "wallet"
   ],
   "website": "https://www.wave.com",
-  "summary": "Mobile money service offering transfers, payments and a business offering for merchants.",
+  "summary": "Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
   "sources": {
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
       "kind": "regulator_register",
-      "observed_at": "2026-10-20",
-      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+      "observed_at": "2026-11-19",
+      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. It is the most recent list of e-money institutions found; the BCEAO list dated 2026-08-31 covers payment institutions only and has no entry for Wave."
+    },
+    "docs-business": {
+      "url": "https://docs.wave.com/business",
+      "kind": "official_docs",
+      "observed_at": "2026-11-19",
+      "note": "States that a Wave Business Account is needed to use the APIs. Lists the Balance and Reconciliation, Checkout, Payout and Aggregated Merchants APIs and webhooks. Code samples in cURL, PHP, JavaScript and Java. No countries, fees or test environment are stated."
+    },
+    "docs-webhook": {
+      "url": "https://docs.wave.com/webhook",
+      "kind": "official_docs",
+      "observed_at": "2026-11-19",
+      "note": "Webhooks can be authenticated with a shared secret sent as a bearer token, or with an HMAC-SHA256 signing secret in the Wave-Signature header (recommended). No separate sandbox is described; a test event can be sent from the Business Portal."
     }
+  },
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-business"
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhook",
+      "note": "The docs offer a shared secret as a simpler option and an HMAC-SHA256 signing secret as the recommended one."
+    },
+    "docs_url": "https://docs.wave.com/business"
   },
   "licences": [
     {
