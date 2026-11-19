@@ -4,7 +4,7 @@ import { homeStrings, localePath } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
 import ProviderCard from '../ProviderCard.astro';
 
-/** A first look at verified providers. Rendered only when there are some. */
+/** A hand-picked first look at verified providers: payment services, a wallet and a merchant of record. */
 interface Props {
   locale: Locale;
   providers: readonly Provider[];
@@ -12,9 +12,11 @@ interface Props {
   marks: ReadonlyMap<string, string>;
 }
 
-const SHOWN = 6;
+/** In display order. A slug that is not published is skipped. */
+const FEATURED = ['flutterwave', 'paystack', 'fedapay', 'kkiapay', 'wave', 'chariow'];
 
 const { locale, providers, marks } = Astro.props;
+const shown = FEATURED.flatMap((slug) => providers.find((provider) => provider.slug === slug) ?? []);
 const t = homeStrings(locale).providers;
 ---
 
@@ -23,7 +25,7 @@ const t = homeStrings(locale).providers;
   <a href={localePath(locale, '/providers')}>{t.all} →</a>
 </div>
 <div class="grid">
-  {providers.slice(0, SHOWN).map((provider) => <ProviderCard locale={locale} provider={provider} href={localePath(locale, `/providers/${provider.slug}`)} mark={marks.get(provider.slug)} />)}
+  {shown.map((provider) => <ProviderCard locale={locale} provider={provider} href={localePath(locale, `/providers/${provider.slug}`)} mark={marks.get(provider.slug)} />)}
 </div>
 
 <style>
