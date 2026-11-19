@@ -6,6 +6,41 @@
     "merchant_of_record"
   ],
   "website": "https://chariow.com",
-  "summary": "Platform to create an online store and sell digital products, collecting payments on behalf of sellers and paying out earnings.",
-  "sources": {}
+  "summary": "Platform for selling digital products. Publishes its pricing and public developer docs: a REST API and webhook notifications signed with HMAC.",
+  "sources": {
+    "pricing": {
+      "url": "https://chariow.com/en/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-11-19",
+      "note": "Starter 15% for 0 to 5,000 USD in sales, Growth 10% above 5,000 USD, Scale on request. No monthly or setup fee. Earnings transferred within 72 hours after each sale. Withdrawal fees are not mentioned. The page does not say whether the Growth rate applies to all sales or only to those above the threshold."
+    },
+    "docs-intro": {
+      "url": "https://chariow.dev/llms.txt",
+      "kind": "official_docs",
+      "observed_at": "2026-11-19",
+      "note": "Index of the public developer docs: REST API at api.chariow.com/v1 with store API keys and scopes, checkout endpoint, webhook notifications called Pulses. No test or sandbox mode is described."
+    },
+    "docs-pulses": {
+      "url": "https://chariow.dev/en/guides/pulse-security.md",
+      "kind": "official_docs",
+      "observed_at": "2026-11-19",
+      "note": "Each Pulse delivery is signed with HMAC-SHA256 of the raw body in the x-chariow-signature header, using a per-Pulse secret."
+    }
+  },
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-intro"
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-pulses",
+      "note": "HMAC-SHA256 of the raw body, per-Pulse secret."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing"
+    },
+    "docs_url": "https://chariow.dev"
+  }
 }
