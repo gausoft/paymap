@@ -59,7 +59,11 @@ export function heroView(data: HeroData, state: HeroState): HeroView {
   const currency = data.countries.find((country) => country.code === state.country)?.currency ?? '';
   const payment = { amount: state.amount, currency };
 
-  const quoted = matches.map((provider) => ({ provider, fee: quoteFee(provider.fees, state.country, method, payment) }));
+  const quoted = matches.map((provider) => {
+    const quote = quoteFee(provider.fees, state.country, method, payment);
+
+    return { provider, fee: quote?.fee ?? null, observed: quote?.observed ?? '' };
+  });
   const fees = quoted
     .filter((row): row is FeeRow => row.fee !== null)
     .sort((a, b) => a.fee - b.fee || a.provider.name.localeCompare(b.provider.name))

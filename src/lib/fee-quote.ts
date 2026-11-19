@@ -1,5 +1,5 @@
 import type { Provider } from '../schema/provider';
-import type { FeeRule, Money } from './fee-quote-types';
+import type { FeeRule, Money, Quote } from './fee-quote-types';
 import type { MethodChoice } from './offer-types';
 
 /** The collection fees of a provider as quote rules. Payout, refund and other directions are left out. */
@@ -16,7 +16,17 @@ export function feeRules(provider: Provider): FeeRule[] {
       cap: fee.cap,
       from: fee.band?.from,
       to: fee.band?.to,
+      observed: observedAt(provider, fee.source),
     }));
+}
+
+/** Source keys are checked by the build, so a missing one is a bug. */
+function observedAt(provider: Provider, key: string): string {
+  const source = provider.sources[key];
+
+  if (source === undefined) throw new Error(`${provider.slug}: unknown source "${key}"`);
+
+  return source.observed_at;
 }
 
 /**
@@ -24,12 +34,13 @@ export function feeRules(provider: Provider): FeeRule[] {
  * When several rules apply (local and international cards, several plans), the lowest is kept:
  * it is the price a merchant can get, and the provider page lists every rule.
  */
-export function quoteFee(rules: readonly FeeRule[], country: string, method: MethodChoice, payment: Money): number | null {
+export function quoteFee(rules: readonly FeeRule[], country: string, method: MethodChoice, payment: Money): Quote | null {
   const quotes = rules
     .filter((rule) => appliesTo(rule, country, method, payment))
-    .map((rule) => ruleFee(rule, payment.amount));
+    .map((rule) => ({ fee: ruleFee(rule, payment.amount), observed: rule.observed }))
+    .sort((a, b) => a.fee - b.fee);
 
-  return quotes.length === 0 ? null : Math.min(...quotes);
+  return quotes[0] ?? null;
 }
 
 /** A rule without a brand covers every brand of its kind; a rule in another currency cannot be priced. */

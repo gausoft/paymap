@@ -11,13 +11,21 @@ export interface HeroProvider {
   initial: string;
   tone: number;
   mark?: string;
-  /** First regulator that lists the provider, upper-cased, for the licence badge. */
-  regulator?: string;
+  /** Registers that list the provider, for the licence badge. */
+  licences: HeroLicence[];
   score: number;
   points: Record<TransparencyPoint, PointLevel>;
   offers: string[];
   individuals: boolean;
   fees: FeeRule[];
+}
+
+/** A licence as the badge says it: `BCEAO`, and the country it was granted in. */
+export interface HeroLicence {
+  country: string;
+  /** The country in the page language. */
+  countryName: string;
+  regulator: string;
 }
 
 export interface HeroCountry {
@@ -62,6 +70,8 @@ export interface HeroState {
 export interface FeeRow {
   provider: HeroProvider;
   fee: number;
+  /** Day the pricing behind the fee was read, `2026-11-04`. */
+  observed: string;
 }
 
 /** Everything the picker shows for a state. */

@@ -17,4 +17,12 @@ export interface FeeRule {
   /** Transaction amount band the rule applies to: from inclusive, to inclusive. */
   from?: Money | undefined;
   to?: Money | undefined;
+  /** Day the source of the rule was read, `2026-11-04`. */
+  observed: string;
+}
+
+/** The fee on a payment and the day its rule was read. */
+export interface Quote {
+  fee: number;
+  observed: string;
 }

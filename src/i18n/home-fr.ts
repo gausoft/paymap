@@ -24,6 +24,7 @@ export const HOME_FR: HomeStrings = {
       none: 'Aucun service pour ce choix',
       upTo: 'Jusqu’à {n} moyens',
       licensed: 'Agréé {regulator}',
+      licensedIn: 'Agréé {regulator} · {country}',
       index: 'Indice de transparence',
       outOf: 'sur 6',
       short: 'Transparence',
@@ -31,6 +32,8 @@ export const HOME_FR: HomeStrings = {
       levels: { yes: 'oui', partial: 'en partie', no: 'non publié' },
       feesOn: 'Frais sur {amount}',
       noFees: 'Aucun tarif publié pour ce choix',
+      pricedOn: 'Tarifs publiés, relevés le {date}',
+      pricedBetween: 'Tarifs publiés, relevés du {from} au {to}',
       kinds: {
         card: 'Carte bancaire', mobile_money: 'Mobile money', wallet: 'Portefeuille', bank_transfer: 'Virement',
         ussd: 'USSD', qr: 'QR code', virtual_account: 'Compte virtuel', direct_debit: 'Prélèvement',

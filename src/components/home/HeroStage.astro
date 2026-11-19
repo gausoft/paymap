@@ -1,7 +1,7 @@
 ---
 import AfricaMap from '../../assets/footer-map.svg';
 import type { HeroPickerStrings } from '../../i18n/home-types';
-import { barWidths, fill, formatAmount, formatScore } from '../../lib/hero-format';
+import { barWidths, fill, formatAmount, formatScore, licenceLabel, pricedLabel } from '../../lib/hero-format';
 import { flagUrl } from '../../lib/site-format';
 import { methodIconSvg } from '../../lib/method-icons';
 import { POINT_MARKS } from '../../lib/hero-marks';
@@ -31,6 +31,7 @@ const currency = country?.currency ?? '';
 const countryLabel = country?.name ?? state.country;
 const kind = data.methods.find((entry) => entry.key === state.methods[0])?.kind;
 const widths = barWidths(view.fees);
+const licence = featured === null ? '' : licenceLabel(strings, featured, state.country);
 ---
 
 <div class="hero-stage">
@@ -45,9 +46,7 @@ const widths = barWidths(view.fees);
       <span data-hero-featured-tile>{featured !== null && <HeroTile provider={featured} />}</span>
       <div class="hero-ident">
         <a class="hero-name" data-hero-featured-name href={featured?.href}>{featured?.name}</a>
-        <span class="hero-licence" data-hero-licence hidden={featured?.regulator === undefined}>
-          {fill(strings.licensed, { regulator: featured?.regulator ?? '' })}
-        </span>
+        <span class="hero-licence" data-hero-licence hidden={licence === ''}>{licence}</span>
       </div>
     </div>
     <div class="hero-score-box">
@@ -90,5 +89,6 @@ const widths = barWidths(view.fees);
       {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} numbers={strings.numbers} />)}
     </div>
     <p class="hero-fees-empty" data-hero-fees-empty hidden={view.fees.length > 0}>{strings.noFees}</p>
+    <p class="hero-fees-priced" data-hero-fees-priced hidden={view.fees.length === 0}>{pricedLabel(strings, view.fees)}</p>
   </article>
 </div>

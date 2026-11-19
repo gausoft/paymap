@@ -151,6 +151,7 @@
 .hero-fee-bar.is-cheapest { background: var(--safran); }
 .hero-fee-value { font: 500 18px var(--display); text-align: right; }
 .hero-fees-empty { margin: 0; font-size: 14px; color: var(--ink-2); }
+.hero-fees-priced { margin: 0; font: 400 11px var(--mono); color: var(--ink-3); }
 
 /* One column: the answer moves under the question, as plain cards on a dotted block. */
 @media (max-width: 1079px) {

@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import { barWidths, catalogueHref, fill, formatAmount, formatScore, methodsLabel, seeLabel } from './hero-format';
+import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, pricedLabel, seeLabel } from './hero-format';
 import { POINT_MARKS } from './hero-marks';
 import { heroView, keptMethods, methodGroups } from './hero-select';
 import { methodBadgeHtml, pillIconsHtml } from './method-badge';
@@ -154,8 +154,8 @@ export class HeroPicker {
     this.find('[data-hero-featured-tile]').replaceChildren(this.tile(featured));
     name.textContent = featured.name;
     name.href = featured.href;
-    licence.textContent = fill(this.strings.licensed, { regulator: featured.regulator ?? '' });
-    licence.hidden = featured.regulator === undefined;
+    licence.textContent = licenceLabel(this.strings, featured, this.state.country);
+    licence.hidden = licence.textContent === '';
     this.find('[data-hero-score]').textContent = formatScore(featured.score, this.strings.numbers);
 
     for (const point of TRANSPARENCY_POINTS) {
@@ -182,6 +182,8 @@ export class HeroPicker {
     if (kind !== undefined) kindLabel.append(this.data.kinds[kind]);
     this.find('[data-hero-fee-rows]').replaceChildren(...fees.map((row, index) => this.feeRow(row, widths[index] ?? 0, index === 0)));
     this.find('[data-hero-fees-empty]').hidden = fees.length > 0;
+    this.find('[data-hero-fees-priced]').textContent = pricedLabel(this.strings, fees);
+    this.find('[data-hero-fees-priced]').hidden = fees.length === 0;
   }
 
   /** The flag of the fee card names its country for screen readers and in its tooltip. */

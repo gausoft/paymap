@@ -71,6 +71,8 @@ export interface HeroPickerStrings {
   /** Above the method list: `{n}` methods can be ticked at most. */
   readonly upTo: string;
   readonly licensed: string;
+  /** A licence granted in another country than the one chosen: `{regulator}` and `{country}`. */
+  readonly licensedIn: string;
   readonly index: string;
   readonly outOf: string;
   readonly short: string;
@@ -86,6 +88,10 @@ export interface HeroPickerStrings {
   /** `{amount}` is the payment, currency included. */
   readonly feesOn: string;
   readonly noFees: string;
+  /** `{date}` is the day the pricing shown was read. */
+  readonly pricedOn: string;
+  /** `{from}` and `{to}`: the oldest and newest days among the rows. */
+  readonly pricedBetween: string;
   readonly kinds: Readonly<Record<MethodKind, string>>;
   /** Number format of the page: `fr-FR` writes 10 000 and 5,5. */
   readonly numbers: string;
