@@ -14,6 +14,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "validate": "tsx scripts/validate-data.ts",
+    "watch:sources": "tsx scripts/watch-sources.ts",
     "test": "vitest run",
     "verify": "npm run check && npm run validate && npm test && npm run build"
   },
