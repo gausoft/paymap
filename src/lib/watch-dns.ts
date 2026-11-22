@@ -34,11 +34,12 @@ function isPublicV4(address: string): boolean {
   return !(a === 192 && b === 0) && !(a === 198 && (b === 18 || b === 19));
 }
 
+/** Only global unicast (2000::/3) is public; 6to4 and Teredo tunnels, which can embed any IPv4, are refused. */
 function isPublicV6(address: string): boolean {
   const mapped = /^::ffff:(\d+\.\d+\.\d+\.\d+)$/.exec(address);
 
   if (mapped?.[1] !== undefined) return isPublicV4(mapped[1]);
-  if (address === '::' || address === '::1') return false;
+  if (!/^[23]/.test(address)) return false;
 
-  return !/^(fc|fd|fe[89ab])/.test(address);
+  return !address.startsWith('2002:') && !address.startsWith('2001:0:') && !address.startsWith('2001::');
 }

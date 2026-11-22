@@ -1,8 +1,11 @@
 const OWN_AGENT = 'paymapsourcewatch';
 
+/** Same ceiling as the major crawlers: the rest of an oversized file is ignored. */
+const MAX_ROBOTS_CHARS = 500_000;
+
 /** Whether `robots.txt` content lets us read `path`. The most specific matching rule wins; on a tie, allow wins. */
 export function isAllowedByRobots(robots: string, path: string): boolean {
-  const rules = rulesFor(robots);
+  const rules = rulesFor(robots.slice(0, MAX_ROBOTS_CHARS));
   let best: { allow: boolean; length: number } | undefined;
 
   for (const rule of rules) {
@@ -22,17 +25,31 @@ interface RobotsRule {
   pattern: string;
 }
 
-/** `*` matches any run of characters, a trailing `$` anchors the end. */
+/** `*` matches any run of characters, a trailing `$` anchors the end. Linear: no regular expression is built from the file. */
 function matches(pattern: string, path: string): boolean {
   const anchored = pattern.endsWith('$');
-  const body = anchored ? pattern.slice(0, -1) : pattern;
-  const source = body.split('*').map(escapeRegExp).join('.*');
+  const pieces = (anchored ? pattern.slice(0, -1) : pattern).split('*');
+  const first = pieces[0] ?? '';
 
-  return new RegExp(`^${source}${anchored ? '$' : ''}`).test(path);
-}
+  if (!path.startsWith(first)) return false;
 
-function escapeRegExp(text: string): string {
-  return text.replace(/[.+?^${}()|[\]\\]/g, '\\$&');
+  let position = first.length;
+
+  for (const piece of pieces.slice(1, -1)) {
+    const found = path.indexOf(piece, position);
+
+    if (found === -1) return false;
+
+    position = found + piece.length;
+  }
+
+  if (pieces.length === 1) return !anchored || path === first;
+
+  const last = pieces[pieces.length - 1] ?? '';
+
+  if (anchored) return path.length - position >= last.length && path.endsWith(last);
+
+  return path.indexOf(last, position) !== -1;
 }
 
 /** Rules of the group naming us, or of the `*` group when none does. */

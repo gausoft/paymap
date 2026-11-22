@@ -80,7 +80,7 @@ describe('isPublicHttpsUrl', () => {
 
 describe('isPublicAddress', () => {
   it('refuses private, loopback, link-local and metadata addresses', () => {
-    for (const bad of ['127.0.0.1', '10.1.2.3', '192.168.0.9', '172.20.0.1', '169.254.169.254', '100.64.0.1', '::1', 'fd00::1', 'fe80::1', '::ffff:10.0.0.1']) {
+    for (const bad of ['127.0.0.1', '10.1.2.3', '192.168.0.9', '172.20.0.1', '169.254.169.254', '100.64.0.1', '::1', 'fd00::1', 'fe80::1', '::ffff:10.0.0.1', '2002:7f00:1::1', 'ff02::1', 'fec0::1']) {
       expect(isPublicAddress(bad)).toBe(false);
     }
   });
@@ -99,6 +99,14 @@ describe('robots extras', () => {
   it('supports wildcards and end anchors', () => {
     expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf')).toBe(false);
     expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf?x=1')).toBe(true);
+  });
+
+  it('matches several wildcards without blowing up', () => {
+    const rule = `User-agent: *\nDisallow: /${'*a'.repeat(40)}b`;
+
+    expect(isAllowedByRobots(rule, `/${'a'.repeat(5000)}`)).toBe(true);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /a*b*c', '/a-b-c')).toBe(false);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /a*b*c$', '/a-b-c-d')).toBe(true);
   });
 
   it('lets allow win a tie and prefers the group naming us', () => {
