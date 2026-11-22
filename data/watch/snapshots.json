@@ -1,0 +1,317 @@
+{
+  "https://developer.flutterwave.com/docs/authentication": {
+    "hash": "bc6f2054b7b6bc6a9796955d9b055542b839342324a2bbe8f838bb6808dec7a3",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.flutterwave.com/docs/directory": {
+    "hash": "b475dc860819d9622c50299fe0e29cf946bce18c1ae1d9e3fad8c77ee81c0003",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.notchpay.co/accept-payments/mobile-money": {
+    "hash": "77cfad1af2f0a5c05910e1937ef8c0a4c25312e97295d4510d0343bb329e50f6",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.notchpay.co/get-started/testing": {
+    "hash": "626df84e9911911abb256d44d89383c9ad20386f6027b7ad5db96aabb2455548",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.notchpay.co/get-started/webhooks/verify": {
+    "hash": "cb0467552028bb95b185d24d363fb20b63bdb378120d1795cfd4cae8836dd12c",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.notchpay.co/sdks/index": {
+    "hash": "5b2ccf4278801d5f483badaafeda500f3fb917fe9e48724847f3512f00c9e468",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://developer.notchpay.co/security/compliance": {
+    "hash": "e807d8e5868c89cc919cd84bd358f25a5b4807964bbf0574941ad3a105e1231b",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/integration-api/webhooks": {
+    "hash": "dd171a1286f617501407960b35b02738884b359a83df37ec74ccff451446da9c",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/introduction/compte": {
+    "hash": "ef7a3ba59bb97c93e71f602e01d14b71823569cc21c69c1ed2ca2cca1239f907",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/introduction/createaccount": {
+    "hash": "07ec80e0a665a59851dab6fa61f5f0f38298d291719cf58eb116aec86d11e0df",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/introduction/fedapay": {
+    "hash": "e59f9e2a2e7206b13405c9ad552324a985bc7afb0f6f07a645b69b38ad6438b0",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/payment-methods": {
+    "hash": "53954566adbee20c6db12aedf8eb8181bc3c44660ef938fb234964d47c0beb72",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.fedapay.com/fr/sdks/overview": {
+    "hash": "b5cfb97a5d3a857ed6b2e3724986ed6b6bd607eda2c038cdbb3a58b2dc9a6b44",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.kkiapay.me/v1": {
+    "hash": "10e4484c8832de84e70d800c200e4a572db603a1a088dfa96311308d04413151",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.kkiapay.me/v1/compte/activation-de-compte": {
+    "hash": "5999dd01ceab51412c24776bdb3dff3d741511b85925cb66077d68d47370be32",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://docs.kkiapay.me/v1/paiements/frais": {
+    "hash": "30c80d52b02aee357a196fd91401e44ce532b1009ed4427eeeb796ee6e68f7ba",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://en.wikipedia.org/wiki/Interswitch": {
+    "hash": "befb63be6a55c14c3b4412d0996c8644cf707c876a5ce44a6287c25b82480af7",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/ci/pricing": {
+    "hash": "069a01e43a41b0ab50fbc14706244891f35632382a8953086a49bbc531610877",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/cm/pricing": {
+    "hash": "3781c41e98dc996cd1c291c9589dba935cd94d66645780722bee67bfe03ce96a",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/gh/pricing": {
+    "hash": "146b7f05e3842797fa7e4c2381d9a3d4e98b11d771b8282e9e7469054f41043f",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/ke/pricing": {
+    "hash": "0195e0daf7ab62f4f1e567f72e6d8a11621c28bd9fa19d3884d786816b90bb33",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/mw/pricing": {
+    "hash": "51895ebd7085e96fcf3b698bec184d736f23484929282e0dc2494b629e116241",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/ng/pricing": {
+    "hash": "1c7eefe53d0ae6f29618eee5ec7286ecb606bb7c05ae0a71ed95ea644eeb90ef",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/rw/pricing": {
+    "hash": "fd2fc352e17c1e03a44242da36f15cfe30a94c28e45e06656acd32c1b115be05",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/sn/pricing": {
+    "hash": "bf465df3454a83e5259ea51e9accbeac194ced0e6f6264e4c6e0752ded887dd8",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/tz/pricing": {
+    "hash": "15e07e00023c68d141456dd52295558748e44293f31de3bd45278088943b0041",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/ug/pricing": {
+    "hash": "d299dabc21f26e778550814b678d6385b663065902d2c54e2cf5a7fab666dd2f",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/za/pricing": {
+    "hash": "efbf9314672b89ef40439f5c74e33639811ea62a232e6fd3099af77d1edad681",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://flutterwave.com/zm/pricing": {
+    "hash": "80c90a1ed0932dc1f94c10e2d749ef092254eccc4e2105b64bce6dc16b8f620f",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://gimac-afr.com/": {
+    "hash": "069ba81f6c96e6b9c614eb3f1cd5aeb169d061f7f2e0201676adc6d2f90cfe6e",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://intasend.com": {
+    "hash": "6813db38392c3c5761869641820ed831067894233c9bd90d0a4bded4c775b1b6",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://itweb.co.za/article/paygate-acquired-by-east-african-payments-firm/nkLgB17eyXa759N4": {
+    "hash": "58dc870fbd83dd4f1205a4b74f5f2225166cd12444b0fbfd962a0d0c599ea22f",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://kkiapay.me/conditions-generales-dutilisation/?lang=en": {
+    "hash": "c4131510ac5e074daad38f5c915ddbd9765b8aa09a02c97153dc26bd63b39f80",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://kkiapay.me/faq/": {
+    "hash": "20e317cab2cc0c18f2aff9b09d52ab69b053713817bc17d87a0f2139b3304c7b",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://kkiapay.me/tarifs/": {
+    "hash": "36f990663f5b93fd3c4feaaaa14aa342a40719e0732e3875da06dd32f2903b75",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://kuda.com": {
+    "hash": "506a4fd7fdb8bfc92f471e417361773d8b61d9654763682b842381faca224317",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://notchpay.co/pricing": {
+    "hash": "a00ae670f81da4110aaffee5b4988acd9b8b1f08a741d5ecaa3b7f061e0cedc0",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://payfast.io/": {
+    "hash": "96f054d985bc8bece821137840f19238f043c73b72a53829aee309566d1fc0df",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://payfast.io/?p=18785": {
+    "hash": "0601913295184c7798e28fcc7dedb3cda8b3ab01a00d3311f397725a5665d0ff",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://payfast.io/blog/network-international-completes-acquisition-of-dpo/": {
+    "hash": "7a39f279d02282d24e33ef62377a8b8472b15a0bef9d637b246728b69d3e2dcc",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://paygateglobal.com/": {
+    "hash": "86bb7365138fa2b9350d24d7cf8481a961ac11a349e906dfbd99f820f6090e76",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://payplus.africa/": {
+    "hash": "0db67978d56d30cd25269d05033945960ce76325113a9b117777e3aec4fdc4c1",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://paytech.sn/": {
+    "hash": "5029fad52978e3d533d9fbed815820f02d214e8fe720a91791f0bcf9a8a77254",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://personal.nedbank.co.za/content/dam/group/pdf/20_financial-results/2025/nedbank-group-pre-close-calls/20251203-pre-close-call-update-nedbank.pdf": {
+    "hash": "d4f9804662498b0c96fc3b2d9a60f8cd730fd38a5ba8b81ad73e186aed0a11f9",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://slick-pay.com/": {
+    "hash": "44942258b2e588ac4c4ded08d613e875b01afe01369389da413f3b75a54404ca",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://status.paystack.com": {
+    "hash": "e81e7029c5d2bc078869d7b455046d7867ab6f0dc6a7bf517f600813169c9071",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/articles/2123970": {
+    "hash": "314bd7f4cff7199dcb5dcb57db3b81079fa16be025081fc4b85f094346d73332",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/articles/2125634": {
+    "hash": "735fb326c7d61cc0322db5491e8048229fb9fe8ebf6df61a5f1cf8342b94e291",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/articles/2128386": {
+    "hash": "ba9892126e5d8631239f9754adceefe9aea3cfc4e00ab8752a2233439078c158",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/articles/2130306": {
+    "hash": "ba6a6024db9602e53481347389a4f2233b9f72ebcde595d737e35f4048658d6e",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/articles/2130370": {
+    "hash": "955053c8b46f5259e3bf7758e44285982e18ae03c66f3c874c4df064ff4f9a72",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://support.paystack.com/en/categories/510338-payment-channels": {
+    "hash": "d5a02b2364744981fe799e31b6bad13afcd446792faee9eb866ce96af852542a",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://techeconomy.ng/monnify-processes-25-trillion-transactions-in-2025-in-steps-into-the-spotlight": {
+    "hash": "5fc806c7b58b7bf71906e1b9c1893b74fbc696eb6268ee4fad2e8f4aaa137ef1",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://vc4a.com/ventures/fedapay": {
+    "hash": "6f1a6d55fbd5e38a13093bb1103704c7db343371a2aa55af0ed0c2d6b89fc1a9",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf": {
+    "hash": "6f48b57c532fc0a06a22698a1e5b43906b185f16382585d9c37aff434d5d8626",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf": {
+    "hash": "d50a88677288e68cc37a6cf9cde727f83608bb99490bf7ef59790d0d9a45313b",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.cbinsights.com/company/arifpay-1": {
+    "hash": "b27456de3a22fb6af27c4ed0bd49123dff27488644a23285a7897d3f290d9d4f",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.cmi.co.ma/fr/mentions-legales": {
+    "hash": "d07597c4efa9a6b772ca925783fb3d469cf854cf64e0d490abee195bd236d5d5",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.fedapay.com/pricing": {
+    "hash": "982295d077a5382802854671655c00c35d5102f217dfa6bf3ac632b714cbc235",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.lemonsqueezy.com/blog/stripe-acquires-lemon-squeezy": {
+    "hash": "985658939bb8d45fb86e356aad0a0d1cc2f0a7436ff937ef93e37f67971f2e78",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.myjoyonline.com/wp-content/uploads/2026/07/Notice-No.21-BOG-SEC-GOV-2026-Revocation-of-Licence-Zeepay-Ghana-Limited-.pdf": {
+    "hash": "ec7d2516a2d67af3251cf8308d393b40cb71b2832264f07ee6abcd46ab3f6a3c",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.opayweb.com/": {
+    "hash": "55dc37bbfdf04a8016f20556cb630d8a6cdf2e18185bbf6f8ea716ea5f3b1793",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  },
+  "https://www.satim.dz/index.php/fr/": {
+    "hash": "1fe32031ec9bf1bf5b8ac3b2e4f3450c44e5cde0a51d7c6eee2257dad410bb45",
+    "checked_at": "2026-11-22",
+    "changed_at": "2026-11-22"
+  }
+}

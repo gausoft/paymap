@@ -1,0 +1,128 @@
+import { describe, expect, it } from 'vitest';
+
+import { compareReading } from '../src/lib/watch-compare';
+import { diffText } from '../src/lib/watch-diff';
+import { extractText, hashText } from '../src/lib/watch-extract';
+import { isAllowedByRobots } from '../src/lib/watch-robots';
+import { isPublicAddress } from '../src/lib/watch-dns';
+import { isPublicHttpsUrl } from '../src/lib/watch-url';
+import type { WatchedPage } from '../src/lib/watch-types';
+
+const page: WatchedPage = { url: 'https://example.com/pricing', cited_by: ['acme/fees'], observed_at: '2026-11-04' };
+const body = 'Fees are 4 % per transaction. '.repeat(10);
+
+describe('extractText', () => {
+  it('drops menus, scripts and markup, and keeps one block per line', () => {
+    const html = `<html><head><title>x</title></head><body><nav>Menu</nav><script>var a=1</script>
+      <h1>Pricing</h1><p>Fees&nbsp;are 4&nbsp;%</p><footer>© 2026</footer></body></html>`;
+
+    expect(extractText(html)).toBe('Pricing\nFees are 4 %');
+  });
+});
+
+describe('diffText', () => {
+  it('lists the lines that appeared and disappeared', () => {
+    expect(diffText('a\nb', 'b\nc')).toEqual({ added: ['c'], removed: ['a'] });
+  });
+});
+
+describe('isAllowedByRobots', () => {
+  const robots = 'User-agent: *\nDisallow: /private\nAllow: /private/open';
+
+  it('applies the longest matching rule', () => {
+    expect(isAllowedByRobots(robots, '/pricing')).toBe(true);
+    expect(isAllowedByRobots(robots, '/private/x')).toBe(false);
+    expect(isAllowedByRobots(robots, '/private/open/x')).toBe(true);
+  });
+
+  it('allows everything when nothing matches', () => {
+    expect(isAllowedByRobots('', '/anything')).toBe(true);
+  });
+});
+
+describe('compareReading', () => {
+  const snapshot = { hash: hashText(body), checked_at: '2026-11-04', changed_at: '2026-11-04' };
+
+  it('records a baseline on the first reading', () => {
+    expect(compareReading(page, { ok: true, text: body }, undefined, undefined).verdict).toBe('baseline');
+  });
+
+  it('reports an unchanged page', () => {
+    expect(compareReading(page, { ok: true, text: body }, snapshot, body).verdict).toBe('unchanged');
+  });
+
+  it('reports a changed page with its diff', () => {
+    const next = body.replace('4 %', '5 %');
+    const finding = compareReading(page, { ok: true, text: next }, snapshot, body);
+
+    expect(finding.verdict).toBe('changed');
+    expect(finding.diff?.added).toEqual([next]);
+  });
+
+  it('keeps an unreadable page apart from a changed one', () => {
+    const finding = compareReading(page, { ok: false, reason: 'HTTP 404' }, snapshot, body);
+
+    expect(finding).toMatchObject({ verdict: 'unreadable', reason: 'HTTP 404' });
+  });
+});
+
+describe('isPublicHttpsUrl', () => {
+  it('accepts a named https host', () => {
+    expect(isPublicHttpsUrl(new URL('https://docs.example.com/a'))).toBe(true);
+  });
+
+  it('refuses http, IP literals and internal names', () => {
+    for (const bad of ['http://example.com', 'https://127.0.0.1/x', 'https://[::1]/x', 'https://localhost/x', 'https://db.internal/x', 'https://intranet/x']) {
+      expect(isPublicHttpsUrl(new URL(bad))).toBe(false);
+    }
+  });
+});
+
+describe('isPublicAddress', () => {
+  it('refuses private, loopback, link-local and metadata addresses', () => {
+    for (const bad of ['127.0.0.1', '10.1.2.3', '192.168.0.9', '172.20.0.1', '169.254.169.254', '100.64.0.1', '::1', 'fd00::1', 'fe80::1', '::ffff:10.0.0.1', '2002:7f00:1::1', 'ff02::1', 'fec0::1']) {
+      expect(isPublicAddress(bad)).toBe(false);
+    }
+  });
+
+  it('accepts public addresses', () => {
+    expect(isPublicAddress('8.8.8.8')).toBe(true);
+    expect(isPublicAddress('2606:4700::1111')).toBe(true);
+  });
+
+  it('treats a trailing dot as the same host', () => {
+    expect(isPublicHttpsUrl(new URL('https://localhost./x'))).toBe(false);
+  });
+});
+
+describe('robots extras', () => {
+  it('supports wildcards and end anchors', () => {
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf')).toBe(false);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf?x=1')).toBe(true);
+  });
+
+  it('matches several wildcards without blowing up', () => {
+    const rule = `User-agent: *\nDisallow: /${'*a'.repeat(40)}b`;
+
+    expect(isAllowedByRobots(rule, `/${'a'.repeat(5000)}`)).toBe(true);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /a*b*c', '/a-b-c')).toBe(false);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /a*b*c$', '/a-b-c-d')).toBe(true);
+  });
+
+  it('lets allow win a tie and prefers the group naming us', () => {
+    expect(isAllowedByRobots('User-agent: *\nAllow: /a\nDisallow: /a', '/a')).toBe(true);
+    expect(isAllowedByRobots('User-agent: PayMapSourceWatch\nDisallow: /\nUser-agent: *\nAllow: /', '/x')).toBe(false);
+  });
+});
+
+describe('extractText edge cases', () => {
+  it('keeps a "less than" sign that is not a tag, and French entities', () => {
+    const text = extractText('<p>Frais &lt; 5 000 F et > 10 000 F, tarif &eacute;t&eacute;</p>');
+
+    expect(text).toBe('Frais < 5 000 F et > 10 000 F, tarif été');
+  });
+
+  it('keeps the content of a page wrapped in a form', () => {
+    expect(extractText('<form><p>Fee 4 %</p></form>')).toBe('Fee 4 %');
+  });
+});
