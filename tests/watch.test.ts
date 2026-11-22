@@ -4,6 +4,7 @@ import { compareReading } from '../src/lib/watch-compare';
 import { diffText } from '../src/lib/watch-diff';
 import { extractText, hashText } from '../src/lib/watch-extract';
 import { isAllowedByRobots } from '../src/lib/watch-robots';
+import { isPublicHttpsUrl } from '../src/lib/watch-url';
 import type { WatchedPage } from '../src/lib/watch-types';
 
 const page: WatchedPage = { url: 'https://example.com/pricing', cited_by: ['acme/fees'], observed_at: '2026-11-04' };
@@ -61,5 +62,17 @@ describe('compareReading', () => {
     const finding = compareReading(page, { ok: false, reason: 'HTTP 404' }, snapshot, body);
 
     expect(finding).toMatchObject({ verdict: 'unreadable', reason: 'HTTP 404' });
+  });
+});
+
+describe('isPublicHttpsUrl', () => {
+  it('accepts a named https host', () => {
+    expect(isPublicHttpsUrl(new URL('https://docs.example.com/a'))).toBe(true);
+  });
+
+  it('refuses http, IP literals and internal names', () => {
+    for (const bad of ['http://example.com', 'https://127.0.0.1/x', 'https://[::1]/x', 'https://localhost/x', 'https://db.internal/x', 'https://intranet/x']) {
+      expect(isPublicHttpsUrl(new URL(bad))).toBe(false);
+    }
   });
 });
