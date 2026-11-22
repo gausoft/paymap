@@ -1,13 +1,17 @@
-/** Whether `robots.txt` content lets a generic crawler read `path`. Longest matching rule wins. */
+const OWN_AGENT = 'paymapsourcewatch';
+
+/** Whether `robots.txt` content lets us read `path`. The most specific matching rule wins; on a tie, allow wins. */
 export function isAllowedByRobots(robots: string, path: string): boolean {
-  const rules = rulesForAnyBot(robots);
+  const rules = rulesFor(robots);
   let best: { allow: boolean; length: number } | undefined;
 
   for (const rule of rules) {
-    if (rule.pattern === '' || !path.startsWith(rule.pattern)) continue;
-    if (best === undefined || rule.pattern.length >= best.length) {
-      best = { allow: rule.allow, length: rule.pattern.length };
-    }
+    if (rule.pattern === '' || !matches(rule.pattern, path)) continue;
+
+    const better =
+      best === undefined || rule.pattern.length > best.length || (rule.pattern.length === best.length && rule.allow);
+
+    if (better) best = { allow: rule.allow, length: rule.pattern.length };
   }
 
   return best?.allow ?? true;
@@ -18,10 +22,36 @@ interface RobotsRule {
   pattern: string;
 }
 
-/** Rules of the `User-agent: *` groups. */
-function rulesForAnyBot(robots: string): RobotsRule[] {
-  const rules: RobotsRule[] = [];
-  let applies = false;
+/** `*` matches any run of characters, a trailing `$` anchors the end. */
+function matches(pattern: string, path: string): boolean {
+  const anchored = pattern.endsWith('$');
+  const body = anchored ? pattern.slice(0, -1) : pattern;
+  const source = body.split('*').map(escapeRegExp).join('.*');
+
+  return new RegExp(`^${source}${anchored ? '$' : ''}`).test(path);
+}
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/** Rules of the group naming us, or of the `*` group when none does. */
+function rulesFor(robots: string): RobotsRule[] {
+  const groups = parseGroups(robots);
+  const own = groups.filter((group) => group.agents.includes(OWN_AGENT));
+  const chosen = own.length > 0 ? own : groups.filter((group) => group.agents.includes('*'));
+
+  return chosen.flatMap((group) => group.rules);
+}
+
+interface RobotsGroup {
+  agents: string[];
+  rules: RobotsRule[];
+}
+
+function parseGroups(robots: string): RobotsGroup[] {
+  const groups: RobotsGroup[] = [];
+  let current: RobotsGroup | undefined;
   let lastWasAgent = false;
 
   for (const raw of robots.split('\n')) {
@@ -34,17 +64,22 @@ function rulesForAnyBot(robots: string): RobotsRule[] {
     const value = line.slice(separator + 1).trim();
 
     if (field === 'user-agent') {
-      applies = lastWasAgent ? applies || value === '*' : value === '*';
+      if (current === undefined || !lastWasAgent) {
+        current = { agents: [], rules: [] };
+        groups.push(current);
+      }
+
+      current.agents.push(value.toLowerCase());
       lastWasAgent = true;
       continue;
     }
 
     lastWasAgent = false;
 
-    if (applies && (field === 'allow' || field === 'disallow')) {
-      rules.push({ allow: field === 'allow', pattern: value });
+    if (current !== undefined && (field === 'allow' || field === 'disallow')) {
+      current.rules.push({ allow: field === 'allow', pattern: value });
     }
   }
 
-  return rules;
+  return groups;
 }

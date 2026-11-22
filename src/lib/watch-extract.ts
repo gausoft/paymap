@@ -3,10 +3,11 @@ import { createHash } from 'node:crypto';
 /** Below this many characters a page is taken as rendered by script, not readable. */
 export const MIN_READABLE_CHARS = 200;
 
-const DROPPED_BLOCKS = /<(script|style|noscript|svg|head|nav|header|footer|form)\b[\s\S]*?<\/\1>/gi;
+const DROPPED_BLOCKS = /<(script|style|noscript|svg|head|nav|footer)\b[\s\S]*?<\/\1>/gi;
 const COMMENTS = /<!--[\s\S]*?-->/g;
 const LINE_BREAKING_TAGS = /<\/?(p|div|section|article|li|ul|ol|tr|td|th|table|h[1-6]|br|dt|dd)\b[^>]*>/gi;
-const ANY_TAG = /<[^>]+>/g;
+/** A tag starts with a letter, a slash or a bang: "fees < 5 000 F" is text, not markup. */
+const ANY_TAG = /<[/!]?[a-z][^>]*>/gi;
 
 const ENTITIES: Record<string, string> = {
   '&nbsp;': ' ',
@@ -18,13 +19,28 @@ const ENTITIES: Record<string, string> = {
   '&apos;': "'",
   '&rsquo;': '’',
   '&lsquo;': '‘',
+  '&eacute;': 'é',
+  '&egrave;': 'è',
+  '&ecirc;': 'ê',
+  '&agrave;': 'à',
+  '&acirc;': 'â',
+  '&ccedil;': 'ç',
+  '&ocirc;': 'ô',
+  '&ugrave;': 'ù',
+  '&icirc;': 'î',
+  '&euro;': '€',
+  '&laquo;': '«',
+  '&raquo;': '»',
+  '&ndash;': '–',
+  '&mdash;': '—',
+  '&hellip;': '…',
 };
 
 /** Readable text of an HTML page, one block per line, without menus, scripts or markup. */
 export function extractText(html: string): string {
   const stripped = html
+    .replace(DROPPED_BLOCKS, '\n')
     .replace(COMMENTS, ' ')
-    .replace(DROPPED_BLOCKS, ' ')
     .replace(LINE_BREAKING_TAGS, '\n')
     .replace(ANY_TAG, ' ');
 

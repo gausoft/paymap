@@ -4,7 +4,7 @@ const INTERNAL_SUFFIXES = ['.local', '.internal', '.localhost', '.lan', '.home']
 export function isPublicHttpsUrl(url: URL): boolean {
   if (url.protocol !== 'https:') return false;
 
-  const host = url.hostname.toLowerCase();
+  const host = url.hostname.toLowerCase().replace(/\.+$/, '');
 
   if (host === 'localhost' || host.startsWith('[') || /^\d+(\.\d+){0,3}$/.test(host)) return false;
   if (!host.includes('.')) return false;

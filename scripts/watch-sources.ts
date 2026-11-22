@@ -5,7 +5,7 @@ import { compareReading } from '../src/lib/watch-compare';
 import { loadDataset } from '../src/lib/load-dataset';
 import { readPage } from '../src/lib/watch-fetch';
 import { renderReport } from '../src/lib/watch-report';
-import { loadCachedText, loadSnapshots, saveRun } from '../src/lib/watch-snapshots';
+import { loadCachedText, loadSnapshots, REPORT_FILE, saveReading, saveReport } from '../src/lib/watch-snapshots';
 import type { Finding } from '../src/lib/watch-types';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -23,7 +23,13 @@ if (issues.length > 0) {
 }
 
 const pages = collectWatchedPages(dataset, only);
-const snapshots = loadSnapshots(root);
+
+if (pages.length === 0) {
+  console.error(only === undefined ? 'No source page found.' : `No source page for provider "${only}".`);
+  process.exit(1);
+}
+
+let snapshots = loadSnapshots(root);
 const findings: Finding[] = [];
 
 for (const [index, page] of pages.entries()) {
@@ -31,11 +37,20 @@ for (const [index, page] of pages.entries()) {
 
   console.error(`[${index + 1}/${pages.length}] ${page.url}`);
 
+  const previous = snapshots[page.url];
   const reading = await readPage(page.url);
+  const finding = compareReading(page, reading, previous, loadCachedText(root, page.url, previous?.hash));
 
-  findings.push(compareReading(page, reading, snapshots[page.url], loadCachedText(root, page.url)));
+  findings.push(finding);
+
+  if (!dryRun) snapshots = saveReading(root, snapshots, finding, today);
 }
 
-if (!dryRun) saveRun(root, snapshots, findings, today);
+const report = renderReport(findings, today);
 
-console.log(renderReport(findings, today));
+if (!dryRun) {
+  saveReport(root, report);
+  console.error(`Report kept in ${REPORT_FILE}`);
+}
+
+console.log(report);

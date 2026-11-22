@@ -28,10 +28,19 @@ function renderFinding({ page, verdict, reason, diff }: Finding): string[] {
   if (reason !== undefined) out.push(`  reason: ${reason}`);
   if (verdict === 'changed' && diff === undefined) out.push('  no earlier text on this machine, so no line-by-line diff');
 
-  for (const line of diff?.added.slice(0, MAX_LINES) ?? []) out.push(`  + ${clip(line)}`);
-  for (const line of diff?.removed.slice(0, MAX_LINES) ?? []) out.push(`  - ${clip(line)}`);
+  if (diff !== undefined && diff.added.length + diff.removed.length === 0) {
+    out.push('  the text moved (order or repeated lines) but no line was added or removed');
+  }
+
+  out.push(...preview('+', diff?.added ?? []), ...preview('-', diff?.removed ?? []));
 
   return out;
+}
+
+function preview(sign: string, lines: string[]): string[] {
+  const shown = lines.slice(0, MAX_LINES).map((line) => `  ${sign} ${clip(line)}`);
+
+  return lines.length > MAX_LINES ? [...shown, `  ${sign} (${lines.length - MAX_LINES} more)`] : shown;
 }
 
 function clip(line: string): string {

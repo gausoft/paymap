@@ -4,6 +4,7 @@ import { compareReading } from '../src/lib/watch-compare';
 import { diffText } from '../src/lib/watch-diff';
 import { extractText, hashText } from '../src/lib/watch-extract';
 import { isAllowedByRobots } from '../src/lib/watch-robots';
+import { isPublicAddress } from '../src/lib/watch-dns';
 import { isPublicHttpsUrl } from '../src/lib/watch-url';
 import type { WatchedPage } from '../src/lib/watch-types';
 
@@ -74,5 +75,46 @@ describe('isPublicHttpsUrl', () => {
     for (const bad of ['http://example.com', 'https://127.0.0.1/x', 'https://[::1]/x', 'https://localhost/x', 'https://db.internal/x', 'https://intranet/x']) {
       expect(isPublicHttpsUrl(new URL(bad))).toBe(false);
     }
+  });
+});
+
+describe('isPublicAddress', () => {
+  it('refuses private, loopback, link-local and metadata addresses', () => {
+    for (const bad of ['127.0.0.1', '10.1.2.3', '192.168.0.9', '172.20.0.1', '169.254.169.254', '100.64.0.1', '::1', 'fd00::1', 'fe80::1', '::ffff:10.0.0.1']) {
+      expect(isPublicAddress(bad)).toBe(false);
+    }
+  });
+
+  it('accepts public addresses', () => {
+    expect(isPublicAddress('8.8.8.8')).toBe(true);
+    expect(isPublicAddress('2606:4700::1111')).toBe(true);
+  });
+
+  it('treats a trailing dot as the same host', () => {
+    expect(isPublicHttpsUrl(new URL('https://localhost./x'))).toBe(false);
+  });
+});
+
+describe('robots extras', () => {
+  it('supports wildcards and end anchors', () => {
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf')).toBe(false);
+    expect(isAllowedByRobots('User-agent: *\nDisallow: /*.pdf$', '/a/b.pdf?x=1')).toBe(true);
+  });
+
+  it('lets allow win a tie and prefers the group naming us', () => {
+    expect(isAllowedByRobots('User-agent: *\nAllow: /a\nDisallow: /a', '/a')).toBe(true);
+    expect(isAllowedByRobots('User-agent: PayMapSourceWatch\nDisallow: /\nUser-agent: *\nAllow: /', '/x')).toBe(false);
+  });
+});
+
+describe('extractText edge cases', () => {
+  it('keeps a "less than" sign that is not a tag, and French entities', () => {
+    const text = extractText('<p>Frais &lt; 5 000 F et > 10 000 F, tarif &eacute;t&eacute;</p>');
+
+    expect(text).toBe('Frais < 5 000 F et > 10 000 F, tarif été');
+  });
+
+  it('keeps the content of a page wrapped in a form', () => {
+    expect(extractText('<form><p>Fee 4 %</p></form>')).toBe('Fee 4 %');
   });
 });
