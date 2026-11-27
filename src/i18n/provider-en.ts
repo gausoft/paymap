@@ -51,7 +51,7 @@ export const PROVIDER_EN: ProviderStrings = {
   newTab: '(new tab)',
   sourcesCount: (count) => `Sources (${count})`,
   fees: {
-    count: (count) => `${count} ${count === 1 ? 'fee' : 'fees'}`,
+    countries: (count) => (count === 1 ? '1 country' : `${count} countries`),
     country: 'Country',
     method: 'Method',
     fee: 'Fee',

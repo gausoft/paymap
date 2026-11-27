@@ -24,6 +24,7 @@ export function catalogueEntries(
     families: FAMILY_ORDER.filter((family) => provider.families.includes(family)),
     regulators: [...new Set(provider.licences.map((licence) => licence.regulator))],
     countries: new Set(provider.coverage.map((entry) => entry.country)).size,
+    flags: [...new Set(provider.coverage.map((entry) => entry.country))],
     terms: normalise(provider.name),
     offers: offerKeys(provider),
     individuals: opensToIndividuals(provider),

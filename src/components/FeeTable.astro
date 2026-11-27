@@ -32,7 +32,7 @@ const cellLabel = (column: FeeColumn | undefined): string =>
     <details class="fee-group" open={g === 0}>
       <summary>
         <span class="fee-group-title">{strings.directions[group.direction]}</span>
-        <span class="chip">{strings.fees.count(group.count)}</span>
+        <span class="chip">{strings.fees.countries(group.countries)}</span>
       </summary>
       <div class="fee-tabs" data-fee-tabs>
         {group.tabs.length > 1 && (

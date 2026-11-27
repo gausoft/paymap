@@ -6,6 +6,7 @@ import FactList from '../FactList.astro';
 import FeeTable from '../FeeTable.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
+import LicenceSeal from '../LicenceSeal.astro';
 import SourceRecap from '../SourceRecap.astro';
 import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
@@ -29,6 +30,7 @@ const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
+const regulators = [...new Set(provider.licences.map((licence) => licence.regulator))];
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
 const onboarding = onboardingFacts(provider, strings);
@@ -56,7 +58,10 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
         )
       }
       <div class="identity-body">
-        <h1>{provider.name}</h1>
+        <div class="identity-title">
+          <h1>{provider.name}</h1>
+          {regulators.map((regulator) => <LicenceSeal locale={locale} regulator={regulator} name={lookups.regulators.get(regulator)} colors={lookups.seals.get(regulator)} size={22} />)}
+        </div>
         <p class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</p>
         <p class="identity-meta">
           <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
@@ -130,6 +135,7 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
   .badge-mark { overflow: hidden; padding: 8px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
   .badge-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 14px; }
   .identity-body { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .identity-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
   .identity-body h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; }
   .identity-body p { margin: 0; }
   .identity-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }

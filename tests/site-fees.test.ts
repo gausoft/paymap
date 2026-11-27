@@ -12,6 +12,7 @@ const LOOKUPS: Lookups = {
   currencies: new Map(),
   brands: new Map([['mtn-momo', 'MTN MoMo']]),
   regulators: new Map(),
+  seals: new Map(),
   unions: new Map([
     ['TG', 'uemoa'],
     ['BJ', 'uemoa'],
@@ -39,7 +40,7 @@ describe('feeGroups', () => {
   it('makes one tab per plan, in data order, and names the fees without plan', () => {
     const [group] = groups([fee('TG', MOMO, 1, { plan: 'Pro' }), fee('TG', MOMO, 2), fee('BJ', MOMO, 1, { plan: 'Pro' })]);
 
-    expect(group?.count).toBe(3);
+    expect(group?.countries).toBe(2);
     expect(group?.tabs.map((tab) => tab.label)).toEqual(['Pro', 'No plan']);
   });
 

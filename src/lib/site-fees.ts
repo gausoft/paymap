@@ -35,7 +35,7 @@ export function feeGroups(provider: Provider, lookups: Lookups, strings: Provide
     const fees = provider.fees.filter((fee) => fee.direction === direction);
 
     if (fees.length > 0) {
-      groups.push({ direction, count: fees.length, tabs: tabs(fees, context) });
+      groups.push({ direction, countries: distinct(fees.map((fee) => fee.country)).length, tabs: tabs(fees, context) });
     }
   }
 

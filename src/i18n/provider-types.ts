@@ -83,7 +83,8 @@ export interface CoverageStrings {
 }
 
 export interface FeeStrings {
-  readonly count: (count: number) => string;
+  /** Badge of a direction: how many countries it has fees for. */
+  readonly countries: (count: number) => string;
   readonly country: string;
   readonly method: string;
   readonly fee: string;

@@ -51,7 +51,7 @@ export const PROVIDER_FR: ProviderStrings = {
   newTab: '(nouvel onglet)',
   sourcesCount: (count) => `Sources (${count})`,
   fees: {
-    count: (count) => `${count} frais`,
+    countries: (count) => (count === 1 ? '1 pays' : `${count} pays`),
     country: 'Pays',
     method: 'Moyen',
     fee: 'Frais',

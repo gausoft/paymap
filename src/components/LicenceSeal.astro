@@ -1,0 +1,53 @@
+---
+import type { Locale } from '../i18n/locales';
+import { catalogueStrings } from '../i18n/translate';
+import type { SealColors } from '../lib/site-types';
+
+/** Twelve-point rosette of the seal, drawn on a 20 × 20 grid. */
+const ROSETTE =
+  'M10 .4 12.12 2.08 14.8 1.69 15.8 4.2 18.31 5.2 17.92 7.88 19.6 10 17.92 12.12 18.31 14.8 15.8 15.8 14.8 18.31 12.12 17.92 10 19.6 7.88 17.92 5.2 18.31 4.2 15.8 1.69 14.8 2.08 12.12 .4 10 2.08 7.88 1.69 5.2 4.2 4.2 5.2 1.69 7.88 2.08Z';
+
+/**
+ * A sourced licence as a seal beside a provider's name: a rosette with a check and the regulator's
+ * acronym, in the colours of the regulator's logo when they are recorded, the site's otherwise.
+ */
+interface Props {
+  locale: Locale;
+  regulator: string;
+  /** Full regulator name, shown on hover. */
+  name: string | undefined;
+  colors: SealColors | undefined;
+  /** Pixel size of the rosette. */
+  size?: number;
+}
+
+const { locale, regulator, name, colors, size = 18 } = Astro.props;
+const acronym = regulator.toUpperCase();
+const style = [`--seal-size:${size}px`, ...(colors === undefined ? [] : [`--seal-fill:${colors.fill}`, `--seal-ink:${colors.ink}`])].join(';');
+---
+
+<span class="seal" title={name} style={style}>
+  <svg width={size} height={size} viewBox="0 0 20 20" aria-hidden="true">
+    <path class="rosette" d={ROSETTE} />
+    <path class="check" d="M6.4 10.2l2.4 2.4 4.8-5" />
+  </svg>
+  <span aria-hidden="true">{acronym}</span>
+  <span class="visually-hidden">{` ${catalogueStrings(locale).licensed(acronym)}`}</span>
+</span>
+
+<style>
+  /* A licence is the strongest claim about a provider: a seal beside the name, not one more badge. */
+  .seal {
+    display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
+    font: 600 12px/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2);
+  }
+  /* The logo's ink is drawn on its fill only: on the page it could be too light to read. */
+  .seal svg { flex: none; width: var(--seal-size); height: var(--seal-size); }
+  .rosette { fill: var(--seal-fill, var(--lagune)); stroke: var(--seal-fill, var(--lagune)); stroke-width: 1.2; stroke-linejoin: round; }
+  .check { fill: none; stroke: var(--seal-ink, var(--surface)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  @media (max-width: 899px) {
+    .seal { font-size: 11px; }
+    .seal svg { width: calc(var(--seal-size) * 0.85); height: calc(var(--seal-size) * 0.85); }
+  }
+</style>
