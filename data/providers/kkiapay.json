@@ -54,6 +54,16 @@
       "kind": "official_page",
       "observed_at": "2026-11-19",
       "note": "Terms of use: OPEN SI, registered office in Cotonou, Benin."
+    },
+    "push": {
+      "url": "https://kkiapay.me/kkiapay-push/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27"
+    },
+    "docs-transactions": {
+      "url": "https://docs.kkiapay.me/v1/paiements/transactions",
+      "kind": "official_docs",
+      "observed_at": "2026-11-27"
     }
   },
   "coverage": [
@@ -154,6 +164,16 @@
       "source": "pricing"
     }
   ],
+  "capabilities": [
+    {
+      "kind": "bulk_payout",
+      "source": "push"
+    },
+    {
+      "kind": "refund",
+      "source": "docs-transactions"
+    }
+  ],
   "fees": [
     {
       "country": "BJ",
@@ -179,7 +199,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "UEMOA cards. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
     {
@@ -193,7 +213,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
     {
@@ -220,7 +240,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
       "source": "pricing"
     },
     {
@@ -234,7 +254,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
       "source": "pricing"
     },
     {
@@ -261,7 +281,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month, first month free.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
     {
@@ -275,7 +295,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month, first month free.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
     {
@@ -302,7 +322,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "UEMOA cards. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -316,7 +336,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -343,7 +363,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -357,7 +377,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -384,7 +404,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -398,7 +418,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -425,7 +445,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "UEMOA cards. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -439,7 +459,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -466,7 +486,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -480,7 +500,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -507,7 +527,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -521,7 +541,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -548,7 +568,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "UEMOA cards. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -562,7 +582,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -589,7 +609,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -603,7 +623,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -630,7 +650,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -644,7 +664,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -671,7 +691,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "UEMOA cards. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -685,7 +705,7 @@
       "vat_included": false,
       "payer": "merchant",
       "plan": "TPE",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -712,7 +732,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -726,7 +746,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -753,7 +773,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -767,7 +787,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -794,7 +814,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -808,7 +828,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Appli mobile",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 1,000 FCFA a month.",
+      "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
     {
@@ -835,7 +855,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
@@ -849,7 +869,7 @@
       "vat_included": false,
       "payer": "customer",
       "plan": "Integration",
-      "note": "Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
     {
