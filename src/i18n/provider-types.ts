@@ -1,4 +1,4 @@
-import type { CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
 import type { Locale } from './locales';
 
 type Names<T extends readonly string[]> = Readonly<Record<T[number], string>>;
@@ -19,6 +19,8 @@ export interface ProviderStrings {
   readonly reportOutdated: string;
   readonly shareExperience: string;
   readonly noSourcedValue: string;
+  /** Short answer when no source gives the value, shown with a question mark. */
+  readonly unknown: string;
   /** Link of an empty section to the correction form. */
   readonly suggestSource: string;
   readonly yes: string;
@@ -26,14 +28,18 @@ export interface ProviderStrings {
   readonly none: string;
   readonly days: (min: number, max: number) => string;
   readonly facts: FactStrings;
-  readonly collection: string;
-  readonly payout: string;
+  readonly coverage: CoverageStrings;
+  /** The fold that hides a section's sources: `Sources (3)`. */
+  readonly sourcesCount: (count: number) => string;
+  /** Read by screen readers after a link that opens another tab. */
+  readonly newTab: string;
   readonly fees: FeeStrings;
   readonly licences: LicenceStrings;
   readonly methods: Names<typeof METHOD_KINDS>;
   readonly directions: Names<typeof FEE_DIRECTIONS>;
   readonly sourceKinds: Names<typeof SOURCE_KINDS>;
   readonly sandbox: Names<typeof SANDBOX_ACCESS>;
+  readonly signupRoutes: Names<typeof SIGNUP_ROUTES>;
   readonly signatures: Names<typeof WEBHOOK_SIGNATURES>;
   readonly licenceTypes: Names<typeof LICENCE_TYPES>;
 }
@@ -54,19 +60,43 @@ export interface FactStrings {
   readonly sdks: string;
   readonly publicPricing: string;
   readonly statusPage: string;
+  readonly signup: string;
   readonly individuals: string;
   readonly documents: string;
   readonly timeToOpen: string;
   readonly securityDeposit: string;
 }
 
+export interface CoverageStrings {
+  readonly country: string;
+  readonly collect: string;
+  readonly send: string;
+  readonly methods: string;
+  readonly currency: string;
+  readonly unknown: string;
+  /** Shown once above the table when every country uses the same currency. */
+  readonly singleCurrency: (code: string, name: string) => string;
+  /** Heading of the row of extra services (bulk payouts, refunds...). */
+  readonly services: string;
+  /** `days` is the time limit, when the source gives one. */
+  readonly capabilities: Readonly<Record<(typeof CAPABILITY_KINDS)[number], (days: number | undefined) => string>>;
+}
+
 export interface FeeStrings {
-  readonly count: (count: number) => string;
+  /** Badge of a direction: how many countries it has fees for. */
+  readonly countries: (count: number) => string;
   readonly country: string;
   readonly method: string;
   readonly fee: string;
-  readonly source: string;
   readonly plan: (plan: string) => string;
+  /** Tab of the fees the source gives outside any plan. */
+  readonly noPlan: string;
+  /** Read before a footnote number by screen readers, so it is not taken for part of the value. */
+  readonly noteMark: string;
+  /** Column of regional cards when every country of the grid shares a monetary union. */
+  readonly unionCards: (union: string) => string;
+  /** International cards, said as cards from outside the monetary union the tab's countries share. */
+  readonly outsideUnionCards: (union: string) => string;
   readonly free: string;
   readonly min: string;
   readonly max: string;
@@ -81,6 +111,8 @@ export interface FeeStrings {
 
 export interface LicenceStrings {
   readonly holder: (holder: string) => string;
+  /** The chip of a licence held by a partner, from the name of its type: `Partner bank`. */
+  readonly partner: (type: string) => string;
   /** `country` is absent when the register is not national. */
   readonly notFound: (register: string, country: string | undefined, date: string) => string;
 }

@@ -68,18 +68,6 @@ export function feeText(fee: Fee, strings: ProviderStrings): string {
   return limits.length === 0 ? base : `${base}, ${limits.join(', ')}`;
 }
 
-/** Card origin, payer and VAT, when the source states them: `Local cards · Paid by the customer · VAT included`. */
-export function feeQualifiers(fee: Fee, strings: ProviderStrings): string {
-  const { fees } = strings;
-  const parts = [
-    fee.card_origin === undefined ? undefined : fees.cardOrigins[fee.card_origin],
-    fee.payer === undefined ? undefined : fees.payers[fee.payer],
-    fee.vat_included === undefined ? undefined : fee.vat_included ? fees.vatIncluded : fees.vatExcluded,
-  ];
-
-  return parts.filter((part) => part !== undefined).join(' · ');
-}
-
 /** The amount band of a tiered fee, or an empty string. */
 export function bandText(fee: Fee, strings: ProviderStrings): string {
   if (fee.band === undefined) {

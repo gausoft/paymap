@@ -21,6 +21,24 @@ describe('provider schema', () => {
   });
 });
 
+describe('capabilities', () => {
+  function acceptsCapability(capability: Record<string, unknown>): boolean {
+    return providerSchema.safeParse(provider({ sources: { evidence: SOURCE }, capabilities: [{ source: 'evidence', ...capability }] })).success;
+  }
+
+  it('accepts a known kind, with or without a time limit', () => {
+    expect(acceptsCapability({ kind: 'refund' })).toBe(true);
+    expect(acceptsCapability({ kind: 'payout_reversal', within_days: 3 })).toBe(true);
+  });
+
+  it('rejects an unknown kind, a time limit that is not a positive whole number, and no source', () => {
+    expect(acceptsCapability({ kind: 'lending' })).toBe(false);
+    expect(acceptsCapability({ kind: 'refund', within_days: 0 })).toBe(false);
+    expect(acceptsCapability({ kind: 'refund', within_days: 1.5 })).toBe(false);
+    expect(providerSchema.safeParse(provider({ capabilities: [{ kind: 'refund' }] })).success).toBe(false);
+  });
+});
+
 describe('fee amounts', () => {
   it('accepts a percent fee with a consistent cap and minimum', () => {
     expect(acceptsFee({ cap: XOF(5000), minimum: XOF(100) })).toBe(true);

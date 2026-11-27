@@ -1,33 +1,51 @@
 ---
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
-import type { Provider } from '../schema/provider';
 import type { Fact } from '../lib/site-types';
-import SourceRef from './SourceRef.astro';
+import CheckIcon from './CheckIcon.astro';
+import CrossIcon from './CrossIcon.astro';
+import ExternalIcon from './ExternalIcon.astro';
+import QuestionIcon from './QuestionIcon.astro';
 
+/** Label and value rows: answers as pills coloured by what they mean to a merchant, "Unknown" when no source says. */
 interface Props {
   locale: Locale;
-  provider: Provider;
   facts: Fact[];
 }
 
-const { locale, provider, facts } = Astro.props;
+const { locale, facts } = Astro.props;
 const strings = providerStrings(locale);
 ---
 
 <dl class="facts">
   {
     facts.map((fact) => (
-      <div class="fact">
+      <div class:list={['fact', { 'is-short': fact.value === null || (fact.pill !== undefined && fact.note === undefined) }]}>
         <dt>{fact.label}</dt>
         <dd>
           {fact.value === null ? (
-            <span class="muted">{strings.noSourcedValue}</span>
+            <span class="fact-pill is-unknown" title={strings.noSourcedValue}>
+              <QuestionIcon size={14} />
+              {strings.unknown}
+            </span>
           ) : (
             <>
-              <strong>{fact.value}</strong>
+              {fact.href !== undefined ? (
+                <a class="fact-link" href={fact.href} rel="nofollow noopener noreferrer" target="_blank">
+                  {fact.value}
+                  <ExternalIcon />
+                  <span class="visually-hidden">{strings.newTab}</span>
+                </a>
+              ) : fact.pill === undefined ? (
+                <strong>{fact.value}</strong>
+              ) : (
+                <span class:list={['fact-pill', `is-${fact.pill}`]}>
+                  {fact.pill === 'good' && <CheckIcon size={14} />}
+                  {fact.pill === 'bad' && <CrossIcon size={14} />}
+                  {fact.value}
+                </span>
+              )}
               {fact.note !== undefined && <span class="muted fact-note">{fact.note}</span>}
-              {fact.source !== undefined && <SourceRef locale={locale} provider={provider} source={fact.source} />}
             </>
           )}
         </dd>
@@ -38,13 +56,20 @@ const strings = providerStrings(locale);
 
 <style>
   .facts { margin: 0; display: flex; flex-direction: column; }
-  .fact { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding: 14px 0; }
+  .fact { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding: 12px 0; align-items: center; }
   .fact + .fact { box-shadow: 0 -1px 0 var(--sable-creux); }
   .fact dt { color: var(--ink-2); }
   .fact dd { margin: 0; display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
-  .fact-note { font-size: 14px; }
+  .fact-note { font-size: 13px; }
+  .fact-pill { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border-radius: 999px; font-size: 14px; font-weight: 500; }
+  .fact-pill.is-good { padding-left: 9px; background: var(--ok-bg); color: var(--ok); }
+  .fact-pill.is-bad { padding-left: 9px; background: var(--bad-bg); color: var(--bad); }
+  .fact-pill.is-plain { background: var(--sable-creux); color: var(--ink-2); }
+  .fact-pill.is-unknown { padding-left: 9px; background: transparent; color: var(--ink-3); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+  .fact-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; font: 500 14px/1.4 var(--mono); overflow-wrap: anywhere; }
 
   @media (max-width: 640px) {
-    .fact { grid-template-columns: 1fr; gap: 4px; }
+    .fact { grid-template-columns: 1fr; gap: 6px; }
+    .fact.is-short { grid-template-columns: minmax(0, 1fr) auto; gap: 12px; }
   }
 </style>

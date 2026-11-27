@@ -1,0 +1,10 @@
+---
+/** A question mark in a circle, for an answer no source gives yet. Sized by the caller through `size`. */
+interface Props {
+  size?: number;
+}
+
+const { size = 16 } = Astro.props;
+---
+
+<svg viewBox="0 0 16 16" width={size} height={size} aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M6.3 6.3a1.75 1.75 0 1 1 2.45 1.6c-.45.2-.75.55-.75 1.05v.35" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /><circle cx="8" cy="11.4" r="0.85" fill="currentColor" /></svg>

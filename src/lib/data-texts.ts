@@ -1,10 +1,14 @@
 import type { Provider } from '../schema/provider';
 
-/** Free text of a provider that its sheet shows as is: summary, fee plans and notes, fact notes, onboarding documents. */
+/** Free text of a provider that its sheet shows as is: summary, coverage notes, fee plans and notes, fact notes, onboarding documents. */
 export function displayedTexts(provider: Provider): string[] {
   const texts: string[] = [];
 
   pushDefined(texts, provider.summary);
+
+  for (const entry of provider.coverage) {
+    pushDefined(texts, entry.note);
+  }
 
   for (const fee of provider.fees) {
     pushDefined(texts, fee.plan);
@@ -15,7 +19,7 @@ export function displayedTexts(provider: Provider): string[] {
   const facts = [
     integration.public_docs, integration.sandbox, integration.webhook_signature, integration.official_sdks,
     integration.public_pricing, integration.status_page,
-    onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
+    onboarding.signup, onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
   ];
 
   for (const fact of facts) {

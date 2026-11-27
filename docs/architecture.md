@@ -56,6 +56,8 @@ A provider belongs to one or more families:
   archive and confidence). Every claim points to one by its key.
 - **coverage**: per country, whether a local merchant can open an account,
   collection, payout, payment methods, currencies.
+- **capabilities**: features beyond collection and payout (refunds, reversal
+  of a payout), with their time limit when the source gives one.
 - **licences** and **not_found_in**: what a register lists, and where a
   provider was looked for and not found, with the date.
 - **fees**: one row per country, method and direction, with percent, fixed

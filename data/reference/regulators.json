@@ -1,5 +1,5 @@
 [
-  {"id": "bceao", "name": "Central Bank of West African States (BCEAO)", "countries": ["BJ", "BF", "CI", "GW", "ML", "NE", "SN", "TG"], "website": "https://www.bceao.int"},
+  {"id": "bceao", "name": "Central Bank of West African States (BCEAO)", "countries": ["BJ", "BF", "CI", "GW", "ML", "NE", "SN", "TG"], "website": "https://www.bceao.int", "colors": {"fill": "#f6b738", "ink": "#512b1e", "source": "https://www.bceao.int/fr"}},
   {"id": "beac", "name": "Bank of Central African States (BEAC)", "countries": ["CM", "CF", "TD", "CG", "GQ", "GA"], "website": "https://www.beac.int"},
   {"id": "cbn", "name": "Central Bank of Nigeria", "countries": ["NG"], "website": "https://www.cbn.gov.ng"},
   {"id": "bog", "name": "Bank of Ghana", "countries": ["GH"], "website": "https://www.bog.gov.gh"},

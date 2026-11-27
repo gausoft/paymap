@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Locale } from '../src/i18n/locales';
+import { badgeTone } from '../src/lib/catalogue';
 import { searchIndex } from '../src/lib/search-index';
 import { normalise, searchEntries } from '../src/lib/search-match';
 import { providerSchema } from '../src/schema/provider';
@@ -29,12 +30,19 @@ function entriesFor(locale: Locale) {
     ),
   ];
 
-  return searchIndex({ providers, locale, brands: BRANDS, meta: (entry) => `${entry.coverage.length} country` });
+  return searchIndex({ providers, locale, brands: BRANDS, marks: new Map([['alpha-pay', '/marks/alpha-pay.png']]), meta: (entry) => `${entry.coverage.length} country` });
 }
 
 describe('searchIndex', () => {
   it('links each provider to its page with its context', () => {
     expect(entriesFor('en')[0]).toMatchObject({ name: 'Alpha Pay', initial: 'A', href: '/en/providers/alpha-pay', meta: '1 country' });
+  });
+
+  it('gives a provider its logo, and one without a logo its letter in the catalogue colour', () => {
+    const [alpha, zen] = entriesFor('en');
+
+    expect(alpha?.mark).toBe('/marks/alpha-pay.png');
+    expect(zen).toMatchObject({ mark: null, tone: badgeTone('Pay Zen') });
   });
 });
 

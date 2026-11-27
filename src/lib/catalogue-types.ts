@@ -22,6 +22,8 @@ export interface CatalogueEntry {
   regulators: string[];
   /** Distinct countries in the sourced coverage. */
   countries: number;
+  /** Those countries, in the order of the provider's coverage table. */
+  flags: string[];
   /** Normalised name a query is matched against. */
   terms: string;
   /** Every `COUNTRY:method` the provider collects with, from its sourced coverage. */

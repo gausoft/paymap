@@ -20,6 +20,7 @@ const entries = searchIndex({
   providers: site.published,
   locale,
   brands: site.lookups.brands,
+  marks: site.lookups.marks,
   meta: (provider) => t.countries(new Set(provider.coverage.map((entry) => entry.country)).size),
 });
 ---
@@ -70,7 +71,7 @@ const entries = searchIndex({
   <template data-search-option>
     <li role="none">
       <a role="option" aria-selected="false" tabindex="-1">
-        <span class="badge" aria-hidden="true"></span>
+        <span class="badge" aria-hidden="true"><img alt="" width="34" height="34" loading="lazy" decoding="async" hidden /></span>
         <span class="name"></span>
         <span class="meta"></span>
       </a>
@@ -164,12 +165,27 @@ const entries = searchIndex({
 
       link.id = `site-search-option-${index}`;
       link.href = entry.href;
-      (link.querySelector('.badge') as HTMLElement).textContent = entry.initial;
+      this.badge(link.querySelector('.badge') as HTMLElement, entry);
       (link.querySelector('.name') as HTMLElement).textContent = entry.name;
       (link.querySelector('.meta') as HTMLElement).textContent = entry.meta;
       link.addEventListener('mousemove', () => this.select(index));
 
       return link;
+    }
+
+    /** The provider's logo, as on its catalogue card, or its letter in the card's colour. */
+    private badge(badge: HTMLElement, entry: SearchEntry): void {
+      const image = badge.querySelector('img') as HTMLImageElement;
+
+      if (entry.mark === null) {
+        image.remove();
+        badge.classList.add(`tone-${entry.tone}`);
+        badge.append(entry.initial);
+      } else {
+        image.src = entry.mark;
+        image.hidden = false;
+        badge.classList.add('has-mark');
+      }
     }
 
     private onKey(event: KeyboardEvent): void {
@@ -264,6 +280,15 @@ const entries = searchIndex({
   }
   .results a[aria-selected='true'] { background: var(--sable); }
   .results .badge { width: 34px; height: 34px; border-radius: 10px; font-size: 18px; }
+  /* Same logo and letter colours as the catalogue cards. */
+  .results .badge.has-mark { overflow: hidden; padding: 3px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+  .results .badge img { width: 100%; height: 100%; object-fit: contain; border-radius: 7px; }
+  .badge.tone-0 { background: var(--lagune); color: var(--surface); }
+  .badge.tone-1 { background: var(--lagune-deep); color: var(--surface); }
+  .badge.tone-2 { background: var(--safran); color: var(--ink); }
+  .badge.tone-3 { background: var(--lagune-50); color: var(--lagune-deep); }
+  .badge.tone-4 { background: var(--safran-50); color: var(--safran-text); }
+  .badge.tone-5 { background: var(--sable-creux); color: var(--ink); }
   .name { margin-right: auto; }
   .meta { font: 400 12px var(--mono); color: var(--ink-2); }
 
