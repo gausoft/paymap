@@ -172,6 +172,7 @@ function gridRow(fees: Fee[], country: string, columns: string[], line: (fee: Fe
 /**
  * The provider's own brand needs no name on its own sheet. A card column says where cards come
  * from, and names the monetary union when every country of the tab belongs to the same one.
+ * Another method with a card origin (Apple Pay at the international rate) keeps its own name first.
  */
 function columnLabel(fee: Fee, fees: Fee[], context: GridContext): string {
   const { provider, lookups, strings } = context;
@@ -195,6 +196,10 @@ function columnLabel(fee: Fee, fees: Fee[], context: GridContext): string {
       : fee.card_origin === 'regional'
         ? strings.fees.unionCards(union)
         : strings.fees.outsideUnionCards(union);
+
+  if (fee.method.kind !== 'card') {
+    return `${methodName(fee.method, lookups, strings)} · ${origin}`;
+  }
 
   return brand === undefined ? origin : `${brand} · ${origin}`;
 }

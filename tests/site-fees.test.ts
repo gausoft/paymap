@@ -133,6 +133,14 @@ describe('feeGroups', () => {
     expect(group?.tabs[0]?.columns.map((column) => column.label)).toEqual(['UEMOA cards', 'Cards from outside UEMOA']);
   });
 
+  it('names a method other than cards before its card origin', () => {
+    const [group] = groups([fee('KE', CARD, 3.8, { card_origin: 'international' }), fee('KE', { kind: 'apple_pay' }, 3.8, { card_origin: 'international' })]);
+    const labels = group?.tabs[0]?.columns.map((column) => column.label) ?? [];
+
+    expect(new Set(labels).size).toBe(2);
+    expect(labels[1]).toMatch(/^Apple Pay · /);
+  });
+
   it('calls the column of the provider own brand just the fee', () => {
     const [group] = groups([fee('TG', { kind: 'wallet', brand: 'two-pay' }, 1)]);
 
