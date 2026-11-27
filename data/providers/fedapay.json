@@ -21,44 +21,44 @@
     "docs-payment-methods": {
       "url": "https://docs.fedapay.com/fr/payment-methods",
       "kind": "official_docs",
-      "observed_at": "2026-10-20",
+      "observed_at": "2026-11-27",
       "note": "Lists Wave nowhere, while the pricing page lists Wave for Cote d'Ivoire. Senegal channel is called Free Senegal here and Yas Senegal on the pricing page."
     },
     "docs-intro": {
       "url": "https://docs.fedapay.com/fr/introduction/fedapay",
       "kind": "official_docs",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "docs-webhooks": {
       "url": "https://docs.fedapay.com/fr/integration-api/webhooks",
       "kind": "official_docs",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "docs-sdks": {
       "url": "https://docs.fedapay.com/fr/sdks/overview",
       "kind": "official_docs",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "docs-create-account": {
       "url": "https://docs.fedapay.com/fr/introduction/createaccount",
       "kind": "official_docs",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "docs-account-types": {
       "url": "https://docs.fedapay.com/fr/introduction/compte",
       "kind": "official_docs",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
       "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "observed_at": "2026-11-27",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
     },
     "headquarters": {
       "url": "https://vc4a.com/ventures/fedapay",
       "kind": "third_party",
-      "observed_at": "2026-10-20",
+      "observed_at": "2026-11-27",
       "note": "Venture profile giving Cotonou, Benin. The official site states no address."
     }
   },

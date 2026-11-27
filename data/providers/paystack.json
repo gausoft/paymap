@@ -1,7 +1,8 @@
 {
   "slug": "paystack",
   "name": "Paystack",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-11-27",
   "families": [
     "aggregator"
   ],
@@ -11,40 +12,40 @@
     "fees": {
       "url": "https://support.paystack.com/en/articles/2130306",
       "kind": "official_page",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "transfers": {
       "url": "https://support.paystack.com/en/articles/2130370",
       "kind": "official_page",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "channels": {
       "url": "https://support.paystack.com/en/categories/510338-payment-channels",
       "kind": "official_page",
-      "observed_at": "2026-10-20",
+      "observed_at": "2026-11-27",
       "note": "Index of payment channel articles; country availability taken from each channel summary. Provider brands from article 2128386."
     },
     "mobile-money": {
       "url": "https://support.paystack.com/en/articles/2128386",
       "kind": "official_page",
-      "observed_at": "2026-10-20",
+      "observed_at": "2026-11-27",
       "confidence": "medium",
       "note": "Says the channel is available in Ghana and Kenya, then lists providers for Cote d'Ivoire too."
     },
     "create-business": {
       "url": "https://support.paystack.com/en/articles/2125634",
       "kind": "official_page",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "compliance-ng": {
       "url": "https://support.paystack.com/en/articles/2123970",
       "kind": "official_page",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     },
     "status": {
       "url": "https://status.paystack.com",
       "kind": "official_page",
-      "observed_at": "2026-10-20"
+      "observed_at": "2026-11-27"
     }
   },
   "coverage": [
@@ -823,8 +824,8 @@
   "onboarding": {
     "individuals_allowed": {
       "value": true,
-      "source": "create-business",
-      "note": "Starter Business type, for unregistered businesses."
+      "source": "compliance-ng",
+      "note": "Starter Business type: identification, BVN and a personal bank account number, all in the same name (Nigeria)."
     },
     "documents": {
       "value": [
