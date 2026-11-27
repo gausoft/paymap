@@ -7,6 +7,7 @@ import type { Finding, SnapshotFile } from './watch-types';
 const SNAPSHOT_FILE = 'data/watch/snapshots.json';
 const TEXT_CACHE_DIR = '.cache/watch';
 export const REPORT_FILE = '.cache/watch/last-report.md';
+const CHANGED_FILE = '.cache/watch/changed-urls.json';
 
 /** Committed hashes from the last run. Empty when the watch has never run. */
 export function loadSnapshots(root: string): SnapshotFile {
@@ -51,6 +52,17 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
 /** Keeps the last report on disk: a change is recorded as seen, so the report must not depend on the terminal. */
 export function saveReport(root: string, report: string): void {
   writeAtomically(join(root, REPORT_FILE), report);
+}
+
+/** URLs reported as changed by the last run, for the archiving command. */
+export function saveChangedUrls(root: string, urls: string[]): void {
+  writeAtomically(join(root, CHANGED_FILE), `${JSON.stringify(urls, null, 2)}\n`);
+}
+
+export function loadChangedUrls(root: string): string[] {
+  const path = join(root, CHANGED_FILE);
+
+  return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as string[]) : [];
 }
 
 function cachePath(root: string, url: string, hash: string): string {

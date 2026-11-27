@@ -5,7 +5,7 @@ import { compareReading } from '../src/lib/watch-compare';
 import { loadDataset } from '../src/lib/load-dataset';
 import { readPage } from '../src/lib/watch-fetch';
 import { renderReport } from '../src/lib/watch-report';
-import { loadCachedText, loadSnapshots, REPORT_FILE, saveReading, saveReport } from '../src/lib/watch-snapshots';
+import { loadCachedText, loadSnapshots, REPORT_FILE, saveChangedUrls, saveReading, saveReport } from '../src/lib/watch-snapshots';
 import type { Finding } from '../src/lib/watch-types';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -50,6 +50,7 @@ const report = renderReport(findings, today);
 
 if (!dryRun) {
   saveReport(root, report);
+  saveChangedUrls(root, findings.filter((f) => f.verdict === 'changed').map((f) => f.page.url));
   console.error(`Report kept in ${REPORT_FILE}`);
 }
 
