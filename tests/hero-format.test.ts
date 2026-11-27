@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { HOME_FR } from '../src/i18n/home-fr';
 import { quoteFee } from '../src/lib/fee-quote';
 import type { FeeRule } from '../src/lib/fee-quote-types';
-import { licenceLabel, pricedLabel, sealStyle, sealText } from '../src/lib/hero-format';
+import { licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../src/lib/hero-format';
 import type { FeeRow, HeroProvider } from '../src/lib/hero-types';
 import type { PointLevel, TransparencyPoint } from '../src/lib/transparency-types';
 import { TRANSPARENCY_POINTS } from '../src/lib/transparency-types';
@@ -84,5 +84,13 @@ describe('quoteFee', () => {
 
   it('is null when no rule applies', () => {
     expect(quoteFee(rules, 'SN', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toBeNull();
+  });
+});
+
+describe('orderedPoints', () => {
+  it('puts what the provider publishes first and what it lacks last, in the index order', () => {
+    const points = { ...POINTS, sandbox: 'yes', pricing: 'yes', webhooks: 'partial' } as const;
+
+    expect(orderedPoints(points)).toEqual(['sandbox', 'pricing', 'webhooks', 'docs', 'sdks', 'status']);
   });
 });

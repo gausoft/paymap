@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, pricedLabel, sealStyle, sealText, seeLabel } from './hero-format';
+import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, orderedPoints, pricedLabel, sealStyle, sealText, seeLabel } from './hero-format';
 import { POINT_MARKS } from './hero-marks';
 import { heroView, keptMethods, methodGroups } from './hero-select';
 import { methodBadgeHtml, pillIconsHtml } from './method-badge';
@@ -10,7 +10,6 @@ import { parseProfile } from './offer-match';
 import { MAX_METHODS } from './offer-wishes';
 import { Segmented } from './segmented';
 import { flagUrl } from './site-format';
-import { TRANSPARENCY_POINTS } from './transparency-types';
 
 const LOGO_COUNT = 5;
 
@@ -165,7 +164,9 @@ export class HeroPicker {
     this.findIn(licence, '[data-hero-seal-text]').textContent = sealText(featured, this.state.country);
     this.find('[data-hero-score]').textContent = formatScore(featured.score, this.strings.numbers);
 
-    for (const point of TRANSPARENCY_POINTS) {
+    const list = this.find('[data-hero-points]');
+
+    for (const point of orderedPoints(featured.points)) {
       const chip = this.find(`[data-hero-point="${point}"]`);
       const level = featured.points[point];
 
@@ -173,6 +174,7 @@ export class HeroPicker {
       chip.title = `${this.strings.points[point]}, ${this.strings.levels[level]}`;
       this.findIn(chip, '.hero-point-mark').textContent = POINT_MARKS[level];
       this.findIn(chip, '[data-hero-point-level]').textContent = chip.title;
+      list.append(chip);
     }
   }
 
@@ -187,7 +189,9 @@ export class HeroPicker {
     const kindLabel = this.find('[data-hero-fees-kind]');
     kindLabel.innerHTML = kind === undefined ? '' : methodIconSvg(kind, 14);
     if (kind !== undefined) kindLabel.append(this.data.kinds[kind]);
-    this.find('[data-hero-fee-rows]').replaceChildren(...fees.map((row, index) => this.feeRow(row, widths[index] ?? 0, index === 0)));
+    const rows = this.find('[data-hero-fee-rows]');
+    rows.replaceChildren(...fees.map((row, index) => this.feeRow(row, widths[index] ?? 0, index === 0)));
+    rows.classList.toggle('is-single', fees.length < 2);
     this.find('[data-hero-fees-empty]').hidden = fees.length > 0;
     const priced = this.find('[data-hero-fees-priced]');
     priced.textContent = pricedLabel(this.strings, fees);
@@ -216,7 +220,7 @@ export class HeroPicker {
       this.tile(row.provider),
       this.element('span', 'hero-fee-name', row.provider.name),
       track,
-      this.element('span', 'hero-fee-value', formatAmount(row.fee, '', this.strings.numbers)),
+      this.element('span', 'hero-fee-value', formatAmount(row.fee, this.currency(), this.strings.numbers)),
     );
 
     return line;

@@ -1,6 +1,7 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
 import type { FeeRow, HeroLicence, HeroMethod, HeroProvider, HeroState, HeroView } from './hero-types';
 import { offerParam } from './offer-address';
+import { TRANSPARENCY_POINTS, type PointLevel, type TransparencyPoint } from './transparency-types';
 
 /** Non-breaking space: `10 000 XOF` never splits across two lines. */
 const NBSP = ' ';
@@ -52,6 +53,14 @@ export function catalogueHref(catalogue: string, state: HeroState): string {
   if (state.profile === 'individual') params.set('profile', 'individual');
 
   return `${catalogue}?${params.toString()}`;
+}
+
+/** Rank of each level on the card: what the provider publishes first, what it lacks last. */
+const LEVEL_RANK: Readonly<Record<PointLevel, number>> = { yes: 0, partial: 1, no: 2 };
+
+/** The six points, published ones first, then partial, then missing, each group in the index order. */
+export function orderedPoints(points: Readonly<Record<TransparencyPoint, PointLevel>>): TransparencyPoint[] {
+  return [...TRANSPARENCY_POINTS].sort((a, b) => LEVEL_RANK[points[a]] - LEVEL_RANK[points[b]]);
 }
 
 /** Width of each fee bar, in percent of the highest fee shown. */

@@ -1,13 +1,12 @@
 ---
 import AfricaMap from '../../assets/footer-map.svg';
 import type { HeroPickerStrings } from '../../i18n/home-types';
-import { barWidths, fill, formatAmount, formatScore, licenceLabel, pricedLabel, sealStyle, sealText } from '../../lib/hero-format';
+import { barWidths, fill, formatAmount, formatScore, licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../../lib/hero-format';
 import { flagUrl } from '../../lib/site-format';
 import { methodIconSvg } from '../../lib/method-icons';
 import { POINT_MARKS } from '../../lib/hero-marks';
 import { SEAL_CHECK, SEAL_ROSETTE } from '../../lib/seal-shape';
 import type { HeroData, HeroView } from '../../lib/hero-types';
-import { TRANSPARENCY_POINTS } from '../../lib/transparency-types';
 import HeroFeeRow from './HeroFeeRow.astro';
 import HeroTile from './HeroTile.astro';
 
@@ -32,6 +31,7 @@ const currency = country?.currency ?? '';
 const countryLabel = country?.name ?? state.country;
 const kind = data.methods.find((entry) => entry.key === state.methods[0])?.kind;
 const widths = barWidths(view.fees);
+const points = featured === null ? orderedPoints({ docs: 'no', sandbox: 'no', webhooks: 'no', sdks: 'no', pricing: 'no', status: 'no' }) : orderedPoints(featured.points);
 const licence = featured === null ? '' : licenceLabel(strings, featured, state.country);
 const sealLine = featured === null ? '' : sealText(featured, state.country);
 const seal = featured === null ? '' : sealStyle(featured, state.country);
@@ -64,9 +64,9 @@ const seal = featured === null ? '' : sealStyle(featured, state.country);
       <span class="hero-index-label">{strings.short}</span>
       <span class="visually-hidden">{strings.indexHint}</span>
     </p>
-    <ul class="hero-points">
+    <ul class="hero-points" data-hero-points>
       {
-        TRANSPARENCY_POINTS.map((point) => {
+        points.map((point) => {
           const level = featured?.points[point] ?? 'no';
 
           return (
@@ -92,8 +92,8 @@ const seal = featured === null ? '' : sealStyle(featured, state.country);
         <span class="hero-fees-kind" data-hero-fees-kind>{kind !== undefined && <Fragment set:html={`${methodIconSvg(kind, 14)}${data.kinds[kind]}`} />}</span>
       </span>
     </header>
-    <div class="hero-fee-rows" data-hero-fee-rows>
-      {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} numbers={strings.numbers} />)}
+    <div class:list={['hero-fee-rows', { 'is-single': view.fees.length < 2 }]} data-hero-fee-rows>
+      {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} numbers={strings.numbers} currency={currency} />)}
     </div>
     <p class="hero-fees-empty" data-hero-fees-empty hidden={view.fees.length > 0}>{strings.noFees}</p>
     <p class="hero-fees-priced" data-hero-fees-priced hidden={view.fees.length === 0}>{pricedLabel(strings, view.fees)}</p>

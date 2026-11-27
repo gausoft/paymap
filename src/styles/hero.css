@@ -153,7 +153,7 @@
 .hero-point-mark { font-family: var(--mono); font-size: 11px; }
 .hero-point.is-yes { background: var(--ok-bg); color: var(--ok); }
 .hero-point.is-partial { background: var(--safran-50); color: var(--safran-text); }
-.hero-point.is-no { background: var(--sable); color: var(--ink-3); }
+.hero-point.is-no { background: var(--bad-bg); color: var(--bad); }
 
 .hero-fees {
   position: absolute; z-index: 3; right: 48px; bottom: 32px; width: min(384px, calc(100% - 72px)); padding: 22px 24px;
@@ -166,13 +166,14 @@
 .hero-fees-kind { display: inline-flex; align-items: center; gap: 4px; }
 .hero-fees-kind .method-icon { color: var(--lagune); flex: none; }
 .hero-fee-rows { display: flex; flex-direction: column; gap: 12px; }
-.hero-fee { display: grid; grid-template-columns: 24px 78px minmax(0, 1fr) 66px; align-items: center; column-gap: 8px; font-size: 14px; }
+.hero-fee { display: grid; grid-template-columns: 24px 78px minmax(0, 1fr) auto; align-items: center; column-gap: 8px; font-size: 14px; }
 .hero-fee .hero-tile { width: 24px; height: 24px; border-radius: 7px; font-size: 13px; }
 .hero-fee .hero-tile img { width: 19px; height: 19px; }
 .hero-fee-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hero-fee-bar { display: block; height: 12px; border-radius: 6px; background: var(--lagune); }
 .hero-fee-bar.is-cheapest { background: var(--safran); }
-.hero-fee-value { font: 500 18px var(--display); text-align: right; }
+.hero-fee-rows.is-single .hero-fee-track { visibility: hidden; }
+.hero-fee-value { font: 500 18px var(--display); text-align: right; white-space: nowrap; }
 .hero-fees-empty { margin: 0; font-size: 14px; color: var(--ink-2); }
 .hero-fees-priced { margin: 0; font: 400 11px var(--mono); color: var(--ink-3); }
 
@@ -198,7 +199,7 @@
   .hero-fees { gap: 12px; }
   .hero-fees-title { font-size: 14px; }
   .hero-fees-sub { font-size: 10.5px; }
-  .hero-fee { grid-template-columns: 24px 92px minmax(0, 1fr) 40px; column-gap: 10px; }
+  .hero-fee { grid-template-columns: 24px 92px minmax(0, 1fr) auto; column-gap: 10px; }
   .hero-fee .hero-tile img { width: 14px; height: 14px; }
   .hero-fee-track { display: block; height: 8px; border-radius: 999px; background: var(--sable-creux); }
   .hero-fee-bar { height: 100%; border-radius: 999px; }
