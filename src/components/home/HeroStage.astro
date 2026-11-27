@@ -1,6 +1,7 @@
 ---
 import AfricaMap from '../../assets/footer-map.svg';
 import type { HeroPickerStrings } from '../../i18n/home-types';
+import { TRANSPARENCY_POINTS } from '../../lib/transparency-types';
 import { barWidths, fill, formatAmount, formatScore, licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../../lib/hero-format';
 import { flagUrl } from '../../lib/site-format';
 import { methodIconSvg } from '../../lib/method-icons';
@@ -60,7 +61,7 @@ const seal = featured === null ? '' : sealStyle(featured, state.country);
       </div>
     </div>
     <p class="hero-index" title={strings.indexHint}>
-      <span class="hero-score"><b data-hero-score>{formatScore(featured?.score ?? 0, strings.numbers)}</b>/6</span>
+      <span class="hero-score"><b data-hero-score>{formatScore(featured?.score ?? 0, strings.numbers)}</b>/{TRANSPARENCY_POINTS.length}</span>
       <span class="hero-index-label">{strings.short}</span>
       <span class="visually-hidden">{strings.indexHint}</span>
     </p>

@@ -81,4 +81,11 @@ describe('initialState', () => {
 
     expect(initialState({ ...base, providers }, DATA.initial)).toEqual(DATA.initial);
   });
+
+  it('keeps the preferred country when another country compares as many providers', () => {
+    const countries = [{ code: 'SN', name: 'SN', currency: 'XOF' }, ...base.countries];
+    const providers = [priced('a', ['SN:card', 'CI:card'], [card('SN', 2), card('CI', 2)]), priced('b', ['SN:card', 'CI:card'], [card('SN', 3), card('CI', 3)])];
+
+    expect(initialState({ ...base, countries, providers }, DATA.initial).country).toBe('CI');
+  });
 });

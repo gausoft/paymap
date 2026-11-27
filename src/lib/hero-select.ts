@@ -1,15 +1,12 @@
 import { quoteFee } from './fee-quote';
 import type { FeeRow, HeroData, HeroMethod, HeroProvider, HeroState, HeroView, MethodSource } from './hero-types';
 import { bestMatches, parseMethodKey } from './offer-match';
-import type { MethodChoice } from './offer-types';
+import { PROFILES, type MethodChoice } from './offer-types';
 
 const FEE_ROWS = 4;
 
 /** Providers the opening fee card should compare. */
 const COMPARED = 2;
-
-/** Profiles tried for the opening, the most open one first. */
-const PROFILES = ['individual', 'company'] as const;
 
 /**
  * Methods a visitor can pick in a country: those collected there by at least one provider,
@@ -109,9 +106,10 @@ export function initialState(data: Omit<HeroData, 'initial'>, preferred: HeroSta
       for (const profile of PROFILES) {
         const state = { ...preferred, country: country.code, methods: [method.key], profile };
         const count = priced(state);
-        const wins = count > most || (count === most && count > 0 && country.code === preferred.country && best.country !== preferred.country);
+        const more = count > most;
+        const tieAtHome = count === most && count > 0 && country.code === preferred.country && best.country !== preferred.country;
 
-        if (wins) {
+        if (more || tieAtHome) {
           best = state;
           most = count;
         }
