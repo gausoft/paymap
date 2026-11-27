@@ -47,9 +47,45 @@ export interface Fact {
   note?: string;
 }
 
-/** Fees of one direction (collection, payout...), with the source shown once when every row shares it. */
+/** Fees of one direction (collection, payout...). */
 export interface FeeGroup {
   direction: Provider['fees'][number]['direction'];
   fees: Array<Provider['fees'][number]>;
-  sharedSource: string | null;
 }
+
+/** One country of the coverage table, merged from every entry the data has for it. */
+export interface CoverageRow {
+  country: string;
+  /** `undefined` when no source says either way. */
+  collection: boolean | undefined;
+  payout: boolean | undefined;
+  /** Methods to show: the provider's own brand is left out, the sheet already names it. */
+  methods: Array<Provider['coverage'][number]['methods'][number]>;
+  currencies: string[];
+}
+
+/** The coverage section of a sheet. */
+export interface CoverageView {
+  rows: CoverageRow[];
+  /** The one currency of every country, shown once above the table, or `null`. */
+  singleCurrency: string | null;
+  showMethods: boolean;
+  /** Distinct notes of the coverage entries, each shown once. */
+  notes: string[];
+}
+
+/** The sources of one section observed on the same day. */
+export interface SourceGroup {
+  observedAt: string;
+  links: RecapLink[];
+}
+
+/** A source in a section recap: its address shortened, its kind for the tooltip. */
+export interface RecapLink {
+  url: string;
+  label: string;
+  kind: Provider['sources'][string]['kind'];
+}
+
+/** Source keys of each section of a sheet. */
+export type SectionSources = Record<'coverage' | 'fees' | 'onboarding' | 'integration' | 'licences', string[]>;

@@ -55,6 +55,9 @@ export const FEE_DIRECTIONS = [
   'setup',
 ] as const;
 
+/** What a provider lets a merchant do besides collecting and paying out. */
+export const CAPABILITY_KINDS = ['refund', 'payout_reversal'] as const;
+
 export const CARD_ORIGINS = ['local', 'regional', 'international'] as const;
 
 export const FEE_PAYERS = ['merchant', 'customer', 'configurable'] as const;

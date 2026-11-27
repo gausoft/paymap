@@ -1,4 +1,4 @@
-import type { CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
 import type { Locale } from './locales';
 
 type Names<T extends readonly string[]> = Readonly<Record<T[number], string>>;
@@ -26,8 +26,10 @@ export interface ProviderStrings {
   readonly none: string;
   readonly days: (min: number, max: number) => string;
   readonly facts: FactStrings;
-  readonly collection: string;
-  readonly payout: string;
+  readonly coverage: CoverageStrings;
+  readonly sourcesLabel: string;
+  /** Read by screen readers after a link that opens another tab. */
+  readonly newTab: string;
   readonly fees: FeeStrings;
   readonly licences: LicenceStrings;
   readonly methods: Names<typeof METHOD_KINDS>;
@@ -60,12 +62,25 @@ export interface FactStrings {
   readonly securityDeposit: string;
 }
 
+export interface CoverageStrings {
+  readonly country: string;
+  readonly collect: string;
+  readonly send: string;
+  readonly methods: string;
+  readonly currency: string;
+  readonly unknown: string;
+  /** Shown once above the table when every country uses the same currency. */
+  readonly singleCurrency: (code: string, name: string) => string;
+  readonly alsoAllows: string;
+  /** `days` is the time limit, when the source gives one. */
+  readonly capabilities: Readonly<Record<(typeof CAPABILITY_KINDS)[number], (days: number | undefined) => string>>;
+}
+
 export interface FeeStrings {
   readonly count: (count: number) => string;
   readonly country: string;
   readonly method: string;
   readonly fee: string;
-  readonly source: string;
   readonly plan: (plan: string) => string;
   readonly free: string;
   readonly min: string;

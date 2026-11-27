@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { FAMILIES, LIFECYCLES, RECORD_STATUSES } from './constants';
 import { countryCodeSchema, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 import {
+  capabilitySchema,
   coverageSchema,
   feeSchema,
   incidentSchema,
@@ -39,6 +40,7 @@ export const providerSchema = z
     summary: z.string().min(1).max(280).optional(),
     sources: z.record(sourceKeySchema, sourceSchema),
     coverage: z.array(coverageSchema).default([]),
+    capabilities: z.array(capabilitySchema).default([]),
     licences: z.array(licenceSchema).default([]),
     not_found_in: z.array(registerAbsenceSchema).default([]),
     fees: z.array(feeSchema).default([]),

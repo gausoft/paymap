@@ -6,7 +6,6 @@ import type { Provider } from '../schema/provider';
 import { countryChanged, feeGroups } from '../lib/site-fees';
 import { bandText, feeQualifiers, feeText, methodName } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
-import SourceRef from './SourceRef.astro';
 
 interface Props {
   locale: Locale;
@@ -25,11 +24,10 @@ const groups = feeGroups(provider);
       <summary>
         <span class="fee-group-title">{strings.directions[group.direction]}</span>
         <span class="chip">{strings.fees.count(group.fees.length)}</span>
-        {group.sharedSource !== null && <SourceRef locale={locale} provider={provider} source={group.sharedSource} />}
       </summary>
-      <div class:list={['fees', { 'fees-no-source': group.sharedSource !== null }]}>
+      <div class="fees">
         <div class="fee fee-head" aria-hidden="true">
-          <span>{strings.fees.country}</span><span>{strings.fees.method}</span><span>{strings.fees.fee}</span>{group.sharedSource === null && <span>{strings.fees.source}</span>}
+          <span>{strings.fees.country}</span><span>{strings.fees.method}</span><span>{strings.fees.fee}</span>
         </div>
         {group.fees.map((fee, i) => (
           <div class:list={['fee', { 'fee-first': countryChanged(group.fees, i) }]}>
@@ -41,7 +39,6 @@ const groups = feeGroups(provider);
               {fee.band !== undefined && <span class="muted fee-sub">{bandText(fee, strings)}</span>}
               {fee.note !== undefined && <span class="muted fee-sub">{dataText(locale, fee.note)}</span>}
             </span>
-            {group.sharedSource === null && <SourceRef locale={locale} provider={provider} source={fee.source} />}
           </div>
         ))}
       </div>
@@ -57,8 +54,7 @@ const groups = feeGroups(provider);
   .fee-group[open] summary::before { content: '−'; }
   .fee-group-title { font: 500 22px/1.2 var(--display); }
   .fees { display: flex; flex-direction: column; padding-left: 34px; }
-  .fee { display: grid; grid-template-columns: 1fr 1.2fr 2.2fr 1.3fr; gap: 12px; padding: 10px 0; align-items: start; }
-  .fees-no-source .fee { grid-template-columns: 1fr 1.2fr 3.5fr; }
+  .fee { display: grid; grid-template-columns: 1fr 1.2fr 3.5fr; gap: 12px; padding: 10px 0; align-items: start; }
   .fee-first:not(.fee-head) { box-shadow: 0 -1px 0 var(--sable-creux); }
   .fee > span { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
   .fee-country { font-weight: 600; }
@@ -68,7 +64,7 @@ const groups = feeGroups(provider);
   @media (max-width: 760px) {
     .fees { padding-left: 0; }
     .fee-head { display: none; }
-    .fee, .fees-no-source .fee { grid-template-columns: 1fr 1fr; gap: 2px 12px; }
+    .fee { grid-template-columns: 1fr 1fr; gap: 2px 12px; }
     .fee-country { grid-column: 1 / -1; }
     .fee-country:empty { display: none; }
     .fee > span:nth-child(3) { text-align: right; }

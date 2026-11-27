@@ -1,0 +1,36 @@
+---
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
+
+/** A coverage answer: a check for a sourced yes, "No" for a sourced no, a dash when no source says. */
+interface Props {
+  locale: Locale;
+  answer: boolean | undefined;
+}
+
+const { locale, answer } = Astro.props;
+const strings = providerStrings(locale);
+---
+
+{
+  answer === true ? (
+    <span class="mark mark-yes">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      <span class="visually-hidden">{strings.yes}</span>
+    </span>
+  ) : answer === false ? (
+    <span class="mark mark-no">{strings.no}</span>
+  ) : (
+    <span class="mark mark-unknown" title={strings.coverage.unknown}>
+      <span class="mark-dash" aria-hidden="true"></span>
+      <span class="visually-hidden">{strings.coverage.unknown}</span>
+    </span>
+  )
+}
+
+<style>
+  .mark { display: inline-flex; align-items: center; justify-content: center; }
+  .mark-yes { width: 24px; height: 24px; border-radius: 50%; background: var(--ok-bg); color: var(--ok); }
+  .mark-no { color: var(--ink-2); }
+  .mark-dash { width: 12px; height: 2px; border-radius: 1px; background: var(--ink-3); }
+</style>

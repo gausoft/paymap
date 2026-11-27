@@ -1,17 +1,14 @@
 ---
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
-import type { Provider } from '../schema/provider';
 import type { Fact } from '../lib/site-types';
-import SourceRef from './SourceRef.astro';
 
 interface Props {
   locale: Locale;
-  provider: Provider;
   facts: Fact[];
 }
 
-const { locale, provider, facts } = Astro.props;
+const { locale, facts } = Astro.props;
 const strings = providerStrings(locale);
 ---
 
@@ -27,7 +24,6 @@ const strings = providerStrings(locale);
             <>
               <strong>{fact.value}</strong>
               {fact.note !== undefined && <span class="muted fact-note">{fact.note}</span>}
-              {fact.source !== undefined && <SourceRef locale={locale} provider={provider} source={fact.source} />}
             </>
           )}
         </dd>

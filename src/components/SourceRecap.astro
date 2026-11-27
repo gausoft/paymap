@@ -1,0 +1,47 @@
+---
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
+import type { Provider } from '../schema/provider';
+import { sourceGroups } from '../lib/site-sources';
+import ExternalIcon from './ExternalIcon.astro';
+
+/** The sources of a section, each listed once at its foot. */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  keys: readonly string[];
+}
+
+const { locale, provider, keys } = Astro.props;
+const strings = providerStrings(locale);
+const groups = sourceGroups(provider, keys, locale);
+---
+
+{
+  groups.length > 0 && (
+    <p class="src source-recap">
+      <span class="source-recap-label">{strings.sourcesLabel}</span>
+      {groups.map((group) => (
+        <span class="source-group">
+          {group.links.map((link) => (
+            <a href={link.url} rel="nofollow noopener noreferrer" target="_blank" title={`${strings.sourceKinds[link.kind]} · ${link.url}`}>
+              <span class="source-name">{link.label}</span>
+              <ExternalIcon />
+              <span class="visually-hidden">{strings.newTab}</span>
+            </a>
+          ))}
+          <span>{group.observedAt}</span>
+        </span>
+      ))}
+    </p>
+  )
+}
+
+<style>
+  .source-recap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 16px 0 0; padding-top: 12px; box-shadow: 0 -1px 0 var(--sable-creux); }
+  .source-recap-label { color: var(--ink-2); }
+  .source-group { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; min-width: 0; }
+  .source-group > span::before { content: '·'; margin-right: 10px; }
+  .source-group a { display: inline-flex; align-items: center; max-width: 100%; min-width: 0; }
+  .source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+</style>

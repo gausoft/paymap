@@ -13,6 +13,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   TPE: 'TPE',
   'Wave Business app': 'Appli Wave Business',
   'Bulk payments': 'Paiements en masse',
+  'The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.':
+    'La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays.',
 
   'Plan with a monthly subscription of 1,000 FCFA a month, first month free.': 'Formule avec un abonnement de 1 000 FCFA par mois, premier mois offert.',
   'UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month, first month free.': 'Cartes UEMOA. Formule avec un abonnement de 1 000 FCFA par mois, premier mois offert.',

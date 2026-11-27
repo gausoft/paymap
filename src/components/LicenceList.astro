@@ -6,7 +6,6 @@ import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { formatDate } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
-import SourceRef from './SourceRef.astro';
 
 interface Props {
   locale: Locale;
@@ -26,7 +25,6 @@ const strings = providerStrings(locale);
         <span class="licence-body">
           <strong>{strings.licenceTypes[licence.type]}{licence.number !== undefined && ` · ${licence.number}`}</strong>
           <span class="muted">{lookups.regulators.get(licence.regulator) ?? licence.regulator} · {strings.licences.holder(licence.holder)}</span>
-          <SourceRef locale={locale} provider={provider} source={licence.source} />
         </span>
       </li>
     ))
@@ -42,7 +40,6 @@ const strings = providerStrings(locale);
               formatDate(absence.checked_at, locale),
             )}
           </span>
-          <SourceRef locale={locale} provider={provider} source={absence.source} />
         </span>
       </li>
     ))

@@ -63,6 +63,16 @@
       "observed_at": "2026-11-27",
       "confidence": "low",
       "note": "Wave Business page. States that the first 20,000 CFA of payments received each day are free for the merchant, then 1%, and free for customers; bulk payments cost 1% for the sender and are free for the recipient. It names no country. No fees are stated for the checkout API, collections or withdrawals."
+    },
+    "docs-payout": {
+      "url": "https://docs.wave.com/payout",
+      "kind": "official_docs",
+      "observed_at": "2026-11-27"
+    },
+    "docs-checkout": {
+      "url": "https://docs.wave.com/checkout",
+      "kind": "official_docs",
+      "observed_at": "2026-11-27"
     }
   },
   "coverage": [
@@ -135,6 +145,92 @@
         "XOF"
       ],
       "source": "terms-ne"
+    },
+    {
+      "country": "SN",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "source": "docs-payout"
+    },
+    {
+      "country": "CI",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "source": "docs-payout"
+    },
+    {
+      "country": "ML",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "source": "docs-payout"
+    },
+    {
+      "country": "BF",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "source": "docs-payout"
+    },
+    {
+      "country": "NE",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "source": "docs-payout"
+    }
+  ],
+  "capabilities": [
+    {
+      "kind": "refund",
+      "source": "docs-checkout"
+    },
+    {
+      "kind": "payout_reversal",
+      "within_days": 3,
+      "source": "docs-payout"
     }
   ],
   "fees": [

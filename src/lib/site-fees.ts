@@ -10,17 +10,11 @@ export function feeGroups(provider: Provider): FeeGroup[] {
     const fees = provider.fees.filter((fee) => fee.direction === direction);
 
     if (fees.length > 0) {
-      groups.push({ direction, fees, sharedSource: sharedSource(fees) });
+      groups.push({ direction, fees });
     }
   }
 
   return groups;
-}
-
-function sharedSource(fees: FeeGroup['fees']): string | null {
-  const sources = new Set(fees.map((fee) => fee.source));
-
-  return sources.size === 1 ? (fees[0]?.source ?? null) : null;
 }
 
 /** The country to print on a row: only when it differs from the row above. */
