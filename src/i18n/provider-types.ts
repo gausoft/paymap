@@ -87,21 +87,18 @@ export interface CoverageStrings {
 export interface FeeStrings {
   /** Badge of a direction: how many countries it has fees for. */
   readonly countries: (count: number) => string;
-  readonly country: string;
-  readonly method: string;
-  readonly fee: string;
   readonly plan: (plan: string) => string;
-  /** Tab of the fees the source gives outside any plan. */
-  readonly noPlan: string;
-  /** Read before a footnote number by screen readers, so it is not taken for part of the value. */
-  readonly noteMark: string;
   /** Button that unfolds the fees of a country beyond the first ones. */
   readonly more: (count: number) => string;
   readonly less: string;
-  /** Column of regional cards when every country of the grid shares a monetary union. */
+  /** Regional cards when every country of the direction shares a monetary union. */
   readonly unionCards: (union: string) => string;
-  /** International cards, said as cards from outside the monetary union the tab's countries share. */
+  /** International cards, said as cards from outside the monetary union the countries share. */
   readonly outsideUnionCards: (union: string) => string;
+  /** The chip of a card without brand, in the singular: `Local card`. */
+  readonly cardChips: Names<typeof CARD_ORIGINS>;
+  readonly unionCard: (union: string) => string;
+  readonly outsideUnionCard: (union: string) => string;
   readonly free: string;
   readonly min: string;
   readonly max: string;

@@ -3,14 +3,10 @@ import FeeCountryCard from './FeeCountryCard.astro';
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { feeCards } from '../lib/fee-cards';
-import { feeGroups } from '../lib/site-fees';
+import { feeSections } from '../lib/fee-sheet';
 import type { Lookups } from '../lib/site-types';
 
-/**
- * Fees by direction, one tab per plan, each a grid of one card per country. Without script
- * every plan is shown one under the other with its name; the script turns them into tabs.
- */
+/** Fees by direction, each a grid of one card per country. */
 interface Props {
   locale: Locale;
   provider: Provider;
@@ -19,7 +15,7 @@ interface Props {
 
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
-const groups = feeGroups(provider, lookups, strings);
+const sections = feeSections(provider, lookups, strings);
 const currencies = new Map<string, string[]>();
 
 for (const entry of provider.coverage) {
@@ -28,107 +24,28 @@ for (const entry of provider.coverage) {
 ---
 
 {
-  groups.map((group, g) => (
-    <details class="fee-group" open={g === 0}>
-      <summary>
-        <span class="fee-group-title">{strings.directions[group.direction]}</span>
-        <span class="chip">{strings.fees.countries(group.countries)}</span>
-      </summary>
-      <div class="fee-tabs" data-fee-tabs>
-        {group.tabs.length > 1 && (
-          <div class="fee-tablist" role="tablist" hidden>
-            {group.tabs.map((tab, t) => (
-              <button type="button" role="tab" id={`fee-${group.direction}-${t}-tab`} aria-controls={`fee-${group.direction}-${t}`} aria-selected={t === 0 ? 'true' : 'false'} tabindex={t === 0 ? 0 : -1}>
-                {tab.label}
-              </button>
-            ))}
-          </div>
-        )}
-        {group.tabs.map((tab, t) => (
-          <section class="fee-panel" id={`fee-${group.direction}-${t}`} role={group.tabs.length > 1 ? 'tabpanel' : undefined} aria-labelledby={group.tabs.length > 1 ? `fee-${group.direction}-${t}-tab` : undefined} tabindex={group.tabs.length > 1 ? 0 : undefined}>
-            {group.tabs.length > 1 && <h4 class="fee-panel-title">{tab.label}</h4>}
-            <div class="fee-cards">
-              {feeCards(tab).map((card) => (
-                <FeeCountryCard locale={locale} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
-              ))}
-            </div>
-            {(tab.common !== '' || tab.note !== null || tab.footnotes.length > 0) && (
-              <ul class="fee-notes muted">
-                {tab.common !== '' && <li>{tab.common}</li>}
-                {tab.note !== null && <li>{tab.note}</li>}
-                {tab.footnotes.map((text, n) => (
-                  <li><sup class="fee-mark">{n + 1}</sup> {text}</li>
-                ))}
-              </ul>
-            )}
-          </section>
+  sections.map((section) => (
+    <section class="fee-section">
+      <h3 class="fee-dir">
+        {strings.directions[section.direction]} <small>{strings.fees.countries(section.cards.length)}</small>
+      </h3>
+      {section.shared !== '' && <p class="fee-shared">{section.shared}</p>}
+      <div class="fee-countries">
+        {section.cards.map((card) => (
+          <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
         ))}
       </div>
-    </details>
+    </section>
   ))
 }
 
-<script>
-  /** Plans become tabs: arrows move between them, as the WAI-ARIA tabs pattern describes. */
-  for (const root of document.querySelectorAll<HTMLElement>('[data-fee-tabs]')) {
-    const list = root.querySelector<HTMLElement>('[role="tablist"]');
-    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
-    const panels = [...root.querySelectorAll<HTMLElement>('[role="tabpanel"]')];
-
-    if (list === null || tabs.length === 0) continue;
-
-    const select = (index: number, focus: boolean): void => {
-      tabs.forEach((tab, i) => {
-        tab.setAttribute('aria-selected', String(i === index));
-        tab.tabIndex = i === index ? 0 : -1;
-      });
-      panels.forEach((panel, i) => (panel.hidden = i !== index));
-
-      if (focus) tabs[index]?.focus();
-    };
-
-    list.hidden = false;
-    root.classList.add('is-tabbed');
-    select(0, false);
-
-    tabs.forEach((tab, i) => {
-      tab.addEventListener('click', () => select(i, false));
-      tab.addEventListener('keydown', (event) => {
-        const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
-        const edge = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : -1;
-
-        if (step === 0 && edge === -1) return;
-
-        event.preventDefault();
-        select(edge === -1 ? (i + step + tabs.length) % tabs.length : edge, true);
-      });
-    });
-  }
-</script>
-
 <style>
-  .fee-group + .fee-group { margin-top: 8px; }
-  .fee-group summary { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 14px 0; cursor: pointer; list-style: none; }
-  .fee-group summary::-webkit-details-marker { display: none; }
-  .fee-group summary::before { content: '+'; width: 24px; height: 24px; border-radius: 50%; background: var(--lagune-50); color: var(--lagune); display: inline-flex; align-items: center; justify-content: center; font: 500 16px/1 var(--mono); }
-  .fee-group[open] summary::before { content: '−'; }
-  .fee-group-title { font: 500 22px/1.2 var(--display); }
-  .fee-tabs { padding-left: 34px; }
-  .fee-tablist { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
-  .fee-tablist[hidden] { display: none; }
-  .fee-tablist button { font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--sable-creux); background: transparent; color: var(--ink-2); cursor: pointer; }
-  .fee-tablist button[aria-selected='true'] { background: var(--lagune); border-color: var(--lagune); color: #fff; }
-  .fee-tablist button:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
-  .fee-panel + .fee-panel { margin-top: 20px; }
-  .is-tabbed .fee-panel + .fee-panel { margin-top: 0; }
-  .is-tabbed .fee-panel-title { display: none; }
-  .fee-panel-title { margin: 0 0 4px; font-size: 15px; }
-  .fee-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 14px; margin-top: 4px; }
-  :global(.fee-mark) { font-size: 11px; color: var(--ink-2); margin-left: 2px; }
-  .fee-notes { margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 2px; }
+  .fee-dir { margin: 22px 0 4px; font: 500 20px var(--display); letter-spacing: 0; }
+  .fee-dir small { margin-left: 6px; font: 400 12px var(--mono); color: var(--ink-3); }
+  .fee-shared { margin: 10px 0 0; font-size: 13px; color: var(--ink-2); }
+  .fee-countries { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
 
-  @media (max-width: 640px) {
-    .fee-tabs { padding-left: 0; }
-    .fee-cards { grid-template-columns: 1fr; }
+  @media (max-width: 720px) {
+    .fee-countries { grid-template-columns: 1fr; }
   }
 </style>

@@ -54,18 +54,31 @@ export function formatMoney(money: Money, locale: Locale): string {
 
 /** `1.8 % + 100 XOF, max 2,000 XOF` from the parts the source publishes. */
 export function feeText(fee: Fee, strings: ProviderStrings): string {
+  const limits = limitText(fee, strings);
+
+  return limits === '' ? rateText(fee, strings) : `${rateText(fee, strings)}, ${limits}`;
+}
+
+/** The rate alone, `1.8 % + 100 XOF`, or the word for free. */
+export function rateText(fee: Fee, strings: ProviderStrings): string {
   const { locale } = strings;
   const parts = [fee.percent === undefined ? undefined : `${PERCENT_FORMATS[locale].format(fee.percent)} %`];
   parts.push(fee.fixed === undefined ? undefined : formatMoney(fee.fixed, locale));
 
   const free = (fee.percent ?? 0) === 0 && (fee.fixed?.amount ?? 0) === 0;
-  const base = free ? strings.fees.free : parts.filter((part) => part !== undefined).join(' + ');
+
+  return free ? strings.fees.free : parts.filter((part) => part !== undefined).join(' + ');
+}
+
+/** The floor and the cap of a fee, `min 50 XOF, max 2,000 XOF`, or an empty string. */
+export function limitText(fee: Fee, strings: ProviderStrings): string {
+  const { locale } = strings;
   const limits = [
     fee.minimum === undefined ? undefined : `${strings.fees.min} ${formatMoney(fee.minimum, locale)}`,
     fee.cap === undefined ? undefined : `${strings.fees.max} ${formatMoney(fee.cap, locale)}`,
-  ].filter((part) => part !== undefined);
+  ];
 
-  return limits.length === 0 ? base : `${base}, ${limits.join(', ')}`;
+  return limits.filter((part) => part !== undefined).join(', ');
 }
 
 /** The amount band of a tiered fee, or an empty string. */

@@ -2,7 +2,6 @@
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
 import CheckIcon from './CheckIcon.astro';
-import QuestionIcon from './QuestionIcon.astro';
 
 /** A coverage answer: a check for a sourced yes, "No" for a sourced no, a question mark when no source says. */
 interface Props {
@@ -17,22 +16,22 @@ const strings = providerStrings(locale);
 {
   answer === true ? (
     <span class="mark mark-yes">
-      <CheckIcon />
+      <CheckIcon size={13} />
       <span class="visually-hidden">{strings.yes}</span>
     </span>
   ) : answer === false ? (
     <span class="mark mark-no">{strings.no}</span>
   ) : (
     <span class="mark mark-unknown" title={strings.coverage.unknown}>
-      <QuestionIcon />
+      <span aria-hidden="true">?</span>
       <span class="visually-hidden">{strings.coverage.unknown}</span>
     </span>
   )
 }
 
 <style>
-  .mark { display: inline-flex; align-items: center; justify-content: center; }
-  .mark-yes { width: 24px; height: 24px; border-radius: 50%; background: var(--ok-bg); color: var(--ok); }
+  .mark { display: inline-grid; place-items: center; vertical-align: middle; }
+  .mark-yes { width: 22px; height: 22px; border-radius: 50%; background: var(--ok-bg); color: var(--ok); }
   .mark-no { color: var(--ink-2); }
-  .mark-unknown { color: var(--ink-3); }
+  .mark-unknown { width: 22px; height: 22px; border-radius: 50%; border: 1px dashed var(--ink-3); color: var(--ink-3); font: 500 11px var(--mono); }
 </style>
