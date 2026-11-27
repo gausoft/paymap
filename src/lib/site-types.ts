@@ -64,52 +64,6 @@ export interface Fact {
   note?: string;
 }
 
-/** Fees of one direction (collection, payout...), one tab per plan. */
-export interface FeeGroup {
-  direction: Provider['fees'][number]['direction'];
-  /** Number of countries the direction has fees for, shown on its badge. */
-  countries: number;
-  tabs: FeeTab[];
-}
-
-/** One plan of a direction: a grid of countries by method, with what all its fees share said once. */
-export interface FeeTab {
-  /** Tab label: the plan, or the label for fees outside any plan. */
-  label: string;
-  columns: FeeColumn[];
-  rows: FeeGridRow[];
-  /** Plan, payer and VAT when every fee of the tab has the same one, on one line. */
-  common: string;
-  /** The note every fee of the tab shares, or `null`. */
-  note: string | null;
-  /** Notes that differ between fees, numbered from 1 in the order they first appear. */
-  footnotes: string[];
-}
-
-/** A method column, with the payer or VAT all its fees share when the tab does not. */
-export interface FeeColumn {
-  label: string;
-  detail: string;
-  /** Footnote every fee of the column shares, marked once on its title. */
-  marks: number[];
-}
-
-/** One country of the grid, in the order of the coverage table. */
-export interface FeeGridRow {
-  country: string;
-  /** Footnotes that apply to every fee of the row, marked once on the country. */
-  marks: number[];
-  /** One list per column: empty when the source gives no fee for it, several for tiers. */
-  cells: FeeLine[][];
-}
-
-export interface FeeLine {
-  text: string;
-  /** Band, and payer or VAT when they vary within the tab. */
-  detail: string;
-  marks: number[];
-}
-
 /** One country of the coverage table, merged from every entry the data has for it. */
 export interface CoverageRow {
   country: string;
@@ -119,6 +73,15 @@ export interface CoverageRow {
   /** Methods to show: the provider's own brand is left out, the sheet already names it. */
   methods: Array<Provider['coverage'][number]['methods'][number]>;
   currencies: string[];
+}
+
+/** Where a method sits in a country row: cards first, then mobile money, then the rest. */
+export type MethodFamily = 'cards' | 'mobile' | 'other';
+
+/** The methods of one family in a country row, in data order. */
+export interface MethodGroup {
+  family: MethodFamily;
+  methods: CoverageRow['methods'];
 }
 
 /** The coverage section of a sheet. */

@@ -1,0 +1,130 @@
+---
+import MethodChip from './MethodChip.astro';
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import type { ProviderStrings } from '../i18n/provider-types';
+import { flagUrl } from '../lib/site-format';
+import type { FeeCountry, FeeSection } from '../lib/fee-sheet-types';
+import type { Lookups } from '../lib/site-types';
+
+/**
+ * The fees of one country: one line per rate, the methods on the left, the rate on the right,
+ * the conditions written under it. A plan forms its own block. Past the first lines, the rest
+ * unfolds on demand so the cards of a grid keep close heights; without script every line shows.
+ */
+interface Props {
+  locale: Locale;
+  /** Makes the list id unique when a country appears under several directions. */
+  direction: FeeSection['direction'];
+  card: FeeCountry;
+  currencies: string[];
+  lookups: Lookups;
+  strings: ProviderStrings;
+}
+
+/** Lines shown folded; a fold that would hide a single line is not worth its button. */
+const FIRST_LINES = 3;
+
+const { locale, direction, card, currencies, lookups, strings } = Astro.props;
+const total = card.blocks.reduce((sum, block) => sum + block.lines.length, 0);
+const extra = total - FIRST_LINES > 1 ? total - FIRST_LINES : 0;
+const listId = `fees-${direction}-${card.country}`;
+const starts = card.blocks.map((_, b) => card.blocks.slice(0, b).reduce((sum, block) => sum + block.lines.length, 0));
+const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_LINES ? '' : undefined);
+---
+
+<article class="fee-card" data-fee-card>
+  <header>
+    <img src={flagUrl(card.country)} alt="" />
+    <h4>{countryName(locale, card.country)}</h4>
+    {currencies.length > 0 && <small>{currencies.join(', ')}</small>}
+  </header>
+  {card.common !== '' && <p class="fee-common">{card.common}</p>}
+  <div id={listId}>
+    {
+      card.blocks.map((block, b) => (
+        <>
+          {block.plan !== null && <p class="fee-plan" data-fee-extra={folded(starts[b] ?? 0)}>{block.plan}</p>}
+          <ul class="fee-lines">
+            {block.lines.map((line, l) => (
+              <li class="fee-line" data-fee-extra={folded((starts[b] ?? 0) + l)}>
+                <div class="fee-what">
+                  {line.chips.length > 0 && (
+                    <div class="fee-chips">
+                      {line.chips.map((chip) =>
+                        chip.kind === 'card' ? (
+                          <MethodChip method={{ kind: 'card' }} label={chip.label} lookups={lookups} strings={strings} />
+                        ) : (
+                          <MethodChip method={chip.method} lookups={lookups} strings={strings} />
+                        ),
+                      )}
+                    </div>
+                  )}
+                  {line.note !== '' && <p>{line.note}</p>}
+                </div>
+                <div class="fee-price">
+                  {line.rate}
+                  {line.limits !== '' && <small>{line.limits}</small>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </>
+      ))
+    }
+  </div>
+  {
+    extra > 0 && (
+      <button type="button" class="fee-more" aria-expanded="false" aria-controls={listId} data-more={strings.fees.more(extra)} data-less={strings.fees.less} hidden>
+        {strings.fees.more(extra)}
+      </button>
+    )
+  }
+</article>
+
+<script>
+  /** Fold the lines past the first ones; the button shows them again. */
+  for (const card of document.querySelectorAll<HTMLElement>('[data-fee-card]')) {
+    const button = card.querySelector<HTMLButtonElement>('.fee-more');
+    const extras = [...card.querySelectorAll<HTMLElement>('[data-fee-extra]')];
+
+    if (button === null || extras.length === 0) continue;
+
+    const show = (open: boolean): void => {
+      extras.forEach((item) => (item.hidden = !open));
+      card.querySelectorAll<HTMLElement>('.fee-lines').forEach((list) => list.classList.toggle('is-cut', !open && list.querySelector('[data-fee-extra]') !== null));
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = (open ? button.dataset.less : button.dataset.more) ?? '';
+    };
+
+    button.hidden = false;
+    show(false);
+    button.addEventListener('click', () => show(button.getAttribute('aria-expanded') !== 'true'));
+  }
+</script>
+
+<style>
+  .fee-card { min-width: 0; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px 6px; background: #fff; }
+  .fee-card header { display: flex; align-items: center; gap: 9px; padding-bottom: 6px; font-weight: 600; font-size: 15px; }
+  .fee-card header img { width: 22px; height: 22px; border-radius: 50%; flex: none; }
+  .fee-card h4 { margin: 0; font: inherit; }
+  .fee-card header small { margin-left: auto; font: 400 12px var(--mono); color: var(--ink-3); }
+  .fee-common { margin: 0 0 4px; font-size: 12px; color: var(--ink-3); }
+  .fee-plan { margin: 10px 0 0; font: 500 10.5px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--safran-text); }
+  .fee-lines { margin: 0; padding: 0; list-style: none; }
+  .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .fee-line:last-child, .fee-lines.is-cut .fee-line:has(+ [hidden]) { border-bottom: 0; }
+  .fee-card [hidden] { display: none; }
+  .fee-what { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .fee-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .fee-chips :global(.method-chip) { height: 26px; font-size: 12.5px; }
+  .fee-what p { margin: 0; font-size: 13px; color: var(--ink-2); }
+  .fee-price { align-self: start; font: 500 22px var(--display); text-align: right; white-space: nowrap; }
+  .fee-price small { display: block; font: 400 12px var(--ui); color: var(--ink-3); }
+  .fee-more { margin: 2px 0 10px; padding: 0; border: 0; background: none; font: 500 13.5px/1.4 var(--ui); color: var(--lagune); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .fee-more:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+
+  @media (max-width: 720px) {
+    .fee-price { font-size: 19px; }
+  }
+</style>

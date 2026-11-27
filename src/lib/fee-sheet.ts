@@ -1,0 +1,260 @@
+import type { ProviderStrings } from '../i18n/provider-types';
+import { dataText } from '../i18n/translate';
+import type { Provider } from '../schema/provider';
+import { FEE_DIRECTIONS } from '../schema/constants';
+import { methodKey } from './offer-match';
+import { bandText, limitText, rateText } from './site-format';
+import type { FeeBlock, FeeChip, FeeCountry, FeePriceLine, FeeSection } from './fee-sheet-types';
+import type { Lookups } from './site-types';
+
+type Fee = Provider['fees'][number];
+type Origin = NonNullable<Fee['card_origin']>;
+
+/** What the cards need besides the fees, and the monetary union every country shares. */
+interface SheetContext {
+  provider: Provider;
+  lookups: Lookups;
+  strings: ProviderStrings;
+  union: string | undefined;
+  /** The provider own brand goes without a chip only when it names a single method. */
+  ownAlone: boolean;
+}
+
+/** Sort key, cheapest first: free, then percentage, then fixed amount alone. */
+interface Cost {
+  rank: number;
+  percent: number;
+  fixed: number;
+  currency: string | undefined;
+}
+
+/** Payer, VAT and note a whole group of fees shares; what is already said higher up is left out. */
+interface Lift {
+  payer: Fee['payer'];
+  vat: boolean | undefined;
+  note: string | undefined;
+}
+
+/** One fee before the methods at the same rate are put on one line. */
+interface Entry {
+  key: string;
+  chip: FeeChip | null;
+  /** Where a branded card or another method comes from, when the chip does not say it. */
+  origin: Origin | undefined;
+  rate: string;
+  limits: string;
+  sentences: string[];
+  cost: Cost;
+  tiered: boolean;
+}
+
+const NOTHING: Lift = { payer: undefined, vat: undefined, note: undefined };
+
+/**
+ * Fees by direction in the schema order, one card per country in coverage order. In a card,
+ * the methods at the same rate share one line, conditions are written under it, and each plan
+ * forms its own block. Whatever a direction or a country shares is said once, above.
+ */
+export function feeSections(provider: Provider, lookups: Lookups, strings: ProviderStrings): FeeSection[] {
+  const sections: FeeSection[] = [];
+
+  for (const direction of FEE_DIRECTIONS) {
+    const fees = provider.fees.filter((fee) => fee.direction === direction);
+
+    if (fees.length === 0) {
+      continue;
+    }
+
+    const own = distinct(fees.filter((fee) => fee.method.brand === provider.slug).map((fee) => methodKey(fee.method)));
+    const context: SheetContext = { provider, lookups, strings, union: sharedUnion(fees, lookups), ownAlone: own.length === 1 };
+    const lift = sharedLift(fees, NOTHING);
+    const plans = distinct(fees.map((fee) => fee.plan ?? null));
+    const plan = plans.length === 1 ? (plans[0] ?? null) : null;
+    const shared = sentences([plan === null ? undefined : strings.fees.plan(dataText(strings.locale, plan)), ...liftTexts(lift, context)]);
+    const cards = countryOrder(fees, provider).map((country) => countryCard(country, fees, { lift, single: plan !== null }, context));
+
+    sections.push({ direction, shared, cards });
+  }
+
+  return sections;
+}
+
+function sharedUnion(fees: Fee[], lookups: Lookups): string | undefined {
+  const unions = distinct(fees.map((fee) => lookups.unions.get(fee.country)));
+
+  return unions.length === 1 ? unions[0] : undefined;
+}
+
+/** What every fee shares and is not said by `above` yet. */
+function sharedLift(fees: Fee[], above: Lift): Lift {
+  return {
+    payer: above.payer === undefined ? shared(fees, (fee) => fee.payer) : undefined,
+    vat: above.vat === undefined ? shared(fees, (fee) => fee.vat_included) : undefined,
+    note: above.note === undefined ? shared(fees, (fee) => fee.note) : undefined,
+  };
+}
+
+function liftTexts(lift: Lift, context: SheetContext): string[] {
+  const { fees, locale } = context.strings;
+
+  return [
+    lift.payer === undefined ? '' : fees.payers[lift.payer],
+    lift.vat === undefined ? '' : lift.vat ? fees.vatIncluded : fees.vatExcluded,
+    lift.note === undefined ? '' : dataText(locale, lift.note),
+  ].filter((text) => text !== '');
+}
+
+/** One row per country, in the order of the coverage table; a country it lacks comes after. */
+function countryOrder(fees: Fee[], provider: Provider): string[] {
+  const countries = distinct(fees.map((fee) => fee.country));
+  const covered = distinct(provider.coverage.map((entry) => entry.country)).filter((country) => countries.includes(country));
+
+  return [...covered, ...countries.filter((country) => !covered.includes(country))];
+}
+
+/** A country with a single fee keeps its conditions on the line rather than above it. */
+function countryCard(country: string, all: Fee[], section: { lift: Lift; single: boolean }, context: SheetContext): FeeCountry {
+  const fees = all.filter((fee) => fee.country === country);
+  const own = fees.length > 1 ? sharedLift(fees, section.lift) : NOTHING;
+  const said = merge(section.lift, own);
+  const plans = section.single ? [null] : distinct([...(fees.some((fee) => fee.plan === undefined) ? [null] : []), ...fees.map((fee) => fee.plan ?? null)]);
+  const blocks: FeeBlock[] = plans.map((plan) => ({
+    plan: plan === null ? null : dataText(context.strings.locale, plan),
+    lines: priceLines(fees.filter((fee) => section.single || (fee.plan ?? null) === plan).map((fee) => entry(fee, said, context)), context),
+  }));
+
+  return { country, common: sentences(liftTexts(own, context)), blocks };
+}
+
+function merge(above: Lift, below: Lift): Lift {
+  return { payer: above.payer ?? below.payer, vat: above.vat ?? below.vat, note: above.note ?? below.note };
+}
+
+function entry(fee: Fee, said: Lift, context: SheetContext): Entry {
+  const { strings } = context;
+  const own = context.ownAlone && fee.method.brand === context.provider.slug;
+  const plain = fee.method.kind === 'card' && fee.method.brand === undefined;
+  const chip: FeeChip | null = own ? null : plain ? { kind: 'card', label: cardLabel(fee.card_origin, context) } : { kind: 'method', method: fee.method };
+  const left: Lift = {
+    payer: said.payer === undefined ? fee.payer : undefined,
+    vat: said.vat === undefined ? fee.vat_included : undefined,
+    note: said.note === undefined ? fee.note : undefined,
+  };
+
+  const rate = rateText(fee, strings);
+  const limits = [bandText(fee, strings), limitText(fee, strings)].filter((part) => part !== '').join(', ');
+  const texts = liftTexts(left, context);
+
+  const origin = plain ? undefined : fee.card_origin;
+
+  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, cost: cost(fee), tiered: fee.band !== undefined };
+}
+
+/** A fee shown as free (no amount, or zero) ranks first, as `rateText` says it. */
+function cost(fee: Fee): Cost {
+  const percent = fee.percent ?? 0;
+  const fixed = fee.fixed?.amount ?? 0;
+  const rank = percent === 0 && fixed === 0 ? 0 : fee.percent !== undefined && percent > 0 ? 1 : 2;
+
+  return { rank, percent, fixed, currency: fee.fixed?.currency };
+}
+
+/** Fixed amounts are compared only in the same currency; otherwise the data order stays. */
+function cheaper(a: Cost, b: Cost): number {
+  if (a.rank !== b.rank || a.percent !== b.percent) {
+    return a.rank - b.rank || a.percent - b.percent;
+  }
+
+  return a.currency === b.currency ? a.fixed - b.fixed : 0;
+}
+
+/** A card without brand is named by where it comes from, and by the monetary union when there is one. */
+function cardLabel(origin: Origin | undefined, context: SheetContext): string {
+  const { strings, union } = context;
+
+  if (origin === undefined) {
+    return strings.methods.card;
+  }
+
+  if (union === undefined || origin === 'local') {
+    return strings.fees.cardChips[origin];
+  }
+
+  return origin === 'regional' ? strings.fees.unionCard(union) : strings.fees.outsideUnionCard(union);
+}
+
+/** The cards of a branded line, said in the plural: `International cards.` */
+function originText(origin: Origin, context: SheetContext): string {
+  const { strings, union } = context;
+
+  if (union === undefined || origin === 'local') {
+    return strings.fees.cardOrigins[origin];
+  }
+
+  return origin === 'regional' ? strings.fees.unionCards(union) : strings.fees.outsideUnionCards(union);
+}
+
+/**
+ * The fees at the same rate, conditions and origin share one line, cheapest line first, ties in
+ * data order. A tiered schedule keeps its band order. A branded card says where it comes from,
+ * unless a card of the same line already does.
+ */
+function priceLines(entries: Entry[], context: SheetContext): FeePriceLine[] {
+  const tiered = entries.some((item) => item.tiered);
+  const ordered = tiered ? entries : [...entries].sort((a, b) => cheaper(a.cost, b.cost));
+  const told = (item: Entry): Origin | null => originTold(item, entries, context);
+  const keys = distinct(ordered.map((item) => JSON.stringify([item.key, told(item)])));
+
+  return keys.map((key) => {
+    const group = entries.filter((item) => JSON.stringify([item.key, told(item)]) === key);
+    const first = group[0] as Entry;
+    const chips = distinctBy(group.flatMap((item) => (item.chip === null ? [] : [item.chip])), chipKey);
+    const origin = told(first);
+
+    return { chips, rate: first.rate, limits: first.limits, note: sentences([origin === null ? undefined : originText(origin, context), ...first.sentences]) };
+  });
+}
+
+/**
+ * The origin a branded method must state, `null` when none: the methods of two different origins
+ * at the same rate then go on two lines, so each origin sentence names its own cards.
+ */
+function originTold(item: Entry, entries: Entry[], context: SheetContext): Origin | null {
+  if (item.chip?.kind !== 'method' || item.origin === undefined) {
+    return null;
+  }
+
+  const label = cardLabel(item.origin, context);
+  const said = entries.some((other) => other.key === item.key && other.chip?.kind === 'card' && other.chip.label === label);
+
+  return said ? null : item.origin;
+}
+
+function chipKey(chip: FeeChip): string {
+  return chip.kind === 'card' ? `card:${chip.label}` : methodKey(chip.method);
+}
+
+/** Each text as a sentence, joined: `VAT excluded. First month free.` */
+function sentences(texts: (string | undefined)[]): string {
+  return texts
+    .filter((text): text is string => text !== undefined && text !== '')
+    .map((text) => (/[.!?…]$/.test(text) ? text : `${text}.`))
+    .join(' ');
+}
+
+/** The value every fee has, `undefined` when one differs or none states it. */
+function shared<T>(fees: Fee[], read: (fee: Fee) => T | undefined): T | undefined {
+  const values = distinct(fees.map(read));
+
+  return values.length === 1 ? values[0] : undefined;
+}
+
+function distinct<T>(values: T[]): T[] {
+  return [...new Set(values)];
+}
+
+function distinctBy<T>(values: T[], key: (value: T) => string): T[] {
+  const seen = new Set<string>();
+
+  return values.filter((value) => (seen.has(key(value)) ? false : (seen.add(key(value)), true)));
+}

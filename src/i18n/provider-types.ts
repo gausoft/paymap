@@ -1,4 +1,5 @@
 import type { CAPABILITY_KINDS, CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { MethodFamily } from '../lib/site-types';
 import type { Locale } from './locales';
 
 type Names<T extends readonly string[]> = Readonly<Record<T[number], string>>;
@@ -72,7 +73,8 @@ export interface CoverageStrings {
   readonly collect: string;
   readonly send: string;
   readonly methods: string;
-  readonly currency: string;
+  /** Title of each family of methods in a country row, when the sheet has several. */
+  readonly families: Readonly<Record<MethodFamily, string>>;
   readonly unknown: string;
   /** Shown once above the table when every country uses the same currency. */
   readonly singleCurrency: (code: string, name: string) => string;
@@ -85,18 +87,18 @@ export interface CoverageStrings {
 export interface FeeStrings {
   /** Badge of a direction: how many countries it has fees for. */
   readonly countries: (count: number) => string;
-  readonly country: string;
-  readonly method: string;
-  readonly fee: string;
   readonly plan: (plan: string) => string;
-  /** Tab of the fees the source gives outside any plan. */
-  readonly noPlan: string;
-  /** Read before a footnote number by screen readers, so it is not taken for part of the value. */
-  readonly noteMark: string;
-  /** Column of regional cards when every country of the grid shares a monetary union. */
+  /** Button that unfolds the fees of a country beyond the first ones. */
+  readonly more: (count: number) => string;
+  readonly less: string;
+  /** Regional cards when every country of the direction shares a monetary union. */
   readonly unionCards: (union: string) => string;
-  /** International cards, said as cards from outside the monetary union the tab's countries share. */
+  /** International cards, said as cards from outside the monetary union the countries share. */
   readonly outsideUnionCards: (union: string) => string;
+  /** The chip of a card without brand, in the singular: `Local card`. */
+  readonly cardChips: Names<typeof CARD_ORIGINS>;
+  readonly unionCard: (union: string) => string;
+  readonly outsideUnionCard: (union: string) => string;
   readonly free: string;
   readonly min: string;
   readonly max: string;
