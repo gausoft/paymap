@@ -53,4 +53,105 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   'RCCM number and a copy': 'Numéro RCCM et une copie',
   'IFU tax number and a copy': 'Numéro fiscal IFU et une copie',
   'Identity document of the manager': 'Pièce d’identité du dirigeant',
+
+  "Payment gateway with public pricing for 12 African countries, including Nigeria, Ghana, Kenya, South Africa, Cameroon, Cote d'Ivoire and Senegal. Accepts cards, bank transfers and mobile money, and sends transfers to bank and mobile money accounts.":
+    "Passerelle de paiement aux tarifs publics dans 12 pays africains, dont le Nigeria, le Ghana, le Kenya, l’Afrique du Sud, le Cameroun, la Côte d’Ivoire et le Sénégal. Accepte les cartes, les virements bancaires et le mobile money, et envoie des fonds vers des comptes bancaires et mobile money.",
+  "Local transactions, all payment methods: 1.4% transaction fee plus 0.6% platform fee. Transaction fees are subject to 7.5% VAT.":
+    "Transactions locales, tous moyens de paiement : 1,4 % de frais de transaction plus 0,6 % de frais de plateforme. Les frais de transaction sont soumis à une TVA de 7,5 %.",
+  "Transaction fees are subject to 7.5% VAT.":
+    "Les frais de transaction sont soumis à une TVA de 7,5 %.",
+  "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.":
+    "Tranche jusqu’à 5 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %.",
+  "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.":
+    "Tranche de 5 001 à 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %.",
+  "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.":
+    "Tranche au-delà de 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %.",
+  "Wallets and mobile money.":
+    "Portefeuilles et mobile money.",
+  "ACH/EFT.":
+    "ACH/EFT (virement bancaire).",
+  "Voucher, listed under wallets and mobile money.":
+    "Bon d’achat, classé avec les portefeuilles et le mobile money.",
+  "Transfers below TZS 40,000.":
+    "Envois de moins de 40 000 TZS.",
+  "Transfers from TZS 40,000 and above.":
+    "Envois à partir de 40 000 TZS.",
+  "Transfers below UGX 125,000.":
+    "Envois de moins de 125 000 UGX.",
+  "Transfers from UGX 125,000 and above.":
+    "Envois à partir de 125 000 UGX.",
+  "Zamtel Money.":
+    "Zamtel Money.",
+  "Transfers from XOF 1 to XOF 49.9 million.":
+    "Envois de 1 XOF à 49,9 millions de XOF.",
+  "Transfers from XOF 50 million and above.":
+    "Envois à partir de 50 millions de XOF.",
+  "Test and live modes are switched from the dashboard settings.":
+    "Le passage entre mode test et mode réel se fait dans les réglages du tableau de bord.",
+  "Linked as API Status from the pricing page.":
+    "Liée sous le nom « API Status » depuis la page des tarifs.",
+  "Payment gateway for businesses in Nigeria, Ghana, Kenya, South Africa, Cote d'Ivoire and Egypt. Accepts cards, bank transfers, USSD, mobile money and M-PESA depending on the country, with transfers to bank and mobile money accounts.":
+    "Passerelle de paiement pour les entreprises au Nigeria, au Ghana, au Kenya, en Afrique du Sud, en Côte d’Ivoire et en Égypte. Accepte selon le pays les cartes, les virements bancaires, l’USSD, le mobile money et M-PESA, avec des envois vers des comptes bancaires et mobile money.",
+  "International rate stated as including Apple Pay.":
+    "Taux international indiqué comme incluant Apple Pay.",
+  "Meeza cards.":
+    "Cartes Meeza.",
+  "Mastercard, Visa and American Express cards.":
+    "Cartes Mastercard, Visa et American Express.",
+  "USD transactions, via Mastercard, Visa and American Express cards.":
+    "Transactions en USD, par cartes Mastercard, Visa et American Express.",
+  "USD transactions.":
+    "Transactions en USD.",
+  "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.":
+    "Tous les canaux locaux. Plafonné à 2 000 NGN ; les frais fixes de 100 NGN ne s’appliquent pas aux transactions de moins de 2 500 NGN.",
+  "Mastercard, Visa and Verve cards.":
+    "Cartes Mastercard, Visa et Verve.",
+  "American Express cards.":
+    "Cartes American Express.",
+  "USD transactions, via Mastercard, Visa and Verve cards.":
+    "Transactions en USD, par cartes Mastercard, Visa et Verve.",
+  "USD transactions, via American Express cards.":
+    "Transactions en USD, par cartes American Express.",
+  "Dedicated Virtual Accounts.":
+    "Comptes virtuels dédiés.",
+  "Educational institutions":
+    "Établissements d’enseignement",
+  "Schools and school management platforms, after notifying Paystack.":
+    "Écoles et plateformes de gestion scolaire, après en avoir informé Paystack.",
+  "Flat fee for all payment methods other than local cards.":
+    "Frais fixes pour tous les moyens de paiement autres que les cartes locales.",
+  "The page states this rate for local transactions without naming the channel; EFT has its own rate.":
+    "La page donne ce taux pour les transactions locales sans préciser le canal ; l’EFT a son propre taux.",
+  "EFT.":
+    "EFT (virement bancaire).",
+  "Per successful transfer.":
+    "Par envoi réussi.",
+  "Per successful transfer, band KES 10 to KES 1,500.":
+    "Par envoi réussi, tranche de 10 à 1 500 KES.",
+  "Per successful transfer, band KES 1,501 to KES 20,000.":
+    "Par envoi réussi, tranche de 1 501 à 20 000 KES.",
+  "Per successful transfer, band above KES 20,001.":
+    "Par envoi réussi, tranche au-delà de 20 001 KES.",
+  "Per successful transfer, band NGN 5,000 and below. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.":
+    "Par envoi réussi, tranche jusqu’à 5 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus.",
+  "Per successful transfer, band NGN 5,001 to NGN 50,000. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.":
+    "Par envoi réussi, tranche de 5 001 à 50 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus.",
+  "Per successful transfer, band above NGN 50,000. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.":
+    "Par envoi réussi, tranche au-delà de 50 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus.",
+  "Charged per transfer, failed or successful.":
+    "Facturé par envoi, réussi ou échoué.",
+  "A new account starts in test mode immediately after sign-up.":
+    "Un nouveau compte démarre en mode test dès l’inscription.",
+  "Starter Business type: identification, BVN and a personal bank account number, all in the same name (Nigeria).":
+    "Type « Starter Business » : pièce d’identité, BVN et numéro de compte bancaire personnel, tous au même nom (Nigeria).",
+  "Nigeria, Starter Business. Registered businesses provide CAC documents that vary by registration type.":
+    "Nigeria, « Starter Business ». Les entreprises immatriculées fournissent des documents CAC qui varient selon le type d’immatriculation.",
+  "Government-issued identification":
+    "Pièce d’identité officielle",
+  "Bank Verification Number (BVN)":
+    "Numéro de vérification bancaire (BVN)",
+  "Personal bank account number":
+    "Numéro de compte bancaire personnel",
+  "Contact and business owner information":
+    "Coordonnées et informations sur le dirigeant",
 };
