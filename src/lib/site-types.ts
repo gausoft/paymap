@@ -1,4 +1,5 @@
 import type { Provider } from '../schema/provider';
+import type { Country } from '../schema/reference';
 import type { MethodKind } from './offer-types';
 
 /** Names to display for the identifiers used in data files. */
@@ -7,6 +8,8 @@ export interface Lookups {
   currencies: Map<string, string>;
   brands: Map<string, string>;
   regulators: Map<string, string>;
+  /** Country code to its monetary union, for the countries that belong to one. */
+  unions: Map<string, NonNullable<Country['monetary_union']>>;
   /** Square logo of a provider, as a site path, when one is published. */
   marks: Map<string, string>;
   /** Logo of a payment brand for its round badge, when one is published. */
@@ -40,17 +43,62 @@ export interface SourceLink {
 }
 
 /** One line of a provider page: a value with its source, or `null` when no source publishes it. */
+export type Pill = 'good' | 'plain' | 'bad';
+
 export interface Fact {
   label: string;
   value: string | null;
+  /** The value as a pill: green with a check for good news, red for bad news, plain otherwise. */
+  pill?: Pill;
+  /** Address the value opens, shown as a link like the sources. */
+  href?: string;
   source?: string;
   note?: string;
 }
 
-/** Fees of one direction (collection, payout...). */
+/** Fees of one direction (collection, payout...), one tab per plan. */
 export interface FeeGroup {
   direction: Provider['fees'][number]['direction'];
-  fees: Array<Provider['fees'][number]>;
+  count: number;
+  tabs: FeeTab[];
+}
+
+/** One plan of a direction: a grid of countries by method, with what all its fees share said once. */
+export interface FeeTab {
+  /** Tab label: the plan, or the label for fees outside any plan. */
+  label: string;
+  columns: FeeColumn[];
+  rows: FeeGridRow[];
+  /** Plan, payer and VAT when every fee of the tab has the same one, on one line. */
+  common: string;
+  /** The note every fee of the tab shares, or `null`. */
+  note: string | null;
+  /** Notes that differ between fees, numbered from 1 in the order they first appear. */
+  footnotes: string[];
+}
+
+/** A method column, with the payer or VAT all its fees share when the tab does not. */
+export interface FeeColumn {
+  label: string;
+  detail: string;
+  /** Footnote every fee of the column shares, marked once on its title. */
+  marks: number[];
+}
+
+/** One country of the grid, in the order of the coverage table. */
+export interface FeeGridRow {
+  country: string;
+  /** Footnotes that apply to every fee of the row, marked once on the country. */
+  marks: number[];
+  /** One list per column: empty when the source gives no fee for it, several for tiers. */
+  cells: FeeLine[][];
+}
+
+export interface FeeLine {
+  text: string;
+  /** Band, and payer or VAT when they vary within the tab. */
+  detail: string;
+  marks: number[];
 }
 
 /** One country of the coverage table, merged from every entry the data has for it. */

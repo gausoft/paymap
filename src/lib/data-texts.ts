@@ -19,7 +19,7 @@ export function displayedTexts(provider: Provider): string[] {
   const facts = [
     integration.public_docs, integration.sandbox, integration.webhook_signature, integration.official_sdks,
     integration.public_pricing, integration.status_page,
-    onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
+    onboarding.signup, onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
   ];
 
   for (const fact of facts) {

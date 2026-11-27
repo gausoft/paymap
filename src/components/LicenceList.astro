@@ -1,12 +1,15 @@
 ---
-import CountryFlag from './CountryFlag.astro';
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { formatDate } from '../lib/site-format';
+import { flagUrl, formatDate } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 
+/**
+ * One row per licence: the country with its flag, the licence, then who granted it to whom. A
+ * licence held by a partner names the partner first.
+ */
 interface Props {
   locale: Locale;
   provider: Provider;
@@ -21,10 +24,20 @@ const strings = providerStrings(locale);
   {
     provider.licences.map((licence) => (
       <li>
-        <CountryFlag locale={locale} code={licence.country} />
+        <span class="licence-country">
+          <img class="flag" src={flagUrl(licence.country)} alt="" />
+          {countryName(locale, licence.country)}
+        </span>
         <span class="licence-body">
-          <strong>{strings.licenceTypes[licence.type]}{licence.number !== undefined && ` · ${licence.number}`}</strong>
-          <span class="muted">{lookups.regulators.get(licence.regulator) ?? licence.regulator} · {strings.licences.holder(licence.holder)}</span>
+          <span class="licence-type">
+            <span class="chip">{licence.partner === true ? strings.licences.partner(strings.licenceTypes[licence.type]) : strings.licenceTypes[licence.type]}</span>
+            {licence.partner === true && <strong>{licence.holder}</strong>}
+            {licence.number !== undefined && <span class="licence-number">{licence.number}</span>}
+          </span>
+          <span class="muted licence-by">
+            {lookups.regulators.get(licence.regulator) ?? licence.regulator}
+            {licence.partner !== true && ` · ${strings.licences.holder(licence.holder)}`}
+          </span>
         </span>
       </li>
     ))
@@ -32,8 +45,12 @@ const strings = providerStrings(locale);
   {
     provider.not_found_in.map((absence) => (
       <li>
+        <span class="licence-country">
+          {absence.country !== undefined && <img class="flag" src={flagUrl(absence.country)} alt="" />}
+          {absence.country !== undefined && countryName(locale, absence.country)}
+        </span>
         <span class="licence-body">
-          <span>
+          <span class="muted">
             {strings.licences.notFound(
               lookups.regulators.get(absence.regulator) ?? absence.regulator,
               absence.country === undefined ? undefined : countryName(locale, absence.country),
@@ -48,8 +65,16 @@ const strings = providerStrings(locale);
 
 <style>
   .licences { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-  .licences li { display: flex; gap: 12px; padding: 14px 0; align-items: flex-start; }
-  .licences li + li { box-shadow: 0 -1px 0 var(--sable-creux); }
-  .licences :global(.tip-host) { margin-top: 3px; }
-  .licence-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+  .licences li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 16px; padding: 12px 0; align-items: start; }
+  .licences li + li { border-top: 1px solid var(--sable-creux); }
+  .licence-country { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; white-space: nowrap; }
+  .licence-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
+  .licence-type { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .licence-number { font: 500 13px/1.3 var(--mono); }
+  .licence-by { font-size: 14px; }
+
+  @media (max-width: 640px) {
+    .licences li { grid-template-columns: 1fr; gap: 6px; }
+    .licence-country:empty { display: none; }
+  }
 </style>

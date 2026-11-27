@@ -5,7 +5,7 @@ import type { Provider } from '../schema/provider';
 import { sourceGroups } from '../lib/site-sources';
 import ExternalIcon from './ExternalIcon.astro';
 
-/** The sources of a section, each listed once at its foot. */
+/** The sources of a section, each listed once at its foot, folded until the reader asks for them. */
 interface Props {
   locale: Locale;
   provider: Provider;
@@ -15,12 +15,14 @@ interface Props {
 const { locale, provider, keys } = Astro.props;
 const strings = providerStrings(locale);
 const groups = sourceGroups(provider, keys, locale);
+const count = groups.reduce((total, group) => total + group.links.length, 0);
 ---
 
 {
   groups.length > 0 && (
-    <p class="src source-recap">
-      <span class="source-recap-label">{strings.sourcesLabel}</span>
+    <details class="source-recap">
+      <summary class="src">{strings.sourcesCount(count)}</summary>
+      <p class="src source-list">
       {groups.map((group) => (
         <span class="source-group">
           {group.links.map((link) => (
@@ -33,13 +35,18 @@ const groups = sourceGroups(provider, keys, locale);
           <span>{group.observedAt}</span>
         </span>
       ))}
-    </p>
+      </p>
+    </details>
   )
 }
 
 <style>
-  .source-recap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 16px 0 0; padding-top: 12px; box-shadow: 0 -1px 0 var(--sable-creux); }
-  .source-recap-label { color: var(--ink-2); }
+  .source-recap { margin: 16px 0 0; padding-top: 10px; box-shadow: 0 -1px 0 var(--sable-creux); }
+  .source-recap summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; color: var(--ink-2); }
+  .source-recap summary::-webkit-details-marker { display: none; }
+  .source-recap summary::after { content: ''; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform 0.15s; }
+  .source-recap[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+  .source-list { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 8px 0 0; }
   .source-group { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; min-width: 0; }
   .source-group > span::before { content: '·'; margin-right: 10px; }
   .source-group a { display: inline-flex; align-items: center; max-width: 100%; min-width: 0; }

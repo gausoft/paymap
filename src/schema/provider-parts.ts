@@ -9,6 +9,7 @@ import {
   LICENCE_TYPES,
   METHOD_KINDS,
   SANDBOX_ACCESS,
+  SIGNUP_ROUTES,
   WEBHOOK_SIGNATURES,
 } from './constants';
 import { countryCodeSchema as countryCode, currencyCodeSchema as currencyCode, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
@@ -55,6 +56,8 @@ export const licenceSchema = z.strictObject({
   number: z.string().min(1).optional(),
   /** The entity name exactly as it appears on the register. */
   holder: z.string().min(1),
+  /** The licence belongs to a partner the provider works under, as the provider's own terms name it. */
+  partner: z.boolean().optional(),
   note: z.string().min(1).optional(),
   source: sourceKeySchema,
 });
@@ -103,6 +106,7 @@ export const integrationSchema = z.strictObject({
 });
 
 export const onboardingSchema = z.strictObject({
+  signup: sourcedFact(z.enum(SIGNUP_ROUTES)).optional(),
   individuals_allowed: sourcedFact(z.boolean()).optional(),
   documents: sourcedFact(z.array(z.string().min(1))).optional(),
   days: sourcedFact(

@@ -56,7 +56,7 @@ export const FEE_DIRECTIONS = [
 ] as const;
 
 /** What a provider lets a merchant do besides collecting and paying out. */
-export const CAPABILITY_KINDS = ['refund', 'payout_reversal'] as const;
+export const CAPABILITY_KINDS = ['bulk_payout', 'refund', 'payout_reversal'] as const;
 
 export const CARD_ORIGINS = ['local', 'regional', 'international'] as const;
 
@@ -73,6 +73,9 @@ export const LICENCE_TYPES = [
 ] as const;
 
 export const SANDBOX_ACCESS = ['self_serve', 'after_kyc', 'none'] as const;
+
+/** How a merchant asks for an account: `online` on its own, `on_request` by contacting the provider first. */
+export const SIGNUP_ROUTES = ['online', 'on_request'] as const;
 
 /** `shared_secret`: a static secret echoed in a header, not a signature of the payload. */
 export const WEBHOOK_SIGNATURES = ['hmac', 'asymmetric', 'shared_secret', 'ip_allowlist', 'none'] as const;
