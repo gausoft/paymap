@@ -2,12 +2,12 @@
   "slug": "wave",
   "name": "Wave",
   "status": "verified",
-  "verified_at": "2026-11-19",
+  "verified_at": "2026-11-27",
   "families": [
     "wallet"
   ],
   "website": "https://www.wave.com",
-  "summary": "Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
+  "summary": "Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
   "sources": {
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
@@ -26,8 +26,249 @@
       "kind": "official_docs",
       "observed_at": "2026-11-19",
       "note": "Webhooks can be authenticated with a shared secret sent as a bearer token, or with an HMAC-SHA256 signing secret in the Wave-Signature header (recommended). No separate sandbox is described; a test event can be sent from the Business Portal."
+    },
+    "terms-sn": {
+      "url": "https://www.wave.com/fr/terms_wdf_sn/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "note": "Wave terms of use for Senegal, offered by Wave Digital Finance SA. Article 4 lists merchant payment and e-commerce in Senegal among the services. No fees are stated."
+    },
+    "terms-ci": {
+      "url": "https://www.wave.com/fr/terms_orabank_ci/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "note": "Wave terms of use for Cote d'Ivoire, service provided by Orabank Cote d'Ivoire with Wave Cote d'Ivoire SA as technical partner. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+    },
+    "terms-ml": {
+      "url": "https://www.wave.com/fr/terms_uba_ml/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "note": "Wave terms of use for Mali, service provided by UBA Mali with Wave SA as partner. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+    },
+    "terms-bf": {
+      "url": "https://www.wave.com/fr/terms_uba_bf/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "note": "Wave terms of use for Burkina Faso, service provided by UBA Burkina with Wave Mobile Money SA as partner. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+    },
+    "terms-ne": {
+      "url": "https://www.wave.com/fr/terms_ecobank_ne/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "note": "Wave terms of use for Niger, e-money issued by Ecobank Niger SA and distributed by Wave Mobile Money SA. Article 4.1 lists merchant payment and e-commerce (online payment) among the services. No fees are stated."
+    },
+    "business-page": {
+      "url": "https://www.wave.com/fr/business/",
+      "kind": "official_page",
+      "observed_at": "2026-11-27",
+      "confidence": "low",
+      "note": "Wave Business page. States that the first 20,000 CFA of payments received each day are free for the merchant, then 1%, and free for customers; bulk payments cost 1% for the sender and are free for the recipient. It names no country. No fees are stated for the checkout API, collections or withdrawals."
     }
   },
+  "coverage": [
+    {
+      "country": "SN",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "terms-sn"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "terms-ci"
+    },
+    {
+      "country": "ML",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "terms-ml"
+    },
+    {
+      "country": "BF",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "terms-bf"
+    },
+    {
+      "country": "NE",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "terms-ne"
+    }
+  ],
+  "fees": [
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Wave Business app",
+      "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Bulk payments",
+      "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Wave Business app",
+      "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Bulk payments",
+      "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Wave Business app",
+      "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Bulk payments",
+      "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Wave Business app",
+      "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Bulk payments",
+      "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Wave Business app",
+      "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "payer": "merchant",
+      "plan": "Bulk payments",
+      "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "source": "business-page"
+    }
+  ],
   "integration": {
     "public_docs": {
       "value": true,

@@ -5,12 +5,14 @@
 export const DATA_FR: Readonly<Record<string, string>> = {
   "Payment aggregator operated by Open SI, registered in Benin. Accepts mobile money and cards in XOF; its pricing page lists Benin, Togo, Cote d'Ivoire, Senegal, Niger and Burkina Faso, with rates that depend on the plan.":
     'Agrégateur de paiement exploité par Open SI, société immatriculée au Bénin. Accepte le mobile money et les cartes en XOF ; sa page de tarifs liste le Bénin, le Togo, la Côte d’Ivoire, le Sénégal, le Niger et le Burkina Faso, avec des taux qui dépendent de la formule.',
-  'Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Its developer docs describe API access with a Wave Business account, a checkout API and webhooks.':
-    'Service de mobile money. Wave Digital Finance figure comme établissement de monnaie électronique au Sénégal. Sa documentation développeur décrit un accès API avec un compte Wave Business, une API de paiement et des webhooks.',
+  'Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.':
+    'Service de mobile money. Wave Digital Finance figure comme établissement de monnaie électronique au Sénégal. Wave Business accepte les paiements marchands ; sa documentation développeur décrit un accès API avec un compte Wave Business, une API de paiement et des webhooks.',
 
   'Appli mobile': 'Appli mobile',
   Integration: 'Intégration',
   TPE: 'TPE',
+  'Wave Business app': 'Appli Wave Business',
+  'Bulk payments': 'Paiements en masse',
 
   'Plan with a monthly subscription of 1,000 FCFA a month, first month free.': 'Formule avec un abonnement de 1 000 FCFA par mois, premier mois offert.',
   'UEMOA cards. Plan with a monthly subscription of 1,000 FCFA a month, first month free.': 'Cartes UEMOA. Formule avec un abonnement de 1 000 FCFA par mois, premier mois offert.',
@@ -32,6 +34,11 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   'Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.': 'Formule avec un abonnement de 9 900 FCFA HT par mois.',
   'UEMOA cards. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.': 'Cartes UEMOA. Formule avec un abonnement de 9 900 FCFA HT par mois.',
   'Cards issued outside UEMOA. Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.': 'Cartes émises hors UEMOA. Formule avec un abonnement de 9 900 FCFA HT par mois.',
+
+  'The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.':
+    'Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique.',
+  'Free for the recipient. The Wave Business page does not name the country this rate applies to.':
+    'Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique.',
 
   'Default payer per the docs fee page; the merchant can ask to bear the fees.': 'Payeur par défaut selon la page des frais de la documentation ; le marchand peut demander à prendre les frais à sa charge.',
   "Settlement to the merchant's mobile money account.": 'Versement sur le compte mobile money du marchand.',
