@@ -9,14 +9,15 @@ interface Props {
   width: number;
   cheapest: boolean;
   numbers: string;
+  currency: string;
 }
 
-const { row, width, cheapest, numbers } = Astro.props;
+const { row, width, cheapest, numbers, currency } = Astro.props;
 ---
 
 <div class="hero-fee">
   <HeroTile provider={row.provider} />
   <span class="hero-fee-name">{row.provider.name}</span>
   <span class="hero-fee-track"><i class:list={['hero-fee-bar', { 'is-cheapest': cheapest }]} style={`width:${width}%`}></i></span>
-  <span class="hero-fee-value">{formatAmount(row.fee, '', numbers)}</span>
+  <span class="hero-fee-value">{formatAmount(row.fee, currency, numbers)}</span>
 </div>

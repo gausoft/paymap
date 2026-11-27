@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { HOME_FR } from '../src/i18n/home-fr';
 import { quoteFee } from '../src/lib/fee-quote';
 import type { FeeRule } from '../src/lib/fee-quote-types';
-import { licenceLabel, pricedLabel } from '../src/lib/hero-format';
+import { licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../src/lib/hero-format';
 import type { FeeRow, HeroProvider } from '../src/lib/hero-types';
 import type { PointLevel, TransparencyPoint } from '../src/lib/transparency-types';
 import { TRANSPARENCY_POINTS } from '../src/lib/transparency-types';
@@ -32,6 +32,20 @@ describe('licenceLabel', () => {
 
   it('is empty without a licence', () => {
     expect(licenceLabel(STRINGS, provider([]), 'CI')).toBe('');
+  });
+});
+
+describe('sealText', () => {
+  const senegal = { country: 'SN', countryName: 'Sénégal', regulator: 'BCEAO', seal: { fill: '#f6b738', ink: '#512b1e' } };
+
+  it('reads the regulator alone in the chosen country and adds the country elsewhere', () => {
+    expect(sealText(provider([senegal]), 'SN')).toBe('BCEAO');
+    expect(sealText(provider([senegal]), 'CI')).toBe('BCEAO · Sénégal');
+  });
+
+  it('takes the regulator colours when they are recorded', () => {
+    expect(sealStyle(provider([senegal]), 'SN')).toBe('--seal-fill:#f6b738;--seal-ink:#512b1e');
+    expect(sealStyle(provider([{ country: 'SN', countryName: 'Sénégal', regulator: 'BCEAO' }]), 'SN')).toBe('');
   });
 });
 
@@ -70,5 +84,13 @@ describe('quoteFee', () => {
 
   it('is null when no rule applies', () => {
     expect(quoteFee(rules, 'SN', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toBeNull();
+  });
+});
+
+describe('orderedPoints', () => {
+  it('puts what the provider publishes first and what it lacks last, in the index order', () => {
+    const points = { ...POINTS, sandbox: 'yes', pricing: 'yes', webhooks: 'partial' } as const;
+
+    expect(orderedPoints(points)).toEqual(['sandbox', 'pricing', 'webhooks', 'docs', 'sdks', 'status']);
   });
 });

@@ -1,4 +1,5 @@
 import type { MethodKind } from '../lib/offer-types';
+import type { TransparencyPoint } from '../lib/transparency-types';
 
 /** Every string of the home page. One dictionary per locale implements it. */
 export interface HomeStrings {
@@ -73,17 +74,12 @@ export interface HeroPickerStrings {
   readonly licensed: string;
   /** A licence granted in another country than the one chosen: `{regulator}` and `{country}`. */
   readonly licensedIn: string;
-  readonly index: string;
-  readonly outOf: string;
   readonly short: string;
-  readonly points: {
-    readonly docs: string;
-    readonly sandbox: string;
-    readonly webhooks: string;
-    readonly sdks: string;
-    readonly pricing: string;
-    readonly status: string;
-  };
+  /** Tooltip of the score: what the six points measure. */
+  readonly indexHint: string;
+  /** Visible chip labels, short; `points` names them in full for tooltips and screen readers. */
+  readonly pointsShort: TransparencyLabels;
+  readonly points: TransparencyLabels;
   readonly levels: { readonly yes: string; readonly partial: string; readonly no: string };
   /** `{amount}` is the payment, currency included. */
   readonly feesOn: string;
@@ -96,3 +92,6 @@ export interface HeroPickerStrings {
   /** Number format of the page: `fr-FR` writes 10 000 and 5,5. */
   readonly numbers: string;
 }
+
+/** One label per transparency point. */
+export type TransparencyLabels = Readonly<Record<TransparencyPoint, string>>;

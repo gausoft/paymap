@@ -46,6 +46,8 @@ const live = data.countries.length > 0;
 
 <script>
   import { HeroPicker } from '../../lib/hero-picker';
+  import { spotlight } from '../../lib/hero-spotlight';
 
   document.querySelectorAll<HTMLElement>('[data-hero]').forEach((root) => new HeroPicker(root));
+  document.querySelectorAll<HTMLElement>('[data-hero-featured]').forEach(spotlight);
 </script>

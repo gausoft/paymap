@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { keptMethod, methodGroups } from '../src/lib/hero-select';
+import { initialState, keptMethod, methodGroups } from '../src/lib/hero-select';
 import type { HeroData, HeroProvider } from '../src/lib/hero-types';
 import type { PointLevel, TransparencyPoint } from '../src/lib/transparency-types';
 import { TRANSPARENCY_POINTS } from '../src/lib/transparency-types';
@@ -53,5 +53,39 @@ describe('keptMethod', () => {
 
   it('falls back to the first method offered when the kind is missing', () => {
     expect(keptMethod(DATA, 'TG', 'card')).toBe('mobile_money');
+  });
+});
+
+describe('initialState', () => {
+  const priced = (slug: string, offers: string[], fees: HeroProvider['fees']): HeroProvider => ({ ...provider(slug, offers), fees });
+  const card = (country: string, percent: number): HeroProvider['fees'][number] => ({ country, kind: 'card', percent, observed: '2026-11-27' });
+  const base = {
+    countries: [{ code: 'CI', name: 'CI', currency: 'XOF' }],
+    methods: DATA.methods,
+    kinds: DATA.kinds,
+  };
+
+  it('opens on a fee card that compares two providers when the preferred choice prices only one', () => {
+    const providers = [
+      priced('alone', ['CI:mobile_money.wave', 'CI:card'], [{ country: 'CI', kind: 'mobile_money', percent: 1, observed: '2026-11-27' }, card('CI', 2)]),
+      priced('other', ['CI:card'], [card('CI', 3)]),
+    ];
+    const state = initialState({ ...base, providers }, DATA.initial);
+
+    expect(state).toMatchObject({ country: 'CI', methods: ['card'] });
+  });
+
+  it('keeps the preferred choice when it already compares two providers', () => {
+    const wave = { country: 'CI', kind: 'mobile_money' as const, percent: 1, observed: '2026-11-27' };
+    const providers = [priced('a', ['CI:mobile_money.wave'], [wave]), priced('b', ['CI:mobile_money.wave'], [wave])];
+
+    expect(initialState({ ...base, providers }, DATA.initial)).toEqual(DATA.initial);
+  });
+
+  it('keeps the preferred country when another country compares as many providers', () => {
+    const countries = [{ code: 'SN', name: 'SN', currency: 'XOF' }, ...base.countries];
+    const providers = [priced('a', ['SN:card', 'CI:card'], [card('SN', 2), card('CI', 2)]), priced('b', ['SN:card', 'CI:card'], [card('SN', 3), card('CI', 3)])];
+
+    expect(initialState({ ...base, countries, providers }, DATA.initial).country).toBe('CI');
   });
 });

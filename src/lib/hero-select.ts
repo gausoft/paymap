@@ -1,9 +1,12 @@
 import { quoteFee } from './fee-quote';
 import type { FeeRow, HeroData, HeroMethod, HeroProvider, HeroState, HeroView, MethodSource } from './hero-types';
 import { bestMatches, parseMethodKey } from './offer-match';
-import type { MethodChoice } from './offer-types';
+import { PROFILES, type MethodChoice } from './offer-types';
 
 const FEE_ROWS = 4;
+
+/** Providers the opening fee card should compare. */
+const COMPARED = 2;
 
 /**
  * Methods a visitor can pick in a country: those collected there by at least one provider,
@@ -85,25 +88,31 @@ function featured(rows: ReadonlyArray<{ provider: HeroProvider; fee: number | nu
 }
 
 /**
- * The state shown before any choice: the preferred one when it has providers, otherwise
- * the country and method with the most providers, so the picker never opens on an empty answer.
+ * The state shown before any choice: the preferred one when its fee card compares at least
+ * two providers, otherwise the country, method and profile whose fee card lists the most, so the
+ * picker opens on a comparison. A tie keeps the preferred country, then the first one found.
  */
 export function initialState(data: Omit<HeroData, 'initial'>, preferred: HeroState): HeroState {
   const full = { ...data, initial: preferred };
+  const priced = (state: HeroState): number => heroView(full, state).fees.length;
 
-  if (heroView(full, preferred).matches.length > 0) return preferred;
+  if (priced(preferred) >= COMPARED) return preferred;
 
-  let best = { ...preferred, profile: 'company' as const };
-  let most = heroView(full, best).matches.length;
+  let best = preferred;
+  let most = priced(preferred);
 
   for (const country of data.countries) {
     for (const method of methodsIn(full, country.code)) {
-      const state = { ...best, country: country.code, methods: [method.key] };
-      const count = heroView(full, state).matches.length;
+      for (const profile of PROFILES) {
+        const state = { ...preferred, country: country.code, methods: [method.key], profile };
+        const count = priced(state);
+        const more = count > most;
+        const tieAtHome = count === most && count > 0 && country.code === preferred.country && best.country !== preferred.country;
 
-      if (count > most) {
-        best = state;
-        most = count;
+        if (more || tieAtHome) {
+          best = state;
+          most = count;
+        }
       }
     }
   }
