@@ -1,13 +1,14 @@
 ---
 import { countryName } from '../../i18n/country-names';
 import CoverageList from '../CoverageList.astro';
+import EmptySection from './EmptySection.astro';
 import FactList from '../FactList.astro';
 import FeeTable from '../FeeTable.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
-import { catalogueStrings, localePath, providerStrings } from '../../i18n/translate';
+import { catalogueStrings, dataText, localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
 import { correctionUrl } from '../../lib/site-data';
 import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
@@ -28,16 +29,18 @@ const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
-const sections = [
-  { id: 'coverage', title: strings.sections.coverage, show: provider.coverage.length > 0 },
-  { id: 'fees', title: strings.sections.fees, show: provider.fees.length > 0 },
-  { id: 'integration', title: strings.sections.integration, show: true },
-  { id: 'onboarding', title: strings.sections.onboarding, show: true },
-  { id: 'licences', title: strings.sections.licences, show: provider.licences.length + provider.not_found_in.length > 0 },
-].filter((section) => section.show);
+const onboarding = onboardingFacts(provider, strings);
+const empty = {
+  coverage: provider.coverage.length === 0,
+  fees: provider.fees.length === 0,
+  onboarding: onboarding.every((fact) => fact.value === null),
+  integration: transparency.every((fact) => fact.value === null),
+  licences: provider.licences.length + provider.not_found_in.length === 0,
+};
+const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
 ---
 
-<Layout title={strings.title(provider.name)} description={provider.summary ?? strings.descriptionFallback(provider.name)}>
+<Layout title={strings.title(provider.name)} description={provider.summary === undefined ? strings.descriptionFallback(provider.name) : dataText(locale, provider.summary)}>
   <div class="wrap">
     <nav class="crumbs label" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
 
@@ -73,21 +76,35 @@ const sections = [
 
     <nav class="toc" data-section-tabs aria-label={strings.sectionsLabel}>{sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.title}</a>)}</nav>
 
-    {provider.coverage.length > 0 && (
-      <section id="coverage" class="card"><h2>{strings.sections.coverage}</h2><CoverageList locale={locale} provider={provider} lookups={lookups} /></section>
-    )}
-    {provider.fees.length > 0 && (
-      <section id="fees" class="card"><h2>{strings.sections.fees}</h2><FeeTable locale={locale} provider={provider} lookups={lookups} /></section>
-    )}
+    <section id="coverage" class="card">
+      <h2>{strings.sections.coverage}</h2>
+      {empty.coverage ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.coverage} /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
+    </section>
+    <section id="fees" class="card">
+      <h2>{strings.sections.fees}</h2>
+      {empty.fees ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
+    </section>
+    <section id="onboarding" class="card">
+      <h2>{strings.sections.onboarding}</h2>
+      {empty.onboarding ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.onboarding} /> : <FactList locale={locale} provider={provider} facts={onboarding} />}
+    </section>
     <section id="integration" class="card">
       <h2>{strings.sections.integration}</h2>
-      <p class="muted section-sub">{strings.integrationIntro}</p>
-      <FactList locale={locale} provider={provider} facts={transparency} />
+      {
+        empty.integration ? (
+          <EmptySection locale={locale} slug={provider.slug} section={strings.sections.integration} />
+        ) : (
+          <>
+            <p class="muted section-sub">{strings.integrationIntro}</p>
+            <FactList locale={locale} provider={provider} facts={transparency} />
+          </>
+        )
+      }
     </section>
-    <section id="onboarding" class="card"><h2>{strings.sections.onboarding}</h2><FactList locale={locale} provider={provider} facts={onboardingFacts(provider, strings)} /></section>
-    {provider.licences.length + provider.not_found_in.length > 0 && (
-      <section id="licences" class="card"><h2>{strings.sections.licences}</h2><LicenceList locale={locale} provider={provider} lookups={lookups} /></section>
-    )}
+    <section id="licences" class="card">
+      <h2>{strings.sections.licences}</h2>
+      {empty.licences ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.licences} /> : <LicenceList locale={locale} provider={provider} lookups={lookups} />}
+    </section>
   </div>
 </Layout>
 
