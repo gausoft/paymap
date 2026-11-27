@@ -72,7 +72,7 @@ function feeTab(fees: Fee[], plan: string | null, planCount: number, context: Gr
   return {
     label: plan === null ? strings.fees.noPlan : dataText(locale, plan),
     columns: columns.map((key, c) => ({
-      label: columnLabel(fees.find((fee) => columnKey(fee) === key) as Fee, fees, context),
+      ...columnName(fees.find((fee) => columnKey(fee) === key) as Fee, fees, context),
       detail: liftText(lifts.get(key) as Lift, strings),
       marks: marks[c] ?? [],
     })),
@@ -174,34 +174,41 @@ function gridRow(fees: Fee[], country: string, columns: string[], line: (fee: Fe
  * from, and names the monetary union when every country of the tab belongs to the same one.
  * Another method with a card origin (Apple Pay at the international rate) keeps its own name first.
  */
-function columnLabel(fee: Fee, fees: Fee[], context: GridContext): string {
-  const { provider, lookups, strings } = context;
+function columnName(fee: Fee, fees: Fee[], context: GridContext): { label: string; method: Fee['method']; origin: string; own: boolean } {
+  const ownColumns = distinct(fees.filter((entry) => entry.method.brand === context.provider.slug).map(columnKey));
+  const own = fee.method.brand === context.provider.slug && ownColumns.length === 1;
+  const origin = fee.card_origin === undefined ? '' : originLabel(fee.card_origin, fees, context);
 
-  const ownColumns = distinct(fees.filter((entry) => entry.method.brand === provider.slug).map(columnKey));
+  return { label: own ? context.strings.fees.fee : columnLabel(fee, origin, context), method: fee.method, origin, own };
+}
 
-  if (fee.method.brand === provider.slug && ownColumns.length === 1) {
-    return strings.fees.fee;
-  }
+function columnLabel(fee: Fee, origin: string, context: GridContext): string {
+  const { lookups, strings } = context;
 
   if (fee.card_origin === undefined) {
     return methodName(fee.method, lookups, strings);
   }
 
   const brand = fee.method.brand === undefined ? undefined : lookups.brands.get(fee.method.brand);
-  const unions = distinct(fees.map((entry) => lookups.unions.get(entry.country)));
-  const union = unions.length === 1 ? unions[0] : undefined;
-  const origin =
-    union === undefined || fee.card_origin === 'local'
-      ? strings.fees.cardOrigins[fee.card_origin]
-      : fee.card_origin === 'regional'
-        ? strings.fees.unionCards(union)
-        : strings.fees.outsideUnionCards(union);
 
   if (fee.method.kind !== 'card') {
     return `${methodName(fee.method, lookups, strings)} · ${origin}`;
   }
 
   return brand === undefined ? origin : `${brand} · ${origin}`;
+}
+
+function originLabel(cardOrigin: NonNullable<Fee['card_origin']>, fees: Fee[], context: GridContext): string {
+  const { lookups, strings } = context;
+
+  const unions = distinct(fees.map((entry) => lookups.unions.get(entry.country)));
+  const union = unions.length === 1 ? unions[0] : undefined;
+
+  if (union === undefined || cardOrigin === 'local') {
+    return strings.fees.cardOrigins[cardOrigin];
+  }
+
+  return cardOrigin === 'regional' ? strings.fees.unionCards(union) : strings.fees.outsideUnionCards(union);
 }
 
 function distinct<T>(values: T[]): T[] {

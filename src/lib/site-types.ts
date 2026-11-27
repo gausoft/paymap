@@ -89,6 +89,12 @@ export interface FeeTab {
 /** A method column, with the payer or VAT all its fees share when the tab does not. */
 export interface FeeColumn {
   label: string;
+  /** The method of the column, for its chip. */
+  method: Provider['fees'][number]['method'];
+  /** Where its cards come from (`International cards`), or `''`. */
+  origin: string;
+  /** The provider's own brand alone: the fee needs no chip on its own sheet. */
+  own: boolean;
   detail: string;
   /** Footnote every fee of the column shares, marked once on its title. */
   marks: number[];
@@ -110,6 +116,21 @@ export interface FeeLine {
   marks: number[];
 }
 
+/** One country of a fee tab, read as a card: one line per price, its methods side by side. */
+export interface FeeCard {
+  country: string;
+  /** Footnotes that apply to every fee of the country, marked once on its name. */
+  marks: number[];
+  lines: FeeCardLine[];
+}
+
+/** Methods of a country that cost exactly the same, in the order of the columns. */
+export interface FeeCardLine {
+  columns: FeeColumn[];
+  /** The fee itself: several entries for tiers. */
+  prices: FeeLine[];
+}
+
 /** One country of the coverage table, merged from every entry the data has for it. */
 export interface CoverageRow {
   country: string;
@@ -119,6 +140,15 @@ export interface CoverageRow {
   /** Methods to show: the provider's own brand is left out, the sheet already names it. */
   methods: Array<Provider['coverage'][number]['methods'][number]>;
   currencies: string[];
+}
+
+/** Where a method sits in a country row: cards first, then mobile money, then the rest. */
+export type MethodFamily = 'cards' | 'mobile' | 'other';
+
+/** The methods of one family in a country row, in data order. */
+export interface MethodGroup {
+  family: MethodFamily;
+  methods: CoverageRow['methods'];
 }
 
 /** The coverage section of a sheet. */
