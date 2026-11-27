@@ -1,0 +1,25 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { providerStrings } from '../../i18n/translate';
+import { correctionUrl } from '../../lib/site-data';
+
+/** The one empty state of a sheet section: nothing sourced yet, and where to suggest a source. */
+interface Props {
+  locale: Locale;
+  slug: string;
+  /** Title of the section, so that each link has its own name. */
+  section: string;
+}
+
+const { locale, slug, section } = Astro.props;
+const strings = providerStrings(locale);
+---
+
+<p class="empty-section">
+  <span class="muted">{strings.noSourcedValue}</span>
+  <a href={correctionUrl(slug)} aria-label={`${strings.suggestSource} (${section})`}>{strings.suggestSource}</a>
+</p>
+
+<style>
+  .empty-section { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
+</style>

@@ -1,6 +1,7 @@
 import { CATALOGUE_EN } from './catalogue-en';
 import { CATALOGUE_FR } from './catalogue-fr';
 import type { CatalogueStrings } from './catalogue-types';
+import { DATA_FR } from './data-fr';
 import { HOME_EN } from './home-en';
 import { HOME_FR } from './home-fr';
 import type { HomeStrings } from './home-types';
@@ -35,6 +36,11 @@ export function catalogueStrings(locale: Locale): CatalogueStrings {
 /** Provider sheet strings for a locale. */
 export function providerStrings(locale: Locale): ProviderStrings {
   return PROVIDER[locale];
+}
+
+/** Free text from provider data in a locale. Data is written in English; a text without a French version stays in English. */
+export function dataText(locale: Locale, text: string): string {
+  return locale === 'fr' && Object.hasOwn(DATA_FR, text) ? (DATA_FR[text] ?? text) : text;
 }
 
 /** Locale of a request path: `/fr/...` is French, `/en/...` English, anything else the default. */

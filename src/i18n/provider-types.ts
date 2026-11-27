@@ -19,6 +19,8 @@ export interface ProviderStrings {
   readonly reportOutdated: string;
   readonly shareExperience: string;
   readonly noSourcedValue: string;
+  /** Link of an empty section to the correction form. */
+  readonly suggestSource: string;
   readonly yes: string;
   readonly no: string;
   readonly none: string;
