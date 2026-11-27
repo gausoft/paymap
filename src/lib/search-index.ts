@@ -1,5 +1,6 @@
 import { countryName } from '../i18n/country-names';
 import { localePath } from '../i18n/translate';
+import { badgeTone } from './catalogue';
 import { normalise } from './search-match';
 import type { SearchEntry, SearchIndexInput } from './search-types';
 import { initial } from './site-format';
@@ -19,6 +20,8 @@ export function searchIndex(input: SearchIndexInput): SearchEntry[] {
     return {
       name: provider.name,
       initial: initial(provider.name),
+      mark: input.marks.get(provider.slug) ?? null,
+      tone: badgeTone(provider.name),
       href: localePath(input.locale, `/providers/${provider.slug}`),
       meta: input.meta(provider),
       terms: normalise([...new Set(words)].join(' ')),
