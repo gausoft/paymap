@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import type { FeeRow, HeroMethod, HeroProvider, HeroState, HeroView } from './hero-types';
+import type { FeeRow, HeroLicence, HeroMethod, HeroProvider, HeroState, HeroView } from './hero-types';
 import { offerParam } from './offer-address';
 
 /** Non-breaking space: `10 000 XOF` never splits across two lines. */
@@ -66,12 +66,32 @@ export function barWidths(rows: readonly FeeRow[]): number[] {
  * first one with its country named, so a Senegal licence never reads as one for Côte d'Ivoire.
  */
 export function licenceLabel(strings: HeroPickerStrings, provider: HeroProvider, country: string): string {
-  const local = provider.licences.find((licence) => licence.country === country);
-  if (local !== undefined) return fill(strings.licensed, { regulator: local.regulator });
+  const licence = shownLicence(provider, country);
+  if (licence === undefined) return '';
 
-  const other = provider.licences[0];
+  return licence.country === country
+    ? fill(strings.licensed, { regulator: licence.regulator })
+    : fill(strings.licensedIn, { regulator: licence.regulator, country: licence.countryName });
+}
 
-  return other === undefined ? '' : fill(strings.licensedIn, { regulator: other.regulator, country: other.countryName });
+/** What the seal itself reads: `BCEAO`, or `BCEAO · Sénégal` for a licence granted elsewhere. */
+export function sealText(provider: HeroProvider, country: string): string {
+  const licence = shownLicence(provider, country);
+  if (licence === undefined) return '';
+
+  return licence.country === country ? licence.regulator : `${licence.regulator} · ${licence.countryName}`;
+}
+
+/** Colours of the seal as inline style, the site's own when the regulator's are not recorded. */
+export function sealStyle(provider: HeroProvider, country: string): string {
+  const seal = shownLicence(provider, country)?.seal;
+
+  return seal === undefined ? '' : `--seal-fill:${seal.fill};--seal-ink:${seal.ink}`;
+}
+
+/** The licence granted in the chosen country, else the first one. */
+function shownLicence(provider: HeroProvider, country: string): HeroLicence | undefined {
+  return provider.licences.find((licence) => licence.country === country) ?? provider.licences[0];
 }
 
 /** Under the fee rows: the day the pricing was read, or the oldest and newest days when they differ. */

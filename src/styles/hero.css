@@ -3,10 +3,10 @@
  * and scoped styles would not reach them. Every selector starts with `.hero`.
  */
 
-.hero { display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); gap: 48px; align-items: center; }
+.hero { display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); gap: 48px; align-items: stretch; }
 
 /* Left column */
-.hero-text { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.hero-text { display: flex; flex-direction: column; justify-content: center; gap: 28px; min-width: 0; }
 .hero h1 { font-size: 56px; line-height: 1.04; letter-spacing: -0.025em; }
 .hero-accent { color: var(--lagune); }
 .hero-sub { margin: 0; max-width: 500px; font-size: 19px; line-height: 1.5; color: var(--ink-2); }
@@ -81,8 +81,8 @@
 }
 .hero-cta:hover { background: var(--lagune-deep); }
 
-/* Right column */
-.hero-stage { position: relative; height: 700px; border-radius: 32px; background: var(--sable-creux); overflow: hidden; }
+/* Right column: as tall as the left one, never taller than the cards it holds need. */
+.hero-stage { position: relative; min-height: 500px; border-radius: 32px; background: var(--sable-creux); overflow: hidden; }
 .hero-map { position: absolute; left: 40px; top: 34px; width: 600px; height: 630px; pointer-events: none; }
 /* The map is drawn in colour for the dark footer: here every dot takes the pale ink of the mock-up. */
 .hero-map g { fill: var(--ink); fill-opacity: 0.11; }
@@ -105,35 +105,58 @@
 .hero-logos .hero-tile img { width: 26px; height: 26px; }
 
 .hero-featured {
-  position: absolute; z-index: 2; left: 36px; top: 112px; width: 372px; padding: 26px;
-  display: grid; grid-template-columns: 96px minmax(0, 1fr); grid-template-areas: 'head head' 'score label' 'points points';
-  gap: 20px 18px; align-items: center;
+  position: absolute; z-index: 2; left: 36px; top: 100px; width: min(360px, calc(100% - 60px)); padding: 22px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'head index' 'points points';
+  gap: 18px 14px; align-items: center; isolation: isolate;
 }
+/* Spotlight: a soft glow follows the pointer, the chips' edges catch it. */
+.hero-featured::before {
+  content: ''; position: absolute; z-index: -1; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0), rgba(14, 107, 102, 0.07), transparent 70%);
+  transition: opacity 0.4s;
+}
+.hero-featured:hover::before { opacity: 1; }
 .hero-featured-head { grid-area: head; display: flex; align-items: center; gap: 14px; min-width: 0; }
-.hero-featured-head .hero-tile { width: 56px; height: 56px; border-radius: 16px; font-size: 26px; }
-.hero-featured-head .hero-tile img { width: 44px; height: 44px; }
-.hero-ident { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.hero-name { font: 500 30px/1 var(--display); letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.hero-featured-head .hero-tile { width: 52px; height: 52px; border-radius: 15px; font-size: 24px; }
+.hero-featured-head .hero-tile img { width: 40px; height: 40px; }
+.hero-ident { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.hero-name { font: 500 28px/1 var(--display); letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
 .hero-name:hover { text-decoration: underline; text-underline-offset: 4px; }
-.hero-licence { align-self: flex-start; padding: 3px 9px; border-radius: 999px; background: var(--lagune-50); color: var(--lagune); font: 400 11.5px var(--mono); white-space: nowrap; }
-.hero-score-box { grid-area: score; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.hero-licence { max-width: 100%; display: inline-flex; align-items: center; gap: 5px; font: 600 11.5px/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2); white-space: nowrap; }
+.hero-licence svg { flex: none; }
+.hero-licence [data-hero-seal-text] { overflow: hidden; text-overflow: ellipsis; }
+.hero-rosette { fill: var(--seal-fill, var(--lagune)); stroke: var(--seal-fill, var(--lagune)); stroke-width: 1.2; stroke-linejoin: round; }
+.hero-check { fill: none; stroke: var(--seal-ink, var(--surface)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* The score once: the number on saffron, the word under it, what it measures on hover. */
+.hero-index { grid-area: index; display: flex; flex-direction: column; align-items: center; gap: 5px; margin: 0; cursor: help; }
 .hero-score {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-  width: 96px; height: 96px; border-radius: 24px; background: var(--safran); color: var(--ink);
+  display: inline-flex; align-items: baseline; justify-content: center; gap: 1px; min-width: 58px; height: 46px; padding: 9px 10px 0;
+  border-radius: 14px; background: var(--safran); font: 400 13px/1 var(--mono); color: var(--safran-text);
 }
-.hero-score b { font: 500 40px/1 var(--display); }
-.hero-score span { font: 400 11px var(--mono); color: var(--safran-text); }
-.hero-score-label { font: 400 10px var(--mono); letter-spacing: 0.04em; color: var(--ink-3); }
-.hero-eyebrow { grid-area: label; font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
-.hero-points { grid-area: points; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.hero-point { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px; font-size: 13px; font-weight: 500; }
-.hero-point-mark { font-family: var(--mono); }
+.hero-score b { font: 500 28px/1 var(--display); color: var(--ink); }
+.hero-index-label { font: 400 9.5px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+
+.hero-points { grid-area: points; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.hero-point {
+  position: relative; display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 9px; border-radius: 999px;
+  font-size: 12px; font-weight: 500; white-space: nowrap; box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 9%, transparent);
+}
+.hero-point::before {
+  content: ''; position: absolute; inset: 0; padding: 1px; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(64px circle at var(--mx, -99px) var(--my, -99px), color-mix(in srgb, currentColor 45%, transparent), transparent 75%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  transition: opacity 0.3s;
+}
+.hero-featured:hover .hero-point::before { opacity: 1; }
+.hero-point-mark { font-family: var(--mono); font-size: 11px; }
 .hero-point.is-yes { background: var(--ok-bg); color: var(--ok); }
 .hero-point.is-partial { background: var(--safran-50); color: var(--safran-text); }
 .hero-point.is-no { background: var(--sable); color: var(--ink-3); }
 
 .hero-fees {
-  position: absolute; z-index: 3; right: 64px; bottom: 36px; width: 384px; padding: 22px 24px;
+  position: absolute; z-index: 3; right: 48px; bottom: 32px; width: min(384px, calc(100% - 72px)); padding: 22px 24px;
   display: flex; flex-direction: column; gap: 14px; transform: rotate(-1deg);
 }
 .hero-fees-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
@@ -157,26 +180,21 @@
 @media (max-width: 1079px) {
   .hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .hero-stage {
-    height: auto; display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 28px;
+    min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 28px;
     background-image: radial-gradient(circle at 9px 9px, rgba(20, 17, 15, 0.06) 2.1px, transparent 2.2px);
     background-size: 18px 18px;
   }
   .hero-map, .hero-logos { display: none; }
   .hero-featured, .hero-fees { position: static; width: auto; transform: none; padding: 16px; border-radius: 24px; box-shadow: var(--shadow); }
-  .hero-featured { grid-template-columns: minmax(0, 1fr) 56px; grid-template-areas: 'head score' 'label label' 'points points'; gap: 12px; }
+  .hero-featured { position: relative; gap: 14px 12px; }
   .hero-featured-head { gap: 12px; }
   .hero-featured-head .hero-tile { width: 44px; height: 44px; border-radius: 13px; font-size: 22px; }
   .hero-featured-head .hero-tile img { width: 34px; height: 34px; }
   .hero-name { font-size: 22px; }
-  .hero-licence { padding: 3px 8px; font-size: 10px; }
-  .hero-score { width: 56px; height: 56px; gap: 3px; border-radius: 16px; }
-  .hero-score b { font-size: 23px; font-weight: 600; }
-  .hero-score span { font-size: 9.5px; }
-  .hero-score-label { display: none; }
-  .hero-eyebrow { padding-top: 12px; margin-bottom: -4px; box-shadow: inset 0 1px 0 var(--sable-creux); font-size: 10px; }
-  .hero-points { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .hero-point { justify-content: center; height: 24px; padding: 0; font-size: 11.5px; }
-  .hero-point-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hero-licence { font-size: 10.5px; }
+  .hero-score { min-width: 50px; height: 40px; padding-top: 8px; border-radius: 12px; font-size: 11.5px; }
+  .hero-score b { font-size: 23px; }
+  .hero-point { justify-content: center; padding: 0 6px; font-size: 11.5px; }
   .hero-fees { gap: 12px; }
   .hero-fees-title { font-size: 14px; }
   .hero-fees-sub { font-size: 10.5px; }

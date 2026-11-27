@@ -1,6 +1,6 @@
 import type { FeeRule } from './fee-quote-types';
 import type { MethodKind, Profile } from './offer-types';
-import type { BadgeLogo } from './site-types';
+import type { BadgeLogo, SealColors } from './site-types';
 import type { PointLevel, TransparencyPoint } from './transparency-types';
 
 /** A verified provider as the home picker needs it, prepared at build time and shipped to the browser. */
@@ -26,6 +26,8 @@ export interface HeroLicence {
   /** The country in the page language. */
   countryName: string;
   regulator: string;
+  /** Colours of the regulator's seal, when its logo's are recorded. */
+  seal?: SealColors;
 }
 
 export interface HeroCountry {

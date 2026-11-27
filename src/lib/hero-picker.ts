@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, pricedLabel, seeLabel } from './hero-format';
+import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, pricedLabel, sealStyle, sealText, seeLabel } from './hero-format';
 import { POINT_MARKS } from './hero-marks';
 import { heroView, keptMethods, methodGroups } from './hero-select';
 import { methodBadgeHtml, pillIconsHtml } from './method-badge';
@@ -154,8 +154,15 @@ export class HeroPicker {
     this.find('[data-hero-featured-tile]').replaceChildren(this.tile(featured));
     name.textContent = featured.name;
     name.href = featured.href;
-    licence.textContent = licenceLabel(this.strings, featured, this.state.country);
-    licence.hidden = licence.textContent === '';
+    const label = licenceLabel(this.strings, featured, this.state.country);
+    licence.hidden = label === '';
+    licence.title = label;
+    const seal = sealStyle(featured, this.state.country);
+
+    if (seal === '') licence.removeAttribute('style');
+    else licence.setAttribute('style', seal);
+    this.findIn(licence, '[data-hero-licence-text]').textContent = label;
+    this.findIn(licence, '[data-hero-seal-text]').textContent = sealText(featured, this.state.country);
     this.find('[data-hero-score]').textContent = formatScore(featured.score, this.strings.numbers);
 
     for (const point of TRANSPARENCY_POINTS) {
@@ -165,7 +172,7 @@ export class HeroPicker {
       chip.className = `hero-point is-${level}`;
       chip.title = `${this.strings.points[point]}, ${this.strings.levels[level]}`;
       this.findIn(chip, '.hero-point-mark').textContent = POINT_MARKS[level];
-      this.findIn(chip, '[data-hero-point-level]').textContent = this.strings.levels[level];
+      this.findIn(chip, '[data-hero-point-level]').textContent = chip.title;
     }
   }
 

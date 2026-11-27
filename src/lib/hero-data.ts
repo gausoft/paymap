@@ -37,11 +37,16 @@ export function heroData(site: SiteData, labels: HeroLabels): HeroData {
 function heroProvider(provider: Provider, site: SiteData, labels: HeroLabels): HeroProvider {
   const { points, score } = transparency(provider);
   const mark = site.lookups.marks.get(provider.slug);
-  const licences = provider.licences.map((licence) => ({
-    country: licence.country,
-    countryName: labels.countryName(licence.country),
-    regulator: licence.regulator.toUpperCase(),
-  }));
+  const licences = provider.licences.map((licence) => {
+    const seal = site.lookups.seals.get(licence.regulator);
+
+    return {
+      country: licence.country,
+      countryName: labels.countryName(licence.country),
+      regulator: licence.regulator.toUpperCase(),
+      ...(seal === undefined ? {} : { seal }),
+    };
+  });
 
   return {
     slug: provider.slug,
