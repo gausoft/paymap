@@ -17,6 +17,7 @@ import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { EXPERIENCE_URL } from '../../lib/site-links';
+import { breadcrumbData } from '../../lib/structured-data';
 import type { Lookups } from '../../lib/site-types';
 
 /** A provider sheet, in the language of `locale`. */
@@ -28,6 +29,14 @@ interface Props {
 
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
+const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
+const structuredData = [
+  breadcrumbData([
+    { name: catalogueStrings(locale).home, url: absolute('/') },
+    { name: strings.providers, url: absolute('/providers') },
+    { name: provider.name, url: absolute(`/providers/${provider.slug}`) },
+  ]),
+];
 const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
 const regulators = [...new Set(provider.licences.map((licence) => licence.regulator))];
@@ -45,7 +54,7 @@ const sourceKeys = sectionSourceKeys(provider, onboarding, transparency);
 const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
 ---
 
-<Layout title={strings.title(provider.name)} description={provider.summary === undefined ? strings.descriptionFallback(provider.name) : dataText(locale, provider.summary)}>
+<Layout title={strings.title(provider.name)} structuredData={structuredData} description={provider.summary === undefined ? strings.descriptionFallback(provider.name) : dataText(locale, provider.summary)}>
   <div class="wrap">
     <nav class="crumbs label" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
 

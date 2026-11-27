@@ -12,8 +12,11 @@ interface Props {
 const { locale, tone = 'light' } = Astro.props;
 const strings = ui(locale);
 
+// The 404 page exists once for every language, so its switch leads to each home page.
+const from = Astro.url.pathname.replace(/\/$/, '') === '/404' ? '/' : Astro.url.pathname;
+
 const options = SWITCH_ORDER.map((code) => {
-  const href = switchLocale(Astro.url.pathname, code);
+  const href = switchLocale(from, code);
   const name = ui(code).languageName;
 
   return { code, href, name, current: code === locale, live: isLive(href) };

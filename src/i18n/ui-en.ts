@@ -73,4 +73,10 @@ export const UI_EN: UiStrings = {
     },
     licence: 'Open source · data CC BY-SA 4.0',
   },
+  notFound: {
+    title: 'Page not found',
+    text: 'This address leads nowhere. The page may have moved, or the link has a typo.',
+    home: 'Back to the home page',
+    providers: 'See all providers',
+  },
 };

@@ -73,4 +73,10 @@ export const UI_FR: UiStrings = {
     },
     licence: 'Open source · données CC BY-SA 4.0',
   },
+  notFound: {
+    title: 'Page introuvable',
+    text: 'Cette adresse ne mène nulle part. La page a peut-être changé de place, ou le lien contient une faute.',
+    home: 'Revenir à l’accueil',
+    providers: 'Voir tous les prestataires',
+  },
 };
