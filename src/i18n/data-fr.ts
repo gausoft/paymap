@@ -170,4 +170,47 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un transfert mobile money, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : instantané.",
   "Automatic payout to the payout bank account, with no extra fee. Cote d'Ivoire payouts go to a bank account only: the eligible payout accounts listed for this country are bank accounts (personal for a starter business, business for a registered one). Delay, two statements kept side by side: the help-centre schedule says 2-3 business days (https://support.paystack.com/fr/articles/3049346, observed 2026-11-28); the pricing page states free automatic settlement within 24 hours and, in its FAQ, the next working day (T+1) (https://paystack.com/ci/pricing, archived copy of 2025-10-31: https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing).":
     "Versement automatique sur le compte bancaire de paiement, sans frais supplémentaires. Les versements en Côte d’Ivoire se font uniquement vers un compte bancaire : les comptes éligibles listés pour ce pays sont des comptes bancaires (personnel pour une activité de démarrage, professionnel pour une entreprise enregistrée). Délai, deux affirmations conservées côte à côte : le calendrier du centre d’aide indique 2 à 3 jours ouvrables (https://support.paystack.com/fr/articles/3049346, observé le 2026-11-28) ; la page des tarifs indique un règlement automatique gratuit sous 24 heures et, dans sa FAQ, le jour ouvré suivant (T+1) (https://paystack.com/ci/pricing, copie archivée du 2025-10-31 : https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing).",
+
+  "Payment aggregator based in Benin. Collects mobile money in Benin, Togo, Cote d'Ivoire, Senegal and Niger, plus Visa and Mastercard cards, and offers payouts to mobile money in Benin, Togo and Cote d'Ivoire.":
+    "Agrégateur de paiement basé au Bénin. Encaisse le mobile money au Bénin, au Togo, en Côte d’Ivoire, au Sénégal et au Niger, ainsi que les cartes Visa et Mastercard, et propose des envois vers le mobile money au Bénin, au Togo et en Côte d’Ivoire.",
+  "The pricing page lists Wave for Cote d'Ivoire; the payment methods docs list MTN alone, for collections and for payouts (Depots), and Wave nowhere.":
+    "La page des tarifs liste Wave pour la Côte d’Ivoire ; la documentation des moyens de paiement ne liste que MTN, pour les encaissements comme pour les envois (Dépôts), et ne mentionne Wave nulle part.",
+  "BMO, listed by FedaPay as a mobile bank channel.":
+    "BMO, classé par FedaPay parmi les canaux de banque mobile.",
+  "Coris Money, listed by FedaPay as a mobile bank channel.":
+    "Coris Money, classé par FedaPay parmi les canaux de banque mobile.",
+  "Channel labelled Yas Senegal on the pricing page and Free Senegal in the docs.":
+    "Canal appelé Yas Senegal sur la page des tarifs et Free Senegal dans la documentation.",
+  "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.":
+    "Envoi groupé depuis le solde FedaPay, pour les montants de 0 à 10 000 XOF. Activé uniquement sur demande.",
+  "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.":
+    "Envoi groupé depuis le solde FedaPay, pour les montants de 10 001 à 50 000 XOF. Activé uniquement sur demande.",
+  "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.":
+    "Envoi groupé depuis le solde FedaPay, pour les montants de 50 001 à 150 000 XOF. Activé uniquement sur demande. La page écrit la borne basse « 50.001 ».",
+  "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.":
+    "Envoi groupé depuis le solde FedaPay, pour les montants de 150 001 à 500 000 XOF. Activé uniquement sur demande.",
+  "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.":
+    "Envoi groupé depuis le solde FedaPay, pour les montants à partir de 500 001 XOF. Activé uniquement sur demande.",
+  "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): a few minutes for mobile money.":
+    "Retrait du solde vers un compte mobile money. La page prévient que des frais supplémentaires peuvent s’appliquer d’un réseau mobile à l’autre. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : quelques minutes pour le mobile money.",
+  "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.":
+    "Retrait du solde vers un compte bancaire. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : jusqu’à 72 heures ouvrables pour les comptes bancaires.",
+  "Test mode is available right after sign-up.":
+    "Le mode test est disponible dès l’inscription.",
+  "Signature in the X-FEDAPAY-SIGNATURE header, checked with a per-endpoint secret key. The algorithm is not named in the docs.":
+    "Signature dans l’en-tête X-FEDAPAY-SIGNATURE, vérifiée avec une clé secrète propre à chaque point de terminaison. La documentation ne nomme pas l’algorithme.",
+  "Linked from the pricing page footer.":
+    "Liée depuis le pied de page de la page des tarifs.",
+  "Freelancer account, limited to 10 transactions a week of 100 to 300,000 XOF, and requires an IFU tax number.":
+    "Compte freelance, limité à 10 transactions par semaine de 100 à 300 000 XOF, et exige un numéro fiscal IFU.",
+  "Business account requirements.":
+    "Conditions pour un compte entreprise.",
+  "Company registration number (RCCM) and its official document":
+    "Numéro d’immatriculation de l’entreprise (RCCM) et son justificatif officiel",
+  "Manager name":
+    "Nom du dirigeant",
+  "Identity document of the founder, manager or director":
+    "Pièce d’identité du fondateur, du gérant ou du dirigeant",
+  "IFU tax number and its supporting document":
+    "Numéro fiscal IFU et son justificatif",
 };
