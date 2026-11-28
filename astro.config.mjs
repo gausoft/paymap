@@ -28,7 +28,7 @@ export default defineConfig({
       filter: (page) => !isLanguagePicker(page),
       i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
     }),
-    localizedNotFound(['en', 'fr']),
+    localizedNotFound(),
   ],
   fonts: [
     {
