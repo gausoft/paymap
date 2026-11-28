@@ -1,0 +1,27 @@
+---
+import type { Locale } from '../i18n/locales';
+import { providerStrings } from '../i18n/translate';
+import { noteParts } from '../lib/note-parts';
+
+/** A data note with readable dates and its web addresses as short links. */
+interface Props {
+  locale: Locale;
+  note: string;
+}
+
+const { locale, note } = Astro.props;
+const strings = providerStrings(locale);
+---
+
+{
+  noteParts(note, locale).map((part) =>
+    part.kind === 'text' ? (
+      part.text
+    ) : (
+      <a href={part.url} rel="nofollow noopener noreferrer" target="_blank" title={part.url}>
+        {part.label}
+        <span class="visually-hidden">{strings.newTab}</span>
+      </a>
+    ),
+  )
+}

@@ -1,4 +1,5 @@
 ---
+import NoteText from './NoteText.astro';
 import { countryName } from '../i18n/country-names';
 import { currencyName } from '../i18n/currency-names';
 import type { Locale } from '../i18n/locales';
@@ -74,7 +75,7 @@ const capabilities = [...provider.capabilities]
 </table>
 )}
 
-{view.notes.map((note) => <p class="muted coverage-note">{dataText(locale, note)}</p>)}
+{view.notes.map((note) => <p class="muted coverage-note"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
 {
   capabilities.length > 0 && (
     <div class="services">

@@ -5,6 +5,7 @@ import type { Fact } from '../lib/site-types';
 import CheckIcon from './CheckIcon.astro';
 import CrossIcon from './CrossIcon.astro';
 import ExternalIcon from './ExternalIcon.astro';
+import NoteText from './NoteText.astro';
 import QuestionIcon from './QuestionIcon.astro';
 
 /** Label and value rows: answers as pills coloured by what they mean to a merchant, "Unknown" when no source says. */
@@ -45,7 +46,7 @@ const strings = providerStrings(locale);
                   {fact.value}
                 </span>
               )}
-              {fact.note !== undefined && <span class="muted fact-note">{fact.note}</span>}
+              {fact.note !== undefined && <span class="muted fact-note"><NoteText locale={locale} note={fact.note} /></span>}
             </>
           )}
         </dd>

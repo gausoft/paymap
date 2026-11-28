@@ -1,5 +1,6 @@
 ---
 import MethodChip from './MethodChip.astro';
+import NoteText from './NoteText.astro';
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
 import type { ProviderStrings } from '../i18n/provider-types';
@@ -60,7 +61,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
                       )}
                     </div>
                   )}
-                  {line.note !== '' && <p>{line.note}</p>}
+                  {line.note !== '' && <p><NoteText locale={locale} note={line.note} /></p>}
                 </div>
                 <div class="fee-price">
                   {line.rate}
