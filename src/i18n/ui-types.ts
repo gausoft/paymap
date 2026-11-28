@@ -33,6 +33,12 @@ export interface UiStrings {
     readonly contribute: FooterColumn;
     readonly licence: string;
   };
+  readonly notFound: {
+    readonly title: string;
+    readonly text: string;
+    readonly home: string;
+    readonly providers: string;
+  };
 }
 
 export interface FooterColumn {

@@ -4,6 +4,9 @@ import '../styles/site.css';
 import '../styles/tooltip.css';
 import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
 import { localeOf, switchLocale, ui } from '../i18n/translate';
+import { inlineJson } from '../lib/inline-json';
+import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
+import type { StructuredData } from '../lib/structured-data-types';
 import SiteFooter from './SiteFooter.astro';
 import SiteHeader from './SiteHeader.astro';
 
@@ -12,12 +15,23 @@ interface Props {
   description: string;
   /** The page ends on a full-width band that carries its own spacing: no extra room before the footer. */
   flush?: boolean;
+  /** Descriptions of the page for search engines, published as JSON-LD. */
+  structuredData?: readonly StructuredData[];
+  /** Pages that must not appear in search results, such as the page shown for a missing address. */
+  noindex?: boolean;
 }
 
-const { title, description, flush = false } = Astro.props;
+/** Open Graph names of the site's languages. */
+const OG_LOCALES: Readonly<Record<Locale, string>> = { en: 'en_US', fr: 'fr_FR' };
+
+const { title, description, flush = false, structuredData = [], noindex = false } = Astro.props;
 const locale: Locale = localeOf(Astro.url.pathname);
 /** The same page in each language, absolute, so search engines pair them. */
 const pageUrl = (target: Locale): string => new URL(switchLocale(Astro.url.pathname, target), Astro.site).href;
+
+/** Every indexed page has its own preview image; other pages share the home page's. */
+const image = new URL(shareImagePath(noindex ? `/${locale}` : Astro.url.pathname), Astro.site).href;
+const imageAlt = noindex ? 'Paymap' : title;
 ---
 
 <!doctype html>
@@ -27,10 +41,42 @@ const pageUrl = (target: Locale): string => new URL(switchLocale(Astro.url.pathn
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={pageUrl(locale)} />
-    {LOCALES.map((target) => <link rel="alternate" hreflang={target} href={pageUrl(target)} />)}
-    <link rel="alternate" hreflang="x-default" href={pageUrl(DEFAULT_LOCALE)} />
+    {
+      noindex ? (
+        <meta name="robots" content="noindex" />
+      ) : (
+        <>
+          <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+          <link rel="canonical" href={pageUrl(locale)} />
+          {LOCALES.map((target) => <link rel="alternate" hreflang={target} href={pageUrl(target)} />)}
+          <link rel="alternate" hreflang="x-default" href={pageUrl(DEFAULT_LOCALE)} />
+        </>
+      )
+    }
+    <meta name="theme-color" content="#0e6b66" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+
+    <meta property="og:site_name" content="Paymap" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={pageUrl(locale)} />}
+    <meta property="og:locale" content={OG_LOCALES[locale]} />
+    {LOCALES.filter((target) => target !== locale).map((target) => <meta property="og:locale:alternate" content={OG_LOCALES[target]} />)}
+    <meta property="og:image" content={image} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={String(SHARE_CARD_WIDTH)} />
+    <meta property="og:image:height" content={String(SHARE_CARD_HEIGHT)} />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={imageAlt} />
+    {structuredData.map((data) => <script type="application/ld+json" set:html={inlineJson(data)} />)}
     <Font cssVariable="--display" preload />
     <Font cssVariable="--ui" preload />
     <Font cssVariable="--mono" />

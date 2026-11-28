@@ -22,10 +22,11 @@ const path = (target: string): string => localePath(locale, target);
   <div class="shell header-row">
     <a class="home" href={path('/')} aria-label={t.homeLabel}><Logo /></a>
 
-    <button class="search" type="button" aria-label={t.searchLabel} aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K" data-search-open>
+    <button class="search" type="button" aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K" data-search-open>
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
         <circle cx="8" cy="8" r="5.5"></circle><path d="M12.2 12.2L16 16"></path>
       </svg>
+      <span class="visually-hidden">{t.searchLabel}: </span>
       <span class="placeholder">{t.searchPlaceholder}</span>
       <kbd aria-hidden="true" data-search-shortcut>{t.searchShortcut}</kbd>
     </button>

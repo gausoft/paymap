@@ -1,12 +1,18 @@
 import { join } from 'node:path';
 
+import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
 /** Logos are checked under the data root, so the site serves the static files of that same root. */
 const dataRoot = process.env.PAYMAP_DATA_ROOT;
 
+const site = 'https://paymap.africa';
+
+/** The bare address only picks a language and is not indexed, so it stays out of the sitemap. */
+const isLanguagePicker = (page) => page === `${site}/`;
+
 export default defineConfig({
-  site: 'https://paymap.africa',
+  site,
   output: 'static',
   ...(dataRoot === undefined ? {} : { publicDir: join(dataRoot, 'public') }),
   trailingSlash: 'never',
@@ -15,6 +21,12 @@ export default defineConfig({
     locales: ['en', 'fr'],
     routing: { prefixDefaultLocale: true, redirectToDefaultLocale: false },
   },
+  integrations: [
+    sitemap({
+      filter: (page) => !isLanguagePicker(page),
+      i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
+    }),
+  ],
   fonts: [
     {
       provider: fontProviders.google(),

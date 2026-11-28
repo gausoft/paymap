@@ -9,6 +9,7 @@ import { heroData } from '../../lib/hero-data';
 import { inlineJson } from '../../lib/inline-json';
 import { currentSite } from '../../lib/site-data';
 import { NEW_PROVIDER_URL } from '../../lib/site-links';
+import { breadcrumbData } from '../../lib/structured-data';
 import Breadcrumb from '../Breadcrumb.astro';
 import Layout from '../Layout.astro';
 import CatalogueAdd from './CatalogueAdd.astro';
@@ -42,6 +43,8 @@ const methodData = heroData(site, {
   kinds: t.methods,
   providerHref: (slug) => localePath(locale, `/providers/${slug}`),
 });
+const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
+const structuredData = [breadcrumbData([{ name: t.home, url: absolute('/') }, { name: t.heading, url: absolute('/providers') }])];
 const offers: CatalogueOffers = {
   countries: methodData.countries.map(({ code, name }) => ({ code, name })),
   methods: methodData.methods,
@@ -49,7 +52,7 @@ const offers: CatalogueOffers = {
 };
 ---
 
-<Layout title={t.title} description={t.description}>
+<Layout title={t.title} description={t.description} structuredData={structuredData}>
   <div class="shell catalogue" data-catalogue>
     <Breadcrumb label={t.breadcrumbLabel} back={t.back} items={[{ label: t.home, href: localePath(locale, '/') }, { label: t.heading }]} />
 
