@@ -1,0 +1,32 @@
+---
+import Layout from './Layout.astro';
+import type { Locale } from '../i18n/locales';
+import { localePath, ui } from '../i18n/translate';
+
+/** Page shown for an address that leads nowhere, in one language. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = ui(locale).notFound;
+---
+
+<Layout title={`${strings.title} · Paymap`} description={strings.text} noindex>
+  <div class="shell not-found">
+    <h1>{strings.title}</h1>
+    <p>{strings.text}</p>
+    <p class="links">
+      <a href={localePath(locale, '/')}>{strings.home}</a>
+      <a href={localePath(locale, '/providers')}>{strings.providers}</a>
+    </p>
+  </div>
+</Layout>
+
+<style>
+  .not-found { display: grid; gap: 12px; padding-block: 72px 96px; }
+  h1 { margin: 0; font: 500 40px/1.15 var(--display); color: var(--ink); }
+  p { max-width: 60ch; margin: 0; font: 400 17px/1.55 var(--ui); color: var(--ink-2); }
+  .links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 8px; }
+  .links a { font-weight: 600; color: var(--lagune); }
+</style>

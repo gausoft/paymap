@@ -1,6 +1,6 @@
 ---
 import { SWITCH_ORDER, type Locale } from '../i18n/locales';
-import { switchLocale, ui } from '../i18n/translate';
+import { isLocale, switchLocale, ui } from '../i18n/translate';
 import { isLive } from '../lib/live-pages';
 
 /** FR | EN pill. `dark` is the variant for the footer. A language whose page is not built yet is greyed out. */
@@ -12,8 +12,10 @@ interface Props {
 const { locale, tone = 'light' } = Astro.props;
 const strings = ui(locale);
 
-// The 404 page exists once for every language, so its switch leads to each home page.
-const from = Astro.url.pathname.replace(/\/$/, '') === '/404' ? '/' : Astro.url.pathname;
+// A 404 page is built once per language, not at the address the visitor typed, so its switch leads to each home page.
+const segments = Astro.url.pathname.split('/').filter(Boolean);
+const isNotFound = segments.at(-1) === '404' && (segments.length === 1 || (segments.length === 2 && isLocale(segments[0] ?? '')));
+const from = isNotFound ? '/' : Astro.url.pathname;
 
 const options = SWITCH_ORDER.map((code) => {
   const href = switchLocale(from, code);
