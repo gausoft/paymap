@@ -82,18 +82,12 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Envois à partir de 125 000 UGX.",
   "Zamtel Money.":
     "Zamtel Money.",
-  "Transfers from XOF 1 to XOF 49.9 million.":
-    "Envois de 1 XOF à 49,9 millions de XOF.",
-  "Transfers from XOF 50 million and above.":
-    "Envois à partir de 50 millions de XOF.",
   "Test and live modes are switched from the dashboard settings.":
     "Le passage entre mode test et mode réel se fait dans les réglages du tableau de bord.",
   "Linked as API Status from the pricing page.":
     "Liée sous le nom « API Status » depuis la page des tarifs.",
   "Payment gateway for businesses in Nigeria, Ghana, Kenya, South Africa, Cote d'Ivoire and Egypt. Accepts cards, bank transfers, USSD, mobile money and M-PESA depending on the country, with transfers to bank and mobile money accounts.":
     "Passerelle de paiement pour les entreprises au Nigeria, au Ghana, au Kenya, en Afrique du Sud, en Côte d’Ivoire et en Égypte. Accepte selon le pays les cartes, les virements bancaires, l’USSD, le mobile money et M-PESA, avec des envois vers des comptes bancaires et mobile money.",
-  "International rate stated as including Apple Pay.":
-    "Taux international indiqué comme incluant Apple Pay.",
   "Meeza cards.":
     "Cartes Meeza.",
   "Mastercard, Visa and American Express cards.":
@@ -154,4 +148,26 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Numéro de compte bancaire personnel",
   "Contact and business owner information":
     "Coordonnées et informations sur le dirigeant",
+  "Fees are deducted from each transaction and the merchant is settled the difference. For businesses outside Nigeria, passing fees on to customers is done on request to Paystack support.":
+    "Les frais sont déduits de chaque transaction et le marchand est réglé de la différence. Pour les entreprises hors Nigeria, répercuter les frais sur les clients se fait sur demande auprès du support Paystack.",
+  "International rate stated as including Apple Pay. Fees are deducted from each transaction and the merchant is settled the difference. For businesses outside Nigeria, passing fees on to customers is done on request to Paystack support.":
+    "Taux international indiqué comme incluant Apple Pay. Les frais sont déduits de chaque transaction et le marchand est réglé de la différence. Pour les entreprises hors Nigeria, répercuter les frais sur les clients se fait sur demande auprès du support Paystack.",
+  "From the mobile money help article only: it covers mobile money networks and says nothing about cards.":
+    "D’après l’article d’aide sur le mobile money uniquement : il couvre les réseaux mobile money et ne dit rien des cartes.",
+  "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section.":
+    "D’après l’article sur les délais de transfert, qui se trouve dans la section /us/ du centre d’aide et non dans la section Côte d’Ivoire.",
+  "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate. Settlement delay differs between pages (observed 2026-11-28): the pricing page FAQ says the next day for local payments; the help article https://flutterwave.com/ci/support/payments/settlement-in-different-currencies says 1 to 5 business days.":
+    "Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Le délai de règlement diffère selon les pages (observé le 2026-11-28) : la FAQ de la page des tarifs indique le lendemain pour les paiements locaux ; l’article d’aide https://flutterwave.com/ci/support/payments/settlement-in-different-currencies indique 1 à 5 jours ouvrables.",
+  "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.":
+    "Portefeuilles et mobile money. Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux.",
+  "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.":
+    "Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux.",
+  "Transfers from XOF 1 to XOF 49.9 million. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.":
+    "Transferts de 1 à 49,9 millions de XOF. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un virement bancaire, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : 1 jour ouvré.",
+  "Transfers from XOF 50 million and above. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.":
+    "Transferts à partir de 50 millions de XOF. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un virement bancaire, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : 1 jour ouvré.",
+  "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant.":
+    "Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un transfert mobile money, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : instantané.",
+  "Automatic payout to the payout bank account, with no extra fee. Cote d'Ivoire payouts go to a bank account only: the eligible payout accounts listed for this country are bank accounts (personal for a starter business, business for a registered one). Delay, two statements kept side by side: the help-centre schedule says 2-3 business days (https://support.paystack.com/fr/articles/3049346, observed 2026-11-28); the pricing page states free automatic settlement within 24 hours and, in its FAQ, the next working day (T+1) (https://paystack.com/ci/pricing, archived copy of 2025-10-31: https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing).":
+    "Versement automatique sur le compte bancaire de paiement, sans frais supplémentaires. Les versements en Côte d’Ivoire se font uniquement vers un compte bancaire : les comptes éligibles listés pour ce pays sont des comptes bancaires (personnel pour une activité de démarrage, professionnel pour une entreprise enregistrée). Délai, deux affirmations conservées côte à côte : le calendrier du centre d’aide indique 2 à 3 jours ouvrables (https://support.paystack.com/fr/articles/3049346, observé le 2026-11-28) ; la page des tarifs indique un règlement automatique gratuit sous 24 heures et, dans sa FAQ, le jour ouvré suivant (T+1) (https://paystack.com/ci/pricing, copie archivée du 2025-10-31 : https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing).",
 };
