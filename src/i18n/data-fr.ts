@@ -213,4 +213,28 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Pièce d’identité du fondateur, du gérant ou du dirigeant",
   "IFU tax number and its supporting document":
     "Numéro fiscal IFU et son justificatif",
+  "Payment platform for businesses in Côte d'Ivoire, with an in-store terminal, online checkout, payment links and a public API for collections and payouts.":
+    "Plateforme de paiement pour les entreprises en Côte d’Ivoire : terminal en magasin, paiement en ligne, liens de paiement et API publique pour encaisser et envoyer de l’argent.",
+  "Card payments are advertised on the marketing pages and in the terms of service, but the developer docs list no card method. Cards are left out until the docs confirm them.":
+    "Le paiement par carte est annoncé sur les pages commerciales et dans les conditions générales, mais la documentation développeur ne liste aucun moyen carte. Les cartes ne sont pas reprises tant que la documentation ne les confirme pas.",
+  "Checkout and payment links":
+    "Paiement en ligne et liens de paiement",
+  "Jeko Box (in store)":
+    "Jèko Box (en magasin)",
+  "Online":
+    "En ligne",
+  "The developer docs give the same 1.5% for every mobile money payout.":
+    "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money.",
+  "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.":
+    "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent.",
+  "Online and Jeko Box":
+    "En ligne et Jèko Box",
+  "Flat fee per transfer to a bank account (RIB). The pricing page gives the same amount.":
+    "Montant fixe par virement vers un compte bancaire (RIB). La page de tarifs donne le même montant.",
+  "A single production environment. The docs suggest a dedicated test store with small real amounts.":
+    "Un seul environnement, celui de production. La documentation conseille une boutique de test dédiée, avec de petits montants réels.",
+  "HMAC-SHA256 of the raw body, hex, in the Jeko-Signature header.":
+    "HMAC-SHA256 du corps brut, en hexadécimal, dans l’en-tête Jeko-Signature.",
+  "API access opens at the first level with no document, with a monthly collection cap of 200,000 XOF. Higher caps need an ID, then company documents.":
+    "L’accès à l’API s’ouvre dès le premier niveau, sans document, avec un plafond d’encaissement de 200 000 XOF par mois. Les plafonds supérieurs demandent une pièce d’identité, puis les documents de l’entreprise.",
 };
