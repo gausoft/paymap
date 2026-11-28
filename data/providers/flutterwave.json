@@ -62,7 +62,8 @@
     "pricing-ci": {
       "url": "https://flutterwave.com/ci/pricing",
       "kind": "official_page",
-      "observed_at": "2026-11-27"
+      "observed_at": "2026-11-28",
+      "archived_url": "https://web.archive.org/web/20261104205322/https://flutterwave.com/ci/pricing"
     },
     "pricing-sn": {
       "url": "https://flutterwave.com/sn/pricing",
@@ -85,6 +86,20 @@
       "kind": "regulator_register",
       "observed_at": "2026-11-27",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+    },
+    "help-momo-ci": {
+      "url": "https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+      "kind": "official_page",
+      "observed_at": "2026-11-28",
+      "archived_url": "https://web.archive.org/web/20261104205415/https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+      "note": "Help-centre article listing the mobile money networks per country. Also states that local settlements are processed within 24 hours."
+    },
+    "transfer-time-ci": {
+      "url": "https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take",
+      "kind": "official_page",
+      "observed_at": "2026-11-28",
+      "archived_url": "https://web.archive.org/web/20261104230338/https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take",
+      "note": "Support article (US site section) listing payout types and transfer times per country, including Ivory Coast."
     }
   },
   "coverage": [
@@ -279,6 +294,9 @@
         },
         {
           "kind": "mobile_money"
+        },
+        {
+          "kind": "bank_transfer"
         }
       ],
       "currencies": [
@@ -302,6 +320,50 @@
         "XOF"
       ],
       "source": "pricing-sn"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "help-momo-ci",
+      "note": "From the mobile money help article only: it covers mobile money networks and says nothing about cards."
+    },
+    {
+      "country": "CI",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "bank_transfer"
+        },
+        {
+          "kind": "mobile_money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "transfer-time-ci",
+      "note": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section."
     }
   ],
   "fees": [
@@ -967,6 +1029,62 @@
       "source": "pricing-cm"
     },
     {
+      "country": "SN",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "local",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "note": "Wallets and mobile money.",
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "card_origin": "international",
+      "percent": 4.8,
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "bank_transfer"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 1500,
+        "currency": "XOF"
+      },
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "source": "pricing-sn"
+    },
+    {
       "country": "CI",
       "method": {
         "kind": "card"
@@ -975,7 +1093,9 @@
       "card_origin": "local",
       "percent": 3.5,
       "vat_included": false,
-      "source": "pricing-ci"
+      "source": "pricing-ci",
+      "payer": "configurable",
+      "note": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate. Settlement delay differs between pages (observed 2026-11-28): the pricing page FAQ says the next day for local payments; the help article https://flutterwave.com/ci/support/payments/settlement-in-different-currencies says 1 to 5 business days."
     },
     {
       "country": "CI",
@@ -985,8 +1105,9 @@
       "direction": "collection",
       "percent": 2.5,
       "vat_included": false,
-      "note": "Wallets and mobile money.",
-      "source": "pricing-ci"
+      "note": "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.",
+      "source": "pricing-ci",
+      "payer": "configurable"
     },
     {
       "country": "CI",
@@ -997,7 +1118,9 @@
       "card_origin": "international",
       "percent": 4.8,
       "vat_included": false,
-      "source": "pricing-ci"
+      "source": "pricing-ci",
+      "payer": "configurable",
+      "note": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate."
     },
     {
       "country": "CI",
@@ -1010,7 +1133,7 @@
         "currency": "XOF"
       },
       "vat_included": false,
-      "note": "Transfers from XOF 1 to XOF 49.9 million.",
+      "note": "Transfers from XOF 1 to XOF 49.9 million. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
       "source": "pricing-ci"
     },
     {
@@ -1024,7 +1147,7 @@
         "currency": "XOF"
       },
       "vat_included": false,
-      "note": "Transfers from XOF 50 million and above.",
+      "note": "Transfers from XOF 50 million and above. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
       "source": "pricing-ci"
     },
     {
@@ -1035,63 +1158,8 @@
       "direction": "payout",
       "percent": 2.0,
       "vat_included": false,
-      "source": "pricing-ci"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "card"
-      },
-      "direction": "collection",
-      "card_origin": "local",
-      "percent": 4.8,
-      "vat_included": false,
-      "source": "pricing-sn"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money"
-      },
-      "direction": "collection",
-      "percent": 2.0,
-      "vat_included": false,
-      "note": "Wallets and mobile money.",
-      "source": "pricing-sn"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "card"
-      },
-      "direction": "collection",
-      "card_origin": "international",
-      "percent": 4.8,
-      "vat_included": false,
-      "source": "pricing-sn"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "bank_transfer"
-      },
-      "direction": "payout",
-      "fixed": {
-        "amount": 1500,
-        "currency": "XOF"
-      },
-      "vat_included": false,
-      "source": "pricing-sn"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money"
-      },
-      "direction": "payout",
-      "percent": 2.0,
-      "vat_included": false,
-      "source": "pricing-sn"
+      "source": "pricing-ci",
+      "note": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant."
     }
   ],
   "integration": {

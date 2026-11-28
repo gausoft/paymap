@@ -16,13 +16,15 @@
       "url": "https://www.fedapay.com/pricing",
       "kind": "official_page",
       "observed_at": "2026-10-20",
-      "note": "Per-country tables shown by the page's country selector (Benin, Cote d'Ivoire, Togo, Senegal, Niger); each country view was read."
+      "note": "Per-country tables shown by the page's country selector (Benin, Cote d'Ivoire, Togo, Senegal, Niger); each country view was read on 2026-10-20. On 2026-11-28 the page displayed Benin rates only. The page and the FAQ do not say whether VAT is added or who bears the fee. The FAQ (https://www.fedapay.com/faq, English capture of 2026-11-28, archived at https://web.archive.org/web/20261104205023/https://www.fedapay.com/faq) names no country and states collections cost between 1% and 4% for mobile money and 3.6% for Visa/Mastercard cards, while the pricing page's lowest mobile money rate is 1.80%; both are kept, the fee rows follow the pricing page.",
+      "archived_url": "https://web.archive.org/web/20261104204913/https://www.fedapay.com/pricing"
     },
     "docs-payment-methods": {
       "url": "https://docs.fedapay.com/fr/payment-methods",
       "kind": "official_docs",
       "observed_at": "2026-11-27",
-      "note": "Lists Wave nowhere, while the pricing page lists Wave for Cote d'Ivoire. Senegal channel is called Free Senegal here and Yas Senegal on the pricing page."
+      "note": "Lists Wave nowhere, while the pricing page lists Wave for Cote d'Ivoire. Senegal channel is called Free Senegal here and Yas Senegal on the pricing page. Re-read on 2026-11-28: lists MTN alone for Cote d'Ivoire (collections, and payouts under Depots).",
+      "archived_url": "https://web.archive.org/web/20261104215527/https://docs.fedapay.com/fr/payment-methods"
     },
     "docs-intro": {
       "url": "https://docs.fedapay.com/fr/introduction/fedapay",
@@ -122,7 +124,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "pricing"
+      "source": "pricing",
+      "note": "The pricing page lists Wave for Cote d'Ivoire; the payment methods docs list MTN alone, for collections and for payouts (Depots), and Wave nowhere."
     },
     {
       "country": "TG",
@@ -769,7 +772,7 @@
         "amount": 0,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): between a few minutes for mobile money.",
       "source": "pricing"
     },
     {
@@ -782,7 +785,7 @@
         "amount": 3500,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a bank account.",
+      "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
     },
     {
@@ -795,7 +798,7 @@
         "amount": 0,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): between a few minutes for mobile money.",
       "source": "pricing"
     },
     {
@@ -808,7 +811,7 @@
         "amount": 3500,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a bank account.",
+      "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
     },
     {
@@ -821,7 +824,7 @@
         "amount": 0,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): between a few minutes for mobile money.",
       "source": "pricing"
     },
     {
@@ -834,7 +837,7 @@
         "amount": 3500,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a bank account.",
+      "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
     },
     {
@@ -847,7 +850,7 @@
         "amount": 0,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): between a few minutes for mobile money.",
       "source": "pricing"
     },
     {
@@ -860,7 +863,7 @@
         "amount": 3500,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a bank account.",
+      "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
     },
     {
@@ -873,7 +876,7 @@
         "amount": 0,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a mobile money account. The page warns that operator fees may apply across networks.",
+      "note": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): between a few minutes for mobile money.",
       "source": "pricing"
     },
     {
@@ -886,7 +889,7 @@
         "amount": 3500,
         "currency": "XOF"
       },
-      "note": "Withdrawal of the balance to a bank account.",
+      "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
     }
   ],
