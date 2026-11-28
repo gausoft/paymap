@@ -109,3 +109,6 @@ export interface RecapLink {
 
 /** Source keys of each section of a sheet. */
 export type SectionSources = Record<'coverage' | 'fees' | 'onboarding' | 'integration' | 'licences', string[]>;
+
+/** A piece of a data note: plain text, or a link written as a short label. */
+export type NotePart = { kind: 'text'; text: string } | { kind: 'link'; url: string; label: string };
