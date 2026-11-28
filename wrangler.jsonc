@@ -9,5 +9,7 @@
   },
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "paymap.africa", "custom_domain": true }]
+  "routes": [{ "pattern": "paymap.africa", "custom_domain": true }],
+  // Branch builds upload a Preview. It gets no public URL, so search engines never see a copy of the site.
+  "previews": {}
 }
