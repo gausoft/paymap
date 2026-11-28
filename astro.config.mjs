@@ -3,6 +3,8 @@ import { join } from 'node:path';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
+import { localizedNotFound } from './scripts/localized-not-found.mjs';
+
 /** Logos are checked under the data root, so the site serves the static files of that same root. */
 const dataRoot = process.env.PAYMAP_DATA_ROOT;
 
@@ -26,6 +28,7 @@ export default defineConfig({
       filter: (page) => !isLanguagePicker(page),
       i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
     }),
+    localizedNotFound(['en', 'fr']),
   ],
   fonts: [
     {

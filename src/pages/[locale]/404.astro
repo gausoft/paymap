@@ -1,0 +1,13 @@
+---
+import NotFoundPage from '../../components/NotFoundPage.astro';
+import { LOCALES, type Locale } from '../../i18n/locales';
+
+/** Cloudflare serves the nearest 404 page up the path, so `/fr/...` gets the French one. */
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+---
+
+<NotFoundPage locale={locale} />

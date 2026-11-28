@@ -1,36 +1,8 @@
 ---
-import Layout from '../components/Layout.astro';
-import { LOCALES } from '../i18n/locales';
-import { localePath, ui } from '../i18n/translate';
+import NotFoundPage from '../components/NotFoundPage.astro';
+import { DEFAULT_LOCALE } from '../i18n/locales';
 
-/** Shown for any address that leads nowhere. One file serves every language, so it speaks all of them. */
-const blocks = LOCALES.map((locale) => ({ locale, strings: ui(locale).notFound }));
-const [main] = blocks;
+/** Shown for any address outside `/en` and `/fr`; each language has its own page under its prefix. */
 ---
 
-<Layout title={`${main?.strings.title ?? ''} · Paymap`} description={main?.strings.text ?? ''} noindex>
-  <div class="shell not-found">
-    {
-      blocks.map(({ locale, strings }, index) => (
-        <section lang={locale}>
-          {index === 0 ? <h1>{strings.title}</h1> : <h2>{strings.title}</h2>}
-          <p>{strings.text}</p>
-          <p class="links">
-            <a href={localePath(locale, '/')}>{strings.home}</a>
-            <a href={localePath(locale, '/providers')}>{strings.providers}</a>
-          </p>
-        </section>
-      ))
-    }
-  </div>
-</Layout>
-
-<style>
-  .not-found { display: grid; gap: 40px; padding-block: 72px 96px; }
-  .not-found section + section { padding-top: 40px; border-top: 1px solid var(--line); }
-  h1, h2 { margin: 0 0 12px; font: 500 40px/1.15 var(--display); color: var(--ink); }
-  h2 { font-size: 28px; }
-  p { max-width: 60ch; margin: 0; font: 400 17px/1.55 var(--ui); color: var(--ink-2); }
-  .links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 20px; }
-  .links a { font-weight: 600; color: var(--lagune); }
-</style>
+<NotFoundPage locale={DEFAULT_LOCALE} />
