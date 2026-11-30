@@ -83,6 +83,15 @@ describe('quoteFee', () => {
     expect(quoteFee(tied, 'CI', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })?.observed).toBe('2026-11-04');
   });
 
+  it('prefers a stated VAT status over an unknown one at the same fee', () => {
+    const tied: FeeRule[] = [
+      { country: 'CI', kind: 'card', percent: 2, observed: '2026-11-04' },
+      { country: 'CI', kind: 'card', percent: 2, vatIncluded: false, observed: '2026-10-20' },
+    ];
+
+    expect(quoteFee(tied, 'CI', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })?.vatIncluded).toBe(false);
+  });
+
   it('is null when no rule applies', () => {
     expect(quoteFee(rules, 'SN', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toBeNull();
   });

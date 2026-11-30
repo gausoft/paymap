@@ -42,7 +42,7 @@ export function quoteFee(rules: readonly FeeRule[], country: string, method: Met
   const quotes = rules
     .filter((rule) => appliesTo(rule, country, method, payment))
     .map((rule) => ({ fee: ruleFee(rule, payment.amount), vatIncluded: rule.vatIncluded, observed: rule.observed }))
-    .sort((a, b) => a.fee - b.fee || b.observed.localeCompare(a.observed));
+    .sort((a, b) => a.fee - b.fee || Number(a.vatIncluded === undefined) - Number(b.vatIncluded === undefined) || b.observed.localeCompare(a.observed));
 
   return quotes[0] ?? null;
 }
