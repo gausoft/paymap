@@ -3,22 +3,22 @@
 Built in public. Each step ships when it is ready, not on a date.
 Suggestions are welcome in the issues.
 
-## Now: verified records
+## Done: first version online
 
 - [x] Data model with a source, a date and a confidence level on every value
-- [x] 93 provider records in draft
+- [x] 95 provider records
 - [x] BCEAO / UMOA register of licensed institutions
 - [x] Contribution forms: new provider, correction, experience
-- [ ] First verified records, checked value by value against official pages
-- [ ] Minimal website: verified providers and their sourced facts
+- [x] First 6 verified records, checked against official pages
+- [x] Website on paymap.africa, in English and French
+- [x] Search by country, payment method or provider
+- [x] Provider page with fees, coverage, onboarding, licences and sources
 
-## Next: the website
+## Now: more verified records
 
-- [ ] Search by country, payment method or provider
-- [ ] Provider page with fees, coverage, licences, onboarding and sources
+- [ ] Verify the remaining drafts, starting with the most requested
 - [ ] Side-by-side comparison of 2 to 4 providers
-- [ ] Transparency index: the 6 points, how they are computed, the sources
-- [ ] English and French
+- [ ] Method page: the 6 transparency points, how they are computed, the sources
 
 ## Then: contributions without a GitHub account
 
