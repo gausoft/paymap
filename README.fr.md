@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/gausoft/paymap/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/gausoft/paymap/ci.yml?branch=main&label=contr%C3%B4les" alt="Contrôles"></a>
-  <a href="data/providers"><img src="https://img.shields.io/badge/services-93-0E6B66" alt="93 services"></a>
+  <a href="data/providers"><img src="https://img.shields.io/badge/services-95-0E6B66" alt="95 services"></a>
   <a href="data/reference/countries.json"><img src="https://img.shields.io/badge/pays-54-0E6B66" alt="54 pays"></a>
   <a href="data/LICENSE"><img src="https://img.shields.io/badge/donn%C3%A9es-CC%20BY--SA%204.0-F2B33D" alt="Données : CC BY-SA 4.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-F2B33D" alt="Code : MIT"></a>
@@ -22,6 +22,10 @@
   <a href="https://github.com/gausoft/paymap/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/gausoft/paymap/good%20first%20issue?label=t%C3%A2ches%20pour%20d%C3%A9buter&color=5FC7BE" alt="Tâches pour débuter"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-bienvenues-5FC7BE" alt="Contributions bienvenues"></a>
   <a href="#où-en-est-le-projet"><img src="https://img.shields.io/badge/statut-construit%20en%20public-0A3B39" alt="Statut : construit en public"></a>
+</p>
+
+<p align="center">
+  <a href="https://paymap.africa/fr"><strong>paymap.africa</strong></a>
 </p>
 
 <p align="center">
@@ -39,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : tous les moyens d'encaisser en ligne en Afrique, comparés et sourcés. 93 services, 54 pays, 27 agréments, 0 classement payant.">
+  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : tous les moyens d'encaisser en ligne en Afrique, comparés et sourcés. 95 services, 54 pays, 32 agréments, 0 classement payant.">
 </p>
 
 ## Pourquoi Paymap ?
@@ -66,7 +70,7 @@ Paymap fait trois choses, et seulement celles-là :
 
 | | Quoi | Détail |
 |---|---|---|
-| 🧾 | **93 fiches de services** | Un fichier par service dans [`data/providers`](data/providers), toutes en brouillon jusqu'à vérification |
+| 🧾 | **95 fiches de services** | Un fichier par service dans [`data/providers`](data/providers), 6 vérifiées et en ligne sur [paymap.africa](https://paymap.africa/fr), les autres en brouillon jusqu'à vérification |
 | 🏛️ | **Registres officiels** | Les listes BCEAO / UMOA des établissements de paiement et de monnaie électronique agréés, extraites des PDF officiels |
 | 🌍 | **Listes de référence** | 54 pays, 46 devises, 14 régulateurs, 31 marques de paiement |
 | 🔍 | **Un schéma strict** | Chaque valeur pointe vers une source avec son adresse et sa date, sinon les contrôles échouent |
@@ -75,8 +79,8 @@ Les services par famille (un service peut appartenir à plusieurs) :
 
 | Famille | Fiches |
 |---|---:|
-| Agrégateurs de paiement | 61 |
-| Porte-monnaie mobiles et néobanques avec offre marchand | 16 |
+| Agrégateurs de paiement | 63 |
+| Porte-monnaie mobiles et néobanques avec offre marchand | 15 |
 | Switchs interbancaires | 7 |
 | Banques acquéreuses et processeurs de cartes | 7 |
 | API des opérateurs mobile money | 6 |
@@ -92,7 +96,7 @@ d'état du service**. L'indice mesure la transparence, pas la qualité.
 
 <p align="center">
   <img src=".github/assets/transparency-index.png" width="820" alt="Section transparence d'une fiche : chacun des six points avec sa valeur, sa source et sa date de vérification">
-  <br><em>Aperçu d'une fiche, construit à partir d'un brouillon. Chaque ligne porte sa source et sa date. Le site est d'abord en anglais.</em>
+  <br><em>La section transparence d'une fiche vérifiée. Chaque ligne porte sa source et sa date.</em>
 </p>
 
 ## Contribuer en 5 minutes
@@ -101,7 +105,7 @@ Pas besoin de coder. Au choix :
 
 | | Vous voulez | |
 |---|---|---|
-| ➕ | Ajouter un service qui manque | [**Proposer un service**](../../issues/new?template=new-provider.yml) |
+| ➕ | Ajouter un service qui manque, y compris le vôtre | [**Proposer un service**](../../issues/new?template=new-provider.yml) |
 | ✏️ | Corriger un frais, un pays, un agrément | [**Signaler une info périmée**](../../issues/new?template=correction.yml) |
 | 💬 | Raconter votre expérience avec un service | [**Partager votre expérience**](../../issues/new?template=experience.yml) |
 | ✅ | Vérifier un brouillon sur les pages officielles | [**Prendre une tâche pour débuter**](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
@@ -127,9 +131,10 @@ public.
 
 ## Où en est le projet
 
-**Tout début, construit en public.** Le modèle de données et les 93
-premières fiches sont là. Le site se construit à découvert, en commençant
-par les premières fiches vérifiées. Voir la [feuille de route](ROADMAP.md).
+**Tout début, construit en public.** [paymap.africa](https://paymap.africa/fr)
+est en ligne en français et en anglais avec les 6 premiers services vérifiés.
+Les autres fiches sont en brouillon, et chaque fiche vérifiée rejoint le site.
+Voir la [feuille de route](ROADMAP.md).
 
 ## Lancer en local
 

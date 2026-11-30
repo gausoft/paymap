@@ -19,7 +19,7 @@ It helps people **choose** a provider (coverage, fees, onboarding, developer
 experience) and publishes a **transparency index**: what each provider makes
 public and verifiable. It measures transparency, not quality.
 
-**Current phase: `verification`.** All records are drafts. Only `verified`
+**Current phase: `verification`.** Records start as drafts. Only `verified`
 records are published on the site. See `ROADMAP.md`.
 
 ---

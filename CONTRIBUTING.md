@@ -7,16 +7,30 @@ below are about one thing: **every published fact can be checked by anyone.**
 
 | You want to | Use |
 |---|---|
-| Add a missing provider | [Suggest a provider](../../issues/new?template=new-provider.yml) |
+| Add a missing provider, yours included | [Suggest a provider](../../issues/new?template=new-provider.yml) |
 | Fix a fee, a country, a licence | [Report outdated information](../../issues/new?template=correction.yml) |
 | Tell how it went with a provider | [Share your experience](../../issues/new?template=experience.yml) |
 
 Each form takes a few minutes. A maintainer reads it, checks the source and
 turns it into a change to the data. You are credited on the change.
 
+## List your own service
+
+You build or run a payment service? You are welcome.
+
+1. Fill in [Suggest a provider](../../issues/new?template=new-provider.yml) and
+   say that you are linked to the service. If it already has a draft in
+   [`data/providers`](data/providers), use
+   [Report outdated information](../../issues/new?template=correction.yml).
+2. Link your official pages: pricing, countries, documentation, terms.
+3. A maintainer checks each value. The record goes online once verified.
+
+Listing is free, and the same rules apply to everyone. The forms need a GitHub
+account. You can answer in English or French.
+
 ## Verify a draft
 
-All 93 records start as drafts. A draft becomes **verified** once each value
+Records start as drafts and only verified ones appear on the site. A draft becomes **verified** once each value
 has been checked against the page it cites. This is the most useful thing you
 can do right now.
 
