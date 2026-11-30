@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
 
 import { HOME_FR } from '../src/i18n/home-fr';
-import { quoteFee } from '../src/lib/fee-quote';
+import { feeRules, quoteFee } from '../src/lib/fee-quote';
 import type { FeeRule } from '../src/lib/fee-quote-types';
-import { licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../src/lib/hero-format';
+import { licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText, vatLabel } from '../src/lib/hero-format';
 import type { FeeRow, HeroProvider } from '../src/lib/hero-types';
 import type { PointLevel, TransparencyPoint } from '../src/lib/transparency-types';
 import { TRANSPARENCY_POINTS } from '../src/lib/transparency-types';
+import type { Provider } from '../src/schema/provider';
 
 const STRINGS = HOME_FR.hero.picker;
 const POINTS = Object.fromEntries(TRANSPARENCY_POINTS.map((point) => [point, 'no'])) as Record<TransparencyPoint, PointLevel>;
@@ -16,7 +17,7 @@ function provider(licences: HeroProvider['licences']): HeroProvider {
 }
 
 function row(observed: string): FeeRow {
-  return { provider: provider([]), fee: 100, observed };
+  return { provider: provider([]), fee: 100, vatIncluded: undefined, observed };
 }
 
 describe('licenceLabel', () => {
@@ -51,11 +52,11 @@ describe('sealText', () => {
 
 describe('pricedLabel', () => {
   it('gives one day when every row was read the same day', () => {
-    expect(pricedLabel(STRINGS, [row('2026-11-04'), row('2026-11-04')])).toBe('Tarifs publiés, relevés le 04/11/2026');
+    expect(pricedLabel(STRINGS, [row('2026-11-04'), row('2026-11-04')])).toBe('Paiement en ligne, tarifs relevés le 04/11/2026');
   });
 
   it('gives the oldest and newest days otherwise', () => {
-    expect(pricedLabel(STRINGS, [row('2026-11-04'), row('2026-10-20')])).toBe('Tarifs publiés, relevés du 20/10/2026 au 04/11/2026');
+    expect(pricedLabel(STRINGS, [row('2026-11-04'), row('2026-10-20')])).toBe('Paiement en ligne, tarifs relevés du 20/10/2026 au 04/11/2026');
   });
 
   it('is empty without rows', () => {
@@ -84,6 +85,30 @@ describe('quoteFee', () => {
 
   it('is null when no rule applies', () => {
     expect(quoteFee(rules, 'SN', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toBeNull();
+  });
+});
+
+describe('feeRules', () => {
+  const fee = { country: 'CI', method: { kind: 'card' }, direction: 'collection', percent: 1, source: 'page' } as const;
+  const source = { url: 'https://example.com', kind: 'pricing', observed_at: '2026-11-04' };
+
+  it('keeps online rates and their VAT status, and leaves restricted rates out', () => {
+    const fees = [
+      { ...fee, percent: 1.5, vat_included: true },
+      { ...fee, restricted_to: 'in_person' },
+      { ...fee, restricted_to: 'merchant_app' },
+      { ...fee, restricted_to: 'segment' },
+    ];
+    const rules = feeRules({ slug: 'a', fees, sources: { page: source } } as unknown as Provider);
+
+    expect(quoteFee(rules, 'CI', { kind: 'card' }, { amount: 10_000, currency: 'XOF' })).toEqual({ fee: 150, vatIncluded: true, observed: '2026-11-04' });
+    expect(rules).toHaveLength(1);
+  });
+});
+
+describe('vatLabel', () => {
+  it('says included, excluded or unknown', () => {
+    expect([true, false, undefined].map((value) => vatLabel(STRINGS, value))).toEqual(['TTC', 'HT', 'TVA ?']);
   });
 });
 

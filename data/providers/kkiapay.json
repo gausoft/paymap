@@ -184,7 +184,7 @@
       "percent": 1.0,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
@@ -198,7 +198,7 @@
       "percent": 1.8,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
@@ -212,7 +212,7 @@
       "percent": 2.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month, first month free.",
       "source": "pricing"
     },
@@ -225,7 +225,7 @@
       "percent": 1.5,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
       "source": "pricing"
     },
@@ -239,7 +239,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
       "source": "pricing"
     },
@@ -253,7 +253,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month, first month free.",
       "source": "pricing"
     },
@@ -307,7 +307,7 @@
       "percent": 1.0,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -321,7 +321,7 @@
       "percent": 1.8,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -335,7 +335,7 @@
       "percent": 2.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -348,7 +348,7 @@
       "percent": 1.5,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -362,7 +362,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -376,7 +376,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -430,7 +430,7 @@
       "percent": 1.0,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -444,7 +444,7 @@
       "percent": 1.8,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -458,7 +458,7 @@
       "percent": 2.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -471,7 +471,7 @@
       "percent": 1.9,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -485,7 +485,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -499,7 +499,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -553,7 +553,7 @@
       "percent": 1.0,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -567,7 +567,7 @@
       "percent": 1.8,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -581,7 +581,7 @@
       "percent": 2.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -594,7 +594,7 @@
       "percent": 1.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -608,7 +608,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -622,7 +622,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -676,7 +676,7 @@
       "percent": 1.0,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -690,7 +690,7 @@
       "percent": 1.8,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -704,7 +704,7 @@
       "percent": 2.3,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "TPE",
+      "plan": "TPE", "restricted_to": "in_person",
       "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
       "source": "pricing"
     },
@@ -717,7 +717,7 @@
       "percent": 1.9,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -731,7 +731,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -745,7 +745,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -799,7 +799,7 @@
       "percent": 1.9,
       "vat_included": false,
       "payer": "merchant",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -813,7 +813,7 @@
       "percent": 2.1,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },
@@ -827,7 +827,7 @@
       "percent": 3.0,
       "vat_included": false,
       "payer": "customer",
-      "plan": "Appli mobile",
+      "plan": "Appli mobile", "restricted_to": "merchant_app",
       "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
       "source": "pricing"
     },

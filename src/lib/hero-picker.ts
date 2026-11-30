@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, orderedPoints, pricedLabel, sealStyle, sealText, seeLabel } from './hero-format';
+import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, orderedPoints, pricedLabel, sealStyle, sealText, seeLabel, vatLabel } from './hero-format';
 import { POINT_MARKS } from './hero-marks';
 import { heroView, keptMethods, methodGroups } from './hero-select';
 import { methodBadgeHtml, pillIconsHtml } from './method-badge';
@@ -214,13 +214,16 @@ export class HeroPicker {
     const track = this.element('span', 'hero-fee-track');
     const bar = this.element('i', cheapest ? 'hero-fee-bar is-cheapest' : 'hero-fee-bar');
 
+    const value = this.element('span', 'hero-fee-value', `${formatAmount(row.fee, this.currency(), this.strings.numbers)} `);
+
+    value.append(this.element('small', '', vatLabel(this.strings, row.vatIncluded)));
     bar.style.width = `${width}%`;
     track.append(bar);
     line.append(
       this.tile(row.provider),
       this.element('span', 'hero-fee-name', row.provider.name),
       track,
-      this.element('span', 'hero-fee-value', formatAmount(row.fee, this.currency(), this.strings.numbers)),
+      value,
     );
 
     return line;

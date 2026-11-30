@@ -84,6 +84,8 @@ export interface HeroPickerStrings {
   /** `{amount}` is the payment, currency included. */
   readonly feesOn: string;
   readonly noFees: string;
+  /** Beside each fee. */
+  readonly vat: { readonly included: string; readonly excluded: string; readonly unknown: string };
   /** `{date}` is the day the pricing shown was read. */
   readonly pricedOn: string;
   /** `{from}` and `{to}`: the oldest and newest days among the rows. */
