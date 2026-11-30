@@ -103,6 +103,13 @@ function shownLicence(provider: HeroProvider, country: string): HeroLicence | un
   return provider.licences.find((licence) => licence.country === country) ?? provider.licences[0];
 }
 
+/** Beside a fee: whether it includes VAT, or that the source does not say. */
+export function vatLabel(strings: HeroPickerStrings, vatIncluded: boolean | undefined): string {
+  if (vatIncluded === undefined) return strings.vat.unknown;
+
+  return vatIncluded ? strings.vat.included : strings.vat.excluded;
+}
+
 /** Under the fee rows: the day the pricing was read, or the oldest and newest days when they differ. */
 export function pricedLabel(strings: HeroPickerStrings, rows: readonly FeeRow[]): string {
   const days = [...new Set(rows.map((row) => row.observed))].sort();

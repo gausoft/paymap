@@ -72,6 +72,7 @@ export interface HeroState {
 export interface FeeRow {
   provider: HeroProvider;
   fee: number;
+  vatIncluded: boolean | undefined;
   /** Day the pricing behind the fee was read, `2026-11-04`. */
   observed: string;
 }

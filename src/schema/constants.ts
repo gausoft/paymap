@@ -61,6 +61,7 @@ export const CAPABILITY_KINDS = ['bulk_payout', 'refund', 'payout_reversal'] as 
 export const CARD_ORIGINS = ['local', 'regional', 'international'] as const;
 
 export const FEE_PAYERS = ['merchant', 'customer', 'configurable'] as const;
+export const FEE_RESTRICTIONS = ['in_person', 'merchant_app', 'segment'] as const;
 
 export const LICENCE_TYPES = [
   'payment_institution',

@@ -2,10 +2,13 @@ import type { Provider } from '../schema/provider';
 import type { FeeRule, Money, Quote } from './fee-quote-types';
 import type { MethodChoice } from './offer-types';
 
-/** The collection fees of a provider as quote rules. Payout, refund and other directions are left out. */
+/**
+ * The online collection fees of a provider as quote rules. Payout, refund and other directions are left
+ * out, and so are the rates restricted to in-person payments, a merchant app or a segment.
+ */
 export function feeRules(provider: Provider): FeeRule[] {
   return provider.fees
-    .filter((fee) => fee.direction === 'collection')
+    .filter((fee) => fee.direction === 'collection' && fee.restricted_to === undefined)
     .map((fee) => ({
       country: fee.country,
       kind: fee.method.kind,
@@ -16,6 +19,7 @@ export function feeRules(provider: Provider): FeeRule[] {
       cap: fee.cap,
       from: fee.band?.from,
       to: fee.band?.to,
+      vatIncluded: fee.vat_included,
       observed: observedAt(provider, fee.source),
     }));
 }
@@ -31,14 +35,14 @@ function observedAt(provider: Provider, key: string): string {
 
 /**
  * The fee charged on a payment, from the published rules that apply to it, or `null` when none does.
- * When several rules apply (local and international cards, several plans), the lowest is kept:
+ * When several rules apply (local and international cards, several online plans), the lowest is kept:
  * it is the price a merchant can get, and the provider page lists every rule.
  */
 export function quoteFee(rules: readonly FeeRule[], country: string, method: MethodChoice, payment: Money): Quote | null {
   const quotes = rules
     .filter((rule) => appliesTo(rule, country, method, payment))
-    .map((rule) => ({ fee: ruleFee(rule, payment.amount), observed: rule.observed }))
-    .sort((a, b) => a.fee - b.fee || b.observed.localeCompare(a.observed));
+    .map((rule) => ({ fee: ruleFee(rule, payment.amount), vatIncluded: rule.vatIncluded, observed: rule.observed }))
+    .sort((a, b) => a.fee - b.fee || Number(a.vatIncluded === undefined) - Number(b.vatIncluded === undefined) || b.observed.localeCompare(a.observed));
 
   return quotes[0] ?? null;
 }

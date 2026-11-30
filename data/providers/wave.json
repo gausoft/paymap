@@ -253,7 +253,7 @@
       "direction": "collection",
       "percent": 1,
       "payer": "merchant",
-      "plan": "Wave Business app",
+      "plan": "Wave Business app", "restricted_to": "merchant_app",
       "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
       "source": "business-page"
     },
@@ -279,7 +279,7 @@
       "direction": "collection",
       "percent": 1,
       "payer": "merchant",
-      "plan": "Wave Business app",
+      "plan": "Wave Business app", "restricted_to": "merchant_app",
       "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
       "source": "business-page"
     },
@@ -305,7 +305,7 @@
       "direction": "collection",
       "percent": 1,
       "payer": "merchant",
-      "plan": "Wave Business app",
+      "plan": "Wave Business app", "restricted_to": "merchant_app",
       "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
       "source": "business-page"
     },
@@ -331,7 +331,7 @@
       "direction": "collection",
       "percent": 1,
       "payer": "merchant",
-      "plan": "Wave Business app",
+      "plan": "Wave Business app", "restricted_to": "merchant_app",
       "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
       "source": "business-page"
     },
@@ -357,7 +357,7 @@
       "direction": "collection",
       "percent": 1,
       "payer": "merchant",
-      "plan": "Wave Business app",
+      "plan": "Wave Business app", "restricted_to": "merchant_app",
       "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
       "source": "business-page"
     },

@@ -31,9 +31,10 @@ export const HOME_FR: HomeStrings = {
       points: { docs: 'Documentation', sandbox: 'Mode test', webhooks: 'Notifications', sdks: 'Kits dév.', pricing: 'Tarifs', status: 'Page d’état' },
       levels: { yes: 'oui', partial: 'en partie', no: 'non publié' },
       feesOn: 'Frais sur {amount}',
-      noFees: 'Aucun tarif publié pour ce choix',
-      pricedOn: 'Tarifs publiés, relevés le {date}',
-      pricedBetween: 'Tarifs publiés, relevés du {from} au {to}',
+      noFees: 'Aucun tarif en ligne publié pour ce choix',
+      vat: { included: 'TTC', excluded: 'HT', unknown: 'TVA ?' },
+      pricedOn: 'Paiement en ligne, tarifs relevés le {date}',
+      pricedBetween: 'Paiement en ligne, tarifs relevés du {from} au {to}',
       kinds: {
         card: 'Carte bancaire', mobile_money: 'Mobile money', wallet: 'Portefeuille', bank_transfer: 'Virement',
         ussd: 'USSD', qr: 'QR code', virtual_account: 'Compte virtuel', direct_debit: 'Prélèvement',

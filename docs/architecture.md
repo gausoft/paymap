@@ -61,7 +61,9 @@ A provider belongs to one or more families:
 - **licences** and **not_found_in**: what a register lists, and where a
   provider was looked for and not found, with the date.
 - **fees**: one row per country, method and direction, with percent, fixed
-  amount, cap, minimum, tiers, VAT, payer, plan.
+  amount, cap, minimum, tiers, VAT, payer, plan. A rate a standard
+  online payment does not pay is marked `restricted_to` (`in_person`,
+  `merchant_app`, `segment`) and left out of the home fee card.
 - **integration**: public docs, test mode, webhook signature, official SDKs,
   public pricing, status page.
 - **onboarding**: individuals allowed, documents, delay, deposit.

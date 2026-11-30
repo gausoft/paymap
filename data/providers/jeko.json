@@ -187,7 +187,7 @@
       "direction": "collection",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -199,7 +199,7 @@
       "direction": "collection",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -211,7 +211,7 @@
       "direction": "collection",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -223,7 +223,7 @@
       "direction": "collection",
       "percent": 1.5,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -235,7 +235,7 @@
       "direction": "collection",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -312,7 +312,7 @@
       "direction": "payout",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
       "source": "pricing"
     },
@@ -325,7 +325,7 @@
       "direction": "payout",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
       "source": "pricing"
     },
@@ -338,7 +338,7 @@
       "direction": "payout",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
       "source": "pricing"
     },
@@ -351,7 +351,7 @@
       "direction": "payout",
       "percent": 1.5,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "source": "pricing"
     },
     {
@@ -363,7 +363,7 @@
       "direction": "payout",
       "percent": 1.0,
       "vat_included": true,
-      "plan": "Jeko Box (in store)",
+      "plan": "Jeko Box (in store)", "restricted_to": "in_person",
       "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
       "source": "pricing"
     },

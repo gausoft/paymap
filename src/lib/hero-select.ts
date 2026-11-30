@@ -65,7 +65,7 @@ export function heroView(data: HeroData, state: HeroState): HeroView {
   const quoted = matches.map((provider) => {
     const quote = quoteFee(provider.fees, state.country, method, payment);
 
-    return { provider, fee: quote?.fee ?? null, observed: quote?.observed ?? '' };
+    return { provider, fee: quote?.fee ?? null, vatIncluded: quote?.vatIncluded, observed: quote?.observed ?? '' };
   });
   const fees = quoted
     .filter((row): row is FeeRow => row.fee !== null)

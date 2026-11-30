@@ -94,7 +94,7 @@ const seal = featured === null ? '' : sealStyle(featured, state.country);
       </span>
     </header>
     <div class:list={['hero-fee-rows', { 'is-single': view.fees.length < 2 }]} data-hero-fee-rows>
-      {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} numbers={strings.numbers} currency={currency} />)}
+      {view.fees.map((row, index) => <HeroFeeRow row={row} width={widths[index] ?? 0} cheapest={index === 0} strings={strings} currency={currency} />)}
     </div>
     <p class="hero-fees-empty" data-hero-fees-empty hidden={view.fees.length > 0}>{strings.noFees}</p>
     <p class="hero-fees-priced" data-hero-fees-priced hidden={view.fees.length === 0}>{pricedLabel(strings, view.fees)}</p>

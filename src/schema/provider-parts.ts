@@ -4,7 +4,7 @@ import {
   CAPABILITY_KINDS,
   CARD_ORIGINS,
   FEE_DIRECTIONS,
-  FEE_PAYERS,
+  FEE_PAYERS, FEE_RESTRICTIONS,
   INCIDENT_TYPES,
   LICENCE_TYPES,
   METHOD_KINDS,
@@ -90,6 +90,8 @@ export const feeSchema = z
     vat_included: z.boolean().optional(),
     payer: z.enum(FEE_PAYERS).optional(),
     plan: z.string().min(1).optional(),
+    /** Set when a standard online payment does not pay this rate: left out of the home fee card. */
+    restricted_to: z.enum(FEE_RESTRICTIONS).optional(),
     note: z.string().min(1).optional(),
     source: sourceKeySchema,
   })
