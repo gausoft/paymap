@@ -72,17 +72,17 @@ const linkHiddenIn = LAYOUTS.filter((layout) => !cutIn(layout)).map((layout) => 
   .all { background: var(--sable-creux); color: var(--ink-2); }
   .all .arrow { color: var(--ink-2); }
 
-  /* Column counts match the four preview limits: four rows in each layout, five cards on phones. */
-  @media (min-width: 1290px) { .hide-wide { display: none; } }
-  @media (min-width: 1000px) and (max-width: 1289px) {
+  /* Columns per layout match PREVIEW_LIMITS: a cut preview fills four rows, or six on phones (five cards and the link). */
+  @media (width >= 1290px) { .hide-wide { display: none; } }
+  @media (1000px <= width < 1290px) {
     .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .hide-mid { display: none; }
   }
-  @media (min-width: 900px) and (max-width: 999px) {
+  @media (900px <= width < 1000px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hide-narrow { display: none; }
   }
-  @media (max-width: 899px) {
+  @media (width < 900px) {
     .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     .hide-phone { display: none; }
   }
