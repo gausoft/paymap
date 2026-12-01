@@ -381,4 +381,13 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Exemples de code en Curl, Ruby, PHP, Python, Node.js et Java.",
   "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ.":
     "L’inscription développeur se fait en ligne. Le passage en production exige un compte M-Pesa PayBill, Till ou B2C et un administrateur sur le portail M-Pesa entreprise. Les applications sont validées sous 24 heures ouvrées, selon la FAQ développeur.",
+  "Buy Goods till": "Caisse Buy Goods (Till)",
+  PayBill: "PayBill",
+  "No charge to the customer, except for payments at fuel stations.": "Aucun frais pour le client, sauf pour les paiements en station-service.",
+  "The page gives 0.55% as the maximum rate. No charge to the customer, except for payments at fuel stations.":
+    "La page présente 0,55 % comme taux maximum. Aucun frais pour le client, sauf pour les paiements en station-service.",
+  "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.":
+    "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule.",
+  "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.":
+    "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher.",
 };
