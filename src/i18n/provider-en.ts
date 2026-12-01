@@ -2,7 +2,7 @@ import type { ProviderStrings } from './provider-types';
 
 export const PROVIDER_EN: ProviderStrings = {
   locale: 'en',
-  title: (name) => `${name} · Paymap`,
+  title: (name) => `${name}: fees, countries covered and account opening · Paymap`,
   descriptionFallback: (name) => `${name}: sourced facts on Paymap.`,
   breadcrumbLabel: 'Breadcrumb',
   providers: 'Providers',

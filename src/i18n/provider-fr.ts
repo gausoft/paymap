@@ -2,7 +2,7 @@ import type { ProviderStrings } from './provider-types';
 
 export const PROVIDER_FR: ProviderStrings = {
   locale: 'fr',
-  title: (name) => `${name} · Paymap`,
+  title: (name) => `${name} : frais, pays couverts et ouverture de compte · Paymap`,
   descriptionFallback: (name) => `${name} : informations sourcées sur Paymap.`,
   breadcrumbLabel: 'Fil d’Ariane',
   providers: 'Services',
