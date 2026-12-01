@@ -1,18 +1,180 @@
 {
   "slug": "orange-money-api",
-  "name": "Orange Money API",
-  "status": "draft",
+  "name": "Orange Money Web Payment API",
+  "status": "verified",
+  "verified_at": "2026-12-01",
   "families": [
     "operator_api"
   ],
   "website": "https://developer.orange.com/apis/om-webpay",
-  "summary": "Orange developer APIs for Orange Money, including Web Payment (OM WebPay), giving merchants direct access to Orange Money wallets in the countries where Orange operates the service.",
+  "summary": "Orange's web payment API for Orange Money: the customer pays a merchant website from their wallet with a one-time code received by USSD. Open only to registered Orange Money merchants, who sign up in an Orange store in their country; rates come from the local Orange operator.",
   "sources": {
+    "overview": {
+      "url": "https://developer.orange.com/apis/om-webpay",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "faq": {
+      "url": "https://developer.orange.com/apis/om-webpay/faq",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
       "kind": "regulator_register",
       "observed_at": "2026-10-20",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+    }
+  },
+  "coverage": [
+    {
+      "country": "ML",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "CM",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "MG",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "MGA"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "BW",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "BWP"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "GN",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "GNF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "GW",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    },
+    {
+      "country": "SL",
+      "collection": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "SLE"
+      ],
+      "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "source": "overview"
+    }
+  ],
+  "integration": {
+    "public_pricing": {
+      "value": false,
+      "source": "faq",
+      "note": "The FAQ sends merchants to their local Orange operator for costs."
+    }
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "overview",
+      "note": "Merchants sign up in an Orange store in their country and must already be registered Orange Money merchants. Integrators need Orange Money merchant status too."
     }
   },
   "licences": [
