@@ -1,9 +1,10 @@
 ---
+import { countryName } from '../../i18n/country-names';
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, homeStrings, localePath } from '../../i18n/translate';
 import { activeCountries } from '../../lib/site-countries';
 import { currentSite } from '../../lib/site-data';
-import { breadcrumbData } from '../../lib/structured-data';
+import { breadcrumbData, itemListData } from '../../lib/structured-data';
 import Breadcrumb from '../Breadcrumb.astro';
 import CountryGrid from '../CountryGrid.astro';
 import Layout from '../Layout.astro';
@@ -19,7 +20,10 @@ const trail = catalogueStrings(locale);
 const countries = activeCountries(currentSite().published);
 
 const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
-const structuredData = [breadcrumbData([{ name: trail.home, url: absolute('/') }, { name: t.heading, url: absolute('/countries') }])];
+const structuredData = [
+  breadcrumbData([{ name: trail.home, url: absolute('/') }, { name: t.heading, url: absolute('/countries') }]),
+  itemListData(countries.map(({ code }) => ({ name: countryName(locale, code), url: `${absolute('/providers')}?offer=${code}` }))),
+];
 ---
 
 <Layout title={t.title} description={t.description} structuredData={structuredData}>
