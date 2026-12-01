@@ -46,7 +46,8 @@ name (compared without case or surrounding spaces), and its source must be
 that snapshot.
 
 Conflicting observations are kept side by side rather than overwritten. A
-value older than six months is flagged as stale on the site.
+value older than six months is to be flagged as stale on the site (not
+implemented yet).
 
 A provider missing from an official register is described as "not found in
 register X as of YYYY-MM-DD". The directory never states that a provider is
@@ -55,4 +56,5 @@ illegal or unlicensed.
 ## Consequences
 
 - Data entry is slower; trust is higher.
-- Low-confidence values are shown as estimates, never as facts.
+- Low-confidence values are to be shown as estimates, never as facts (not
+  implemented yet).

@@ -5,10 +5,8 @@ Status: accepted
 
 ## Context
 
-Until now a provider was shown with a colour badge and its initial, and a logo
-needed the provider's written permission. In a directory of about a hundred
-providers, people recognise a logo faster than a letter, and asking each
-provider first would leave almost every card with a letter for a long time.
+People recognise a logo faster than a colour badge with an initial. Asking
+each owner for permission first would leave most cards without a logo.
 
 ## Decision
 
@@ -27,18 +25,23 @@ Two variants exist: `mark`, the square symbol shown in place of the letter
 badge, and `wordmark`, the full logo with the name. The letter badge stays the
 default when no file meets these rules.
 
+The same rules apply to the logos of payment brands (such as a mobile money
+wallet or a card network), taken from the brand's or its operator's website and
+listed in `data/reference/brand-logos.json`, and of payment methods that are
+products, listed in `data/reference/method-logos.json`.
+
 Logo files live in `public/logos/`, outside `data/`. They belong to their
 owners and are not covered by the data or code licences.
 
 ## Consequences
 
 - The build fails when an entry points to a missing file, an unknown provider
-  or a file not named `logos/<provider>-<variant>.<ext>`, and when a file in
-  `public/logos/` has no entry.
+  or brand, or a file not named as its entry implies, and when a logo file has
+  no entry.
 - That the URL is on a domain of the provider is checked in review, not by the
   build: providers serve logos from CDNs the build cannot tell apart.
-- A logo found only in a third-party pack or a private project is not
-  published until it is found again on a provider domain or official page.
+- A logo found elsewhere is not published until it is found again on a
+  provider domain or official page.
 - A social media page counts as the provider's own only when the provider's
   website links to it, or the page links back to that website.
 - Takedown requests go through the correction form, like any other fix.
