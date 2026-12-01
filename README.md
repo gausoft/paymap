@@ -100,14 +100,9 @@ The rules for sources and wording fit on one page:
 
 ## How a fact gets published
 
-```mermaid
-flowchart LR
-  A["Someone proposes<br/>a provider or a fee"] --> B["Automatic checks<br/>format, source, date"]
-  B --> C["A maintainer<br/>reads the source"]
-  C -->|"matches"| D["Published<br/>with its source and date"]
-  C -->|"does not match"| E["Discussed<br/>in the issue"]
-  E --> A
-```
+<p align="center">
+  <img src=".github/assets/publish-flow.png" width="900" alt="How a fact gets published: 1. someone proposes a provider or a fee through a form, 2. automatic checks of format, source and date, 3. a maintainer reads the source and compares it with the proposed value. If it matches, the value is published with its source and date. If not, it is discussed in the issue, corrected, and goes back to step 1.">
+</p>
 
 Nothing is published automatically. Every value on the site is a reviewed,
 merged change in this repository, so its whole history is public.

@@ -104,14 +104,9 @@ règles de sources et de rédaction tiennent sur une page :
 
 ## Comment une information est publiée
 
-```mermaid
-flowchart LR
-  A["Quelqu'un propose<br/>un service ou un frais"] --> B["Contrôles automatiques<br/>format, source, date"]
-  B --> C["Un mainteneur<br/>lit la source"]
-  C -->|"conforme"| D["Publié<br/>avec sa source et sa date"]
-  C -->|"non conforme"| E["Discuté<br/>dans le ticket"]
-  E --> A
-```
+<p align="center">
+  <img src=".github/assets/publish-flow-fr.png" width="900" alt="Comment une information est publiée : 1. quelqu'un propose un service ou un frais via un formulaire, 2. contrôles automatiques du format, de la source et de la date, 3. un mainteneur lit la source et la compare à la valeur proposée. Si elle est conforme, la valeur est publiée avec sa source et sa date. Sinon, elle est discutée dans le ticket, corrigée, et revient à l'étape 1.">
+</p>
 
 Rien n'est publié automatiquement. Chaque valeur du site est une
 modification relue et fusionnée dans ce dépôt, donc tout son historique est
