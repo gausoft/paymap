@@ -2,6 +2,7 @@ import type { Provider } from '../schema/provider';
 import { FAMILY_ORDER, TONES } from './catalogue-constants';
 import type { CatalogueEntry, Family } from './catalogue-types';
 import { offerKeys, opensToIndividuals } from './offer-match';
+import { ownRegulators } from './own-licences';
 import { normalise } from './search-match';
 import { initial } from './site-format';
 
@@ -25,7 +26,7 @@ export function catalogueEntries(
     round: roundMarks.has(provider.slug),
     tone: badgeTone(provider.name),
     families: FAMILY_ORDER.filter((family) => provider.families.includes(family)),
-    regulators: [...new Set(provider.licences.map((licence) => licence.regulator))],
+    regulators: ownRegulators(provider),
     countries: new Set(provider.coverage.map((entry) => entry.country)).size,
     flags: [...new Set(provider.coverage.map((entry) => entry.country))],
     terms: normalise(provider.name),

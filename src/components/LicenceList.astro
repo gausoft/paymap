@@ -1,6 +1,7 @@
 ---
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
+import { regulatorName } from '../i18n/regulator-names';
 import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { flagUrl, formatDate } from '../lib/site-format';
@@ -35,7 +36,7 @@ const strings = providerStrings(locale);
             {licence.number !== undefined && <span class="licence-number">{licence.number}</span>}
           </span>
           <span class="muted licence-by">
-            {lookups.regulators.get(licence.regulator) ?? licence.regulator}
+            {regulatorName(locale, lookups.regulators.get(licence.regulator) ?? licence.regulator)}
             {licence.partner !== true && ` · ${strings.licences.holder(licence.holder)}`}
           </span>
         </span>
@@ -52,7 +53,7 @@ const strings = providerStrings(locale);
         <span class="licence-body">
           <span class="muted">
             {strings.licences.notFound(
-              lookups.regulators.get(absence.regulator) ?? absence.regulator,
+              regulatorName(locale, lookups.regulators.get(absence.regulator) ?? absence.regulator),
               absence.country === undefined ? undefined : countryName(locale, absence.country),
               formatDate(absence.checked_at, locale),
             )}
