@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Tous les moyens d'encaisser en ligne en Afrique, recensés et sourcés.</strong><br>
+  <strong>Les moyens d'encaisser en ligne en Afrique, recensés et sourcés.</strong><br>
   Un annuaire ouvert des services de paiement : qui peut encaisser vos clients, dans quel pays, à quelles conditions et à quel prix.
 </p>
 
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : tous les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 95 services, 0 classement payant.">
+  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 95 services, 0 classement payant.">
 </p>
 
 ## Pourquoi Paymap ?

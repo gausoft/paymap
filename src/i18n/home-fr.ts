@@ -1,11 +1,11 @@
 import type { HomeStrings } from './home-types';
 
 export const HOME_FR: HomeStrings = {
-  title: 'Paymap : tous les moyens d’encaisser en ligne en Afrique',
+  title: 'Paymap : les moyens d’encaisser en ligne en Afrique, recensés et sourcés',
   description: 'Comparez les services de paiement en Afrique : frais, pays et conditions d’ouverture de compte. Chaque valeur renvoie à sa source.',
   hero: {
-    lead: 'Tous les moyens d’encaisser en ligne en Afrique,',
-    accent: 'au même endroit.',
+    lead: 'Les moyens d’encaisser en ligne en Afrique,',
+    accent: 'recensés et sourcés.',
     sub: 'Comparez les frais, les pays couverts et les conditions d’ouverture de compte.',
     picker: {
       collect: 'Je veux encaisser',
