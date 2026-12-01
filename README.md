@@ -12,16 +12,9 @@
 
 <p align="center">
   <a href="https://github.com/gausoft/paymap/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/gausoft/paymap/ci.yml?branch=main&label=checks" alt="Checks"></a>
-  <a href="data/providers"><img src="https://img.shields.io/badge/providers-95-0E6B66" alt="95 providers"></a>
-  <a href="data/reference/countries.json"><img src="https://img.shields.io/badge/countries-54-0E6B66" alt="54 countries"></a>
   <a href="data/LICENSE"><img src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-F2B33D" alt="Data: CC BY-SA 4.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-F2B33D" alt="Code: MIT"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/gausoft/paymap/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/gausoft/paymap/good%20first%20issue?label=good%20first%20issues&color=5FC7BE" alt="Good first issues"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-5FC7BE" alt="Contributions welcome"></a>
-  <a href="#status"><img src="https://img.shields.io/badge/status-built%20in%20public-0A3B39" alt="Status: built in public"></a>
 </p>
 
 <p align="center">
@@ -43,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner.png" width="900" alt="Paymap: every way to get paid online in Africa, compared and sourced. 95 providers, 54 countries, 32 licences, 0 paid rankings.">
+  <img src=".github/assets/banner.png" width="900" alt="Paymap: every way to get paid online in Africa, compared and sourced. 95 providers, 0 paid rankings.">
 </p>
 
 ## Why Paymap?
@@ -54,7 +47,8 @@ say where a number comes from, or when it was true.
 
 Paymap does three things, and only these:
 
-- **Lists every way to collect money online.** Aggregators, mobile money
+- **Maps the ways to collect money online.** The goal is to list them all:
+  aggregators, mobile money
   operator APIs, wallets, orchestrators, merchant-of-record platforms, banks
   and switches. For developers who integrate an API, and for sellers who do
   not code.
@@ -67,24 +61,17 @@ Paymap does three things, and only these:
 
 ## What's inside
 
-| | What | Details |
-|---|---|---|
-| 🧾 | **95 provider records** | One file per provider in [`data/providers`](data/providers), 6 verified and live on [paymap.africa](https://paymap.africa), the others in draft until checked |
-| 🏛️ | **Official registers** | The BCEAO / UMOA lists of licensed payment and e-money institutions, extracted from the official PDFs |
-| 🌍 | **Reference lists** | 54 countries, 46 currencies, 14 regulators, 31 payment brands |
-| 🔍 | **A strict schema** | Every value points to a source with a URL and a date, or the checks fail |
+| Content | Details |
+|---|---|
+| **Provider records** | One file per provider in [`data/providers`](data/providers). Only verified records go live |
+| **Official registers** | BCEAO / UMOA lists of licensed payment and e-money institutions, taken from the official PDFs |
+| **Reference lists** | Countries, currencies, regulators and payment brands |
+| **Strict checks** | A fact without a source, with its address and date, is rejected |
 
-Providers by family (a provider can belong to several):
-
-| Family | Records |
-|---|---:|
-| Payment aggregators | 63 |
-| Wallets and neobanks with a merchant offer | 15 |
-| Interbank switches | 7 |
-| Acquiring banks and card processors | 7 |
-| Mobile money operator APIs | 6 |
-| Orchestrators | 5 |
-| Merchant-of-record platforms | 5 |
+Providers are grouped in seven families: payment aggregators, wallets and
+neobanks with a merchant offer, mobile money operator APIs, interbank
+switches, acquiring banks and card processors, orchestrators, and
+merchant-of-record platforms. A provider can belong to several.
 
 ### The transparency index
 
@@ -105,7 +92,7 @@ No code needed. Pick one:
 |---|---|---|
 | ➕ | Add a provider that is missing, yours included | [**Suggest a provider**](../../issues/new?template=new-provider.yml) |
 | ✏️ | Fix a fee, a country or a licence | [**Report outdated information**](../../issues/new?template=correction.yml) |
-| 💬 | Tell how it went with a provider | [**Share your experience**](../../issues/new?template=experience.yml) |
+| 💬 | Tell how it went with a provider (not published yet) | [**Share your experience**](../../issues/new?template=experience.yml) |
 | ✅ | Check a draft against official pages | [**Pick a good first issue**](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
 
 The rules for sources and wording fit on one page:
@@ -115,7 +102,7 @@ The rules for sources and wording fit on one page:
 
 ```mermaid
 flowchart LR
-  A["Someone proposes<br/>a provider, a fee, an experience"] --> B["Automatic checks<br/>format, source, date"]
+  A["Someone proposes<br/>a provider or a fee"] --> B["Automatic checks<br/>format, source, date"]
   B --> C["A maintainer<br/>reads the source"]
   C -->|"matches"| D["Published<br/>with its source and date"]
   C -->|"does not match"| E["Discussed<br/>in the issue"]
@@ -125,11 +112,14 @@ flowchart LR
 Nothing is published automatically. Every value on the site is a reviewed,
 merged change in this repository, so its whole history is public.
 
+Experience reports will be published apart from the facts, once their format
+is settled.
+
 ## Status
 
 **Early, built in public.** [paymap.africa](https://paymap.africa) is live in
-English and French with the first 6 verified providers. The other records are
-drafts, and each one checked goes online. See the [roadmap](ROADMAP.md).
+English and French. It shows verified providers only, and more are added as
+they are checked. See the [roadmap](ROADMAP.md).
 
 ## Run it locally
 
