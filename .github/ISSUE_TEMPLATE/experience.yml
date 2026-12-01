@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Reviews are opinions: they are published apart from the facts, dated and attributed to your GitHub account.
+        Reviews are opinions. They are not shown on the site yet: they will be published apart from the facts once their format is settled, dated and attributed to your GitHub account.
         **Everything here is public.** Never paste API keys, customer data, phone numbers or account numbers.
   - type: input
     id: provider

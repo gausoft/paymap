@@ -9,7 +9,7 @@ below are about one thing: **every published fact can be checked by anyone.**
 |---|---|
 | Add a missing provider, yours included | [Suggest a provider](../../issues/new?template=new-provider.yml) |
 | Fix a fee, a country, a licence | [Report outdated information](../../issues/new?template=correction.yml) |
-| Tell how it went with a provider | [Share your experience](../../issues/new?template=experience.yml) |
+| Tell how it went with a provider (not published yet) | [Share your experience](../../issues/new?template=experience.yml) |
 
 Each form takes a few minutes. A maintainer reads it, checks the source and
 turns it into a change to the data. You are credited on the change.
@@ -65,7 +65,8 @@ Always give the exact URL and the date you looked at it. An archived copy
 
 ## Experience reviews
 
-A review is an opinion, so it lives apart from the facts. It must come from
+A review is an opinion, so it lives apart from the facts. Reviews are not shown
+on the site yet; they will be once their format is settled. A review must come from
 someone who actually used or integrated the provider, say when and for what,
 and include a proof of use (a redacted screenshot, a production URL). Never
 post API keys, customer data or personal phone numbers.
