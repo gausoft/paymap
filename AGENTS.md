@@ -65,7 +65,8 @@ See `docs/adr/0002-every-value-is-sourced.md`.
 - **Drafts are never published.** The site shows `verified` records only.
 - **Maintainer review.** Nothing is published without a merged pull request.
   Contributions arriving through issue forms are turned into pull requests,
-  never merged automatically.
+  never merged automatically. Each such commit carries a `Co-authored-by`
+  trailer for the issue author and links the issue.
 - **Neutrality.** Ratings and reviews cannot be bought. Sponsored placements,
   if any, are always labelled and never change a rating or an order.
 - **Facts, not opinions, in data.** Reviews are opinions and are stored

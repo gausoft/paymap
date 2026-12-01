@@ -138,8 +138,8 @@ Decisions: [docs/adr](docs/adr). Working with an AI agent? Start with
   <img src="https://contrib.rocks/image?repo=gausoft/paymap" alt="Contributors">
 </a>
 
-Every merged contribution is credited here and in the history of the value it
-changed.
+Contributions sent through a form are credited as co-authors of the change
+they lead to, which links back to the issue.
 
 ## Licence
 
