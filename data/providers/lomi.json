@@ -1,22 +1,275 @@
 {
   "slug": "lomi",
   "name": "lomi.",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-12-01",
   "families": [
     "aggregator"
   ],
   "website": "https://lomi.africa",
   "headquarters": {
     "value": "CI",
-    "source": "headquarters"
+    "source": "payment-methods"
   },
-  "summary": "Abidjan-based payment processor offering merchants hosted checkout, mobile money, cards, payouts and APIs.",
+  "summary": "Abidjan-based payment processor with hosted checkout and payouts. Wave and MTN mobile money in Cote d'Ivoire; cards, Apple Pay, Google Pay and the BCEAO instant payment system across the eight UEMOA countries.",
   "sources": {
-    "headquarters": {
-      "url": "https://lomi.africa/contact",
+    "pricing": {
+      "url": "https://lomi.africa/pricing",
       "kind": "official_page",
-      "observed_at": "2026-10-20",
-      "note": "Registered office in Cocody, Abidjan."
+      "observed_at": "2026-12-01",
+      "note": "Fixed plan shown by default; a Dynamic plan lowers rates as monthly volume grows."
+    },
+    "payment-methods": {
+      "url": "https://lomi.africa/payment-methods",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
+      "note": "Country table. The footer names the Ivorian subsidiary and its registered office in Abidjan, and the parent company in Delaware."
+    },
+    "terms": {
+      "url": "https://lomi.africa/terms",
+      "kind": "official_page",
+      "observed_at": "2026-12-01"
+    },
+    "docs-webhooks": {
+      "url": "https://docs.lomi.africa/build/reliability/handling-webhooks",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "docs-sdks": {
+      "url": "https://docs.lomi.africa/build/sdks",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "docs-sandbox": {
+      "url": "https://docs.lomi.africa/start/sandbox-payments",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    }
+  },
+  "coverage": [
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        { "kind": "mobile_money", "brand": "wave" },
+        { "kind": "mobile_money", "brand": "mtn-momo" },
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "BJ",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "BF",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "GW",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "ML",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "NE",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    },
+    {
+      "country": "TG",
+      "collection": true,
+      "methods": [
+        { "kind": "card" },
+        { "kind": "apple_pay" },
+        { "kind": "google_pay" },
+        { "kind": "bank_transfer" }
+      ],
+      "currencies": ["XOF", "EUR", "USD"],
+      "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "source": "payment-methods"
+    }
+  ],
+  "fees": [
+    {
+      "country": "CI",
+      "method": { "kind": "mobile_money" },
+      "direction": "collection",
+      "percent": 2.5,
+      "fixed": { "amount": 200, "currency": "XOF" },
+      "vat_included": false,
+      "plan": "Fixed",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "card" },
+      "direction": "collection",
+      "percent": 4.5,
+      "fixed": { "amount": 250, "currency": "XOF" },
+      "vat_included": false,
+      "plan": "Fixed",
+      "note": "Same rate for Apple Pay and Google Pay, in every country listed. International cards add 2%.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "card" },
+      "direction": "subscription",
+      "percent": 0.5,
+      "vat_included": false,
+      "plan": "Fixed",
+      "note": "Added to the card rate on subscription payments.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "mobile_money" },
+      "direction": "payout",
+      "percent": 2,
+      "vat_included": false,
+      "note": "Payments to third-party beneficiaries, by mobile money or bank.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "mobile_money" },
+      "direction": "withdrawal",
+      "percent": 0,
+      "note": "Withdrawal to the merchant's own mobile money wallet. Wave keeps its own 1%.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "card" },
+      "direction": "refund",
+      "percent": 2,
+      "note": "Partial refunds only, on the refunded amount. Full refunds are free.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": { "kind": "card" },
+      "direction": "chargeback",
+      "fixed": { "amount": 10000, "currency": "XOF" },
+      "note": "Per dispute, whatever the outcome.",
+      "source": "pricing"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-sdks"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": "Test keys and test payment methods, including Wave and MTN."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC of the raw body in the X-Lomi-Signature header."
+    },
+    "official_sdks": {
+      "value": ["TypeScript", "Python", "Go", "PHP", "React Native"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing"
+    },
+    "status_page": {
+      "value": "https://status.lomi.africa",
+      "source": "pricing",
+      "note": "Linked from the site footer."
+    },
+    "docs_url": "https://docs.lomi.africa"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "pricing"
+    },
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "Businesses, registered professionals and organizations only, aged 18 or over."
+    },
+    "documents": {
+      "value": [
+        "Business registration number (RCCM)",
+        "Tax identification number",
+        "Address",
+        "Beneficial owners holding 25% or more",
+        "Directors and authorized signatories"
+      ],
+      "source": "terms"
     }
   }
 }

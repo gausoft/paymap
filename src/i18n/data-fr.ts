@@ -257,4 +257,60 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   'Ownership structure and beneficial owners': 'Structure de l’actionnariat et bénéficiaires effectifs',
   'Director or officer information': 'Informations sur les dirigeants',
   'Bank account information': 'Coordonnées bancaires',
+  "Abidjan-based payment processor with hosted checkout and payouts. Wave and MTN mobile money in Cote d'Ivoire; cards, Apple Pay, Google Pay and the BCEAO instant payment system across the eight UEMOA countries.":
+    "Processeur de paiement basé à Abidjan, avec page de paiement hébergée et envois d’argent. Mobile money Wave et MTN en Côte d’Ivoire ; cartes, Apple Pay, Google Pay et le système de paiement instantané de la BCEAO dans les huit pays de l’UEMOA.",
+  "Bank transfer means π-SPI, the BCEAO instant payment system.":
+    "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO.",
+  "Fixed":
+    "Fixe",
+  "Same rate for Apple Pay and Google Pay, in every country listed. International cards add 2%.":
+    "Même taux pour Apple Pay et Google Pay, dans tous les pays listés. Les cartes internationales ajoutent 2 %.",
+  "Added to the card rate on subscription payments.":
+    "S’ajoute au taux carte sur les paiements d’abonnement.",
+  "Payments to third-party beneficiaries, by mobile money or bank.":
+    "Paiements vers des bénéficiaires tiers, par mobile money ou par banque.",
+  "Withdrawal to the merchant's own mobile money wallet. Wave keeps its own 1%.":
+    "Retrait vers le propre portefeuille mobile money du marchand. Wave garde ses propres 1 %.",
+  "Partial refunds only, on the refunded amount. Full refunds are free.":
+    "Remboursements partiels uniquement, sur le montant remboursé. Les remboursements totaux sont gratuits.",
+  "Per dispute, whatever the outcome.":
+    "Par litige, quelle qu’en soit l’issue.",
+  "Test keys and test payment methods, including Wave and MTN.":
+    "Clés de test et moyens de paiement de test, Wave et MTN compris.",
+  "HMAC of the raw body in the X-Lomi-Signature header.":
+    "HMAC du corps brut dans l’en-tête X-Lomi-Signature.",
+  "Linked from the site footer.":
+    "Lien en pied de page du site.",
+  "Businesses, registered professionals and organizations only, aged 18 or over.":
+    "Entreprises, professionnels enregistrés et organisations uniquement, 18 ans minimum.",
+  "Business registration number (RCCM)":
+    "Numéro d’immatriculation (RCCM)",
+  "Address":
+    "Adresse",
+  "Beneficial owners holding 25% or more":
+    "Bénéficiaires effectifs détenant 25 % ou plus",
+  "Directors and authorized signatories":
+    "Dirigeants et signataires autorisés",
+  "Senegal-based payment gateway for online collection and bulk disbursement in six UEMOA countries, by mobile money and, for merchants in Senegal, Cote d'Ivoire and Benin, by card. On 2026-12-01 its sign-up page stated that new registrations were temporarily closed.":
+    "Passerelle de paiement basée au Sénégal, pour l’encaissement en ligne et les envois groupés dans six pays de l’UEMOA, par mobile money et, pour les marchands installés au Sénégal, en Côte d’Ivoire et au Bénin, par carte. Le 01/12/2026, sa page d’inscription indiquait que les nouvelles inscriptions étaient temporairement fermées.",
+  "Test keys and test customer accounts come from an activated Business account.":
+    "Les clés et les comptes clients de test s’obtiennent depuis un compte Business activé.",
+  "Also E-money (Expresso).":
+    "Également E-money (Expresso).",
+  "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.":
+    "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin.",
+  "Each notification carries a SHA-512 hash of the merchant's master key, the same on every call. It does not sign the payload.":
+    "Chaque notification porte une empreinte SHA-512 de la clé principale du marchand, identique à chaque appel. Elle ne signe pas le contenu.",
+  "Registrations were temporarily closed on 2026-12-01.":
+    "Inscriptions temporairement fermées au 01/12/2026.",
+  "A single account type, the Business account.":
+    "Un seul type de compte, le compte Business.",
+  "PayDunya may grant a waiver for a missing document.":
+    "PayDunya peut accorder une dérogation pour un document manquant.",
+  "Business establishment documents for the country of activity":
+    "Documents d’établissement de l’entreprise dans le pays d’activité",
+  "Mobile phone number":
+    "Numéro de téléphone mobile",
+  "Email address":
+    "Adresse e-mail",
 };
