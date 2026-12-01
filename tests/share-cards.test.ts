@@ -10,7 +10,7 @@ const site = loadSite(process.cwd());
 describe('shareCardPages', () => {
   it('draws one image per indexed page, in every language', () => {
     const paths = shareCardPages(site).map((page) => page.path);
-    const expected = ['en', 'fr'].flatMap((locale) => [locale, `${locale}/providers`, ...site.published.map((provider) => `${locale}/providers/${provider.slug}`)]);
+    const expected = ['en', 'fr'].flatMap((locale) => [locale, `${locale}/providers`, `${locale}/countries`, ...site.published.map((provider) => `${locale}/providers/${provider.slug}`)]);
 
     expect(paths).toEqual(expected);
   });
