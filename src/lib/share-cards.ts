@@ -12,12 +12,14 @@ export const SHARE_CARD_HEIGHT = 630;
 /** Longest detail line before it is cut, so it stays on three lines of the image. */
 export const DETAIL_MAX = 150;
 
-/** One preview image per indexed page: each home, each list, each provider sheet. */
+/**
+ * One preview image per indexed page: each list, each provider sheet. The home pages are
+ * the exception: their preview is a capture of the home itself, kept in `public/og/`.
+ */
 export function shareCardPages(site: SiteData): ShareCardPage[] {
   const countryCount = activeCountries(site.published).length;
 
   return LOCALES.flatMap((locale) => [
-    homeCard(locale),
     catalogueCard(locale, site.published.length),
     countriesCard(locale, countryCount),
     ...site.published.map((provider) => providerCard(locale, provider, site)),
@@ -27,15 +29,6 @@ export function shareCardPages(site: SiteData): ShareCardPage[] {
 /** Address of the preview image of a page path such as `/en/providers/wave`. */
 export function shareImagePath(pathname: string): string {
   return `/og${pathname.replace(/\/$/, '')}.png`;
-}
-
-function homeCard(locale: Locale): ShareCardPage {
-  const home = homeStrings(locale);
-
-  return {
-    path: locale,
-    card: { locale, eyebrow: 'paymap.africa', title: `${home.hero.lead} ${home.hero.accent}`, detail: home.hero.sub },
-  };
 }
 
 function catalogueCard(locale: Locale, count: number): ShareCardPage {
