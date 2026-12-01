@@ -1,8 +1,11 @@
 ---
 import type { Locale } from '../../i18n/locales';
-import { homeStrings, localePath } from '../../i18n/translate';
+import { homeStrings, localePath, ui } from '../../i18n/translate';
 
-/** The two ways in: integrating an API, or selling without code. */
+/**
+ * The two ways in: integrating an API, or selling without code. No no-code platform is verified
+ * yet, so the second door is shown as coming soon, with no link.
+ */
 interface Props {
   locale: Locale;
 }
@@ -19,12 +22,12 @@ const providers = localePath(locale, '/providers');
     <span class="text">{t.integrate.text}</span>
     <span class="more">{t.integrate.link} →</span>
   </a>
-  <a class="door door-dark" href={providers}>
+  <div class="door door-dark door-soon" aria-disabled="true">
     <span class="eyebrow">{t.noCode.eyebrow}</span>
     <span class="title">{t.noCode.title}</span>
     <span class="text">{t.noCode.text}</span>
-    <span class="more">{t.noCode.link} →</span>
-  </a>
+    <span class="more"><span class="soon-pill">{ui(locale).soon}</span></span>
+  </div>
 </div>
 
 <style>
@@ -46,7 +49,12 @@ const providers = localePath(locale, '/providers');
   .door-dark .text { color: var(--on-dark-muted); }
   .more { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--lagune); }
   .door-dark .more { color: var(--safran); }
-  .door:hover .more { text-decoration: underline; text-underline-offset: 3px; }
+  a.door:hover .more { text-decoration: underline; text-underline-offset: 3px; }
+  .door-soon { cursor: default; }
+  .soon-pill {
+    display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(246, 241, 231, 0.1);
+    font: 500 12px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--on-dark-muted);
+  }
 
   @media (max-width: 899px) {
     .doors { grid-template-columns: minmax(0, 1fr); gap: 16px; }

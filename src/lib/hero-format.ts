@@ -115,7 +115,14 @@ export function pricedLabel(strings: HeroPickerStrings, rows: readonly FeeRow[])
   return first === last ? fill(strings.pricedOn, { date: format(first) }) : fill(strings.pricedBetween, { from: format(first), to: format(last) });
 }
 
-/** `2026-11-04` as `04/11/2026`, in French and British English alike. */
+/**
+ * `2026-11-04` as `04/11/2026` in French, and as `4 Nov 2026` in English, as on the sheets: an
+ * English reader may take `04/11` for April 11.
+ */
 function formatDay(iso: string, numbers: string): string {
-  return new Intl.DateTimeFormat(numbers, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+  const options: Intl.DateTimeFormatOptions = numbers.startsWith('en')
+    ? { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }
+    : { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' };
+
+  return new Intl.DateTimeFormat(numbers, options).format(new Date(`${iso}T00:00:00Z`));
 }

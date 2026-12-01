@@ -83,7 +83,7 @@ export const HOME_EN: HomeStrings = {
     more: 'Our method',
   },
   contribute: {
-    title: 'You know a provider?',
+    title: 'Know a provider?',
     text: 'Suggest it, or share how it went for you.',
     suggest: 'Suggest a provider',
     review: 'Share a review',
