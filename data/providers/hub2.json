@@ -7,30 +7,5 @@
   ],
   "website": "https://www.hub2.io",
   "summary": "Payment infrastructure provider offering an API to collect and disburse funds through mobile money and other local methods.",
-  "sources": {
-    "umoa-ep-register-2026-08": {
-      "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
-      "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
-    },
-    "umoa-register-2026-06": {
-      "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
-      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
-    }
-  },
-  "not_found_in": [
-    {
-      "regulator": "bceao",
-      "checked_at": "2026-10-20",
-      "source": "umoa-ep-register-2026-08"
-    },
-    {
-      "regulator": "bceao",
-      "checked_at": "2026-10-20",
-      "source": "umoa-register-2026-06"
-    }
-  ]
+  "sources": {}
 }
