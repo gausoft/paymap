@@ -237,4 +237,24 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "HMAC-SHA256 du corps brut, en hexadécimal, dans l’en-tête Jeko-Signature.",
   "API access opens at the first level with no document, with a monthly collection cap of 200,000 XOF. Higher caps need an ID, then company documents.":
     "L’accès à l’API s’ouvre dès le premier niveau, sans document, avec un plafond d’encaissement de 200 000 XOF par mois. Les plafonds supérieurs demandent une pièce d’identité, puis les documents de l’entreprise.",
+
+  'Mobile money payment platform based in Cameroon. Its merchant terms cover MTN Mobile Money and Orange Money collection in XAF and transfers to both wallets, for businesses established in Cameroon.':
+    'Plateforme de paiement mobile money basée au Cameroun. Ses conditions marchands couvrent l’encaissement MTN Mobile Money et Orange Money en XAF et les envois vers ces deux portefeuilles, pour les entreprises établies au Cameroun.',
+  'MTN MoMo and Orange Money, per successful payment. The merchant can pass the fee on to the customer from the dashboard.':
+    'MTN MoMo et Orange Money, par paiement réussi. Le marchand peut faire payer les frais au client depuis son tableau de bord.',
+  'Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.':
+    'Par envoi ou retrait du solde vers un compte mobile money, prélevé en plus du montant envoyé. Retrait minimum de 5 000 FCFA.',
+  'Test keys from the dashboard in test mode, with test mobile money numbers for each outcome.':
+    'Clés de test dans le tableau de bord en mode test, avec des numéros mobile money de test pour chaque résultat.',
+  'HMAC SHA-256 in the x-notch-signature header.': 'HMAC SHA-256 dans l’en-tête x-notch-signature.',
+  'Linked as System status from the site footer.': 'Lien « System status » en pied de page du site.',
+  'Account opened online, for businesses, associations and sole traders established in Cameroon. Live payments start once the business is verified.':
+    'Compte ouvert en ligne, pour les entreprises, associations et entrepreneurs individuels établis au Cameroun. Les paiements réels démarrent une fois l’entreprise vérifiée.',
+  'Business accounts; requirements depend on account type and volume.': 'Comptes entreprise ; les exigences dépendent du type de compte et du volume.',
+  'Business name and registration number': 'Raison sociale et numéro d’immatriculation',
+  'Business registration documents': 'Documents d’immatriculation de l’entreprise',
+  'Tax identification number': 'Numéro d’identification fiscale',
+  'Ownership structure and beneficial owners': 'Structure de l’actionnariat et bénéficiaires effectifs',
+  'Director or officer information': 'Informations sur les dirigeants',
+  'Bank account information': 'Coordonnées bancaires',
 };
