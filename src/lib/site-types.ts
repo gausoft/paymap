@@ -8,8 +8,6 @@ export interface Lookups {
   currencies: Map<string, string>;
   brands: Map<string, string>;
   regulators: Map<string, string>;
-  /** Colours of a regulator's licence seal, when its logo's are recorded. */
-  seals: Map<string, SealColors>;
   /** Country code to its monetary union, for the countries that belong to one. */
   unions: Map<string, NonNullable<Country['monetary_union']>>;
   /** Square logo of a provider, as a site path, when one is published. */
@@ -18,12 +16,6 @@ export interface Lookups {
   brandBadges: Map<string, BadgeLogo>;
   /** Logo of a payment method without brand (Apple Pay) for its round badge, when one is published. */
   methodBadges: Map<MethodKind, BadgeLogo>;
-}
-
-/** Fill of a licence seal and colour of its acronym, taken from the regulator's logo. */
-export interface SealColors {
-  fill: string;
-  ink: string;
 }
 
 /** A logo for a round badge, as a site path. `wide` marks a logo with its name, shown inset rather than filling the circle. */

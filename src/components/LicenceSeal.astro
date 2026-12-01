@@ -2,25 +2,23 @@
 import type { Locale } from '../i18n/locales';
 import { catalogueStrings } from '../i18n/translate';
 import { SEAL_CHECK, SEAL_ROSETTE } from '../lib/seal-shape';
-import type { SealColors } from '../lib/site-types';
 
 /**
- * A sourced licence as a seal beside a provider's name: a rosette with a check and the regulator's
- * acronym, in the colours of the regulator's logo when they are recorded, the site's otherwise.
+ * A sourced licence as a seal beside a provider's name: a green rosette with a check, then the
+ * regulator's acronym. The same green for every regulator, so a licence always reads as reassurance.
  */
 interface Props {
   locale: Locale;
   regulator: string;
   /** Full regulator name, shown on hover. */
   name: string | undefined;
-  colors: SealColors | undefined;
   /** Pixel size of the rosette. */
   size?: number;
 }
 
-const { locale, regulator, name, colors, size = 18 } = Astro.props;
+const { locale, regulator, name, size = 18 } = Astro.props;
 const acronym = regulator.toUpperCase();
-const style = [`--seal-size:${size}px`, ...(colors === undefined ? [] : [`--seal-fill:${colors.fill}`, `--seal-ink:${colors.ink}`])].join(';');
+const style = `--seal-size:${size}px`;
 ---
 
 <span class="seal" title={name} style={style}>
@@ -38,10 +36,9 @@ const style = [`--seal-size:${size}px`, ...(colors === undefined ? [] : [`--seal
     display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
     font: 600 12px/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2);
   }
-  /* The logo's ink is drawn on its fill only: on the page it could be too light to read. */
   .seal svg { flex: none; width: var(--seal-size); height: var(--seal-size); }
-  .rosette { fill: var(--seal-fill, var(--lagune)); stroke: var(--seal-fill, var(--lagune)); stroke-width: 1.2; stroke-linejoin: round; }
-  .check { fill: none; stroke: var(--seal-ink, var(--surface)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .rosette { fill: var(--ok); stroke: var(--ok); stroke-width: 1.2; stroke-linejoin: round; }
+  .check { fill: none; stroke: var(--surface); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   @media (max-width: 899px) {
     .seal { font-size: 11px; }

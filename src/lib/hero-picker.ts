@@ -1,5 +1,5 @@
 import type { HeroPickerStrings } from '../i18n/home-types';
-import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, orderedPoints, pricedLabel, sealStyle, sealText, seeLabel, vatLabel } from './hero-format';
+import { barWidths, catalogueHref, fill, formatAmount, formatScore, licenceLabel, methodsLabel, orderedPoints, pricedLabel, sealText, seeLabel, vatLabel } from './hero-format';
 import { POINT_MARKS } from './hero-marks';
 import { heroView, keptMethods, methodGroups } from './hero-select';
 import { methodBadgeHtml, pillIconsHtml } from './method-badge';
@@ -156,10 +156,6 @@ export class HeroPicker {
     const label = licenceLabel(this.strings, featured, this.state.country);
     licence.hidden = label === '';
     licence.title = label;
-    const seal = sealStyle(featured, this.state.country);
-
-    if (seal === '') licence.removeAttribute('style');
-    else licence.setAttribute('style', seal);
     this.findIn(licence, '[data-hero-licence-text]').textContent = label;
     this.findIn(licence, '[data-hero-seal-text]').textContent = sealText(featured, this.state.country);
     this.find('[data-hero-score]').textContent = formatScore(featured.score, this.strings.numbers);

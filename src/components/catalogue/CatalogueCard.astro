@@ -3,7 +3,6 @@ import type { Locale } from '../../i18n/locales';
 import { catalogueStrings } from '../../i18n/translate';
 import { countryName } from '../../i18n/country-names';
 import type { CatalogueEntry } from '../../lib/catalogue-types';
-import type { SealColors } from '../../lib/site-types';
 import CountryFlag from '../CountryFlag.astro';
 import LicenceSeal from '../LicenceSeal.astro';
 
@@ -19,10 +18,9 @@ interface Props {
   locale: Locale;
   /** Full regulator names, shown on hover of a licence seal. */
   regulators: ReadonlyMap<string, string>;
-  seals: ReadonlyMap<string, SealColors>;
 }
 
-const { entry, locale, regulators, seals } = Astro.props;
+const { entry, locale, regulators } = Astro.props;
 const t = catalogueStrings(locale);
 const fold = entry.flags.length > MAX_FLAGS;
 const shown = fold ? entry.flags.slice(0, MAX_FLAGS) : entry.flags;
@@ -42,7 +40,7 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     <span class="title">
       <span class="name">{entry.name}</span>
       {entry.regulators.map((regulator) => (
-        <LicenceSeal locale={locale} regulator={regulator} name={regulators.get(regulator)} colors={seals.get(regulator)} />
+        <LicenceSeal locale={locale} regulator={regulator} name={regulators.get(regulator)} />
       ))}
     </span>
 

@@ -41,14 +41,6 @@ export const regulatorSchema = z.strictObject({
   name: z.string().min(1),
   countries: z.array(countryCodeSchema).min(1),
   website: webUrlSchema,
-  /** Colours of the regulator's own logo, for its licence seal, with the page they were read on. */
-  colors: z
-    .strictObject({
-      fill: z.string().regex(/^#[0-9a-f]{6}$/),
-      ink: z.string().regex(/^#[0-9a-f]{6}$/),
-      source: webUrlSchema,
-    })
-    .optional(),
 });
 
 export type Regulator = z.infer<typeof regulatorSchema>;

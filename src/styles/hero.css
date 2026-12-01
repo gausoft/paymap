@@ -125,8 +125,8 @@
 .hero-licence { max-width: 100%; display: inline-flex; align-items: center; gap: 5px; font: 600 11.5px/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2); white-space: nowrap; }
 .hero-licence svg { flex: none; }
 .hero-licence [data-hero-seal-text] { overflow: hidden; text-overflow: ellipsis; }
-.hero-rosette { fill: var(--seal-fill, var(--lagune)); stroke: var(--seal-fill, var(--lagune)); stroke-width: 1.2; stroke-linejoin: round; }
-.hero-check { fill: none; stroke: var(--seal-ink, var(--surface)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hero-rosette { fill: var(--ok); stroke: var(--ok); stroke-width: 1.2; stroke-linejoin: round; }
+.hero-check { fill: none; stroke: var(--surface); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* The score once: the number on saffron, the word under it, what it measures on hover. */
 .hero-index { grid-area: index; display: flex; flex-direction: column; align-items: center; gap: 5px; margin: 0; cursor: help; }
