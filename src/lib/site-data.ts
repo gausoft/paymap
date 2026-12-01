@@ -1,7 +1,6 @@
 import type { Dataset } from './dataset-types';
 import { checkDataset } from './check-dataset';
 import { loadDataset } from './load-dataset';
-import { CORRECTION_URL } from './site-links';
 import type { LogoVariant } from '../schema/logo';
 import type { BadgeLogo, Lookups, SiteData } from './site-types';
 
@@ -75,11 +74,4 @@ function badgeLogos<K>(logos: ReadonlyArray<{ owner: K; variant: LogoVariant; fi
   }
 
   return badges;
-}
-
-/** Prefilled correction form for one provider. */
-export function correctionUrl(slug: string): string {
-  const title = encodeURIComponent(`[Correction] ${slug}`);
-
-  return `${CORRECTION_URL}&title=${title}&provider=${encodeURIComponent(slug)}`;
 }
