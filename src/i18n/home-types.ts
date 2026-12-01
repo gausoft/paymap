@@ -22,6 +22,15 @@ export interface HomeStrings {
   readonly countries: {
     readonly title: string;
     readonly count: (providers: number) => string;
+    /** Last cell of the home preview, leading to the page with every country. */
+    readonly all: (countries: number) => string;
+    readonly page: {
+      readonly title: string;
+      readonly description: string;
+      readonly eyebrow: string;
+      readonly heading: string;
+      readonly intro: string;
+    };
   };
   readonly method: {
     readonly title: string;

@@ -64,6 +64,14 @@ export const HOME_EN: HomeStrings = {
   countries: {
     title: 'By country',
     count: (providers) => (providers === 1 ? '1 provider' : `${providers} providers`),
+    all: (countries) => `See all ${countries} countries`,
+    page: {
+      title: 'All countries · Paymap',
+      description: 'Every country where at least one verified payment provider lets you collect money online.',
+      eyebrow: 'Directory',
+      heading: 'All countries',
+      intro: 'Countries where at least one verified provider lets you collect money online. Pick one to see its providers.',
+    },
   },
   method: {
     title: 'Every value has a source',

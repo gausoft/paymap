@@ -64,6 +64,14 @@ export const HOME_FR: HomeStrings = {
   countries: {
     title: 'Par pays',
     count: (providers) => (providers === 1 ? '1 service' : `${providers} services`),
+    all: (countries) => `Voir les ${countries} pays`,
+    page: {
+      title: 'Tous les pays · Paymap',
+      description: 'Tous les pays où au moins un service de paiement vérifié permet d’encaisser en ligne.',
+      eyebrow: 'Annuaire',
+      heading: 'Tous les pays',
+      intro: 'Les pays où au moins un service vérifié permet d’encaisser en ligne. Choisissez-en un pour voir ses services.',
+    },
   },
   method: {
     title: 'Chaque valeur a sa source',

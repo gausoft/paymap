@@ -1,0 +1,89 @@
+---
+import { countryName } from '../i18n/country-names';
+import type { Locale } from '../i18n/locales';
+import { homeStrings, localePath } from '../i18n/translate';
+import type { ActiveCountry } from '../lib/site-countries';
+import { flagUrl } from '../lib/site-format';
+
+/**
+ * Countries as cards, each leading to the catalogue filtered on it. As a preview, the grid stops at
+ * four rows (five cards on phones) and its last cell links to the page with every country.
+ */
+interface Props {
+  locale: Locale;
+  countries: readonly ActiveCountry[];
+  /** Page with every country: when given, the grid is a preview cut to a few rows. */
+  allHref?: string;
+}
+
+/** Cards shown per layout before the last cell becomes the link to every country. */
+const PREVIEW_LIMITS = { wide: 15, mid: 11, narrow: 7, phone: 5 } as const;
+type Layout = keyof typeof PREVIEW_LIMITS;
+const LAYOUTS = Object.keys(PREVIEW_LIMITS) as Layout[];
+
+const { locale, countries, allHref } = Astro.props;
+const t = homeStrings(locale).countries;
+const catalogue = localePath(locale, '/providers');
+
+/** A layout cuts the list only when more than one card would be hidden: the link never replaces a single card. */
+const cutIn = (layout: Layout): boolean => allHref !== undefined && countries.length > PREVIEW_LIMITS[layout] + 1;
+const cutLayouts = LAYOUTS.filter(cutIn);
+
+const hiddenIn = (index: number): string[] => cutLayouts.filter((layout) => index >= PREVIEW_LIMITS[layout]).map((layout) => `hide-${layout}`);
+const linkHiddenIn = LAYOUTS.filter((layout) => !cutIn(layout)).map((layout) => `hide-${layout}`);
+---
+
+<ul class="grid">
+  {
+    countries.map((country, index) => (
+      <li class:list={hiddenIn(index)}>
+        <a class="country" href={`${catalogue}?offer=${country.code}`}>
+          <img class="flag" src={flagUrl(country.code)} alt="" width="28" height="28" />
+          <span class="name">{countryName(locale, country.code)}</span>
+          <span class="count">{t.count(country.providers)}</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    ))
+  }
+  {
+    cutLayouts.length > 0 && (
+      <li class:list={linkHiddenIn}>
+        <a class="country all" href={allHref}>
+          <span class="name">{t.all(countries.length)}</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    )
+  }
+</ul>
+
+<style>
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .country {
+    display: flex; align-items: center; gap: 12px; height: 100%; padding: 22px 20px; border-radius: 20px;
+    background: var(--country-card, var(--sable)); color: var(--ink); text-decoration: none;
+  }
+  .country .flag { width: 28px; height: 28px; }
+  .name { flex: 1; min-width: 0; font-weight: 600; }
+  .count { font: 400 13px var(--mono); color: var(--ink-2); }
+  .arrow { font-weight: 600; color: var(--lagune); }
+  .country:hover .name { text-decoration: underline; text-underline-offset: 3px; }
+  .all { background: var(--sable-creux); color: var(--ink-2); }
+  .all .arrow { color: var(--ink-2); }
+
+  /* Column counts match the four preview limits: four rows in each layout, five cards on phones. */
+  @media (min-width: 1290px) { .hide-wide { display: none; } }
+  @media (min-width: 1000px) and (max-width: 1289px) {
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hide-mid { display: none; }
+  }
+  @media (min-width: 900px) and (max-width: 999px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hide-narrow { display: none; }
+  }
+  @media (max-width: 899px) {
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .hide-phone { display: none; }
+  }
+</style>

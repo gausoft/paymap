@@ -1,0 +1,55 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, homeStrings, localePath } from '../../i18n/translate';
+import { activeCountries } from '../../lib/site-countries';
+import { currentSite } from '../../lib/site-data';
+import { breadcrumbData } from '../../lib/structured-data';
+import Breadcrumb from '../Breadcrumb.astro';
+import CountryGrid from '../CountryGrid.astro';
+import Layout from '../Layout.astro';
+
+/** Every country with at least one verified provider, most covered first. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = homeStrings(locale).countries.page;
+const trail = catalogueStrings(locale);
+const countries = activeCountries(currentSite().published);
+
+const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
+const structuredData = [breadcrumbData([{ name: trail.home, url: absolute('/') }, { name: t.heading, url: absolute('/countries') }])];
+---
+
+<Layout title={t.title} description={t.description} structuredData={structuredData}>
+  <div class="shell countries">
+    <Breadcrumb label={trail.breadcrumbLabel} back={trail.back} items={[{ label: trail.home, href: localePath(locale, '/') }, { label: t.heading }]} />
+
+    <header class="intro">
+      <span class="label">{t.eyebrow}</span>
+      <h1>{t.heading}</h1>
+      <p>{t.intro}</p>
+    </header>
+
+    <CountryGrid locale={locale} countries={countries} />
+  </div>
+</Layout>
+
+<style>
+  .countries { --country-card: var(--surface); display: flex; flex-direction: column; gap: 56px; padding-top: 6px; }
+  .countries > :global(.breadcrumb) { margin-bottom: -38px; }
+
+  .intro { display: flex; flex-direction: column; gap: 14px; padding: 40px 48px; border-radius: 32px; background: var(--sable-creux); }
+  .intro .label { font-weight: 400; line-height: 1.45; }
+  .intro h1 { font-size: 60px; line-height: 1.02; letter-spacing: -0.025em; }
+  .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
+
+  @media (max-width: 899px) {
+    .countries { gap: 36px; padding-top: 2px; }
+    .countries > :global(.breadcrumb) { margin-bottom: -18px; }
+
+    .intro { gap: 12px; padding: 22px 20px; border-radius: 28px; }
+    .intro h1 { font-size: 38px; }
+  }
+</style>
