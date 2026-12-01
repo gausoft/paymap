@@ -118,12 +118,21 @@ function countryCard(country: string, all: Fee[], section: { lift: Lift; single:
   const own = fees.length > 1 ? sharedLift(fees, section.lift) : NOTHING;
   const said = merge(section.lift, own);
   const plans = section.single ? [null] : distinct([...(fees.some((fee) => fee.plan === undefined) ? [null] : []), ...fees.map((fee) => fee.plan ?? null)]);
-  const blocks: FeeBlock[] = plans.map((plan) => ({
-    plan: plan === null ? null : dataText(context.strings.locale, plan),
-    lines: priceLines(fees.filter((fee) => section.single || (fee.plan ?? null) === plan).map((fee) => entry(fee, said, context)), context),
-  }));
+  const blocks = plans.map((plan) => planBlock(plan, fees.filter((fee) => section.single || (fee.plan ?? null) === plan), said, context));
 
   return { country, common: sentences(liftTexts(own, context)), blocks };
+}
+
+/** A plan of several fees says once, under its name, what they all share and the card does not say yet. */
+function planBlock(plan: string | null, fees: Fee[], said: Lift, context: SheetContext): FeeBlock {
+  const own = plan !== null && fees.length > 1 ? sharedLift(fees, said) : NOTHING;
+  const told = merge(said, own);
+
+  return {
+    plan: plan === null ? null : dataText(context.strings.locale, plan),
+    common: sentences(liftTexts(own, context)),
+    lines: priceLines(fees.map((fee) => entry(fee, told, context)), context),
+  };
 }
 
 function merge(above: Lift, below: Lift): Lift {

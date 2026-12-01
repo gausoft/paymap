@@ -46,6 +46,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
       card.blocks.map((block, b) => (
         <>
           {block.plan !== null && <p class="fee-plan" data-fee-extra={folded(starts[b] ?? 0)}>{block.plan}</p>}
+          {block.common !== '' && <p class="fee-plan-common" data-fee-extra={folded(starts[b] ?? 0)}><NoteText locale={locale} note={block.common} /></p>}
           <ul class="fee-lines">
             {block.lines.map((line, l) => (
               <li class="fee-line" data-fee-extra={folded((starts[b] ?? 0) + l)}>
@@ -112,6 +113,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
   .fee-card header small { margin-left: auto; font: 400 12px var(--mono); color: var(--ink-3); }
   .fee-common { margin: 0 0 4px; font-size: 12px; color: var(--ink-3); }
   .fee-plan { margin: 10px 0 0; font: 500 10.5px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--safran-text); }
+  .fee-plan-common { margin: 4px 0 0; font-size: 12px; color: var(--ink-3); }
   .fee-lines { margin: 0; padding: 0; list-style: none; }
   .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
   .fee-line:last-child, .fee-lines.is-cut .fee-line:has(+ [hidden]) { border-bottom: 0; }
@@ -127,5 +129,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
 
   @media (max-width: 720px) {
     .fee-price { font-size: 19px; }
+    /* A long condition under the price wraps, so the note beside it keeps its width. */
+    .fee-price small { max-width: 11em; margin-left: auto; white-space: normal; }
   }
 </style>

@@ -72,6 +72,34 @@ describe('feeSections', () => {
     expect(section?.cards[0]?.blocks.map((block) => block.plan)).toEqual([null, 'Pro']);
   });
 
+  it('says once under a plan what its fees share, and nothing again on their lines', () => {
+    const tiers = [1, 2].map((percent) => fee('TG', MOMO, percent, { plan: 'Pro', payer: 'customer', note: 'Total charge.' }));
+    const [section] = sections([fee('TG', MOMO, 3, { plan: 'Lite' }), ...tiers]);
+    const [lite, pro] = section?.cards[0]?.blocks ?? [];
+
+    expect(pro?.common).toBe('Paid by the customer. Total charge.');
+    expect(pro?.lines.map((line) => line.note)).toEqual(['', '']);
+    expect(lite?.common).toBe('');
+    expect(lite?.lines[0]?.note).toBe('Paid by the merchant.');
+  });
+
+  it('says nothing under a plan that the card already says', () => {
+    const tiers = [1, 2].map((percent) => fee('TG', MOMO, percent, { plan: 'Pro', note: 'Total charge.' }));
+    const [section] = sections([fee('TG', MOMO, 3, { note: 'Total charge.' }), ...tiers, fee('BJ', MOMO, 4)]);
+    const [none, pro] = section?.cards[0]?.blocks ?? [];
+
+    expect(section?.cards[0]?.common).toBe('Total charge.');
+    expect(none?.common).toBe('');
+    expect(pro?.common).toBe('');
+    expect(pro?.lines.map((line) => line.note)).toEqual(['', '']);
+  });
+
+  it('keeps a single plan of several fees as one block without a plan note', () => {
+    const [section] = sections([fee('TG', MOMO, 1, { plan: 'Pro', payer: 'customer' }), fee('TG', CARD, 2, { plan: 'Pro', payer: 'customer' })]);
+
+    expect(section?.cards[0]?.blocks.map((block) => [block.plan, block.common])).toEqual([[null, '']]);
+  });
+
   it('names a single plan under the direction rather than as a block', () => {
     const [section] = sections([fee('TG', MOMO, 1, { plan: 'Pro' }), fee('BJ', MOMO, 2, { plan: 'Pro' })]);
 

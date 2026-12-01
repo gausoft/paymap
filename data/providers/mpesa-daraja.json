@@ -34,6 +34,24 @@
       "kind": "regulator_register",
       "observed_at": "2026-12-01",
       "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10."
+    },
+    "business-till": {
+      "url": "https://www.safaricom.co.ke/main-mpesa/for-your-business/business-till",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
+      "note": "Page last updated on 2025-07-22."
+    },
+    "paybill-tariff": {
+      "url": "https://www.safaricom.co.ke/images/Downloads/PAYBILL-STANDARD-TARIFF.pdf",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
+      "note": "Linked as the M-PESA Paybill tariff guide from https://www.safaricom.co.ke/main-mpesa/for-your-business/business-paybill, a page last updated on 2026-08-19."
+    },
+    "b2c-tariff": {
+      "url": "https://www.safaricom.co.ke/images/Downloads/M-PESA-BULK-PAYMENT-TARIFF-FORM.pdf",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
+      "note": "Linked from https://www.safaricom.co.ke/main-mpesa/m-pesa-for-you/tariffs-limits/bulk-payments-b2c-tariffs, a page last updated on 2026-08-14."
     }
   },
   "coverage": [
@@ -70,6 +88,7 @@
       "source": "getting-started",
       "note": "Code samples in Curl, Ruby, PHP, Python, Node.js and Java."
     },
+    "public_pricing": { "value": true, "source": "paybill-tariff" },
     "docs_url": "https://developer.safaricom.co.ke/apis/GettingStarted"
   },
   "onboarding": {
@@ -79,6 +98,32 @@
       "note": "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ."
     }
   },
+  "fees": [
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "to": { "amount": 200, "currency": "KES" } }, "fixed": { "amount": 0, "currency": "KES" }, "payer": "merchant", "plan": "Buy Goods till", "note": "No charge to the customer, except for payments at fuel stations.", "source": "business-till" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 201, "currency": "KES" } }, "percent": 0.55, "cap": { "amount": 200, "currency": "KES" }, "payer": "merchant", "plan": "Buy Goods till", "note": "The page gives 0.55% as the maximum rate. No charge to the customer, except for payments at fuel stations.", "source": "business-till" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 1, "currency": "KES" }, "to": { "amount": 100, "currency": "KES" } }, "fixed": { "amount": 0, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 101, "currency": "KES" }, "to": { "amount": 500, "currency": "KES" } }, "fixed": { "amount": 5, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 501, "currency": "KES" }, "to": { "amount": 1000, "currency": "KES" } }, "fixed": { "amount": 10, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 1001, "currency": "KES" }, "to": { "amount": 1500, "currency": "KES" } }, "fixed": { "amount": 15, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 1501, "currency": "KES" }, "to": { "amount": 2500, "currency": "KES" } }, "fixed": { "amount": 20, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 2501, "currency": "KES" }, "to": { "amount": 3500, "currency": "KES" } }, "fixed": { "amount": 25, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 3501, "currency": "KES" }, "to": { "amount": 5000, "currency": "KES" } }, "fixed": { "amount": 34, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 5001, "currency": "KES" }, "to": { "amount": 7500, "currency": "KES" } }, "fixed": { "amount": 42, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 7501, "currency": "KES" }, "to": { "amount": 10000, "currency": "KES" } }, "fixed": { "amount": 48, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 10001, "currency": "KES" }, "to": { "amount": 15000, "currency": "KES" } }, "fixed": { "amount": 57, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 15001, "currency": "KES" }, "to": { "amount": 20000, "currency": "KES" } }, "fixed": { "amount": 62, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 20001, "currency": "KES" }, "to": { "amount": 25000, "currency": "KES" } }, "fixed": { "amount": 67, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 25001, "currency": "KES" }, "to": { "amount": 30000, "currency": "KES" } }, "fixed": { "amount": 72, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 30001, "currency": "KES" }, "to": { "amount": 35000, "currency": "KES" } }, "fixed": { "amount": 83, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 35001, "currency": "KES" }, "to": { "amount": 40000, "currency": "KES" } }, "fixed": { "amount": 99, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 40001, "currency": "KES" }, "to": { "amount": 45000, "currency": "KES" } }, "fixed": { "amount": 103, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "collection", "band": { "from": { "amount": 45001, "currency": "KES" }, "to": { "amount": 250000, "currency": "KES" } }, "fixed": { "amount": 108, "currency": "KES" }, "payer": "configurable", "plan": "PayBill", "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.", "source": "paybill-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "payout", "band": { "from": { "amount": 1, "currency": "KES" }, "to": { "amount": 100, "currency": "KES" } }, "fixed": { "amount": 0, "currency": "KES" }, "payer": "merchant", "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.", "source": "b2c-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "payout", "band": { "from": { "amount": 101, "currency": "KES" }, "to": { "amount": 1500, "currency": "KES" } }, "fixed": { "amount": 5, "currency": "KES" }, "payer": "merchant", "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.", "source": "b2c-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "payout", "band": { "from": { "amount": 1501, "currency": "KES" }, "to": { "amount": 5000, "currency": "KES" } }, "fixed": { "amount": 9, "currency": "KES" }, "payer": "merchant", "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.", "source": "b2c-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "payout", "band": { "from": { "amount": 5001, "currency": "KES" }, "to": { "amount": 20000, "currency": "KES" } }, "fixed": { "amount": 11, "currency": "KES" }, "payer": "merchant", "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.", "source": "b2c-tariff" },
+    { "country": "KE", "method": { "kind": "mobile_money", "brand": "mpesa" }, "direction": "payout", "band": { "from": { "amount": 20001, "currency": "KES" }, "to": { "amount": 250000, "currency": "KES" } }, "fixed": { "amount": 13, "currency": "KES" }, "payer": "merchant", "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.", "source": "b2c-tariff" }
+  ],
   "licences": [
     {
       "country": "KE",
