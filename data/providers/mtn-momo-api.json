@@ -1,18 +1,429 @@
 {
   "slug": "mtn-momo-api",
   "name": "MTN MoMo Open API",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-12-01",
   "families": [
     "operator_api"
   ],
   "website": "https://momodeveloper.mtn.com",
-  "summary": "MTN developer portal and APIs for MTN Mobile Money (collections, disbursements, remittances), with a sandbox and country-level production access.",
+  "summary": "MTN's developer API for MTN Mobile Money: collections, disbursements and remittances, with a self-serve sandbox. Production access is granted per country after a signed contract and KYC review by the local MTN entity. Rates are negotiated.",
   "sources": {
+    "golive": {
+      "url": "https://momodeveloper.mtn.com/golive",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01",
+      "note": "Go-live form: operating countries, product sets and KYC documents per country and business type."
+    },
+    "getting-started": {
+      "url": "https://momodeveloper.mtn.com/api-documentation/getting-started",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "faqs": {
+      "url": "https://momodeveloper.mtn.com/faqs",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "best-practices": {
+      "url": "https://momodeveloper.mtn.com/best-practices",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "sdks": {
+      "url": "https://momodevelopercommunity.mtn.com/product-updates/momo-sdks-133",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-gh-collection": {
+      "url": "https://momodeveloper.mtn.com/Ghana_Collection_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-gh-disbursement": {
+      "url": "https://momodeveloper.mtn.com/Ghana_Disbursement_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-ng-collection": {
+      "url": "https://momodeveloper.mtn.com/NigeriaCollection_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-ng-disbursement": {
+      "url": "https://momodeveloper.mtn.com/Nigeria_Disbursement_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-lr-collection": {
+      "url": "https://momodeveloper.mtn.com/Liberia_Collection_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-ci-collection": {
+      "url": "https://momodeveloper.mtn.com/IvoryCoast_Collection_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-ci-disbursement": {
+      "url": "https://momodeveloper.mtn.com/IvoryCoast_Disbursement_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-cm-disbursement": {
+      "url": "https://momodeveloper.mtn.com/Cameroon_Disbursement_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "fees-zm-disbursement": {
+      "url": "https://momodeveloper.mtn.com/Zambia_Disbursement_productDetails",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
       "kind": "regulator_register",
       "observed_at": "2026-10-20",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+    }
+  },
+  "coverage": [
+    {
+      "country": "UG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "UGX"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "NG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "NGN"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "SS",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "SSP"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "GH",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "GHS"
+      ],
+      "source": "golive",
+      "note": "The go-live form names Ghana without a product set; Ghana's collection and disbursement pages are published."
+    },
+    {
+      "country": "ZM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "ZMW"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "CG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "SZ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "SZL"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "LR",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "LRD"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "ZA",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "ZAR"
+      ],
+      "source": "golive"
+    },
+    {
+      "country": "RW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "RWF"
+      ],
+      "source": "golive"
+    }
+  ],
+  "fees": [
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2,
+      "note": "Default rate; the page says it can be negotiated.",
+      "source": "fees-gh-collection"
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1,
+      "source": "fees-gh-disbursement"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 1.5,
+      "note": "Default rate; the page says it can be negotiated.",
+      "source": "fees-ng-collection"
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "source": "fees-ng-disbursement"
+    },
+    {
+      "country": "LR",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 2,
+      "note": "Default rate; the page says it can be negotiated.",
+      "source": "fees-lr-collection"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "collection",
+      "percent": 3,
+      "note": "Published rate; the same page says the percentage is set after negotiation.",
+      "source": "fees-ci-collection"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 0,
+      "note": "Bulk payments.",
+      "source": "fees-ci-disbursement"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "percent": 0,
+      "source": "fees-cm-disbursement"
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money"
+      },
+      "direction": "payout",
+      "fixed": {
+        "amount": 2,
+        "currency": "ZMW"
+      },
+      "source": "fees-zm-disbursement"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "getting-started"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "getting-started",
+      "note": "Sign up, subscribe to a product and generate sandbox credentials. Sandbox amounts are in EUR."
+    },
+    "webhook_signature": {
+      "value": "ip_allowlist",
+      "source": "best-practices",
+      "note": "Callbacks are not signed: MTN advises checking that they come from its IP ranges. Each callback is sent once, with no retry."
+    },
+    "official_sdks": {
+      "value": [
+        "Java",
+        "PHP",
+        "Android",
+        "JavaScript",
+        "Node.js"
+      ],
+      "source": "sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "fees-gh-collection",
+      "note": "Per-country terms pages; not every country publishes a rate."
+    },
+    "docs_url": "https://momodeveloper.mtn.com/api-documentation"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "faqs",
+      "note": "The go-live request is filed on the portal; the local MTN entity then vets the signed contract and KYC documents before granting production access."
+    },
+    "documents": {
+      "value": [
+        "Signed application form and contract",
+        "Certificate of incorporation",
+        "Tax identification number or exemption certificate",
+        "ID of directors or signatories",
+        "Proof of address"
+      ],
+      "source": "golive",
+      "note": "The list varies by country and business type."
     }
   },
   "licences": [

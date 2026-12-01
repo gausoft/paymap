@@ -313,4 +313,42 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Numéro de téléphone mobile",
   "Email address":
     "Adresse e-mail",
+  "MTN's developer API for MTN Mobile Money: collections, disbursements and remittances, with a self-serve sandbox. Production access is granted per country after a signed contract and KYC review by the local MTN entity. Rates are negotiated.":
+    "API développeurs de MTN pour MTN Mobile Money : encaissements, envois et transferts internationaux, avec un environnement de test en libre accès. La mise en production s’ouvre pays par pays, après un contrat signé et un contrôle des documents par la filiale MTN locale. Les tarifs se négocient.",
+  "The go-live form names Ghana without a product set; Ghana's collection and disbursement pages are published.":
+    "Le formulaire de mise en production cite le Ghana sans liste de services ; les pages encaissement et envoi du Ghana sont publiées.",
+  "Default rate; the page says it can be negotiated.":
+    "Taux par défaut ; la page précise qu’il se négocie.",
+  "Published rate; the same page says the percentage is set after negotiation.":
+    "Taux publié ; la même page précise que le pourcentage est fixé après négociation.",
+  "Bulk payments.":
+    "Paiements groupés.",
+  "Sign up, subscribe to a product and generate sandbox credentials. Sandbox amounts are in EUR.":
+    "Inscription, abonnement à un produit, puis création des identifiants de test. Les montants de test sont en EUR.",
+  "Callbacks are not signed: MTN advises checking that they come from its IP ranges. Each callback is sent once, with no retry.":
+    "Les notifications ne sont pas signées : MTN conseille de vérifier qu’elles viennent de ses plages d’adresses IP. Chaque notification n’est envoyée qu’une fois, sans nouvel essai.",
+  "Per-country terms pages; not every country publishes a rate.":
+    "Pages de conditions par pays ; tous les pays ne publient pas de taux.",
+  "The go-live request is filed on the portal; the local MTN entity then vets the signed contract and KYC documents before granting production access.":
+    "La demande de mise en production se dépose sur le portail ; la filiale MTN locale contrôle ensuite le contrat signé et les documents avant d’ouvrir l’accès réel.",
+  "The list varies by country and business type.":
+    "La liste varie selon le pays et le type d’entreprise.",
+  "Signed application form and contract":
+    "Formulaire de demande et contrat signés",
+  "Certificate of incorporation":
+    "Certificat d’immatriculation",
+  "Tax identification number or exemption certificate":
+    "Numéro d’identification fiscale ou attestation d’exonération",
+  "ID of directors or signatories":
+    "Pièce d’identité des dirigeants ou signataires",
+  "Proof of address":
+    "Justificatif d’adresse",
+  "Orange's web payment API for Orange Money: the customer pays a merchant website from their wallet with a one-time code received by USSD. Open only to registered Orange Money merchants, who sign up in an Orange store in their country; rates come from the local Orange operator.":
+    "API de paiement web d’Orange pour Orange Money : le client paie sur le site du marchand depuis son portefeuille, avec un code à usage unique reçu par USSD. Réservée aux marchands Orange Money enregistrés, qui s’inscrivent en boutique Orange dans leur pays ; les tarifs viennent de l’opérateur Orange local.",
+  "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.":
+    "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas.",
+  "The FAQ sends merchants to their local Orange operator for costs.":
+    "Pour les coûts, la FAQ renvoie le marchand vers son opérateur Orange local.",
+  "Merchants sign up in an Orange store in their country and must already be registered Orange Money merchants. Integrators need Orange Money merchant status too.":
+    "Le marchand s’inscrit en boutique Orange dans son pays et doit déjà être marchand Orange Money enregistré. Les intégrateurs doivent aussi avoir ce statut.",
 };
