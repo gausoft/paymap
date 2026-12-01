@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { providerSchema } from '../src/schema/provider';
 import type { Dataset } from '../src/lib/dataset-types';
 import { providerStrings } from '../src/i18n/translate';
-import { correctionUrl, selectSite } from '../src/lib/site-data';
+import { selectSite } from '../src/lib/site-data';
 import { feeText, formatDate } from '../src/lib/site-format';
 import { provider } from './fixtures/build';
 import { FEE, REFERENCE_DATA, SOURCE } from './fixtures/records';
@@ -75,9 +75,5 @@ describe('site formatting', () => {
     const fee = providerSchema.parse(provider({ sources: { evidence: SOURCE }, fees: [FEE] })).fees[0];
 
     expect(fee === undefined ? '' : feeText(fee, providerStrings('fr'))).toBe('1,8 %');
-  });
-
-  it('prefills the correction form with the provider', () => {
-    expect(correctionUrl('acme-pay')).toContain('provider=acme-pay');
   });
 });

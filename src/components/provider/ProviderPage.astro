@@ -12,11 +12,10 @@ import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, dataText, localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
-import { correctionUrl } from '../../lib/site-data';
 import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { sectionSourceKeys } from '../../lib/site-sources';
-import { EXPERIENCE_URL } from '../../lib/site-links';
+import { correctionUrl, experienceUrl } from '../../lib/form-links';
 import { breadcrumbData } from '../../lib/structured-data';
 import type { Lookups } from '../../lib/site-types';
 
@@ -86,8 +85,8 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
         {provider.verified_at !== undefined && <p class="src">{strings.checkedOn(formatDate(provider.verified_at, locale))}</p>}
       </div>
       <div class="identity-actions">
-        <a class="btn btn-light" href={correctionUrl(provider.slug)}>{strings.reportOutdated}</a>
-        <a class="btn btn-primary" href={EXPERIENCE_URL}>{strings.shareExperience}</a>
+        <a class="btn btn-light" href={correctionUrl(provider.name)}>{strings.reportOutdated}</a>
+        <a class="btn btn-primary" href={experienceUrl(provider.name)}>{strings.shareExperience}</a>
       </div>
     </header>
 
@@ -95,24 +94,24 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
 
     <section id="coverage" class="card">
       <h2>{strings.sections.coverage}</h2>
-      {empty.coverage ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.coverage} /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
+      {empty.coverage ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.coverage} /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.coverage} />
     </section>
     <section id="fees" class="card">
       <h2>{strings.sections.fees}</h2>
-      {empty.fees ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
+      {empty.fees ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.fees} />
     </section>
     <section id="onboarding" class="card">
       <h2>{strings.sections.onboarding}</h2>
-      {empty.onboarding ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.onboarding} /> : <FactList locale={locale} facts={onboarding} />}
+      {empty.onboarding ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.onboarding} /> : <FactList locale={locale} facts={onboarding} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.onboarding} />
     </section>
     <section id="integration" class="card">
       <h2>{strings.sections.integration}</h2>
       {
         empty.integration ? (
-          <EmptySection locale={locale} slug={provider.slug} section={strings.sections.integration} />
+          <EmptySection locale={locale} providerName={provider.name} section={strings.sections.integration} />
         ) : (
           <>
             <p class="muted section-sub">{strings.integrationIntro}</p>
@@ -124,7 +123,7 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
     </section>
     <section id="licences" class="card">
       <h2>{strings.sections.licences}</h2>
-      {empty.licences ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.licences} /> : <LicenceList locale={locale} provider={provider} lookups={lookups} />}
+      {empty.licences ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.licences} /> : <LicenceList locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.licences} />
     </section>
   </div>
