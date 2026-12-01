@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
+import { HOME_EN } from '../src/i18n/home-en';
 import { HOME_FR } from '../src/i18n/home-fr';
 import { feeRules, quoteFee } from '../src/lib/fee-quote';
 import type { FeeRule } from '../src/lib/fee-quote-types';
@@ -56,6 +57,10 @@ describe('pricedLabel', () => {
 
   it('is empty without rows', () => {
     expect(pricedLabel(STRINGS, [])).toBe('');
+  });
+
+  it('spells the month in English, so 04/11 is not read as April 11', () => {
+    expect(pricedLabel(HOME_EN.hero.picker, [row('2026-11-04'), row('2026-10-20')])).toBe('Online payment rates, read from 20 Oct 2026 to 4 Nov 2026');
   });
 });
 
