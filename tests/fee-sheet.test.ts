@@ -18,6 +18,7 @@ const LOOKUPS: Lookups = {
     ['SN', 'uemoa'],
   ]),
   marks: new Map(),
+  roundMarks: new Set(),
   brandBadges: new Map(),
   methodBadges: new Map(),
 };

@@ -7,12 +7,14 @@ import { initial } from './site-format';
 
 /**
  * Catalogue entries for verified providers, in the order they are given. `marks` maps a slug
- * to its square logo, `sheet` a slug to the provider page in the visitor's language.
+ * to its square logo, `sheet` a slug to the provider page in the visitor's language, and
+ * `roundMarks` lists the providers whose logo is a disc.
  */
 export function catalogueEntries(
   providers: readonly Provider[],
   marks: ReadonlyMap<string, string>,
   sheet: (slug: string) => string,
+  roundMarks: ReadonlySet<string> = new Set(),
 ): CatalogueEntry[] {
   return providers.map((provider) => ({
     slug: provider.slug,
@@ -20,6 +22,7 @@ export function catalogueEntries(
     href: sheet(provider.slug),
     initial: initial(provider.name),
     ...withMark(marks.get(provider.slug)),
+    round: roundMarks.has(provider.slug),
     tone: badgeTone(provider.name),
     families: FAMILY_ORDER.filter((family) => provider.families.includes(family)),
     regulators: [...new Set(provider.licences.map((licence) => licence.regulator))],

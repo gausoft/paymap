@@ -23,7 +23,8 @@ export const CATALOGUE_EN: CatalogueStrings = {
     switch: { one: 'Interbank switch', plural: 'Interbank switches' },
   },
   sortLabel: 'Sort',
-  sort: { name: 'A to Z', countries: 'Countries covered' },
+  sort: { name: 'Name', countries: 'Countries' },
+  view: { label: 'View', list: 'List', grid: 'Grid' },
   chipsLabel: 'Active filters',
   partial: 'No provider covers all your choices: here are those covering {k} of {t}.',
   add: {
@@ -34,6 +35,8 @@ export const CATALOGUE_EN: CatalogueStrings = {
     upTo: 'Up to {n} methods',
     submit: 'Add',
     cancel: 'Cancel',
+    limit: '{n} max',
+    limitLabel: 'up to {n} countries',
   },
   removeFilter: 'Remove the filter {label}',
   individual: 'Individual',

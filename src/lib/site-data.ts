@@ -58,6 +58,7 @@ function lookups(dataset: Dataset): Lookups {
     regulators: new Map(dataset.regulators.map((regulator) => [regulator.id, regulator.name])),
     unions: new Map(dataset.countries.flatMap((country) => (country.monetary_union === undefined ? [] : [[country.code, country.monetary_union] as const]))),
     marks: new Map(dataset.logos.filter((logo) => logo.variant === 'mark').map((logo) => [logo.provider, `/${logo.file}`])),
+    roundMarks: new Set(dataset.logos.filter((logo) => logo.variant === 'mark' && logo.shape === 'round').map((logo) => logo.provider)),
     brandBadges: badgeLogos(dataset.brandLogos.map((logo) => ({ ...logo, owner: logo.brand }))),
     methodBadges: badgeLogos(dataset.methodLogos.map((logo) => ({ ...logo, owner: logo.kind }))),
   };

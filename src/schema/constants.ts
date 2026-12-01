@@ -93,6 +93,8 @@ export const CURRENCY_CODE = /^[A-Z]{3}$/;
 
 export const LOGO_VARIANTS = ['mark', 'wordmark'] as const;
 
+export const LOGO_SHAPES = ['round'] as const;
+
 /** `logos/<slug>-<variant>.<ext>`, raster or vector formats every browser shows. */
 export const LOGO_FILE = /^logos\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;
 

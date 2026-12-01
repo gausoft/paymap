@@ -11,7 +11,8 @@ const MAX_FLAGS = 6;
 
 /**
  * One provider of the catalogue: logo or letter badge, name with a seal per sourced licence, then
- * on one line its families and the flags of its sourced coverage.
+ * on one line its families and the flags of its sourced coverage. In the grid layout the card
+ * stands up: logo and arrow on top, the family right under the name, the flags at the bottom.
  */
 interface Props {
   entry: CatalogueEntry;
@@ -32,7 +33,7 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     entry.mark === undefined ? (
       <span class={`pastille tone-${entry.tone}`} aria-hidden="true">{entry.initial}</span>
     ) : (
-      <span class="pastille mark" aria-hidden="true"><img src={entry.mark} alt="" width="44" height="44" loading="lazy" decoding="async" /></span>
+      <span class={entry.round ? 'pastille mark round' : 'pastille mark'} aria-hidden="true"><img src={entry.mark} alt="" width="44" height="44" loading="lazy" decoding="async" /></span>
     )
   }
 
@@ -46,7 +47,7 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
 
     {' '}
     <span class="meta">
-      {entry.families.map((family) => <span class="family">{t.families[family].one}</span>)}
+      <span class="kinds">{entry.families.map((family) => <span class="family">{t.families[family].one}</span>)}</span>
       {
         entry.flags.length > 0 && (
           <span class="flags">
@@ -82,6 +83,8 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
   /* A logo sits on the card surface, inside the same rounded square as the letter. */
   .mark { overflow: hidden; padding: 6px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
   .mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 12px; }
+  /* A disc logo gets a wider margin, so the circle sits inside the tile instead of touching its edges. */
+  .mark.round { padding: 10px; }
   .tone-0 { background: var(--lagune); color: var(--surface); }
   .tone-1 { background: var(--lagune-deep); color: var(--surface); }
   .tone-2 { background: var(--safran); color: var(--ink); }
@@ -101,6 +104,7 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     border-radius: 999px; background: var(--sable-creux);
     font: 600 11px/1 var(--mono); color: var(--ink-2);
   }
+  .kinds { display: inline-flex; flex-wrap: wrap; gap: 6px; }
   .family {
     display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px;
     background: var(--sable-creux); font-size: 12px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
@@ -111,12 +115,38 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     width: 40px; height: 40px; border-radius: 50%; background: var(--sable-creux); color: var(--lagune);
   }
 
+  :global([data-layout='grid']) .catalogue-card { position: relative; flex-direction: column; align-items: flex-start; gap: 18px; padding: 22px; }
+  :global([data-layout='grid']) .go { position: absolute; top: 22px; right: 22px; }
+  :global([data-layout='grid']) .body { width: 100%; }
+  /* The family stays right under the name and the flags drop to the bottom, aligned across a row. */
+  :global([data-layout='grid']) .meta { display: contents; }
+  :global([data-layout='grid']) .kinds { align-self: flex-start; }
+  :global([data-layout='grid']) .flags { margin-top: auto; padding-top: 6px; }
+
   @media (max-width: 899px) {
     .catalogue-card { padding: 16px; }
     .pastille { width: 48px; height: 48px; border-radius: 15px; font-size: 24px; }
+    .mark.round { padding: 8px; }
 
     .body { gap: 6px; }
     .meta { gap: 6px 10px; }
     .family { height: 20px; padding: 0 8px; font-size: 11px; }
+
+    /* Two narrow columns: smaller logo, arrow, name and flags, and the seal without its acronym, flowing after the name. */
+    :global([data-layout='grid']) .catalogue-card { gap: 12px; padding: 12px; border-radius: 20px; }
+    :global([data-layout='grid']) .pastille { width: 36px; height: 36px; border-radius: 11px; font-size: 18px; }
+    :global([data-layout='grid']) .mark { padding: 4px; }
+    :global([data-layout='grid']) .mark img { border-radius: 8px; }
+    :global([data-layout='grid']) .mark.round { padding: 6px; }
+    :global([data-layout='grid']) .go { top: 12px; right: 12px; width: 28px; height: 28px; }
+    :global([data-layout='grid']) .go svg { width: 14px; height: 14px; }
+    :global([data-layout='grid']) .title { display: block; }
+    :global([data-layout='grid']) .name { font-size: 17px; line-height: 1.15; overflow-wrap: normal; }
+    :global([data-layout='grid']) .title :global(.seal) { margin-left: 4px; vertical-align: -2px; }
+    :global([data-layout='grid']) .title :global(.seal > span[aria-hidden]) { display: none; }
+    :global([data-layout='grid']) .family { height: 18px; padding: 0 7px; font-size: 10px; }
+    :global([data-layout='grid']) .flags { gap: 2px; padding-top: 4px; }
+    :global([data-layout='grid']) .flags :global(.flag) { width: 16px !important; height: 16px !important; }
+    :global([data-layout='grid']) .more { min-width: 16px; height: 16px; padding: 0 4px; font-size: 9px; }
   }
 </style>

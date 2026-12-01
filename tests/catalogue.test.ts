@@ -36,7 +36,7 @@ const ENTRIES: CatalogueEntry[] = catalogueEntries([
     }),
   ),
   providerSchema.parse(provider({ slug: 'pay-zen', name: 'Pay Zen', families: ['aggregator'] })),
-], new Map([['pay-zen', '/logos/pay-zen-mark.svg']]), (slug) => `/providers/${slug}`);
+], new Map([['pay-zen', '/logos/pay-zen-mark.svg']]), (slug) => `/providers/${slug}`, new Set(['pay-zen']));
 
 function slugs(query: Partial<CatalogueQuery>): string[] {
   return filterCatalogue(ENTRIES, { ...ALL, ...query }).matches.map((entry) => entry.slug);
@@ -54,6 +54,11 @@ describe('catalogueEntries', () => {
   it('uses the square logo when one is published, the letter otherwise', () => {
     expect(ENTRIES[2]?.mark).toBe('/logos/pay-zen-mark.svg');
     expect(ENTRIES[1]?.mark).toBeUndefined();
+  });
+
+  it('flags a round logo so the card draws it inside the tile', () => {
+    expect(ENTRIES[2]?.round).toBe(true);
+    expect(ENTRIES[1]?.round).toBe(false);
   });
 
   it('leaves out what the record does not source', () => {
