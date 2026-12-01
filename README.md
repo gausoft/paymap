@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Every way to get paid online in Africa, compared and sourced.</strong><br>
+  <strong>Every way to get paid online in Africa, mapped and sourced.</strong><br>
   An open directory of payment providers: who can collect your customers' money, where, on what terms and at what price.
 </p>
 
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner.png" width="900" alt="Paymap: every way to get paid online in Africa, compared and sourced. 95 providers, 0 paid rankings.">
+  <img src=".github/assets/banner.png" width="900" alt="Paymap: every way to get paid online in Africa, mapped and sourced. 95 providers, 0 paid rankings.">
 </p>
 
 ## Why Paymap?
