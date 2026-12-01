@@ -1,5 +1,6 @@
 ---
 import type { Locale } from '../i18n/locales';
+import { regulatorName } from '../i18n/regulator-names';
 import { catalogueStrings } from '../i18n/translate';
 import { SEAL_CHECK, SEAL_ROSETTE } from '../lib/seal-shape';
 
@@ -21,7 +22,7 @@ const acronym = regulator.toUpperCase();
 const style = `--seal-size:${size}px`;
 ---
 
-<span class="seal" title={name} style={style}>
+<span class="seal" title={name === undefined ? undefined : regulatorName(locale, name)} style={style}>
   <svg width={size} height={size} viewBox="0 0 20 20" aria-hidden="true">
     <path class="rosette" d={SEAL_ROSETTE} />
     <path class="check" d={SEAL_CHECK} />
