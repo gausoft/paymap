@@ -2,6 +2,7 @@ import { LOCALES, type Locale } from '../i18n/locales';
 import { catalogueStrings, dataText, homeStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import type { ShareCardPage } from './share-card-types';
+import { shorten } from './shorten';
 import { activeCountries } from './site-countries';
 import type { SiteData } from './site-types';
 
@@ -45,7 +46,7 @@ function countriesCard(locale: Locale, count: number): ShareCardPage {
 
   return {
     path: `${locale}/countries`,
-    card: { locale, eyebrow: page.eyebrow, title: page.heading, detail: shorten(`${ui(locale).search.countries(count)} · ${page.intro}`) },
+    card: { locale, eyebrow: page.eyebrow, title: page.heading, detail: shorten(`${ui(locale).search.countries(count)} · ${page.intro}`, DETAIL_MAX) },
   };
 }
 
@@ -60,20 +61,8 @@ function providerCard(locale: Locale, provider: Provider, site: SiteData): Share
       locale,
       eyebrow: ui(locale).search.countries(countries),
       title: provider.name,
-      detail: shorten(summary),
+      detail: shorten(summary, DETAIL_MAX),
       ...(logo === undefined ? {} : { logo }),
     },
   };
-}
-
-/** Cuts a long text at a word boundary and marks the cut. */
-function shorten(text: string): string {
-  if (text.length <= DETAIL_MAX) {
-    return text;
-  }
-
-  const space = text.lastIndexOf(' ', DETAIL_MAX);
-  const cut = space > 0 ? space : DETAIL_MAX;
-
-  return `${text.slice(0, cut).replace(/[,.;:]$/, '')}…`;
 }
