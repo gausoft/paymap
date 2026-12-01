@@ -20,7 +20,7 @@ export class CatalogueView {
   private readonly list: HTMLElement;
   private readonly search: HTMLInputElement;
   private readonly cards = new Map<string, HTMLElement>();
-  /** French says "0 acteur", English "0 providers": the page language decides. */
+  /** French says "0 service", English "0 providers": the page language decides. */
   private readonly plurals = new Intl.PluralRules(document.documentElement.lang || 'en');
   private query: CatalogueQuery;
   private limit = PAGE;

@@ -1,11 +1,11 @@
 import type { HomeStrings } from './home-types';
 
 export const HOME_EN: HomeStrings = {
-  title: 'Paymap: every way to get paid online in Africa',
+  title: 'Paymap: ways to get paid online in Africa, mapped and sourced',
   description: 'Compare payment providers in Africa: fees, countries and account opening conditions. Every value links to its source.',
   hero: {
-    lead: 'Every way to get paid online in Africa,',
-    accent: 'in one place.',
+    lead: 'Ways to get paid online in Africa,',
+    accent: 'mapped and sourced.',
     sub: 'Compare fees, countries covered and account opening conditions.',
     picker: {
       collect: 'I want to collect',

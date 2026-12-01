@@ -1,16 +1,16 @@
 import type { CatalogueStrings } from './catalogue-types';
 
 export const CATALOGUE_FR: CatalogueStrings = {
-  title: 'Tous les acteurs · Paymap',
+  title: 'Tous les services · Paymap',
   description: 'Tous les services de paiement vérifiés en Afrique : agrégateurs, opérateurs mobile money, portefeuilles et plus.',
   breadcrumbLabel: 'Fil d’Ariane',
   home: 'Accueil',
   back: 'Retour',
   eyebrow: 'Annuaire',
-  heading: 'Tous les acteurs',
+  heading: 'Tous les services',
   intro: 'Agrégateurs, opérateurs, portefeuilles et plus. Choisissez une famille ou cherchez par nom.',
-  searchLabel: 'Chercher un acteur par son nom',
-  searchPlaceholder: 'Chercher un acteur',
+  searchLabel: 'Chercher un service par son nom',
+  searchPlaceholder: 'Chercher un service',
   familiesLabel: 'Familles',
   all: 'Tous',
   families: {
@@ -54,19 +54,19 @@ export const CATALOGUE_FR: CatalogueStrings = {
     google_pay: 'Google Pay',
   },
   more: 'Afficher la suite',
-  found: { one: '1 acteur', other: '{count} acteurs' },
+  found: { one: '1 service', other: '{count} services' },
   countries: (count) => (count === 1 ? '1 pays' : `${count} pays`),
   licensed: (regulator) => `Agréé ${regulator}`,
-  noResult: 'Aucun acteur ne correspond à « {query} »',
+  noResult: 'Aucun service ne correspond à « {query} »',
   noResultHint: 'Essayez une autre orthographe, ou une autre famille.',
-  noFilterResult: 'Aucun acteur ne correspond à ces filtres',
-  reset: 'Afficher tous les acteurs',
+  noFilterResult: 'Aucun service ne correspond à ces filtres',
+  reset: 'Afficher tous les services',
   suggest: 'Proposer un service',
   empty: {
-    title: 'Aucun acteur vérifié pour l’instant',
+    title: 'Aucun service vérifié pour l’instant',
     text: (drafts) =>
       drafts === 1
-        ? '1 acteur est en cours de vérification sur ses sources. Il apparaîtra ici une fois vérifié.'
-        : `${drafts} acteurs sont en cours de vérification sur leurs sources. Chacun apparaîtra ici une fois vérifié.`,
+        ? '1 service est en cours de vérification sur ses sources. Il apparaîtra ici une fois vérifié.'
+        : `${drafts} services sont en cours de vérification sur leurs sources. Chacun apparaîtra ici une fois vérifié.`,
   },
 };

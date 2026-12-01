@@ -5,10 +5,10 @@ export const PROVIDER_FR: ProviderStrings = {
   title: (name) => `${name} · Paymap`,
   descriptionFallback: (name) => `${name} : informations sourcées sur Paymap.`,
   breadcrumbLabel: 'Fil d’Ariane',
-  providers: 'Acteurs',
+  providers: 'Services',
   sectionsLabel: 'Sections',
   sections: { coverage: 'Couverture', fees: 'Frais', integration: 'Intégration', onboarding: 'Ouverture de compte', licences: 'Licences' },
-  integrationIntro: 'Les six points de l’indice de transparence : ce que l’acteur publie et que chacun peut vérifier.',
+  integrationIntro: 'Les six points de l’indice de transparence : ce que le service publie et que chacun peut vérifier.',
   basedIn: (country) => `Siège : ${country}`,
   checkedOn: (date) => `Vérifié auprès de ses sources le ${date}`,
   reportOutdated: 'Signaler une info périmée',
@@ -75,7 +75,7 @@ export const PROVIDER_FR: ProviderStrings = {
     holder: (holder) => `titulaire : ${holder}`,
     partner: (type) => `${type} partenaire`,
     notFound: (register, country, date) =>
-      `Non trouvé dans le registre ${register}${country === undefined ? '' : ` pour ${country}`}, vérifié le ${date}. Un acteur peut opérer via un partenaire agréé.`,
+      `Non trouvé dans le registre ${register}${country === undefined ? '' : ` pour ${country}`}, vérifié le ${date}. Un service peut opérer via un partenaire agréé.`,
   },
   methods: {
     card: 'Carte',
