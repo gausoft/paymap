@@ -1,12 +1,13 @@
 {
   "slug": "cinetpay",
   "name": "CinetPay",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-12-01",
   "families": [
     "aggregator"
   ],
   "website": "https://cinetpay.com",
-  "summary": "Payment aggregator, listed in the BCEAO register as CINETPAY AFRICA (Cote d'Ivoire). Its documentation lists mobile money and card collection in 9 countries; its pricing page lists rates per country and method.",
+  "summary": "Payment aggregator licensed by the BCEAO as CINETPAY AFRICA (Cote d'Ivoire). On 2026-12-01 its pricing page listed mobile money and card collection in 10 West and Central African countries, with bulk payout in 9 of them.",
   "sources": {
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
@@ -14,45 +15,23 @@
       "observed_at": "2026-11-19",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Line re-read on 2026-11-19: CINETPAY AFRICA, Cote d'Ivoire, EP.CI.007/2025, dated 29/08/25."
     },
-    "docs-codes": {
-      "url": "https://docs.cinetpay.com/api/1.0-en/checkout/tableau",
-      "kind": "official_docs",
-      "observed_at": "2026-11-19",
-      "archived_url": "https://web.archive.org/web/20260120024217/https://docs.cinetpay.com/api/1.0-en/checkout/tableau",
-      "confidence": "low",
-      "note": "The docs.cinetpay.com domain no longer resolved on 2026-11-19. Read from the archived copy of 2026-01-20. A newer API version exists on GitHub, so this table may be superseded."
-    },
-    "docs-overview": {
-      "url": "https://docs.cinetpay.com/api/1.0-en/introduction/overview",
-      "kind": "official_docs",
-      "observed_at": "2026-11-19",
-      "archived_url": "https://web.archive.org/web/20260422170827/https://docs.cinetpay.com/api/1.0-en/introduction/overview",
-      "confidence": "low",
-      "note": "Domain no longer resolved on 2026-11-19. Archived copy of 2026-04-22. The menu lists SDKs for Seamless, PHP, Python, Flutter and Android."
-    },
-    "docs-php-sdk": {
-      "url": "https://docs.cinetpay.com/api/1.0-en/sdk/php",
-      "kind": "official_docs",
-      "observed_at": "2026-11-19",
-      "archived_url": "https://web.archive.org/web/20260120033449/https://docs.cinetpay.com/api/1.0-en/sdk/php",
-      "confidence": "low",
-      "note": "Domain no longer resolved on 2026-11-19. Archived copy of 2026-01-20. Shows an HMAC SHA256 check of the X-TOKEN header on the notification page."
-    },
     "pricing": {
       "url": "https://cinetpay.com/pricing",
       "kind": "official_page",
-      "observed_at": "2026-11-19",
-      "archived_url": "https://web.archive.org/web/20250811072420/https://cinetpay.com/pricing",
-      "confidence": "low",
-      "note": "cinetpay.com showed a Cloudflare challenge on 2026-11-19 and was not bypassed. Read from the archived copy of 2025-08-11. The page states each collection rate lies between 1.5% and 3.5% depending on volume. It does not state who bears the fee or whether VAT is included."
+      "observed_at": "2026-12-01",
+      "note": "One table per country. Collect, Payment Links and School Fees show the same rates in each country. The page states the table is indicative for the standard offer and that the fees in the merchant's contract apply. In Senegal the Mass Payout header reads \"2 per transfer\" and the Wave line shows \"2\" without a unit, so the Wave payout rate is left out. France is listed as coming soon. The page FAQ states there is no setup fee or subscription, and that rates can be negotiated above a monthly volume."
     },
-    "terms": {
+    "service-terms": {
       "url": "https://cinetpay.com/legal/cgu-services",
       "kind": "official_page",
-      "observed_at": "2026-11-19",
-      "archived_url": "https://web.archive.org/web/20250804200719/https://cinetpay.com/legal/cgu-services",
-      "confidence": "low",
-      "note": "Blocked on 2026-11-19 (Cloudflare challenge). Read from the archived copy of 2025-08-04."
+      "observed_at": "2026-12-01",
+      "note": "Terms last updated 2024-12-06. They state prices include VAT, that only the local legal currency is accepted, and list subsidiaries in Senegal, Mali, Burkina Faso, Togo, Benin, Guinea, Cameroon and DR Congo."
+    },
+    "api-direct": {
+      "url": "https://cinetpay.com/products/api-direct",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
+      "note": "API Direct product page and its FAQ. It states the API documentation is available in the merchant account, under Developers."
     }
   },
   "licences": [
@@ -69,91 +48,86 @@
     {
       "country": "CI",
       "collection": true,
+      "payout": true,
       "methods": [
         {
           "kind": "mobile_money",
           "brand": "orange-money"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "moov-money"
         },
         {
           "kind": "mobile_money",
           "brand": "mtn-momo"
         },
         {
-          "kind": "card"
-        },
-        {
           "kind": "mobile_money",
           "brand": "wave"
-        }
-      ],
-      "currencies": [
-        "XOF"
-      ],
-      "source": "docs-codes"
-    },
-    {
-      "country": "ML",
-      "collection": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "orange-money"
         },
         {
           "kind": "mobile_money",
           "brand": "moov-money"
+        },
+        {
+          "kind": "card"
         }
       ],
       "currencies": [
         "XOF"
       ],
-      "source": "docs-codes"
+      "source": "pricing"
     },
     {
       "country": "SN",
       "collection": true,
+      "payout": true,
       "methods": [
         {
-          "kind": "mobile_money"
-        },
-        {
           "kind": "mobile_money",
-          "brand": "orange-money"
+          "brand": "mixx-by-yas"
         },
         {
           "kind": "mobile_money",
           "brand": "wave"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "card"
         }
       ],
       "currencies": [
         "XOF"
       ],
-      "source": "docs-codes"
+      "note": "Wave payout is listed, its rate is unclear.",
+      "source": "pricing"
     },
     {
-      "country": "TG",
+      "country": "ML",
       "collection": true,
+      "payout": true,
       "methods": [
         {
-          "kind": "mobile_money"
+          "kind": "mobile_money",
+          "brand": "orange-money"
         },
         {
           "kind": "mobile_money",
           "brand": "moov-money"
+        },
+        {
+          "kind": "card"
         }
       ],
       "currencies": [
         "XOF"
       ],
-      "source": "docs-codes"
+      "source": "pricing"
     },
     {
       "country": "BF",
       "collection": true,
+      "payout": true,
       "methods": [
         {
           "kind": "mobile_money",
@@ -162,40 +136,129 @@
         {
           "kind": "mobile_money",
           "brand": "moov-money"
+        },
+        {
+          "kind": "card"
         }
       ],
       "currencies": [
         "XOF"
       ],
-      "source": "docs-codes"
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mixx-by-yas"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Payout and card listed as coming soon on 2026-12-01.",
+      "source": "pricing"
     },
     {
       "country": "CM",
       "collection": true,
+      "payout": true,
       "methods": [
+        {
+          "kind": "mobile_money"
+        },
         {
           "kind": "mobile_money",
           "brand": "orange-money"
         },
         {
-          "kind": "mobile_money"
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
         },
         {
           "kind": "card"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "mtn-momo"
         }
       ],
       "currencies": [
         "XAF"
       ],
-      "source": "docs-codes"
+      "note": "Express Union is not listed for payout.",
+      "source": "pricing"
+    },
+    {
+      "country": "GN",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "GNF"
+      ],
+      "note": "Currency per the service terms, which accept only the local legal currency.",
+      "source": "pricing"
     },
     {
       "country": "CD",
       "collection": true,
+      "payout": true,
       "methods": [
         {
           "kind": "mobile_money",
@@ -214,70 +277,23 @@
         }
       ],
       "currencies": [
-        "CDF",
-        "USD"
+        "CDF"
       ],
-      "source": "docs-codes"
-    },
-    {
-      "country": "GN",
-      "collection": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mtn-momo"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "orange-money"
-        }
-      ],
-      "currencies": [
-        "GNF"
-      ],
-      "source": "docs-codes"
-    },
-    {
-      "country": "BJ",
-      "collection": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mtn-momo"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "moov-money"
-        }
-      ],
-      "currencies": [
-        "XOF"
-      ],
-      "source": "docs-codes"
+      "note": "Currency per the service terms, which accept only the local legal currency.",
+      "source": "pricing"
     }
   ],
   "fees": [
     {
       "country": "CI",
       "method": {
-        "kind": "card"
-      },
-      "direction": "collection",
-      "percent": 3.5,
-      "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "CI",
-      "method": {
         "kind": "mobile_money",
         "brand": "orange-money"
       },
       "direction": "collection",
-      "percent": 3,
+      "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -287,9 +303,9 @@
         "brand": "mtn-momo"
       },
       "direction": "collection",
-      "percent": 1.8,
+      "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -301,7 +317,7 @@
       "direction": "collection",
       "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -311,66 +327,80 @@
         "brand": "moov-money"
       },
       "direction": "collection",
-      "percent": 2.5,
+      "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "ML",
+      "country": "CI",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "ML",
+      "country": "CI",
       "method": {
         "kind": "mobile_money",
         "brand": "orange-money"
       },
-      "direction": "collection",
-      "percent": 2.5,
+      "direction": "payout",
+      "percent": 1.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
-      "country": "ML",
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "CI",
       "method": {
         "kind": "mobile_money",
         "brand": "moov-money"
       },
-      "direction": "collection",
-      "percent": 2,
+      "direction": "payout",
+      "percent": 1.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
       "country": "SN",
       "method": {
-        "kind": "card"
-      },
-      "direction": "collection",
-      "percent": 3.5,
-      "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money"
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
       },
       "direction": "collection",
       "percent": 2.5,
       "plan": "Published rate",
-      "note": "Labelled \"Free Money\" on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Labelled Free Money on the page. Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -380,9 +410,9 @@
         "brand": "wave"
       },
       "direction": "collection",
-      "percent": 2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -392,20 +422,150 @@
         "brand": "orange-money"
       },
       "direction": "collection",
-      "percent": 2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "BJ",
+      "country": "SN",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 2,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "Published rate",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "ML",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "Published rate",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
@@ -415,9 +575,9 @@
         "brand": "moov-money"
       },
       "direction": "collection",
-      "percent": 2.2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -427,20 +587,115 @@
         "brand": "mtn-momo"
       },
       "direction": "collection",
-      "percent": 2.2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "CM",
+      "country": "BJ",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 2,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 2,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Labelled TMoney Togo on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "Published rate",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "TG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Labelled TMoney Togo on the page. Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "NE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "plan": "Published rate",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -449,9 +704,9 @@
         "kind": "mobile_money"
       },
       "direction": "collection",
-      "percent": 2.5,
+      "percent": 2,
       "plan": "Published rate",
-      "note": "Labelled \"Express Union Cameroun\" on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Express Union, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -461,9 +716,9 @@
         "brand": "orange-money"
       },
       "direction": "collection",
-      "percent": 2.2,
+      "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -475,18 +730,42 @@
       "direction": "collection",
       "percent": 2,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "GN",
+      "country": "CM",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
@@ -498,7 +777,7 @@
       "direction": "collection",
       "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -508,20 +787,44 @@
         "brand": "mtn-momo"
       },
       "direction": "collection",
-      "percent": 3,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "CD",
+      "country": "GN",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "source": "pricing"
+    },
+    {
+      "country": "GN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 2,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
+      "source": "pricing"
+    },
+    {
+      "country": "GN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 2,
+      "plan": "Published rate",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
@@ -531,9 +834,9 @@
         "brand": "orange-money"
       },
       "direction": "collection",
-      "percent": 3,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -543,9 +846,9 @@
         "brand": "mpesa"
       },
       "direction": "collection",
-      "percent": 3,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -555,246 +858,20 @@
         "brand": "airtel-money"
       },
       "direction": "collection",
-      "percent": 3,
-      "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "TG",
-      "method": {
-        "kind": "card"
-      },
-      "direction": "collection",
-      "percent": 3.5,
-      "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "TG",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "collection",
       "percent": 2.5,
       "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
+      "note": "Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
-      "country": "TG",
-      "method": {
-        "kind": "mobile_money"
-      },
-      "direction": "collection",
-      "percent": 3,
-      "plan": "Published rate",
-      "note": "Labelled \"TMoney Togo\" on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "BF",
+      "country": "CD",
       "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 3.5,
       "plan": "Published rate",
-      "note": "Visa and Mastercard, as labelled on the page. Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "BF",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "collection",
-      "percent": 3,
-      "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "BF",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "collection",
-      "percent": 3,
-      "plan": "Published rate",
-      "note": "Collect product; the Payment Links and School Fees tables show the same rate.",
-      "source": "pricing"
-    },
-    {
-      "country": "CI",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "CI",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "mtn-momo"
-      },
-      "direction": "payout",
-      "percent": 1.3,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "CI",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "wave"
-      },
-      "direction": "payout",
-      "percent": 2,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "CI",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "payout",
-      "percent": 1.8,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "ML",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "ML",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "wave"
-      },
-      "direction": "payout",
-      "percent": 2,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 1.8,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "BJ",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "payout",
-      "percent": 1,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "BJ",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "mtn-momo"
-      },
-      "direction": "payout",
-      "percent": 1,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "CM",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 1,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "CM",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "mtn-momo"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "GN",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 4,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "GN",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "mtn-momo"
-      },
-      "direction": "payout",
-      "percent": 3,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
+      "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
       "source": "pricing"
     },
     {
@@ -804,9 +881,9 @@
         "brand": "orange-money"
       },
       "direction": "payout",
-      "percent": 1,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Mass Payout product.",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
@@ -816,9 +893,9 @@
         "brand": "mpesa"
       },
       "direction": "payout",
-      "percent": 2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Mass Payout product.",
+      "note": "Mass Payout table.",
       "source": "pricing"
     },
     {
@@ -828,79 +905,27 @@
         "brand": "airtel-money"
       },
       "direction": "payout",
-      "percent": 2,
+      "percent": 2.5,
       "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "TG",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "payout",
-      "percent": 1,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "TG",
-      "method": {
-        "kind": "mobile_money"
-      },
-      "direction": "payout",
-      "percent": 1,
-      "plan": "Published rate",
-      "note": "Labelled \"TMoney Togo\" on the page. Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "BF",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "orange-money"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
-      "source": "pricing"
-    },
-    {
-      "country": "BF",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "moov-money"
-      },
-      "direction": "payout",
-      "percent": 1.5,
-      "plan": "Published rate",
-      "note": "Mass Payout product.",
+      "note": "Mass Payout table.",
       "source": "pricing"
     }
   ],
   "integration": {
     "public_docs": {
-      "value": true,
-      "source": "docs-overview"
-    },
-    "webhook_signature": {
-      "value": "hmac",
-      "source": "docs-php-sdk",
-      "note": "The PHP SDK page shows an optional HMAC SHA256 check of the X-TOKEN header on the notification URL."
+      "value": false,
+      "source": "api-direct",
+      "note": "The documentation is in the merchant account. The older public docs site no longer resolved on 2026-11-19."
     },
     "official_sdks": {
       "value": [
-        "Seamless",
         "PHP",
         "Python",
-        "Flutter",
-        "Android"
+        "JavaScript",
+        "Android",
+        "Flutter"
       ],
-      "source": "docs-overview",
-      "note": "As listed in the documentation menu of the archived copy."
+      "source": "api-direct"
     },
     "public_pricing": {
       "value": true,
@@ -908,17 +933,28 @@
     }
   },
   "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "service-terms",
+      "note": "Sign-up form on the site, then KYC documents."
+    },
     "individuals_allowed": {
       "value": true,
-      "source": "terms",
-      "note": "The terms open the service to individuals with full legal capacity and to legal entities, and set limits for an individual who provides only an identity document (400,000 FCFA a day, 700,000 a week, 1,000,000 a month, funds available for payout 7 days after collection)."
+      "source": "service-terms",
+      "note": "An individual with an identity document only starts at 400,000 / 700,000 / 1,000,000 FCFA a day / week / month, funds available for payout 7 days after collection. For individuals, 45% of card collections is held as a rolling reserve for 180 days."
     },
     "documents": {
       "value": [
         "Identity card, passport or consular card (individual with identity document only)"
       ],
-      "source": "terms",
-      "note": "Documents required of companies are not listed in the terms; the terms refer to documents requested at account opening."
+      "source": "service-terms",
+      "note": "Other documents are requested at account opening; the terms do not list them."
     }
-  }
+  },
+  "capabilities": [
+    {
+      "kind": "bulk_payout",
+      "source": "pricing"
+    }
+  ]
 }
