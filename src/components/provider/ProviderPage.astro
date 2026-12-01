@@ -16,6 +16,7 @@ import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { correctionUrl, experienceUrl } from '../../lib/form-links';
+import { ownRegulators } from '../../lib/own-licences';
 import { breadcrumbData } from '../../lib/structured-data';
 import type { Lookups } from '../../lib/site-types';
 
@@ -38,7 +39,7 @@ const structuredData = [
 ];
 const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
-const regulators = [...new Set(provider.licences.map((licence) => licence.regulator))];
+const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
 const onboarding = onboardingFacts(provider, strings);

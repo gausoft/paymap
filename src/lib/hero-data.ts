@@ -2,6 +2,7 @@ import { METHOD_KINDS } from '../schema/constants';
 import type { Provider } from '../schema/provider';
 import { badgeTone } from './catalogue';
 import { feeRules } from './fee-quote';
+import { ownLicences } from './own-licences';
 import type { HeroCountry, HeroData, HeroMethod, HeroProvider, HeroState } from './hero-types';
 import { initialState } from './hero-select';
 import { describesCollection, methodKey, offerKeys, opensToIndividuals } from './offer-match';
@@ -37,7 +38,7 @@ export function heroData(site: SiteData, labels: HeroLabels): HeroData {
 function heroProvider(provider: Provider, site: SiteData, labels: HeroLabels): HeroProvider {
   const { points, score } = transparency(provider);
   const mark = site.lookups.marks.get(provider.slug);
-  const licences = provider.licences.map((licence) => ({
+  const licences = ownLicences(provider).map((licence) => ({
     country: licence.country,
     countryName: labels.countryName(licence.country),
     regulator: licence.regulator.toUpperCase(),

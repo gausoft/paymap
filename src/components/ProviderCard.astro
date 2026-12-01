@@ -16,7 +16,7 @@ interface Props {
 
 const { locale, provider, href, mark } = Astro.props;
 const families = catalogueStrings(locale).families;
-const countries = provider.coverage.map((entry) => entry.country);
+const countries = [...new Set(provider.coverage.map((entry) => entry.country))];
 const shown = countries.slice(0, 6);
 ---
 
