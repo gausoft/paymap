@@ -12,7 +12,8 @@ below are about one thing: **every published fact can be checked by anyone.**
 | Tell how it went with a provider (not published yet) | [Share your experience](../../issues/new?template=experience.yml) |
 
 Each form takes a few minutes. A maintainer reads it, checks the source and
-turns it into a change to the data. You are credited on the change.
+turns it into a change to the data. That change links to your issue and lists
+you as a co-author.
 
 ## List your own service
 
@@ -28,17 +29,20 @@ You build or run a payment service? You are welcome.
 Listing is free, and the same rules apply to everyone. The forms need a GitHub
 account. You can answer in English or French.
 
-## Verify a draft
+## Fill in a draft
 
-Records start as drafts and only verified ones appear on the site. A draft becomes **verified** once each value
-has been checked against the page it cites. This is the most useful thing you
-can do right now.
+Records start as drafts and only verified ones appear on the site. A draft
+becomes **verified** once each value has been checked against the page it
+cites. Filling in drafts is the most useful thing you can do right now.
 
 1. Pick an issue labelled `good first issue` and say you are on it.
-2. Open the record in `data/providers/<slug>.json`.
-3. For each value, open its source and compare.
-4. Comment with what matches, what changed (with the new link) and what you
-   could not find.
+2. Collect what the issue lists (countries, fees, account opening, developer
+   tools) from the provider's official pages.
+3. For each value, note the exact link and the date you checked it. "Not found
+   on the pricing page on 2026-12-01" is a useful answer too.
+4. Comment on the issue with what you found. No code needed: a maintainer turns
+   it into a change. Developers can edit `data/providers/<slug>.json` and open
+   a pull request instead.
 
 ## What counts as a source
 
@@ -73,6 +77,8 @@ post API keys, customer data or personal phone numbers.
 
 ## For developers: pull requests
 
+Use the Node.js version in [`.node-version`](.node-version).
+
 ```bash
 npm install
 npm run verify   # must pass before you open a pull request
@@ -89,8 +95,8 @@ npm run verify   # must pass before you open a pull request
 ## Neutrality
 
 Ratings and reviews cannot be bought. Providers may correct their own record
-with a source, and reply publicly to a review, like anyone else. They cannot
-remove a sourced fact or a review.
+with a source, like anyone else. Once reviews are published, they will be able
+to reply to them publicly. They cannot remove a sourced fact or a review.
 
 ## Code of conduct
 

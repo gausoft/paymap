@@ -144,8 +144,8 @@ Commencez par [AGENTS.md](AGENTS.md).
   <img src="https://contrib.rocks/image?repo=gausoft/paymap" alt="Contributeurs">
 </a>
 
-Chaque contribution fusionnée est créditée ici et dans l'historique de la
-valeur qu'elle a modifiée.
+Une contribution envoyée par un formulaire est créditée comme co-autrice du
+changement qu'elle entraîne, qui renvoie au ticket.
 
 ## Licence
 
