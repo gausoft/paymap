@@ -19,6 +19,8 @@ export interface CatalogueStrings {
   readonly families: Readonly<Record<Family, FamilyName>>;
   readonly sortLabel: string;
   readonly sort: SortStrings;
+  /** The switch between the list of wide cards and the grid of tall ones. */
+  readonly view: ViewStrings;
   /** Label of the row of removable chips: country and method pairs, profile. */
   readonly chipsLabel: string;
   /** Accessible name of a chip; `{label}` is replaced in the browser. */
@@ -66,6 +68,16 @@ export interface AddStrings {
   readonly upTo: string;
   readonly submit: string;
   readonly cancel: string;
+  /** Tag on the button: `{n}` countries can be added at most. */
+  readonly limit: string;
+  /** The same limit read out in full. */
+  readonly limitLabel: string;
+}
+
+export interface ViewStrings {
+  readonly label: string;
+  readonly list: string;
+  readonly grid: string;
 }
 
 export interface SortStrings {

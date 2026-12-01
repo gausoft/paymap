@@ -4,6 +4,7 @@ import { countryName } from '../../i18n/country-names';
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, localePath } from '../../i18n/translate';
 import { catalogueEntries, catalogueFamilies } from '../../lib/catalogue';
+import { DEFAULT_LAYOUT, LAYOUT_KEY } from '../../lib/catalogue-constants';
 import type { CatalogueItem, CatalogueLabels, CatalogueOffers } from '../../lib/catalogue-types';
 import { heroData } from '../../lib/hero-data';
 import { inlineJson } from '../../lib/inline-json';
@@ -26,7 +27,7 @@ interface Props {
 const { locale } = Astro.props;
 const t = catalogueStrings(locale);
 const site = currentSite();
-const entries = catalogueEntries(site.published, site.lookups.marks, (slug) => localePath(locale, `/providers/${slug}`));
+const entries = catalogueEntries(site.published, site.lookups.marks, (slug) => localePath(locale, `/providers/${slug}`), site.lookups.roundMarks);
 const families = catalogueFamilies(entries);
 const items: CatalogueItem[] = entries.map(({ slug, name, families, countries, terms, offers, individuals }) => ({
   slug,
@@ -86,17 +87,35 @@ const offers: CatalogueOffers = {
                 <button type="button" aria-pressed="true" data-sort="name">{t.sort.name}</button>
                 <button type="button" aria-pressed="false" data-sort="countries">{t.sort.countries}</button>
               </div>
+
+              <div class="sort layout" role="group" aria-label={t.view.label}>
+                <button type="button" aria-pressed={DEFAULT_LAYOUT === 'list' ? 'true' : 'false'} data-layout="list" title={t.view.list}>
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                    <path d="M3 5h12M3 9h12M3 13h12" />
+                  </svg>
+                  <span class="visually-hidden">{t.view.list}</span>
+                </button>
+                <button type="button" aria-pressed={DEFAULT_LAYOUT === 'grid' ? 'true' : 'false'} data-layout="grid" title={t.view.grid}>
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="5" height="5" rx="1.2" />
+                    <rect x="10" y="3" width="5" height="5" rx="1.2" />
+                    <rect x="3" y="10" width="5" height="5" rx="1.2" />
+                    <rect x="10" y="10" width="5" height="5" rx="1.2" />
+                  </svg>
+                  <span class="visually-hidden">{t.view.grid}</span>
+                </button>
+              </div>
             </div>
 
-            <div class="families" role="group" aria-label={t.familiesLabel}>
-              <button type="button" aria-pressed="true" data-family="">{t.all}</button>
-              {families.map((family) => <button type="button" aria-pressed="false" data-family={family}>{t.families[family].plural}</button>)}
-            </div>
-
-            <div class="filters">
-              <div class="chips" role="group" aria-label={t.chipsLabel} data-remove={t.removeFilter} data-catalogue-chips hidden />
+            <div class="row">
+              <div class="families" role="group" aria-label={t.familiesLabel}>
+                <button type="button" aria-pressed="true" data-family="">{t.all}</button>
+                {families.map((family) => <button type="button" aria-pressed="false" data-family={family}>{t.families[family].plural}</button>)}
+              </div>
               <CatalogueAdd strings={t.add} />
             </div>
+
+            <div class="chips" role="group" aria-label={t.chipsLabel} data-remove={t.removeFilter} data-catalogue-chips hidden />
           </div>
 
           <section class="results" aria-labelledby="catalogue-heading">
@@ -104,13 +123,21 @@ const offers: CatalogueOffers = {
             <p class="visually-hidden" role="status" data-one={t.found.one} data-other={t.found.other} data-catalogue-status />
             <p class="partial" data-template={t.partial} data-catalogue-partial hidden />
 
-            <ul class="grid" data-catalogue-list>
+            <ul class="grid" data-layout={DEFAULT_LAYOUT} data-catalogue-list>
               {entries.map((entry) => (
                 <li data-slug={entry.slug}>
                   <CatalogueCard entry={entry} locale={locale} regulators={site.lookups.regulators} />
                 </li>
               ))}
             </ul>
+            <script is:inline define:vars={{ key: LAYOUT_KEY }}>
+              /* Applies a stored layout before the first paint, so a returning visitor does not see the grid flash. */
+              try {
+                const layout = localStorage.getItem(key);
+                const list = document.currentScript.previousElementSibling;
+                if (layout === 'list' || layout === 'grid') list.dataset.layout = layout;
+              } catch {}
+            </script>
 
             <div class="none" data-catalogue-none hidden>
               <h2 data-template={t.noResult} data-filters={t.noFilterResult} data-catalogue-none-title />
@@ -139,10 +166,14 @@ const offers: CatalogueOffers = {
 </Layout>
 
 <script>
+  import { bindLayout } from '../../lib/catalogue-layout';
   import { CatalogueView } from '../../lib/catalogue-view';
 
   document.querySelectorAll<HTMLElement>('[data-catalogue]').forEach((root) => {
-    if (root.querySelector('[data-catalogue-list]')) new CatalogueView(root);
+    if (!root.querySelector('[data-catalogue-list]')) return;
+
+    bindLayout(root);
+    new CatalogueView(root);
   });
 </script>
 
@@ -175,6 +206,12 @@ const offers: CatalogueOffers = {
     font: 600 14px var(--ui); color: var(--ink-2); white-space: nowrap; cursor: pointer;
   }
   .sort button[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.08), 0 4px 10px rgba(20, 17, 15, 0.06); }
+  .layout button { display: inline-flex; align-items: center; justify-content: center; width: 44px; padding: 0; }
+
+  /* Families on the left, "Add a country" on the right; the open panel wraps below when it lacks room. */
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 12px; }
+  .row .families { flex: 1 1 auto; min-width: 0; }
+  .row :global(.add) { margin-left: auto; }
 
   .families { display: flex; flex-wrap: wrap; gap: 10px; }
   .families button {
@@ -183,7 +220,6 @@ const offers: CatalogueOffers = {
   }
   .families button[aria-pressed='true'] { background: var(--lagune-deep); color: var(--on-dark); }
 
-  .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
   .chips { display: flex; flex-wrap: wrap; gap: 10px; }
   .chips[hidden] { display: none; }
   .chips :global(button) {
@@ -200,6 +236,7 @@ const offers: CatalogueOffers = {
   .partial { margin: 0; padding: 12px 16px; border-radius: 14px; background: var(--safran-50); color: var(--safran-text); font-size: 15px; line-height: 1.45; }
   .partial[hidden] { display: none; }
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+  .grid[data-layout='grid'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
   .more {
     display: inline-flex; align-items: center; gap: 8px; align-self: center; height: 48px; padding: 0 20px;
@@ -219,6 +256,10 @@ const offers: CatalogueOffers = {
   .none .btn-light { border: 0; cursor: pointer; }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
+  @media (max-width: 1099px) {
+    .grid[data-layout='grid'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
   @media (max-width: 899px) {
     .catalogue { gap: 36px; padding-top: 2px; }
     .catalogue > :global(.breadcrumb) { margin-bottom: -18px; }
@@ -227,14 +268,18 @@ const offers: CatalogueOffers = {
     .intro h1 { font-size: 38px; }
 
     .tools { gap: 12px; margin-bottom: -12px; }
-    .top { flex-direction: column; align-items: stretch; }
-    .search { flex: none; }
-    .sort { align-self: flex-start; }
+    .top { flex-wrap: wrap; }
+    .search { flex: 1 0 100%; }
+    .layout { margin-left: auto; }
+
+    .row { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
+    .row :global(.add) { margin-left: 0; }
 
     .families { flex-wrap: nowrap; gap: 8px; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 10px; scrollbar-width: none; }
     .families::-webkit-scrollbar { display: none; }
 
     .grid { grid-template-columns: minmax(0, 1fr); }
+    .grid[data-layout='grid'] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .none { padding: 24px 20px; }
     .none h2 { font-size: 26px; }
   }

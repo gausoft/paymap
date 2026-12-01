@@ -7,6 +7,9 @@ export type Family = (typeof FAMILIES)[number];
 /** How the visitor orders the catalogue. */
 export type CatalogueSort = 'name' | 'countries';
 
+/** How the cards are laid out: wide cards in two columns, or tall cards in a grid. */
+export type CatalogueLayout = 'list' | 'grid';
+
 /** One verified provider as the catalogue lists it, prepared at build time. */
 export interface CatalogueEntry {
   slug: string;
@@ -15,6 +18,8 @@ export interface CatalogueEntry {
   initial: string;
   /** Square logo shown instead of the letter badge, when one is published. */
   mark?: string;
+  /** Whether that logo is a disc, drawn with a wider margin inside the tile. */
+  round: boolean;
   /** Colour of the letter badge, stable for a given name. */
   tone: number;
   families: Family[];

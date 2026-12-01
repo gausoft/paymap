@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { BRAND_LOGO_FILE, LOGO_FILE, LOGO_VARIANTS, METHOD_KINDS, METHOD_LOGO_FILE } from './constants';
+import { BRAND_LOGO_FILE, LOGO_FILE, LOGO_SHAPES, LOGO_VARIANTS, METHOD_KINDS, METHOD_LOGO_FILE } from './constants';
 import { isoDateSchema, slugSchema, webUrlSchema } from './primitives';
 
 /**
@@ -16,6 +16,8 @@ export const logoSchema = z.strictObject({
   /** The exact URL the file was downloaded from, on a domain of the provider, or its official social media page. */
   url: webUrlSchema,
   observed_at: isoDateSchema,
+  /** `round`: the file is a disc on transparent corners, drawn with a wider margin so it sits inside the tile. */
+  shape: z.enum(LOGO_SHAPES).optional(),
 });
 
 export type Logo = z.infer<typeof logoSchema>;

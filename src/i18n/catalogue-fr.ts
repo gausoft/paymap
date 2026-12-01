@@ -23,7 +23,8 @@ export const CATALOGUE_FR: CatalogueStrings = {
     switch: { one: 'Switch interbancaire', plural: 'Switchs interbancaires' },
   },
   sortLabel: 'Trier',
-  sort: { name: 'A à Z', countries: 'Pays couverts' },
+  sort: { name: 'Nom', countries: 'Nb de pays' },
+  view: { label: 'Affichage', list: 'Liste', grid: 'Grille' },
   chipsLabel: 'Filtres actifs',
   partial: 'Aucun service ne couvre tous vos choix : voici ceux qui en couvrent {k} sur {t}.',
   add: {
@@ -34,6 +35,8 @@ export const CATALOGUE_FR: CatalogueStrings = {
     upTo: 'Jusqu’à {n} moyens',
     submit: 'Ajouter',
     cancel: 'Annuler',
+    limit: '{n} max',
+    limitLabel: 'jusqu’à {n} pays',
   },
   removeFilter: 'Retirer le filtre {label}',
   individual: 'Indépendant',

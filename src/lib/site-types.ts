@@ -12,6 +12,8 @@ export interface Lookups {
   unions: Map<string, NonNullable<Country['monetary_union']>>;
   /** Square logo of a provider, as a site path, when one is published. */
   marks: Map<string, string>;
+  /** Providers whose square logo is a disc, drawn with a wider margin. */
+  roundMarks: Set<string>;
   /** Logo of a payment brand for its round badge, when one is published. */
   brandBadges: Map<string, BadgeLogo>;
   /** Logo of a payment method without brand (Apple Pay) for its round badge, when one is published. */
