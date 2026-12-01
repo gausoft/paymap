@@ -2,7 +2,7 @@
 import AfricaMap from '../../assets/footer-map.svg';
 import type { HeroPickerStrings } from '../../i18n/home-types';
 import { TRANSPARENCY_POINTS } from '../../lib/transparency-types';
-import { barWidths, fill, formatAmount, formatScore, licenceLabel, orderedPoints, pricedLabel, sealStyle, sealText } from '../../lib/hero-format';
+import { barWidths, fill, formatAmount, formatScore, licenceLabel, orderedPoints, pricedLabel, sealText } from '../../lib/hero-format';
 import { flagUrl } from '../../lib/site-format';
 import { methodIconSvg } from '../../lib/method-icons';
 import { POINT_MARKS } from '../../lib/hero-marks';
@@ -35,7 +35,6 @@ const widths = barWidths(view.fees);
 const points = featured === null ? orderedPoints({ docs: 'no', sandbox: 'no', webhooks: 'no', sdks: 'no', pricing: 'no', status: 'no' }) : orderedPoints(featured.points);
 const licence = featured === null ? '' : licenceLabel(strings, featured, state.country);
 const sealLine = featured === null ? '' : sealText(featured, state.country);
-const seal = featured === null ? '' : sealStyle(featured, state.country);
 ---
 
 <div class="hero-stage">
@@ -50,7 +49,7 @@ const seal = featured === null ? '' : sealStyle(featured, state.country);
       <span data-hero-featured-tile>{featured !== null && <HeroTile provider={featured} />}</span>
       <div class="hero-ident">
         <a class="hero-name" data-hero-featured-name href={featured?.href}>{featured?.name}</a>
-        <span class="hero-licence" data-hero-licence title={licence} style={seal} hidden={licence === ''}>
+        <span class="hero-licence" data-hero-licence title={licence} hidden={licence === ''}>
           <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true">
             <path class="hero-rosette" d={SEAL_ROSETTE} />
             <path class="hero-check" d={SEAL_CHECK} />

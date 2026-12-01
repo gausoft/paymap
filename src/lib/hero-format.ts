@@ -91,13 +91,6 @@ export function sealText(provider: HeroProvider, country: string): string {
   return licence.country === country ? licence.regulator : `${licence.regulator} · ${licence.countryName}`;
 }
 
-/** Colours of the seal as inline style, the site's own when the regulator's are not recorded. */
-export function sealStyle(provider: HeroProvider, country: string): string {
-  const seal = shownLicence(provider, country)?.seal;
-
-  return seal === undefined ? '' : `--seal-fill:${seal.fill};--seal-ink:${seal.ink}`;
-}
-
 /** The licence granted in the chosen country, else the first one. */
 function shownLicence(provider: HeroProvider, country: string): HeroLicence | undefined {
   return provider.licences.find((licence) => licence.country === country) ?? provider.licences[0];

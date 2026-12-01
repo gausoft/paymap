@@ -107,7 +107,7 @@ const offers: CatalogueOffers = {
             <ul class="grid" data-catalogue-list>
               {entries.map((entry) => (
                 <li data-slug={entry.slug}>
-                  <CatalogueCard entry={entry} locale={locale} regulators={site.lookups.regulators} seals={site.lookups.seals} />
+                  <CatalogueCard entry={entry} locale={locale} regulators={site.lookups.regulators} />
                 </li>
               ))}
             </ul>
