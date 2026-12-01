@@ -21,6 +21,8 @@ export interface FeeCountry {
 export interface FeeBlock {
   /** `null` for the fees outside any plan, or when the direction has a single plan. */
   plan: string | null;
+  /** What every fee of the plan shares, said once under its name. */
+  common: string;
   lines: FeePriceLine[];
 }
 
