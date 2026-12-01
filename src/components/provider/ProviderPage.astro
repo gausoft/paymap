@@ -12,7 +12,7 @@ import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, dataText, localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
-import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
+import { integrationFacts, onboardingFacts, operationsFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { correctionUrl, experienceUrl } from '../../lib/form-links';
@@ -43,15 +43,17 @@ const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
 const onboarding = onboardingFacts(provider, strings);
+const operations = operationsFacts(provider, strings);
 const empty = {
   coverage: provider.coverage.length + provider.capabilities.length === 0,
   fees: provider.fees.length === 0,
   onboarding: onboarding.every((fact) => fact.value === null),
+  operations: operations.every((fact) => fact.value === null),
   integration: transparency.every((fact) => fact.value === null),
   licences: provider.licences.length + provider.not_found_in.length === 0,
 };
-const sourceKeys = sectionSourceKeys(provider, onboarding, transparency);
-const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
+const sourceKeys = sectionSourceKeys(provider, onboarding, operations, transparency);
+const sections = (['coverage', 'fees', 'onboarding', 'operations', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
 ---
 
 <Layout title={strings.title(provider.name)} structuredData={structuredData} description={provider.summary === undefined ? strings.descriptionFallback(provider.name) : dataText(locale, provider.summary)}>
@@ -107,6 +109,11 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
       <h2>{strings.sections.onboarding}</h2>
       {empty.onboarding ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.onboarding} /> : <FactList locale={locale} facts={onboarding} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.onboarding} />
+    </section>
+    <section id="operations" class="card">
+      <h2>{strings.sections.operations}</h2>
+      {empty.operations ? <EmptySection locale={locale} slug={provider.slug} section={strings.sections.operations} /> : <FactList locale={locale} facts={operations} />}
+      <SourceRecap locale={locale} provider={provider} keys={sourceKeys.operations} />
     </section>
     <section id="integration" class="card">
       <h2>{strings.sections.integration}</h2>

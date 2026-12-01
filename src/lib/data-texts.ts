@@ -1,6 +1,6 @@
 import type { Provider } from '../schema/provider';
 
-/** Free text of a provider that its sheet shows as is: summary, coverage notes, fee plans and notes, fact notes, onboarding documents. */
+/** Free text of a provider that its sheet shows as is: summary, coverage notes, fee plans and notes, fact notes, onboarding documents, payout requirements and refused activities. */
 export function displayedTexts(provider: Provider): string[] {
   const texts: string[] = [];
 
@@ -15,11 +15,13 @@ export function displayedTexts(provider: Provider): string[] {
     pushDefined(texts, fee.note);
   }
 
-  const { integration, onboarding } = provider;
+  const { integration, onboarding, operations } = provider;
   const facts = [
     integration.public_docs, integration.sandbox, integration.webhook_signature, integration.official_sdks,
     integration.public_pricing, integration.status_page,
     onboarding.signup, onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
+    operations.settlement_days, operations.transaction_limits, operations.recurring_payments, operations.ecommerce_plugins,
+    operations.payout_requirements, operations.prohibited_activities,
   ];
 
   for (const fact of facts) {
@@ -27,6 +29,8 @@ export function displayedTexts(provider: Provider): string[] {
   }
 
   texts.push(...(onboarding.documents?.value ?? []));
+  texts.push(...(operations.payout_requirements?.value ?? []));
+  texts.push(...(operations.prohibited_activities?.value ?? []));
 
   return [...new Set(texts)];
 }

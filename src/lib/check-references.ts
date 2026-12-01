@@ -10,6 +10,7 @@ export function checkReferences(provider: Provider, ctx: ReferenceContext): void
   checkLicenceReferences(provider, ctx);
   checkAbsenceReferences(provider, ctx);
   checkFeeReferences(provider, ctx);
+  checkOperationsReferences(provider, ctx);
   checkIncidentReferences(provider, ctx);
 }
 
@@ -61,6 +62,16 @@ function checkFeeReferences(provider: Provider, ctx: ReferenceContext): void {
     for (const [field, money] of amounts) {
       requireCurrency(ctx, money?.currency, `fees.${i}.${field}.currency`);
     }
+  });
+}
+
+function checkOperationsReferences(provider: Provider, ctx: ReferenceContext): void {
+  provider.operations.transaction_limits?.value.forEach((limit, i) => {
+    const path = `operations.transaction_limits.value.${i}`;
+
+    requireCountry(ctx, limit.country, `${path}.country`);
+    requireCurrency(ctx, limit.minimum?.currency, `${path}.minimum.currency`);
+    requireCurrency(ctx, limit.maximum?.currency, `${path}.maximum.currency`);
   });
 }
 

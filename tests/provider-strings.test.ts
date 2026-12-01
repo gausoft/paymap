@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { providerStrings } from '../src/i18n/translate';
-import { integrationFacts, onboardingFacts } from '../src/lib/site-facts';
+import { integrationFacts, onboardingFacts, operationsFacts } from '../src/lib/site-facts';
 import { bandText, formatMoney, sourceLink } from '../src/lib/site-format';
 import { providerSchema } from '../src/schema/provider';
 import { provider } from './fixtures/build';
@@ -53,5 +53,42 @@ describe('provider sheet strings', () => {
     const fee = { band: { from: { amount: 1000, currency: 'XOF' } } } as Parameters<typeof bandText>[0];
 
     expect(bandText(fee, providerStrings('fr')).startsWith('À partir de')).toBe(true);
+  });
+});
+
+describe('operations facts', () => {
+  const record = providerSchema.parse(
+    provider({
+      sources: { evidence: SOURCE },
+      operations: {
+        settlement_days: { value: { min: 1, max: 3 }, source: 'evidence' },
+        transaction_limits: { value: [{ minimum: { amount: 200, currency: 'XOF' }, maximum: { amount: 1000000, currency: 'XOF' } }, { country: 'GH', maximum: { amount: 5000, currency: 'GHS' } }], source: 'evidence' },
+        ecommerce_plugins: { value: [], source: 'evidence' },
+      },
+    }),
+  );
+
+  it('reads each line in French', () => {
+    const facts = operationsFacts(record, providerStrings('fr'));
+
+    expect(valueOf(facts, 'Délai de versement des fonds')).toBe('1 à 3 jours');
+    expect(valueOf(facts, 'Montant par paiement')).toBe('200 XOF à 1\u202f000\u202f000 XOF · Ghana : Jusqu’à 5\u202f000 GHS');
+    expect(valueOf(facts, 'Plugins e-commerce')).toBe('Aucun');
+    expect(valueOf(facts, 'Paiements récurrents')).toBeNull();
+  });
+
+  it('marks a sourced absence of plugins in red', () => {
+    expect(operationsFacts(record, providerStrings('en')).find((fact) => fact.label === 'E-commerce plugins')?.pill).toBe('bad');
+  });
+
+  it('rejects a limit without bound or with bounds out of order', () => {
+    const limits = (value: unknown[]) => providerSchema.safeParse(provider({ sources: { evidence: SOURCE }, operations: { transaction_limits: { value, source: 'evidence' } } })).success;
+
+    expect(limits([{ country: 'GH' }])).toBe(false);
+    expect(limits([{ minimum: { amount: 500, currency: 'XOF' }, maximum: { amount: 100, currency: 'XOF' } }])).toBe(false);
+    expect(limits([{ minimum: { amount: 500, currency: 'XOF' }, maximum: { amount: 100, currency: 'XAF' } }])).toBe(false);
+    expect(limits([{ maximum: { amount: 100, currency: 'XOF' } }, { maximum: { amount: 200, currency: 'XOF' } }])).toBe(false);
+    expect(limits([{ country: 'GH', maximum: { amount: 1, currency: 'GHS' } }, { country: 'GH', minimum: { amount: 1, currency: 'GHS' } }])).toBe(false);
+    expect(limits([{ maximum: { amount: 100, currency: 'XOF' } }, { country: 'GH', maximum: { amount: 1, currency: 'GHS' } }])).toBe(true);
   });
 });

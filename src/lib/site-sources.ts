@@ -7,11 +7,12 @@ import type { Fact, RecapLink, SectionSources, SourceGroup } from './site-types'
 const MAX_SEGMENTS = 2;
 
 /** Source keys of each section of a sheet, in the order the section uses them. */
-export function sectionSourceKeys(provider: Provider, onboarding: Fact[], integration: Fact[]): SectionSources {
+export function sectionSourceKeys(provider: Provider, onboarding: Fact[], operations: Fact[], integration: Fact[]): SectionSources {
   return {
     coverage: [...provider.coverage.map((entry) => entry.source), ...provider.capabilities.map((capability) => capability.source)],
     fees: provider.fees.map((fee) => fee.source),
     onboarding: factSources(onboarding),
+    operations: factSources(operations),
     integration: factSources(integration),
     licences: [...provider.licences.map((licence) => licence.source), ...provider.not_found_in.map((absence) => absence.source)],
   };

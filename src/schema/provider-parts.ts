@@ -13,7 +13,7 @@ import {
   WEBHOOK_SIGNATURES,
 } from './constants';
 import { countryCodeSchema as countryCode, currencyCodeSchema as currencyCode, isoDateSchema, slugSchema, webUrlSchema } from './primitives';
-import { addRuleProblems, bandProblems, feeAmountProblems } from './rules';
+import { addRuleProblems, bandProblems, feeAmountProblems, limitListProblems, limitProblems } from './rules';
 import { sourceKeySchema } from './source';
 import { sourcedFact } from './sourced-fact';
 
@@ -107,16 +107,45 @@ export const integrationSchema = z.strictObject({
   docs_url: webUrlSchema.optional(),
 });
 
+/** A delay in days, from the shortest to the longest the source gives. */
+export const dayRangeSchema = z
+  .strictObject({ min: z.number().int().nonnegative(), max: z.number().int().nonnegative() })
+  .refine((days) => days.min <= days.max, { message: '`min` must not exceed `max`', path: ['max'] });
+
 export const onboardingSchema = z.strictObject({
   signup: sourcedFact(z.enum(SIGNUP_ROUTES)).optional(),
   individuals_allowed: sourcedFact(z.boolean()).optional(),
   documents: sourcedFact(z.array(z.string().min(1))).optional(),
-  days: sourcedFact(
-    z
-      .strictObject({ min: z.number().int().nonnegative(), max: z.number().int().nonnegative() })
-      .refine((days) => days.min <= days.max, { message: 'Onboarding `min` must not exceed `max`', path: ['max'] }),
-  ).optional(),
+  days: sourcedFact(dayRangeSchema).optional(),
   security_deposit: sourcedFact(z.boolean()).optional(),
+});
+
+/** Smallest and largest amount of one payment, for one country when the source narrows it. */
+export const transactionLimitSchema = z
+  .strictObject({
+    country: countryCode.optional(),
+    minimum: moneySchema.optional(),
+    maximum: moneySchema.optional(),
+  })
+  .superRefine((limit, ctx) => addRuleProblems(limitProblems(limit), ctx));
+
+/** How an account works once open: payouts to the merchant, limits, what it may sell. */
+export const operationsSchema = z.strictObject({
+  /** Days between a payment and the money reaching the merchant's account. */
+  settlement_days: sourcedFact(dayRangeSchema).optional(),
+  transaction_limits: sourcedFact(
+    z
+      .array(transactionLimitSchema)
+      .min(1)
+      .superRefine((limits, ctx) => addRuleProblems(limitListProblems(limits), ctx)),
+  ).optional(),
+  recurring_payments: sourcedFact(z.boolean()).optional(),
+  /** E-commerce plugins the provider publishes. An empty list means none. */
+  ecommerce_plugins: sourcedFact(z.array(z.string().min(1))).optional(),
+  /** What a merchant must set up before sending money, such as an allowlisted server address. */
+  payout_requirements: sourcedFact(z.array(z.string().min(1)).min(1)).optional(),
+  /** Activities the terms refuse, in the provider's own words. */
+  prohibited_activities: sourcedFact(z.array(z.string().min(1)).min(1)).optional(),
 });
 
 export const incidentSchema = z.strictObject({
