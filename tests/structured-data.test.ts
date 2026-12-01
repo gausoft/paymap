@@ -91,6 +91,13 @@ describe('sitemap lastmod', () => {
     expect(dates.has(`${SITE}/`)).toBe(false);
   });
 
+  it('leaves a record without any date undated instead of failing', () => {
+    const undated = { ...published[0]!, verified_at: undefined, sources: {} };
+
+    expect(recordDate(undated)).toBe('');
+    expect(lastmodByUrl(SITE, ['en'], [undated]).size).toBe(0);
+  });
+
   it('only holds ISO dates', () => {
     for (const date of dates.values()) {
       expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
