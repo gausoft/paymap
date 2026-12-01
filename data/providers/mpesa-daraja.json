@@ -1,11 +1,92 @@
 {
   "slug": "mpesa-daraja",
   "name": "M-Pesa Daraja",
-  "status": "draft",
+  "status": "verified",
+  "verified_at": "2026-12-01",
   "families": [
     "operator_api"
   ],
   "website": "https://developer.safaricom.co.ke",
-  "summary": "Safaricom developer portal and APIs for integrating M-Pesa, including customer-to-business, business-to-customer and STK push payments.",
-  "sources": {}
+  "headquarters": {
+    "value": "KE",
+    "source": "portal-terms"
+  },
+  "summary": "Safaricom's developer APIs for M-Pesa in Kenya: payment requests sent to the customer's phone, PayBill and Till payments, QR codes and payouts to customers and businesses. Going live requires an M-Pesa business account.",
+  "sources": {
+    "getting-started": {
+      "url": "https://developer.safaricom.co.ke/apis/GettingStarted",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01",
+      "note": "The API list is at https://developer.safaricom.co.ke/apis, read the same day."
+    },
+    "faq": {
+      "url": "https://developer.safaricom.co.ke/faqs",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "portal-terms": {
+      "url": "https://developer.safaricom.co.ke/terms",
+      "kind": "official_page",
+      "observed_at": "2026-12-01"
+    },
+    "cbk-psp-directory-2026-08": {
+      "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-01",
+      "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10."
+    }
+  },
+  "coverage": [
+    {
+      "country": "KE",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        { "kind": "mobile_money", "brand": "mpesa" },
+        { "kind": "qr" }
+      ],
+      "currencies": ["KES"],
+      "note": "Only customers in Kenya. M-Pesa in other Vodacom countries runs as separate services, each with its own collection account and API.",
+      "source": "faq"
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "getting-started"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "portal-terms",
+      "note": "Free sign-up on the developer portal; a test PayBill number may be allocated."
+    },
+    "webhook_signature": {
+      "value": "ip_allowlist",
+      "source": "getting-started",
+      "note": "Callbacks are not signed: Safaricom publishes the gateway IP addresses to allow. If the callback server is unavailable, the result is discarded."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "getting-started",
+      "note": "Code samples in Curl, Ruby, PHP, Python, Node.js and Java."
+    },
+    "docs_url": "https://developer.safaricom.co.ke/apis/GettingStarted"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "getting-started",
+      "note": "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ."
+    }
+  },
+  "licences": [
+    {
+      "country": "KE",
+      "regulator": "cbk",
+      "type": "payment_service_provider",
+      "holder": "Safaricom PLC",
+      "source": "cbk-psp-directory-2026-08",
+      "note": "First licensed on 2016-01-01 according to the directory, which gives no licence number."
+    }
+  ]
 }

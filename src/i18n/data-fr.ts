@@ -351,4 +351,34 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Pour les coûts, la FAQ renvoie le marchand vers son opérateur Orange local.",
   "Merchants sign up in an Orange store in their country and must already be registered Orange Money merchants. Integrators need Orange Money merchant status too.":
     "Le marchand s’inscrit en boutique Orange dans son pays et doit déjà être marchand Orange Money enregistré. Les intégrateurs doivent aussi avoir ce statut.",
+  "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01.":
+    "Mobile money des opérateurs Yas au Togo, au Sénégal et en Tanzanie, géré par une société différente dans chaque pays. Les entreprises encaissent et paient en masse après avoir contacté l’opérateur. Aucune documentation développeur publique trouvée au 01/12/2026.",
+  "Customers pay an eight-digit merchant code or a QR code. Bulk payouts reach any mobile network and bank account in Tanzania.":
+    "Le client paie avec un code marchand à huit chiffres ou un QR code. Les paiements en masse atteignent tous les réseaux mobiles et comptes bancaires de Tanzanie.",
+  "Includes 0.5% money transfer tax (TTA). Free for the paying customer.":
+    "Inclut 0,5 % de taxe sur les transferts d’argent (TTA). Gratuit pour le client qui paie.",
+  "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error.":
+    "Aucune documentation développeur n’est liée depuis les sites Yas du Togo, du Sénégal ou de Tanzanie ; yas.tg/developers et yas.sn/developers renvoient une erreur 404.",
+  "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/.":
+    "Formulaire de contact au Togo et au Sénégal. En Tanzanie, les comptes entreprise d’encaissement et de paiement se demandent par e-mail, comme l’indique https://mixx.co.tz/corporate/collection-services/.",
+  "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal.":
+    "En Tanzanie seulement : un client Yas enregistré, muni de sa carte d’identité nationale, peut devenir marchand. Non précisé pour le Togo et le Sénégal.",
+  "Tanzania, for companies. Not published for Togo and Senegal.":
+    "Tanzanie, pour les sociétés. Non publié pour le Togo et le Sénégal.",
+  "Registered Yas phone number": "Numéro Yas enregistré",
+  "Business licence": "Licence commerciale",
+  "Tax identification number (TIN) certificate": "Certificat d’identification fiscale (TIN)",
+  "Letter of introduction for a representative": "Lettre d’introduction pour un représentant",
+  "Safaricom's developer APIs for M-Pesa in Kenya: payment requests sent to the customer's phone, PayBill and Till payments, QR codes and payouts to customers and businesses. Going live requires an M-Pesa business account.":
+    "API développeur de Safaricom pour M-Pesa au Kenya : demandes de paiement envoyées sur le téléphone du client, paiements PayBill et Till, QR codes et paiements vers les clients et les entreprises. Le passage en production exige un compte M-Pesa entreprise.",
+  "Only customers in Kenya. M-Pesa in other Vodacom countries runs as separate services, each with its own collection account and API.":
+    "Clients au Kenya uniquement. M-Pesa dans les autres pays Vodacom fonctionne en services séparés, chacun avec son propre compte d’encaissement et sa propre API.",
+  "Free sign-up on the developer portal; a test PayBill number may be allocated.":
+    "Inscription gratuite sur le portail développeur ; un numéro PayBill de test peut être attribué.",
+  "Callbacks are not signed: Safaricom publishes the gateway IP addresses to allow. If the callback server is unavailable, the result is discarded.":
+    "Les notifications ne sont pas signées : Safaricom publie les adresses IP de sa passerelle à autoriser. Si le serveur de notification est indisponible, le résultat est perdu.",
+  "Code samples in Curl, Ruby, PHP, Python, Node.js and Java.":
+    "Exemples de code en Curl, Ruby, PHP, Python, Node.js et Java.",
+  "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ.":
+    "L’inscription développeur se fait en ligne. Le passage en production exige un compte M-Pesa PayBill, Till ou B2C et un administrateur sur le portail M-Pesa entreprise. Les applications sont validées sous 24 heures ouvrées, selon la FAQ développeur.",
 };
