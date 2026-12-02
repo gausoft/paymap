@@ -465,4 +465,10 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Contrat marchand : les fonds sont normalement disponibles dès qu’ils sont crédités. Le service peut imposer un délai de disponibilité aux nouveaux comptes ou à certaines activités, affiché dans le tableau de bord.",
   "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.":
     "Reversement en temps réel : les fonds arrivent à la banque dès la demande de retrait. La page ne nomme aucune banque éligible.",
+
+  'Lome-based routing layer: one API sends each mobile money or card payment in XOF to a partner aggregator and fails over to a backup one. Sandbox from sign-up, signed webhooks and an MCP server. Partners and fees are not public.':
+    'Couche de routage basée à Lomé : une seule API envoie chaque paiement mobile money ou carte en XOF vers un agrégateur partenaire, et bascule vers un autre en cas d’échec. Mode test dès l’inscription, webhooks signés et serveur MCP. Partenaires et frais non publics.',
+  'Methods are offered through partner aggregators the docs do not name.': 'Moyens de paiement proposés via des agrégateurs partenaires que la documentation ne nomme pas.',
+  'Signing can be turned off per account.': 'La signature peut être désactivée pour un compte.',
+  'Lists a REST API and an MCP server; names no SDK.': 'Présente une API REST et un serveur MCP ; aucun SDK nommé.',
 };
