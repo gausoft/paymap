@@ -81,6 +81,17 @@ export const SIGNUP_ROUTES = ['online', 'on_request'] as const;
 /** `shared_secret`: a static secret echoed in a header, not a signature of the payload. */
 export const WEBHOOK_SIGNATURES = ['hmac', 'asymmetric', 'shared_secret', 'ip_allowlist', 'none'] as const;
 
+/**
+ * Where collected money becomes the merchant's: `balance` is the merchant's account with the
+ * provider, the others are accounts the merchant holds elsewhere; `any` when the source names none.
+ */
+export const SETTLEMENT_DESTINATIONS = ['balance', 'mobile_money', 'bank_account', 'any'] as const;
+
+/** `on_request`: the merchant asks for a withdrawal; `automatic`: the provider sends it on its own. */
+export const SETTLEMENT_TRIGGERS = ['automatic', 'on_request'] as const;
+
+export const DELAY_UNITS = ['minutes', 'hours', 'days', 'business_days'] as const;
+
 export const INCIDENT_TYPES = ['outage', 'fraud', 'breach', 'sanction', 'payout_delay'] as const;
 
 export const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;

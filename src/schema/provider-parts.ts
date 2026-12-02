@@ -3,12 +3,15 @@ import { z } from 'zod';
 import {
   CAPABILITY_KINDS,
   CARD_ORIGINS,
+  DELAY_UNITS,
   FEE_DIRECTIONS,
   FEE_PAYERS, FEE_RESTRICTIONS,
   INCIDENT_TYPES,
   LICENCE_TYPES,
   METHOD_KINDS,
   SANDBOX_ACCESS,
+  SETTLEMENT_DESTINATIONS,
+  SETTLEMENT_TRIGGERS,
   SIGNUP_ROUTES,
   WEBHOOK_SIGNATURES,
 } from './constants';
@@ -96,6 +99,24 @@ export const feeSchema = z
     source: sourceKeySchema,
   })
   .superRefine((fee, ctx) => addRuleProblems(feeAmountProblems(fee), ctx));
+
+/**
+ * How long collected money takes to reach the merchant, as one source states it. A provider
+ * whose pages disagree gets one entry per statement, so the sheet shows both.
+ */
+export const settlementSchema = z
+  .strictObject({
+    /** Omitted when the source names no country. */
+    country: countryCode.optional(),
+    destination: z.enum(SETTLEMENT_DESTINATIONS),
+    trigger: z.enum(SETTLEMENT_TRIGGERS).optional(),
+    min: z.number().nonnegative(),
+    max: z.number().nonnegative(),
+    unit: z.enum(DELAY_UNITS),
+    note: z.string().min(1).optional(),
+    source: sourceKeySchema,
+  })
+  .refine((delay) => delay.min <= delay.max, { message: 'Settlement `min` must not exceed `max`', path: ['max'] });
 
 export const integrationSchema = z.strictObject({
   public_docs: sourcedFact(z.boolean()).optional(),
