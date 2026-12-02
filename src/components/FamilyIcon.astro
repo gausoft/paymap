@@ -1,0 +1,13 @@
+---
+import type { Family } from '../lib/catalogue-types';
+import { FAMILY_LOOK } from '../lib/family-look';
+
+/** The drawing of a provider family. It takes the current text colour and the size its container gives it. */
+interface Props {
+  family: Family;
+}
+
+const { family } = Astro.props;
+---
+
+<svg class="family-icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" set:html={FAMILY_LOOK[family].icon} />

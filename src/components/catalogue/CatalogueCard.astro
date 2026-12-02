@@ -4,6 +4,7 @@ import { catalogueStrings } from '../../i18n/translate';
 import { countryName } from '../../i18n/country-names';
 import type { CatalogueEntry } from '../../lib/catalogue-types';
 import CountryFlag from '../CountryFlag.astro';
+import FamilyBadge from '../FamilyBadge.astro';
 import LicenceSeal from '../LicenceSeal.astro';
 
 /** Flags a card shows before folding the rest into a "+N" count. */
@@ -47,7 +48,7 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
 
     {' '}
     <span class="meta">
-      <span class="kinds">{entry.families.map((family) => <span class="family">{t.families[family].one}</span>)}</span>
+      <span class="kinds">{entry.families.map((family) => <FamilyBadge family={family} label={t.families[family].one} size="card" />)}</span>
       {
         entry.flags.length > 0 && (
           <span class="flags">
@@ -105,10 +106,6 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     font: 600 11px/1 var(--mono); color: var(--ink-2);
   }
   .kinds { display: inline-flex; flex-wrap: wrap; gap: 6px; }
-  .family {
-    display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px;
-    background: var(--sable-creux); font-size: 12px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
-  }
 
   .go {
     flex: none; display: flex; align-items: center; justify-content: center;
@@ -130,7 +127,6 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
 
     .body { gap: 6px; }
     .meta { gap: 6px 10px; }
-    .family { height: 20px; padding: 0 8px; font-size: 11px; }
 
     /* Two narrow columns: smaller logo, arrow, name and flags, and the seal without its acronym, flowing after the name. */
     :global([data-layout='grid']) .catalogue-card { gap: 12px; padding: 12px; border-radius: 20px; }
@@ -144,7 +140,6 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
     :global([data-layout='grid']) .name { font-size: 17px; line-height: 1.15; overflow-wrap: normal; }
     :global([data-layout='grid']) .title :global(.seal) { margin-left: 4px; vertical-align: -2px; }
     :global([data-layout='grid']) .title :global(.seal > span[aria-hidden]) { display: none; }
-    :global([data-layout='grid']) .family { height: 18px; padding: 0 7px; font-size: 10px; }
     :global([data-layout='grid']) .flags { gap: 2px; padding-top: 4px; }
     :global([data-layout='grid']) .flags :global(.flag) { width: 16px !important; height: 16px !important; }
     :global([data-layout='grid']) .more { min-width: 16px; height: 16px; padding: 0 4px; font-size: 9px; }
