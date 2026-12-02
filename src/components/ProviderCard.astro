@@ -1,4 +1,5 @@
 ---
+import FamilyBadge from './FamilyBadge.astro';
 import type { Provider } from '../schema/provider';
 import type { Locale } from '../i18n/locales';
 import { catalogueStrings } from '../i18n/translate';
@@ -30,7 +31,7 @@ const shown = countries.slice(0, 6);
   }
   <span class="provider-card-body">
     <strong>{provider.name}</strong>
-    <span class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</span>
+    <span class="provider-card-kinds">{provider.families.map((family) => <FamilyBadge family={family} label={families[family].one} size="home" />)}</span>
   </span>
   <span class="provider-card-flags">
     {shown.map((country) => <CountryFlag locale={locale} code={country} focusable={false} />)}
@@ -41,6 +42,7 @@ const shown = countries.slice(0, 6);
 <style>
   .provider-card { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--ink); padding: 18px 20px; }
   .provider-card-body { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+  .provider-card-kinds { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 3px; }
   .provider-card-body strong { font: 500 22px/1.2 var(--display); }
   /* A logo sits on the card surface, inside the same rounded square as the letter. */
   .logo { overflow: hidden; padding: 4px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }

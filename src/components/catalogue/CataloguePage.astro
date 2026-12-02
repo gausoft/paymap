@@ -14,6 +14,7 @@ import { breadcrumbData, itemListData } from '../../lib/structured-data';
 import Breadcrumb from '../Breadcrumb.astro';
 import Layout from '../Layout.astro';
 import CatalogueAdd from './CatalogueAdd.astro';
+import FamilyFilters from './FamilyFilters.astro';
 import CatalogueCard from './CatalogueCard.astro';
 
 /**
@@ -111,10 +112,7 @@ const offers: CatalogueOffers = {
             </div>
 
             <div class="row">
-              <div class="families" role="group" aria-label={t.familiesLabel}>
-                <button type="button" aria-pressed="true" data-family="">{t.all}</button>
-                {families.map((family) => <button type="button" aria-pressed="false" data-family={family}>{t.families[family].plural}</button>)}
-              </div>
+              <FamilyFilters families={families} strings={t} />
               <CatalogueAdd strings={t.add} />
             </div>
 
@@ -213,15 +211,7 @@ const offers: CatalogueOffers = {
 
   /* Families on the left, "Add a country" on the right; the open panel wraps below when it lacks room. */
   .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 12px; }
-  .row .families { flex: 1 1 auto; min-width: 0; }
   .row :global(.add) { margin-left: auto; }
-
-  .families { display: flex; flex-wrap: wrap; gap: 10px; }
-  .families button {
-    flex: none; height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--surface);
-    box-shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 6px 16px rgba(20, 17, 15, 0.06); font: 600 15px var(--ui); color: var(--ink); white-space: nowrap; cursor: pointer;
-  }
-  .families button[aria-pressed='true'] { background: var(--lagune-deep); color: var(--on-dark); }
 
   .chips { display: flex; flex-wrap: wrap; gap: 10px; }
   .chips[hidden] { display: none; }
@@ -278,8 +268,6 @@ const offers: CatalogueOffers = {
     .row { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
     .row :global(.add) { margin-left: 0; }
 
-    .families { flex-wrap: nowrap; gap: 8px; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 10px; scrollbar-width: none; }
-    .families::-webkit-scrollbar { display: none; }
 
     .grid { grid-template-columns: minmax(0, 1fr); }
     .grid[data-layout='grid'] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }

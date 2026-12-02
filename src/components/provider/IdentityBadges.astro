@@ -1,0 +1,48 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, providerStrings } from '../../i18n/translate';
+import { overallAbility } from '../../lib/ability';
+import type { Provider } from '../../schema/provider';
+import FamilyBadge from '../FamilyBadge.astro';
+
+/** Under a sheet's name: its families, then whether it collects and sends, from its sourced coverage. */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+}
+
+const { locale, provider } = Astro.props;
+const families = catalogueStrings(locale).families;
+const strings = providerStrings(locale);
+const words = { yes: strings.yes, no: strings.no, unknown: strings.coverage.unknown };
+const symbols = { yes: '✓', no: '✕', unknown: '?' };
+const abilities = [
+  { label: strings.coverage.collect, answer: overallAbility(provider.coverage.map((entry) => entry.collection)) },
+  { label: strings.coverage.send, answer: overallAbility(provider.coverage.map((entry) => entry.payout)) },
+];
+---
+
+<div class="identity-badges">
+  {provider.families.map((family) => <FamilyBadge family={family} label={families[family].one} size="sheet" />)}
+  {
+    abilities.map(({ label, answer }) => (
+      <span class={`ability is-${answer}`}>
+        <span aria-hidden="true">{symbols[answer]}</span>
+        {label}
+        <span class="visually-hidden">{`: ${words[answer]}`}</span>
+      </span>
+    ))
+  }
+</div>
+
+<style>
+  .identity-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .ability { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 11px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .is-yes { background: var(--ok-bg); color: var(--ok); }
+  .is-no { background: var(--bad-bg); color: var(--bad); }
+  .is-unknown { border: 1px dashed var(--ink-3); color: var(--ink-2); }
+
+  @media (max-width: 899px) {
+    .ability { height: 26px; font-size: 12px; }
+  }
+</style>

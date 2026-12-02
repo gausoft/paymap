@@ -4,13 +4,14 @@ import CoverageList from '../CoverageList.astro';
 import EmptySection from './EmptySection.astro';
 import FactList from '../FactList.astro';
 import FeeTable from '../FeeTable.astro';
+import IdentityBadges from './IdentityBadges.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
 import SourceRecap from '../SourceRecap.astro';
 import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
-import { catalogueStrings, dataText, localePath, providerStrings } from '../../i18n/translate';
+import { dataText, localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
 import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
@@ -49,7 +50,6 @@ const structuredData = [
     absolute(`/providers/${provider.slug}`),
   ),
 ];
-const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
 const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
@@ -86,7 +86,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'integration
           <h1>{provider.name}</h1>
           {regulators.map((regulator) => <LicenceSeal locale={locale} regulator={regulator} name={lookups.regulators.get(regulator)} size={22} />)}
         </div>
-        <p class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</p>
+        <IdentityBadges locale={locale} provider={provider} />
         <p class="identity-meta">
           <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
           {

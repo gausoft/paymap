@@ -1,0 +1,45 @@
+---
+import type { CatalogueStrings } from '../../i18n/catalogue-types';
+import type { Family } from '../../lib/catalogue-types';
+import { familyColours } from '../../lib/family-look';
+import FamilyIcon from '../FamilyIcon.astro';
+
+/** The family filter of the catalogue: "All", then one button per listed family, with its icon and colours. */
+interface Props {
+  families: readonly Family[];
+  strings: CatalogueStrings;
+}
+
+const { families, strings } = Astro.props;
+---
+
+<div class="families" role="group" aria-label={strings.familiesLabel}>
+  <button type="button" aria-pressed="true" data-family="">{strings.all}</button>
+  {
+    families.map((family) => (
+      <button type="button" class="has-icon" aria-pressed="false" data-family={family} style={familyColours(family)}>
+        <FamilyIcon family={family} />
+        {strings.families[family].plural}
+      </button>
+    ))
+  }
+</div>
+
+<style>
+  /* Takes the width left of "Add a country" in the catalogue's tool row. */
+  .families { display: flex; flex: 1 1 auto; flex-wrap: wrap; gap: 10px; min-width: 0; }
+  .families button {
+    flex: none; height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--surface);
+    box-shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 6px 16px rgba(20, 17, 15, 0.06); font: 600 15px var(--ui); color: var(--ink); white-space: nowrap; cursor: pointer;
+  }
+  .families button[aria-pressed='true'] { background: var(--lagune-deep); color: var(--on-dark); }
+  .families button.has-icon { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+  .families button.has-icon :global(.family-icon) { width: 24px; height: 24px; margin-left: -8px; padding: 5px; border-radius: 50%; background: var(--family-bg); color: var(--family-fg); }
+  .families button.has-icon[aria-pressed='true'] { background: var(--family-fg); color: #fffcf6; }
+
+  @media (max-width: 899px) {
+    /* One scrolling line; the row stacks, so the filter no longer grows. */
+    .families { flex: none; flex-wrap: nowrap; gap: 8px; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 10px; scrollbar-width: none; }
+    .families::-webkit-scrollbar { display: none; }
+  }
+</style>
