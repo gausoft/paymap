@@ -472,8 +472,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   'Signing can be turned off per account.': 'La signature peut être désactivée pour un compte.',
   'Lists a REST API and an MCP server; names no SDK.': 'Présente une API REST et un serveur MCP ; aucun SDK nommé.',
 
-  "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo, with a company in each: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.":
-    "Paiements mobile money et carte en Côte d’Ivoire, au Cameroun et en RD Congo, avec une société dans chacun : encaissement, paiements de masse et par API, page de paiement hébergée, mode test, webhooks signés, SDK et extensions e-commerce. Les taux baissent avec le volume mensuel.",
+  "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.":
+    "Paiements mobile money et carte en Côte d’Ivoire, au Cameroun et en RD Congo : encaissement, paiements de masse et par API, page de paiement hébergée, mode test, webhooks signés, SDK et extensions e-commerce. Les taux baissent avec le volume mensuel.",
   "Card payments are collection only.":
     "La carte sert à l’encaissement uniquement.",
   "The API docs list operator codes for Cote d'Ivoire and Cameroon only.":
@@ -494,8 +494,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Page d’accueil du pays : sous 72 heures.",
   "Country home page: described as instant.":
     "Page d’accueil du pays : présenté comme instantané.",
-  "Pricing page and terms: no later than three business days, sooner on request. The terms allow a settlement to be delayed, held, capped or partly reserved in case of risk.":
-    "Page tarifs et conditions : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque.",
+  "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.":
+    "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque.",
   "Free test account. API keys are reserved to portal administrators.":
     "Compte test gratuit. Les clés d’API sont réservées aux administrateurs du portail.",
   "The docs mark the PHP SDK as not yet published.":
@@ -506,37 +506,39 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Via l’application NovaSend Mobile. Les entreprises passent par l’offre Business.",
   "Trade register extract (RCCM)":
     "Extrait du registre du commerce (RCCM)",
-  "Tax identification numbers":
-    "Numéros d’identification fiscale",
+  "National identification number (Id. Nat.)":
+    "Numéro d’identification nationale (Id. Nat.)",
+  "Tax identification number (NIF)":
+    "Numéro d’identification fiscale (NIF)",
   "Articles of association":
     "Statuts",
-  "Identity document of the managers or representative":
-    "Pièce d’identité des dirigeants ou du représentant",
+  "Identity document of the legal representative":
+    "Pièce d’identité du représentant légal",
   "Beneficial owners identification":
     "Identification des bénéficiaires effectifs",
   "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents.":
     "Liste des conditions de la RD Congo, reprise en des termes proches par celles du Cameroun, qui ajoutent une description de l’activité et un justificatif de l’origine des fonds. Les conditions de Côte d’Ivoire ne listent aucun document d’entreprise.",
   "NovaSend Mobile app":
     "Application NovaSend Mobile",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 2,00 % / 1,90 % / 1,80 % / 1,70 % / 1,65 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,75 % / 1,70 % / 1,65 % / 1,60 % / 1,55 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,60 % / 1,50 % / 1,40 % / 1,30 % / 1,20 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,30 % / 1,25 % / 1,20 % / 1,15 % / 1,10 %.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,00 % / 3,75 % / 3,50 % / 3,25 % / 3,00 %. Chaque tranche de volume est facturée au taux de son palier.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %. Chaque tranche de volume est facturée au taux de son palier.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %. Chaque tranche de volume est facturée au taux de son palier.",
-  "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.":
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.":
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier.",
   "Business":
     "Offre Business",

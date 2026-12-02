@@ -11,7 +11,7 @@
     "value": "CI",
     "source": "legal-ci"
   },
-  "summary": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo, with a company in each: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.",
+  "summary": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.",
   "sources": {
     "home-ci": {
       "url": "https://novasend.app/ci",
@@ -73,7 +73,7 @@
       "kind": "official_page",
       "observed_at": "2026-12-02",
       "archived_url": "https://web.archive.org/web/20261202161536/https://novasend.app/cm/cgu",
-      "note": "Operated by MOON SARLU, Douala, an aggregator of digital payment services holding a value-added services declaration receipt from the telecom regulator (ART), 2025-09-12. States fees include all taxes."
+      "note": "Operated by MOON SARLU, Douala, an aggregator of digital payment services holding a value-added services declaration receipt from the telecom regulator (ART), 2025-09-12. States fees include all taxes, and that fees charged by partners (mobile operators, banks, e-money institutions) may be added."
     },
     "terms-rdc": {
       "url": "https://novasend.app/rdc/cgu",
@@ -233,7 +233,7 @@
       "percent": 2.0,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
     },
     {
       "country": "CI",
@@ -245,7 +245,7 @@
       "percent": 2.0,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
     },
     {
       "country": "CI",
@@ -257,7 +257,7 @@
       "percent": 2.0,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
     },
     {
       "country": "CI",
@@ -269,7 +269,7 @@
       "percent": 2.0,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
     },
     {
       "country": "CI",
@@ -281,7 +281,7 @@
       "plan": "Business",
       "source": "pricing-ci",
       "card_origin": "local",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
     },
     {
       "country": "CI",
@@ -293,7 +293,7 @@
       "plan": "Business",
       "source": "pricing-ci",
       "card_origin": "international",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
     },
     {
       "country": "CI",
@@ -305,7 +305,7 @@
       "percent": 1.75,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
     },
     {
       "country": "CI",
@@ -317,7 +317,7 @@
       "percent": 1.75,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
     },
     {
       "country": "CI",
@@ -329,7 +329,7 @@
       "percent": 1.75,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
     },
     {
       "country": "CI",
@@ -341,7 +341,7 @@
       "percent": 1.75,
       "plan": "Business",
       "source": "pricing-ci",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
     },
     {
       "country": "CM",
@@ -353,8 +353,7 @@
       "percent": 1.6,
       "plan": "Business",
       "source": "pricing-cm",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%."
     },
     {
       "country": "CM",
@@ -366,8 +365,7 @@
       "percent": 1.6,
       "plan": "Business",
       "source": "pricing-cm",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%."
     },
     {
       "country": "CM",
@@ -379,8 +377,7 @@
       "plan": "Business",
       "source": "pricing-cm",
       "card_origin": "local",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
     },
     {
       "country": "CM",
@@ -392,8 +389,7 @@
       "plan": "Business",
       "source": "pricing-cm",
       "card_origin": "international",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
     },
     {
       "country": "CM",
@@ -405,8 +401,7 @@
       "percent": 1.3,
       "plan": "Business",
       "source": "pricing-cm",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
     },
     {
       "country": "CM",
@@ -418,8 +413,7 @@
       "percent": 1.3,
       "plan": "Business",
       "source": "pricing-cm",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%.",
-      "vat_included": true
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
     },
     {
       "country": "CD",
@@ -431,7 +425,7 @@
       "percent": 4.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -443,7 +437,7 @@
       "percent": 4.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -455,7 +449,7 @@
       "percent": 4.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -467,7 +461,7 @@
       "plan": "Business",
       "source": "pricing-rdc",
       "card_origin": "local",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -479,7 +473,7 @@
       "plan": "Business",
       "source": "pricing-rdc",
       "card_origin": "international",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -491,7 +485,7 @@
       "percent": 3.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -503,7 +497,7 @@
       "percent": 3.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CD",
@@ -515,7 +509,7 @@
       "percent": 3.0,
       "plan": "Business",
       "source": "pricing-rdc",
-      "note": "Rate by monthly volume (10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
     },
     {
       "country": "CI",
@@ -839,7 +833,7 @@
       "max": 3,
       "unit": "business_days",
       "source": "pricing-rdc",
-      "note": "Pricing page and terms: no later than three business days, sooner on request. The terms allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+      "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
     },
     {
       "country": "CD",
@@ -848,7 +842,7 @@
       "max": 3,
       "unit": "business_days",
       "source": "pricing-rdc",
-      "note": "Pricing page and terms: no later than three business days, sooner on request. The terms allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+      "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
     },
     {
       "country": "CD",
@@ -913,9 +907,10 @@
     "documents": {
       "value": [
         "Trade register extract (RCCM)",
-        "Tax identification numbers",
+        "National identification number (Id. Nat.)",
+        "Tax identification number (NIF)",
         "Articles of association",
-        "Identity document of the managers or representative",
+        "Identity document of the legal representative",
         "Beneficial owners identification"
       ],
       "source": "terms-rdc",
