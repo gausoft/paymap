@@ -14,6 +14,7 @@ import { catalogueStrings, dataText, localePath, providerStrings } from '../../i
 import type { Provider } from '../../schema/provider';
 import { integrationFacts, onboardingFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
+import { disputedCountries, settlementFacts } from '../../lib/site-settlements';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { correctionUrl, experienceUrl } from '../../lib/form-links';
 import { ownRegulators } from '../../lib/own-licences';
@@ -54,15 +55,18 @@ const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
 const onboarding = onboardingFacts(provider, strings);
+const settlements = settlementFacts(provider, strings);
+const disputes = disputedCountries(provider, strings).map((place) => (place === '' ? strings.settlements.noCountry : place));
 const empty = {
   coverage: provider.coverage.length + provider.capabilities.length === 0,
   fees: provider.fees.length === 0,
+  settlements: settlements.length === 0,
   onboarding: onboarding.every((fact) => fact.value === null),
   integration: transparency.every((fact) => fact.value === null),
   licences: provider.licences.length + provider.not_found_in.length === 0,
 };
 const sourceKeys = sectionSourceKeys(provider, onboarding, transparency);
-const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
+const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
 ---
 
 <Layout title={strings.title(provider.name)} structuredData={structuredData} description={providerDescription(locale, provider)}>
@@ -113,6 +117,21 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
       <h2>{strings.sections.fees}</h2>
       {empty.fees ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.fees} />
+    </section>
+    <section id="settlements" class="card">
+      <h2>{strings.sections.settlements}</h2>
+      {
+        empty.settlements ? (
+          <EmptySection locale={locale} providerName={provider.name} section={strings.sections.settlements} />
+        ) : (
+          <>
+            <p class="muted section-sub">{strings.settlements.intro}</p>
+            {disputes.length > 0 && <p class="section-sub settlement-dispute">{strings.settlements.contradiction(disputes.join(', '))}</p>}
+            <FactList locale={locale} facts={settlements} />
+          </>
+        )
+      }
+      <SourceRecap locale={locale} provider={provider} keys={sourceKeys.settlements} />
     </section>
     <section id="onboarding" class="card">
       <h2>{strings.sections.onboarding}</h2>
@@ -174,6 +193,7 @@ const sections = (['coverage', 'fees', 'onboarding', 'integration', 'licences'] 
   section.card { margin-top: 16px; scroll-margin-top: 88px; }
   section.card h2 { font-size: 30px; margin-bottom: 8px; }
   .section-sub { margin: 0 0 8px; }
+  .settlement-dispute { padding: 8px 12px; border-radius: 12px; background: var(--safran-50); color: var(--safran-text); font-size: 14px; }
 
   @media (max-width: 640px) {
     .identity { padding: 20px; gap: 16px; }

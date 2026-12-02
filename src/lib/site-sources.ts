@@ -11,6 +11,7 @@ export function sectionSourceKeys(provider: Provider, onboarding: Fact[], integr
   return {
     coverage: [...provider.coverage.map((entry) => entry.source), ...provider.capabilities.map((capability) => capability.source)],
     fees: provider.fees.map((fee) => fee.source),
+    settlements: provider.settlements.map((delay) => delay.source),
     onboarding: factSources(onboarding),
     integration: factSources(integration),
     licences: [...provider.licences.map((licence) => licence.source), ...provider.not_found_in.map((absence) => absence.source)],
