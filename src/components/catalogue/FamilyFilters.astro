@@ -35,7 +35,7 @@ const { families, strings } = Astro.props;
   .families button[aria-pressed='true'] { background: var(--lagune-deep); color: var(--on-dark); }
   .families button.has-icon { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
   .families button.has-icon :global(.family-icon) { width: 24px; height: 24px; margin-left: -8px; padding: 5px; border-radius: 50%; background: var(--family-bg); color: var(--family-fg); }
-  .families button.has-icon[aria-pressed='true'] { background: var(--family-fg); color: #fffcf6; }
+  .families button.has-icon[aria-pressed='true'] { background: var(--family-fg); color: var(--surface); }
 
   @media (max-width: 899px) {
     /* One scrolling line; the row stacks, so the filter no longer grows. */

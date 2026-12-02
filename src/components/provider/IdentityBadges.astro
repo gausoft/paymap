@@ -2,6 +2,7 @@
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, providerStrings } from '../../i18n/translate';
 import { overallAbility } from '../../lib/ability';
+import { coverageView } from '../../lib/site-coverage';
 import type { Provider } from '../../schema/provider';
 import FamilyBadge from '../FamilyBadge.astro';
 
@@ -16,9 +17,10 @@ const families = catalogueStrings(locale).families;
 const strings = providerStrings(locale);
 const words = { yes: strings.yes, no: strings.no, unknown: strings.coverage.unknown };
 const symbols = { yes: '✓', no: '✕', unknown: '?' };
+const { rows } = coverageView(provider);
 const abilities = [
-  { label: strings.coverage.collect, answer: overallAbility(provider.coverage.map((entry) => entry.collection)) },
-  { label: strings.coverage.send, answer: overallAbility(provider.coverage.map((entry) => entry.payout)) },
+  { label: strings.coverage.collect, answer: overallAbility(rows.map((row) => row.collection)) },
+  { label: strings.coverage.send, answer: overallAbility(rows.map((row) => row.payout)) },
 ];
 ---
 

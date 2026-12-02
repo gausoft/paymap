@@ -2,8 +2,8 @@
 export type Ability = 'yes' | 'no' | 'unknown';
 
 /**
- * Summarises one answer per coverage entry: yes as soon as one entry says so, no only when
- * every entry says no, unknown otherwise.
+ * Summarises one answer per country of the coverage table: yes as soon as one says so, no only
+ * when every one says no, unknown otherwise.
  */
 export function overallAbility(answers: readonly (boolean | undefined)[]): Ability {
   if (answers.includes(true)) return 'yes';
