@@ -49,6 +49,11 @@
       "url": "https://developer.notchpay.co/security/compliance",
       "kind": "official_docs",
       "observed_at": "2026-12-01"
+    },
+    "merchant-terms-settlement": {
+      "url": "https://notchpay.co/policies/merchant-agreement",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -96,6 +101,17 @@
       "vat_included": false,
       "note": "Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.",
       "source": "pricing"
+    }
+  ],
+  "settlements": [
+    {
+      "destination": "balance",
+      "trigger": "automatic",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "note": "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.",
+      "source": "merchant-terms-settlement"
     }
   ],
   "integration": {

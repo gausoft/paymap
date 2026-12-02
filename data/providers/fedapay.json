@@ -63,6 +63,16 @@
       "kind": "third_party",
       "observed_at": "2026-11-27",
       "note": "Venture profile giving Cotonou, Benin. The official site states no address."
+    },
+    "docs-funds": {
+      "url": "https://docs.fedapay.com/fr/dashboard/funds.md",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02"
+    },
+    "faq": {
+      "url": "https://www.fedapay.com/faq",
+      "kind": "official_page",
+      "observed_at": "2026-11-28"
     }
   },
   "coverage": [
@@ -892,6 +902,26 @@
       },
       "note": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
       "source": "pricing"
+    }
+  ],
+  "settlements": [
+    {
+      "destination": "balance",
+      "trigger": "automatic",
+      "min": 72,
+      "max": 72,
+      "unit": "hours",
+      "note": "An approved transaction reaches the FedaPay balance after 72 hours. The merchant then requests a withdrawal from the dashboard.",
+      "source": "docs-funds"
+    },
+    {
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "note": "Withdrawal of the balance: up to 72 working hours for bank accounts. For mobile money, the FAQ says a few minutes, with no figure. The FAQ names no country.",
+      "source": "faq"
     }
   ],
   "integration": {

@@ -60,6 +60,11 @@
       "kind": "regulator_register",
       "observed_at": "2026-11-28",
       "note": "UMOA list of licensed payment institutions as of 2026-08-31. Lists three Julaya entities. No entry for Jeko."
+    },
+    "pricing-settlement": {
+      "url": "https://jeko.africa/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -381,6 +386,18 @@
       "plan": "Online and Jeko Box",
       "note": "Flat fee per transfer to a bank account (RIB). The pricing page gives the same amount.",
       "source": "docs-pricing"
+    }
+  ],
+  "settlements": [
+    {
+      "country": "CI",
+      "destination": "balance",
+      "trigger": "automatic",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "note": "Every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.",
+      "source": "pricing-settlement"
     }
   ],
   "integration": {

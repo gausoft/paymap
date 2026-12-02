@@ -53,6 +53,22 @@
       "observed_at": "2026-11-28",
       "archived_url": "https://web.archive.org/web/20261104225803/https://support.paystack.com/fr/articles/3039874",
       "note": "French help-centre page, last modified 2025-07-08. Payouts are processed automatically 'sans frais supplementaires'. For Cote d'Ivoire the eligible payout account is a bank account: a personal one matching the ID given at activation for a starter business, a business one matching the registration document for a registered business."
+    },
+    "payout-schedule-en": {
+      "url": "https://support.paystack.com/en/articles/2125314",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
+    },
+    "payout-schedule-fr": {
+      "url": "https://support.paystack.com/fr/articles/3049346",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
+    },
+    "pricing-ci": {
+      "url": "https://paystack.com/ci/pricing",
+      "kind": "official_page",
+      "observed_at": "2025-10-31",
+      "archived_url": "https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing"
     }
   },
   "coverage": [
@@ -835,6 +851,88 @@
       },
       "note": "Automatic payout to the payout bank account, with no extra fee. Cote d'Ivoire payouts go to a bank account only: the eligible payout accounts listed for this country are bank accounts (personal for a starter business, business for a registered one). Delay, two statements kept side by side: the help-centre schedule says 2-3 business days (https://support.paystack.com/fr/articles/3049346, observed 2026-11-28); the pricing page states free automatic settlement within 24 hours and, in its FAQ, the next working day (T+1) (https://paystack.com/ci/pricing, archived copy of 2025-10-31: https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing).",
       "source": "payout-ci"
+    }
+  ],
+  "settlements": [
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "automatic",
+      "min": 3,
+      "max": 3,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule, English version: T+3.",
+      "source": "payout-schedule-en"
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "automatic",
+      "min": 2,
+      "max": 3,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule, French version.",
+      "source": "payout-schedule-fr"
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "automatic",
+      "min": 24,
+      "max": 24,
+      "unit": "hours",
+      "note": "Pricing page: free automatic settlement within 24 hours.",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "automatic",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "note": "Pricing page FAQ: the next working day (T+1).",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "NG",
+      "destination": "any",
+      "trigger": "automatic",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule, naira payouts: T+1.",
+      "source": "payout-schedule-en"
+    },
+    {
+      "country": "GH",
+      "destination": "any",
+      "trigger": "automatic",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule: T+1.",
+      "source": "payout-schedule-en"
+    },
+    {
+      "country": "KE",
+      "destination": "any",
+      "trigger": "automatic",
+      "min": 2,
+      "max": 2,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule, shilling payouts: T+2.",
+      "source": "payout-schedule-en"
+    },
+    {
+      "country": "ZA",
+      "destination": "any",
+      "trigger": "automatic",
+      "min": 2,
+      "max": 2,
+      "unit": "business_days",
+      "note": "Help-centre payout schedule: T+2.",
+      "source": "payout-schedule-en"
     }
   ],
   "integration": {

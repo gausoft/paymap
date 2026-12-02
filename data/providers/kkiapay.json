@@ -64,6 +64,11 @@
       "url": "https://docs.kkiapay.me/v1/paiements/transactions",
       "kind": "official_docs",
       "observed_at": "2026-11-27"
+    },
+    "faq-settlement": {
+      "url": "https://kkiapay.me/faq/",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -1041,6 +1046,17 @@
       },
       "note": "Settlement to the merchant's bank account. The docs fee page states the same amount.",
       "source": "faq"
+    }
+  ],
+  "settlements": [
+    {
+      "destination": "any",
+      "trigger": "on_request",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "note": "Instant payout on request, for Marchand Pro accounts only. Otherwise payouts follow a period the merchant picks: every 3 days, weekly or monthly.",
+      "source": "faq-settlement"
     }
   ],
   "integration": {
