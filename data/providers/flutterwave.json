@@ -100,6 +100,21 @@
       "observed_at": "2026-11-28",
       "archived_url": "https://web.archive.org/web/20261104230338/https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take",
       "note": "Support article (US site section) listing payout types and transfer times per country, including Ivory Coast."
+    },
+    "pricing-ci-settlement": {
+      "url": "https://flutterwave.com/ci/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
+    },
+    "help-momo-ci-settlement": {
+      "url": "https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
+    },
+    "help-settlement-ci": {
+      "url": "https://flutterwave.com/ci/support/payments/settlement-in-different-currencies",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -1160,6 +1175,36 @@
       "vat_included": false,
       "source": "pricing-ci",
       "note": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant."
+    }
+  ],
+  "settlements": [
+    {
+      "country": "CI",
+      "destination": "any",
+      "min": 1,
+      "max": 1,
+      "unit": "days",
+      "note": "Pricing page FAQ: the next day for local payments.",
+      "source": "pricing-ci-settlement"
+    },
+    {
+      "country": "CI",
+      "destination": "any",
+      "min": 0,
+      "max": 24,
+      "unit": "hours",
+      "note": "Mobile money help article: local settlements within 24 hours.",
+      "source": "help-momo-ci-settlement"
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "automatic",
+      "min": 1,
+      "max": 5,
+      "unit": "business_days",
+      "note": "Settlement help article. A manual transfer to the bank account is also possible at any time.",
+      "source": "help-settlement-ci"
     }
   ],
   "integration": {

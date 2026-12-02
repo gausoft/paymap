@@ -1,4 +1,4 @@
-import type { CAPABILITY_KINDS, CARD_ORIGINS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
 import type { MethodFamily } from '../lib/site-types';
 import type { Locale } from './locales';
 
@@ -35,6 +35,7 @@ export interface ProviderStrings {
   /** Read by screen readers after a link that opens another tab. */
   readonly newTab: string;
   readonly fees: FeeStrings;
+  readonly settlements: SettlementStrings;
   readonly licences: LicenceStrings;
   readonly methods: Names<typeof METHOD_KINDS>;
   readonly directions: Names<typeof FEE_DIRECTIONS>;
@@ -48,6 +49,7 @@ export interface ProviderStrings {
 export interface SectionStrings {
   readonly coverage: string;
   readonly fees: string;
+  readonly settlements: string;
   readonly integration: string;
   readonly onboarding: string;
   readonly licences: string;
@@ -109,6 +111,23 @@ export interface FeeStrings {
   readonly from: (from: string) => string;
   readonly cardOrigins: Names<typeof CARD_ORIGINS>;
   readonly payers: Names<typeof FEE_PAYERS>;
+}
+
+/** The settlement section: how long collected money takes to become the merchant's. */
+export interface SettlementStrings {
+  readonly intro: string;
+  readonly destinations: Names<typeof SETTLEMENT_DESTINATIONS>;
+  /** The account after a country name, in lower case: `Côte d’Ivoire · vers votre compte bancaire`. */
+  readonly destinationsAfterCountry: Names<typeof SETTLEMENT_DESTINATIONS>;
+  readonly triggers: Names<typeof SETTLEMENT_TRIGGERS>;
+  /** `0` to `0` reads as instant, `0` to `n` as up to `n`. */
+  readonly delay: (min: number, max: number, unit: (typeof DELAY_UNITS)[number]) => string;
+  /** Said once above the delays when two pages of the provider disagree; `places` lists the countries. */
+  readonly contradiction: (places: string) => string;
+  /** Stands in the list of places for statements that name no country. */
+  readonly noCountry: string;
+  /** The page a delay was read on, so two statements that disagree can be told apart. */
+  readonly per: (page: string) => string;
 }
 
 export interface LicenceStrings {

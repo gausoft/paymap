@@ -42,6 +42,7 @@ export const CLAIMS: Array<{ name: string; overrides: Record<string, unknown> }>
     },
   },
   { name: 'fee', overrides: { fees: [FEE] } },
+  { name: 'settlement', overrides: { settlements: [{ country: 'TG', destination: 'bank_account', min: 1, max: 2, unit: 'business_days', source: 'evidence' }] } },
   { name: 'integration fact', overrides: { integration: { sandbox: { value: 'self_serve', source: 'evidence' } } } },
   { name: 'onboarding fact', overrides: { onboarding: { days: { value: { min: 1, max: 5 }, source: 'evidence' } } } },
   { name: 'headquarters', overrides: { headquarters: { value: 'TG', source: 'evidence' } } },

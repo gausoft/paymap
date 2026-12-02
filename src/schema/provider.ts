@@ -11,6 +11,7 @@ import {
   licenceSchema,
   onboardingSchema,
   registerAbsenceSchema,
+  settlementSchema,
 } from './provider-parts';
 import { sourceKeySchema, sourceSchema } from './source';
 import { sourcedFact } from './sourced-fact';
@@ -44,6 +45,7 @@ export const providerSchema = z
     licences: z.array(licenceSchema).default([]),
     not_found_in: z.array(registerAbsenceSchema).default([]),
     fees: z.array(feeSchema).default([]),
+    settlements: z.array(settlementSchema).default([]),
     integration: integrationSchema.default({}),
     onboarding: onboardingSchema.default({}),
     incidents: z.array(incidentSchema).default([]),

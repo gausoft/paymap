@@ -10,6 +10,7 @@ export function checkReferences(provider: Provider, ctx: ReferenceContext): void
   checkLicenceReferences(provider, ctx);
   checkAbsenceReferences(provider, ctx);
   checkFeeReferences(provider, ctx);
+  checkSettlementReferences(provider, ctx);
   checkIncidentReferences(provider, ctx);
 }
 
@@ -62,6 +63,10 @@ function checkFeeReferences(provider: Provider, ctx: ReferenceContext): void {
       requireCurrency(ctx, money?.currency, `fees.${i}.${field}.currency`);
     }
   });
+}
+
+function checkSettlementReferences(provider: Provider, ctx: ReferenceContext): void {
+  provider.settlements.forEach((delay, i) => requireCountry(ctx, delay.country, `settlements.${i}.country`));
 }
 
 function checkIncidentReferences(provider: Provider, ctx: ReferenceContext): void {

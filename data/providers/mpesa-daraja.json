@@ -52,6 +52,11 @@
       "kind": "official_page",
       "observed_at": "2026-12-01",
       "note": "Linked from https://www.safaricom.co.ke/main-mpesa/m-pesa-for-you/tariffs-limits/bulk-payments-b2c-tariffs, a page last updated on 2026-08-14."
+    },
+    "business-hub-faq": {
+      "url": "https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-business-hub-faqs",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -66,6 +71,18 @@
       "currencies": ["KES"],
       "note": "Only customers in Kenya. M-Pesa in other Vodacom countries runs as separate services, each with its own collection account and API.",
       "source": "faq"
+    }
+  ],
+  "settlements": [
+    {
+      "country": "KE",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "note": "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.",
+      "source": "business-hub-faq"
     }
   ],
   "integration": {

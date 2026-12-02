@@ -7,7 +7,7 @@ export const PROVIDER_EN: ProviderStrings = {
   breadcrumbLabel: 'Breadcrumb',
   providers: 'Providers',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Coverage', fees: 'Fees', integration: 'Integration', onboarding: 'Opening an account', licences: 'Licences' },
+  sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Settlement', integration: 'Integration', onboarding: 'Opening an account', licences: 'Licences' },
   integrationIntro: 'The six points of the transparency index: what the provider publishes and anyone can check.',
   basedIn: (country) => `Based in ${country}`,
   checkedOn: (date) => `Checked against its sources on ${date}`,
@@ -70,6 +70,21 @@ export const PROVIDER_EN: ProviderStrings = {
     from: (from) => `From ${from}`,
     cardOrigins: { local: 'Local cards', regional: 'Regional cards', international: 'International cards' },
     payers: { merchant: 'Paid by the merchant', customer: 'Paid by the customer', configurable: 'Payer configurable' },
+  },
+  settlements: {
+    intro: 'How long collected money takes to become yours, as the provider states it.',
+    destinations: { balance: 'Credited to your balance with the provider', mobile_money: 'To your mobile money account', bank_account: 'To your bank account', any: 'Settlement' },
+    destinationsAfterCountry: { balance: 'credited to your balance', mobile_money: 'to your mobile money account', bank_account: 'to your bank account', any: 'settlement' },
+    triggers: { automatic: 'Automatic', on_request: 'On request' },
+    delay: (min, max, unit) => {
+      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['hour', 'hours'], business_hours: ['working hour', 'working hours'], days: ['day', 'days'], business_days: ['business day', 'business days'] }[unit];
+      if (max === 0) return 'Instant';
+      if (min === 0) return `Up to ${max} ${max > 1 ? many : one}`;
+      return min === max ? `${min} ${min > 1 ? many : one}` : `${min} to ${max} ${many}`;
+    },
+    contradiction: (places) => `The provider states different delays on different pages (${places}). Each statement is shown with its page.`,
+    noCountry: 'no country named',
+    per: (page) => `Per ${page}`,
   },
   licences: {
     holder: (holder) => `holder: ${holder}`,
