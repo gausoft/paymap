@@ -77,7 +77,7 @@ export const PROVIDER_EN: ProviderStrings = {
     destinationsAfterCountry: { balance: 'credited to your balance', mobile_money: 'to your mobile money account', bank_account: 'to your bank account', any: 'settlement' },
     triggers: { automatic: 'Automatic', on_request: 'On request' },
     delay: (min, max, unit) => {
-      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['hour', 'hours'], days: ['day', 'days'], business_days: ['business day', 'business days'] }[unit];
+      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['hour', 'hours'], business_hours: ['working hour', 'working hours'], days: ['day', 'days'], business_days: ['business day', 'business days'] }[unit];
       if (max === 0) return 'Instant';
       if (min === 0) return `Up to ${max} ${max > 1 ? many : one}`;
       return min === max ? `${min} ${min > 1 ? many : one}` : `${min} to ${max} ${many}`;

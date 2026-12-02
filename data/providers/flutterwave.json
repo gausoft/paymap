@@ -1190,7 +1190,7 @@
     {
       "country": "CI",
       "destination": "any",
-      "min": 24,
+      "min": 0,
       "max": 24,
       "unit": "hours",
       "note": "Mobile money help article: local settlements within 24 hours.",

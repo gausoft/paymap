@@ -136,7 +136,7 @@
       "min": 0,
       "max": 24,
       "unit": "hours",
-      "note": "Terms of service: in general no more than 24 hours after the withdrawal request, also for cash.",
+      "note": "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.",
       "source": "terms-settlement"
     },
     {

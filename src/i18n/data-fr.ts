@@ -447,18 +447,18 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Article d’aide sur le mobile money : reversements locaux sous 24 heures.",
   "Settlement help article. A manual transfer to the bank account is also possible at any time.":
     "Article d’aide sur les reversements. Un virement manuel vers le compte bancaire reste possible à tout moment.",
-  "Every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.":
-    "Tous les jours, jours fériés compris. Le marchand envoie ensuite l’argent vers un compte mobile money ou bancaire quand il le décide ; la page ne donne aucun délai pour ce transfert.",
+  "Credited to the Jèko balance instantly, every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.":
+    "Crédité instantanément sur le solde Jèko, tous les jours, jours fériés compris. Le marchand envoie ensuite l’argent vers un compte mobile money ou bancaire quand il le décide ; la page ne donne aucun délai pour ce transfert.",
   "Payouts to mobile money. Bank transfers follow the destination bank’s timelines; the page gives no figure.":
     "Reversements vers le mobile money. Les virements bancaires suivent les délais de la banque destinataire ; la page ne donne aucun chiffre.",
   "An approved transaction reaches the FedaPay balance after 72 hours. The merchant then requests a withdrawal from the dashboard.":
     "Une transaction approuvée arrive sur le solde FedaPay après 72 heures. Le marchand demande ensuite un retrait depuis son tableau de bord.",
   "Withdrawal of the balance: up to 72 working hours for bank accounts. For mobile money, the FAQ says a few minutes, with no figure. The FAQ names no country.":
     "Retrait du solde : jusqu’à 72 heures ouvrées vers un compte bancaire. Vers le mobile money, la FAQ parle de quelques minutes, sans chiffre. La FAQ ne nomme aucun pays.",
-  "Instant payout on request, for Marchand Pro accounts only. Otherwise payouts follow a period the merchant picks: every 3 days, weekly or monthly.":
-    "Reversement instantané sur demande, réservé aux comptes Marchand Pro. Sinon, les reversements suivent la période choisie par le marchand : tous les 3 jours, chaque semaine ou chaque mois.",
-  "Terms of service: in general no more than 24 hours after the withdrawal request, also for cash.":
-    "Conditions d’utilisation : en général pas plus de 24 heures après la demande de retrait, y compris en espèces.",
+  "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.":
+    "Comptes Marchand Pro uniquement : reversement instantané sur demande. Autres comptes : les reversements suivent la période choisie par le marchand, tous les 3 jours, chaque semaine ou chaque mois.",
+  "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.":
+    "Conditions d’utilisation : en général pas plus de 24 heures après la demande de retrait. La même limite vaut pour les retraits en espèces.",
   "Terms of service: in general no more than 72 hours after the withdrawal request, for a bank account in the UEMOA zone.":
     "Conditions d’utilisation : en général pas plus de 72 heures après la demande de retrait, vers un compte bancaire de la zone UEMOA.",
   "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.":

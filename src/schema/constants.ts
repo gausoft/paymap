@@ -90,7 +90,8 @@ export const SETTLEMENT_DESTINATIONS = ['balance', 'mobile_money', 'bank_account
 /** `on_request`: the merchant asks for a withdrawal; `automatic`: the provider sends it on its own. */
 export const SETTLEMENT_TRIGGERS = ['automatic', 'on_request'] as const;
 
-export const DELAY_UNITS = ['minutes', 'hours', 'days', 'business_days'] as const;
+/** `business_hours`: working hours, whose length per day the sources do not state. */
+export const DELAY_UNITS = ['minutes', 'hours', 'business_hours', 'days', 'business_days'] as const;
 
 export const INCIDENT_TYPES = ['outage', 'fraud', 'breach', 'sanction', 'payout_delay'] as const;
 

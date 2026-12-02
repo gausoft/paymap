@@ -878,7 +878,7 @@
       "country": "CI",
       "destination": "bank_account",
       "trigger": "automatic",
-      "min": 24,
+      "min": 0,
       "max": 24,
       "unit": "hours",
       "note": "Pricing page: free automatic settlement within 24 hours.",

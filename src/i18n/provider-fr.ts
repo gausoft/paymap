@@ -77,7 +77,7 @@ export const PROVIDER_FR: ProviderStrings = {
     destinationsAfterCountry: { balance: 'crédit sur votre solde', mobile_money: 'vers votre compte mobile money', bank_account: 'vers votre compte bancaire', any: 'reversement' },
     triggers: { automatic: 'Automatique', on_request: 'Sur demande' },
     delay: (min, max, unit) => {
-      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['heure', 'heures'], days: ['jour', 'jours'], business_days: ['jour ouvré', 'jours ouvrés'] }[unit];
+      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['heure', 'heures'], business_hours: ['heure ouvrée', 'heures ouvrées'], days: ['jour', 'jours'], business_days: ['jour ouvré', 'jours ouvrés'] }[unit];
       if (max === 0) return 'Immédiat';
       if (min === 0) return `Jusqu’à ${max} ${max > 1 ? many : one}`;
       return min === max ? `${min} ${min > 1 ? many : one}` : `${min} à ${max} ${many}`;

@@ -65,7 +65,7 @@
       "note": "Venture profile giving Cotonou, Benin. The official site states no address."
     },
     "docs-funds": {
-      "url": "https://docs.fedapay.com/fr/dashboard/funds.md",
+      "url": "https://docs.fedapay.com/fr/dashboard/funds",
       "kind": "official_docs",
       "observed_at": "2026-12-02"
     },
@@ -919,7 +919,7 @@
       "trigger": "on_request",
       "min": 0,
       "max": 72,
-      "unit": "hours",
+      "unit": "business_hours",
       "note": "Withdrawal of the balance: up to 72 working hours for bank accounts. For mobile money, the FAQ says a few minutes, with no figure. The FAQ names no country.",
       "source": "faq"
     }
