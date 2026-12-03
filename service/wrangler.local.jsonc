@@ -1,0 +1,10 @@
+{
+  // The built site and the service on one local address. See README.md.
+  "name": "paymap-local",
+  "main": "worker.local.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "../dist", "binding": "ASSETS", "html_handling": "drop-trailing-slash", "not_found_handling": "404-page", "run_worker_first": true },
+  // Public test secret of Turnstile: it always passes, and always answers for example.com.
+  "vars": { "GITHUB_REPO": "gausoft/paymap", "CHALLENGE_HOST": "example.com", "TURNSTILE_SECRET": "1x0000000000000000000000000000000AA", "SENDER_KEY": "local-only" },
+  "d1_databases": [{ "binding": "DB", "database_name": "paymap-local", "database_id": "local", "migrations_dir": "migrations" }]
+}
