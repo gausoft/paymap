@@ -67,6 +67,7 @@ export const REFERENCE_DATA: Omit<Dataset, 'providers' | 'registers'> = {
   logos: [],
   brandLogos: [],
   methodLogos: [],
+  glossary: [],
 };
 
 export const REGISTER: RegisterFile = {

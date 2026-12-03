@@ -1,0 +1,167 @@
+{
+  "id": "actors",
+  "order": 3,
+  "tone": "actors",
+  "name": {
+    "en": "Who does what",
+    "fr": "Les acteurs"
+  },
+  "terms": [
+    {
+      "id": "aggregator",
+      "family": "aggregator",
+      "en": {
+        "name": "Aggregator",
+        "definition": "A service that brings several payment methods together behind one account and one integration.",
+        "example": "accepting several mobile money brands and cards without signing with each operator."
+      },
+      "fr": {
+        "name": "Agrégateur",
+        "definition": "Un service qui réunit plusieurs moyens de paiement derrière un seul compte et une seule intégration.",
+        "example": "accepter plusieurs mobile money et la carte bancaire sans signer avec chaque opérateur."
+      },
+      "keywords": [
+        "psp",
+        "gateway",
+        "passerelle"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "operator",
+      "family": "operator_api",
+      "en": {
+        "name": "Operator",
+        "definition": "On Paymap, an operator that runs a mobile money service and lets businesses connect to it directly.",
+        "example": "collecting through the interface Orange Money provides for its own network."
+      },
+      "fr": {
+        "name": "Opérateur",
+        "definition": "Sur Paymap, l’opérateur qui gère un service de mobile money et propose aux entreprises de s’y connecter directement.",
+        "example": "encaisser avec l’interface fournie par Orange Money pour son propre réseau."
+      },
+      "keywords": [
+        "telecom"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "wallet",
+      "family": "wallet",
+      "en": {
+        "name": "Wallet",
+        "definition": "An app that holds money to pay or be paid.",
+        "example": "a customer pays a shop from the balance of their app."
+      },
+      "fr": {
+        "name": "Portefeuille",
+        "alias": "wallet",
+        "definition": "Une application dans laquelle on garde de l’argent pour payer ou en recevoir.",
+        "example": "un client paie un commerçant depuis le solde de son application."
+      },
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "orchestrator",
+      "family": "orchestrator",
+      "en": {
+        "name": "Orchestrator",
+        "definition": "A service that routes each payment to one of several providers, and can switch to another if it fails.",
+        "example": "if the first provider is unavailable, the payment goes through the second."
+      },
+      "fr": {
+        "name": "Orchestrateur",
+        "definition": "Un service qui dirige chaque paiement vers l’un de plusieurs prestataires, et peut basculer vers un autre en cas d’échec.",
+        "example": "si le premier prestataire est indisponible, le paiement passe par le second."
+      },
+      "keywords": [
+        "routage",
+        "routing"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "merchant-of-record",
+      "family": "merchant_of_record",
+      "en": {
+        "name": "Merchant of record",
+        "alias": "MoR",
+        "definition": "A company that sells to the customer in your place: it appears as the seller, collects, handles sales taxes, then pays you your share.",
+        "example": "selling software abroad without declaring each country’s taxes yourself."
+      },
+      "fr": {
+        "name": "Merchant of record",
+        "alias": "vendeur officiel",
+        "definition": "Une société qui vend au client à votre place : elle apparaît comme le vendeur, encaisse, gère les taxes de la vente, puis vous reverse votre part.",
+        "example": "vendre un logiciel à l’étranger sans déclarer soi-même les taxes de chaque pays."
+      },
+      "keywords": [
+        "mor"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "acquirer",
+      "family": "acquirer",
+      "en": {
+        "name": "Acquiring bank",
+        "alias": "acquirer",
+        "definition": "The merchant’s bank, or its card processor, which accepts card payments on the merchant’s behalf.",
+        "example": "a bank installs a card terminal in a shop."
+      },
+      "fr": {
+        "name": "Banque acquéreuse",
+        "alias": "acquéreur",
+        "definition": "La banque du marchand, ou son processeur de cartes, qui accepte les paiements par carte en son nom.",
+        "example": "une banque installe un terminal de paiement dans une boutique."
+      },
+      "keywords": [
+        "tpe",
+        "pos",
+        "terminal"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "switch",
+      "family": "switch",
+      "en": {
+        "name": "Interbank switch",
+        "definition": "A network that passes payments between banks and other payment institutions.",
+        "example": "a card from one bank works in another bank’s machine."
+      },
+      "fr": {
+        "name": "Switch interbancaire",
+        "definition": "Un réseau qui fait passer les paiements entre les banques et les autres établissements de paiement.",
+        "example": "la carte d’une banque fonctionne dans le distributeur d’une autre."
+      },
+      "keywords": [
+        "gimac",
+        "gim",
+        "interoperability",
+        "interopérabilité"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "merchant",
+      "icon": "shop",
+      "en": {
+        "name": "Merchant",
+        "definition": "The business or person who sells and receives the payment, and opens an account with a provider.",
+        "example": "an online shop, a school, a ticket office."
+      },
+      "fr": {
+        "name": "Marchand",
+        "alias": "commerçant",
+        "definition": "L’entreprise ou la personne qui vend et reçoit le paiement, et qui ouvre un compte chez un prestataire.",
+        "example": "une boutique en ligne, une école, une billetterie."
+      },
+      "keywords": [
+        "vendeur",
+        "seller"
+      ],
+      "updated_at": "2026-12-03"
+    }
+  ]
+}

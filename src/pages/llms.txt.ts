@@ -24,6 +24,7 @@ export const GET: APIRoute = ({ site }) => {
     '## Directory',
     '',
     `- [All providers](${url('/providers')}): the verified providers, with countries covered and payment methods`,
+    `- [Glossary](${url('/glossary')}): the words of online payment in Africa, in plain language`,
     '',
     '## Provider sheets',
     '',

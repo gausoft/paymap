@@ -1,3 +1,4 @@
+import type { GlossaryGroup } from '../schema/glossary';
 import type { Provider } from '../schema/provider';
 import type { Country } from '../schema/reference';
 import type { MethodKind } from './offer-types';
@@ -35,6 +36,8 @@ export interface SiteData {
   /** Country codes the directory covers, for the map of flags. */
   scope: string[];
   lookups: Lookups;
+  /** Sections of the glossary, in page order. */
+  glossary: readonly GlossaryGroup[];
 }
 
 /** A source as shown next to a value. */

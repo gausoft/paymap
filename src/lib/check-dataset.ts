@@ -1,4 +1,5 @@
 import type { Provider } from '../schema/provider';
+import { checkGlossary } from './check-glossary';
 import { checkLicencesAgainstRegisters } from './check-licences';
 import { checkBrandLogos, checkLogos, checkMethodLogos } from './check-logos';
 import { checkReferenceData, reporter } from './check-reference-data';
@@ -15,6 +16,8 @@ export function checkDataset(dataset: Dataset): Issue[] {
   checkLogos(dataset.logos, known, issues);
   checkBrandLogos(dataset.brandLogos, known, issues);
   checkMethodLogos(dataset.methodLogos, issues);
+
+  checkGlossary(dataset.glossary, (file) => reporter(issues, file));
 
   for (const { file, provider } of dataset.providers) {
     const report = reporter(issues, file);

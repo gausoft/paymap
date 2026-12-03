@@ -1,0 +1,124 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, glossaryStrings, localePath } from '../../i18n/translate';
+import { sectionAnchor } from '../../lib/glossary-anchor';
+import { glossaryEntries } from '../../lib/glossary-entries';
+import { inlineJson } from '../../lib/inline-json';
+import { currentSite } from '../../lib/site-data';
+import { breadcrumbData, glossaryData } from '../../lib/structured-data';
+import Breadcrumb from '../Breadcrumb.astro';
+import Layout from '../Layout.astro';
+import GlossaryIndex from './GlossaryIndex.astro';
+import GlossaryTermCard from './GlossaryTermCard.astro';
+
+/** The words of online payment, by section, with a search that works in the page. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = glossaryStrings(locale);
+const trail = catalogueStrings(locale);
+const groups = currentSite().glossary;
+const total = groups.reduce((sum, group) => sum + group.terms.length, 0);
+
+const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
+const url = absolute('/glossary');
+const terms = groups.flatMap((group) =>
+  group.terms.map((term) => ({ name: term[locale].name, aliases: term[locale].alias?.split(', ') ?? [], description: term[locale].definition, url: `${url}#${term.id}` })),
+);
+const structuredData = [breadcrumbData([{ name: trail.home, url: absolute('/') }, { name: t.heading, url }]), glossaryData(t.heading, url, locale, terms)];
+---
+
+<Layout title={t.title} description={t.description} structuredData={structuredData}>
+  <div class="shell glossary" data-glossary>
+    <Breadcrumb label={trail.breadcrumbLabel} back={trail.back} items={[{ label: trail.home, href: localePath(locale, '/') }, { label: t.heading }]} />
+
+    <header class="intro">
+      <span class="label">{t.eyebrow}</span>
+      <h1>{t.heading}</h1>
+      <p>{t.intro}</p>
+    </header>
+
+    <div class="tools" role="search" data-glossary-tools hidden>
+      <label class="search">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" /><path d="M13 13l4 4" /></svg>
+        <span class="visually-hidden">{t.searchLabel}</span>
+        <input type="text" enterkeyhint="search" name="q" placeholder={t.searchLabel} autocomplete="off" spellcheck="false" aria-controls="glossary-terms" data-glossary-search />
+      </label>
+      <button type="button" class="clear" aria-label={t.clear} title={t.clear} data-glossary-clear hidden>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" /></svg>
+      </button>
+      <span class="count" role="status" data-glossary-count data-one={t.count.one} data-other={t.count.other}>{t.count.other.replace('{count}', String(total))}</span>
+    </div>
+
+    <GlossaryIndex locale={locale} groups={groups} />
+
+    <div class="groups" id="glossary-terms">
+      {
+        groups.map((group) => (
+          <section class="group" aria-labelledby={sectionAnchor(group.id)} data-glossary-group>
+            <h2 id={sectionAnchor(group.id)}>{group.name[locale]}</h2>
+            <div class="grid">
+              {group.terms.map((term, i) => (
+                <GlossaryTermCard locale={locale} term={term} tone={group.tone} wide={group.terms.length % 2 === 1 && i === group.terms.length - 1} />
+              ))}
+            </div>
+          </section>
+        ))
+      }
+      <p class="none" data-glossary-none hidden>{t.none}</p>
+    </div>
+
+    <script is:inline type="application/json" data-glossary-entries set:html={inlineJson(glossaryEntries(groups, locale))} />
+  </div>
+</Layout>
+
+<style>
+  .glossary { display: flex; flex-direction: column; gap: 56px; padding-top: 6px; }
+  .glossary > :global(.breadcrumb) { margin-bottom: -38px; }
+
+  .intro { display: flex; flex-direction: column; gap: 14px; padding: 40px 48px; border-radius: 32px; background: var(--sable-creux); }
+  .intro .label { font-weight: 400; line-height: 1.45; }
+  .intro h1 { font-size: 60px; line-height: 1.02; letter-spacing: -0.025em; }
+  .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
+
+  .tools {
+    display: flex; align-items: center; gap: 10px; height: 50px; margin-bottom: -28px; padding: 0 16px 0 0; border-radius: 16px;
+    background: var(--surface); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.06), 0 8px 20px rgba(20, 17, 15, 0.08);
+  }
+  .tools:has(input:focus-visible) { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; height: 100%; padding-left: 16px; color: var(--ink-3); cursor: text; }
+  .search svg { flex: none; }
+  .search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; font: 16px var(--ui); color: var(--ink); }
+  .search input::placeholder { color: var(--ink-2); }
+  .clear { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: 12px; background: none; color: var(--ink-2); cursor: pointer; }
+  .clear:hover { color: var(--ink); }
+  .count { flex: none; font: 400 12px var(--mono); color: var(--ink-2); }
+
+  .groups { display: flex; flex-direction: column; gap: 48px; min-width: 0; }
+  .group { display: flex; flex-direction: column; gap: 20px; }
+  .group h2 { font-size: 40px; line-height: 1.05; scroll-margin-top: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .none { margin: 0; padding: 24px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); }
+
+  @media (max-width: 899px) {
+    .glossary { gap: 28px; padding-top: 2px; }
+    .glossary > :global(.breadcrumb) { margin-bottom: -10px; }
+    .intro { gap: 12px; padding: 22px 20px; border-radius: 28px; }
+    .intro h1 { font-size: 38px; }
+    .tools { margin: 8px 0 -6px; }
+    .groups { gap: 32px; }
+    .group { gap: 14px; }
+    .group h2 { font-size: 28px; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  }
+</style>
+
+<script>
+  import { GlossaryView } from '../../lib/glossary-view';
+
+  const root = document.querySelector<HTMLElement>('[data-glossary]');
+
+  if (root) new GlossaryView(root);
+</script>

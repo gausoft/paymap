@@ -17,6 +17,15 @@ export interface ListEntry {
   url: string;
 }
 
+/** One defined term, with its absolute address. */
+export interface TermEntry {
+  name: string;
+  /** Other names of the term. */
+  aliases: readonly string[];
+  description: string;
+  url: string;
+}
+
 /** What a provider sheet states about the provider. Optional fields are left out of the output when absent. */
 export interface ProviderEntity {
   name: string;
