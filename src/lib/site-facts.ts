@@ -1,6 +1,9 @@
 import type { ProviderStrings } from '../i18n/provider-types';
+import { countryName } from '../i18n/country-names';
 import { dataText } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
+import type { TransactionLimit } from '../schema/amount-types';
+import { formatMoney } from './site-format';
 import { transparency } from './transparency';
 import type { PointLevel } from './transparency-types';
 import { sourceLabel } from './site-sources';
@@ -51,6 +54,40 @@ export function onboardingFacts(provider: Provider, strings: ProviderStrings): F
     // A deposit is a cost to the merchant: neither answer is shown as good or bad news.
     fact(facts.securityDeposit, onboarding.security_deposit, (value) => yesNo(value, strings), strings, 'plain'),
   ];
+}
+
+export function operationsFacts(provider: Provider, strings: ProviderStrings): Fact[] {
+  const { operations } = provider;
+  const { facts } = strings;
+  const texts = (values: string[]): string => values.map((text) => dataText(strings.locale, text)).join(', ');
+
+  return [
+    fact(facts.limits, operations.transaction_limits, (limits) => limits.map((limit) => limitLine(limit, strings)).join(' · '), strings),
+    fact(facts.recurring, operations.recurring_payments, (value) => yesNo(value, strings), strings, operations.recurring_payments?.value === true ? 'good' : 'bad'),
+    fact(facts.plugins, operations.ecommerce_plugins, (value) => (value.length === 0 ? strings.none : value.join(', ')), strings, operations.ecommerce_plugins?.value.length === 0 ? 'bad' : undefined),
+    fact(facts.payoutRequirements, operations.payout_requirements, texts, strings),
+    fact(facts.prohibited, operations.prohibited_activities, texts, strings),
+  ];
+}
+
+/** `200 XOF to 9,999,999 XOF`, prefixed with the country when the limit holds in one country only. */
+function limitLine(limit: TransactionLimit, strings: ProviderStrings): string {
+  const amounts = limitAmounts(limit, strings);
+
+  return limit.country === undefined ? amounts : strings.inCountry(countryName(strings.locale, limit.country), amounts);
+}
+
+/** Smallest and largest amount as one phrase; the schema guarantees at least one bound. */
+function limitAmounts({ minimum, maximum }: TransactionLimit, { locale, fees }: ProviderStrings): string {
+  if (maximum === undefined) {
+    return minimum === undefined ? '' : fees.from(formatMoney(minimum, locale));
+  }
+
+  if (minimum === undefined) {
+    return fees.upTo(formatMoney(maximum, locale));
+  }
+
+  return fees.range(formatMoney(minimum, locale), formatMoney(maximum, locale));
 }
 
 /** `pill` shows the value as a pill of that tone; without it the value is plain text. */

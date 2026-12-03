@@ -9,6 +9,7 @@ const LOOKS: Readonly<Record<SheetSection, { icon: GlossaryIcon; tone: GlossaryT
   settlements: { icon: 'to-bank', tone: 'money' },
   integration: { icon: 'code', tone: 'technical' },
   onboarding: { icon: 'id-card', tone: 'actors' },
+  operations: { icon: 'repeat', tone: 'actors' },
   licences: { icon: 'seal', tone: 'rules' },
 };
 

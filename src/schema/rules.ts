@@ -1,6 +1,6 @@
 import type { z } from 'zod';
 
-import type { AmountBand, FeeAmounts, Money, RuleProblem } from './amount-types';
+import type { AmountBand, AmountLimits, FeeAmounts, Money, RuleProblem, TransactionLimit } from './amount-types';
 
 /** True for a real calendar day written `YYYY-MM-DD`, so `2026-02-30` is refused. */
 export function isCalendarDate(value: string): boolean {
@@ -36,6 +36,39 @@ export function bandProblems(band: AmountBand): RuleProblem[] {
   }
 
   return [];
+}
+
+/** A payment limit needs a bound; both bounds share a currency and stay in order. */
+export function limitProblems(limit: AmountLimits): RuleProblem[] {
+  const { minimum, maximum } = limit;
+
+  if (minimum === undefined && maximum === undefined) {
+    return [{ path: [], message: 'A limit needs `minimum`, `maximum`, or both' }];
+  }
+
+  if (minimum !== undefined && maximum !== undefined && minimum.currency !== maximum.currency) {
+    return [{ path: ['maximum', 'currency'], message: 'Limit bounds must use the same currency' }];
+  }
+
+  return exceeds(minimum, maximum) ? [{ path: ['maximum', 'amount'], message: '`minimum` must not exceed `maximum`' }] : [];
+}
+
+/** One limit per country at most, the limit without a country counting as its own entry. */
+export function limitListProblems(limits: TransactionLimit[]): RuleProblem[] {
+  const seen = new Set<string>();
+  const problems: RuleProblem[] = [];
+
+  limits.forEach((limit, i) => {
+    const key = limit.country ?? '';
+
+    if (seen.has(key)) {
+      problems.push({ path: [String(i), 'country'], message: 'Only one limit per country, and one without a country' });
+    }
+
+    seen.add(key);
+  });
+
+  return problems;
 }
 
 /** Cap and minimum bound a percentage, so they need one and must stay consistent. */

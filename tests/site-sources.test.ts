@@ -36,14 +36,14 @@ describe('sourceLabel', () => {
 
 describe('sectionSourceKeys', () => {
   it('collects coverage and capability sources for the coverage section', () => {
-    const keys = sectionSourceKeys(RECORD, [], []);
+    const keys = sectionSourceKeys(RECORD, [], [], []);
 
     expect(keys.coverage).toEqual(['terms', 'docs', 'docs']);
     expect(keys.licences).toEqual(['register']);
   });
 
   it('skips facts without a sourced value', () => {
-    const keys = sectionSourceKeys(RECORD, [{ label: 'a', value: null, source: 'terms' }, { label: 'b', value: 'Oui', source: 'docs' }], []);
+    const keys = sectionSourceKeys(RECORD, [{ label: 'a', value: null, source: 'terms' }, { label: 'b', value: 'Oui', source: 'docs' }], [], []);
 
     expect(keys.onboarding).toEqual(['docs']);
   });

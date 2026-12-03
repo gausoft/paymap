@@ -10,6 +10,7 @@ import {
   integrationSchema,
   licenceSchema,
   onboardingSchema,
+  operationsSchema,
   registerAbsenceSchema,
   settlementSchema,
 } from './provider-parts';
@@ -48,6 +49,7 @@ export const providerSchema = z
     settlements: z.array(settlementSchema).default([]),
     integration: integrationSchema.default({}),
     onboarding: onboardingSchema.default({}),
+    operations: operationsSchema.default({}),
     incidents: z.array(incidentSchema).default([]),
   })
   .refine((provider) => provider.status === 'draft' || provider.verified_at !== undefined, {

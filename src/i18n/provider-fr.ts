@@ -7,7 +7,7 @@ export const PROVIDER_FR: ProviderStrings = {
   breadcrumbLabel: 'Fil d’Ariane',
   providers: 'Services',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Reversement', integration: 'Intégration', onboarding: 'Ouverture de compte', licences: 'Licences' },
+  sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Reversement', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
   integrationIntro: 'Les six points de l’indice de transparence : ce que le service publie et que chacun peut vérifier.',
   basedIn: (country) => `Siège : ${country}`,
   checkedOn: (date) => `Vérifié auprès de ses sources le ${date}`,
@@ -20,6 +20,7 @@ export const PROVIDER_FR: ProviderStrings = {
   no: 'Non',
   none: 'Aucun',
   days: (min, max) => (min === max ? `${min} ${min > 1 ? 'jours' : 'jour'}` : `${min} à ${max} jours`),
+  inCountry: (country, value) => `${country} : ${value}`,
   facts: {
     publicDocs: 'Documentation publique',
     testMode: 'Sandbox (mode test)',
@@ -32,6 +33,11 @@ export const PROVIDER_FR: ProviderStrings = {
     documents: 'Documents demandés',
     timeToOpen: 'Délai d’ouverture du compte',
     securityDeposit: 'Dépôt de garantie',
+    limits: 'Montant par paiement',
+    recurring: 'Paiements récurrents',
+    plugins: 'Plugins e-commerce',
+    payoutRequirements: 'Avant d’envoyer de l’argent',
+    prohibited: 'Activités refusées',
   },
   coverage: {
     country: 'Pays',

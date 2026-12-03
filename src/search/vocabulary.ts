@@ -9,6 +9,7 @@ export const SECTIONS: readonly SectionDeclaration[] = [
   { id: 'settlements', label: { en: 'Settlement', fr: 'Reversement' }, words: ['délai', 'délais'] },
   { id: 'integration', label: { en: 'Integration', fr: 'Intégration' }, words: ['intégration', 'intégrer', 'integration'] },
   { id: 'onboarding', label: { en: 'Opening an account', fr: 'Ouverture de compte' }, words: ['ouvrir un compte', 'ouverture de compte', 'inscription', 'documents', 'kyc', 'open an account', 'signup'] },
+  { id: 'operations', label: { en: 'Operations', fr: 'Fonctionnement' }, words: ['fonctionnement', 'plafond', 'paiements récurrents', 'activités interdites', 'transaction limit', 'recurring payments', 'prohibited activities'] },
   { id: 'licences', label: { en: 'Licences', fr: 'Licences' }, words: ['licences'] },
 ];
 

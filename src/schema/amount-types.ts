@@ -18,6 +18,17 @@ export interface AmountBand {
   to?: Money | undefined;
 }
 
+/** Smallest and largest amount of one payment. */
+export interface AmountLimits {
+  minimum?: Money | undefined;
+  maximum?: Money | undefined;
+}
+
+/** Payment limits, for every country or for the one named. */
+export interface TransactionLimit extends AmountLimits {
+  country?: string | undefined;
+}
+
 /** A rule violation, located relative to the object the rule checked. */
 export interface RuleProblem {
   path: string[];

@@ -11,6 +11,7 @@ export function checkReferences(provider: Provider, ctx: ReferenceContext): void
   checkAbsenceReferences(provider, ctx);
   checkFeeReferences(provider, ctx);
   checkSettlementReferences(provider, ctx);
+  checkOperationsReferences(provider, ctx);
   checkIncidentReferences(provider, ctx);
 }
 
@@ -67,6 +68,16 @@ function checkFeeReferences(provider: Provider, ctx: ReferenceContext): void {
 
 function checkSettlementReferences(provider: Provider, ctx: ReferenceContext): void {
   provider.settlements.forEach((delay, i) => requireCountry(ctx, delay.country, `settlements.${i}.country`));
+}
+
+function checkOperationsReferences(provider: Provider, ctx: ReferenceContext): void {
+  provider.operations.transaction_limits?.value.forEach((limit, i) => {
+    const path = `operations.transaction_limits.value.${i}`;
+
+    requireCountry(ctx, limit.country, `${path}.country`);
+    requireCurrency(ctx, limit.minimum?.currency, `${path}.minimum.currency`);
+    requireCurrency(ctx, limit.maximum?.currency, `${path}.maximum.currency`);
+  });
 }
 
 function checkIncidentReferences(provider: Provider, ctx: ReferenceContext): void {

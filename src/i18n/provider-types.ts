@@ -28,6 +28,8 @@ export interface ProviderStrings {
   readonly no: string;
   readonly none: string;
   readonly days: (min: number, max: number) => string;
+  /** A value that holds in one country only: `Ghana: up to 5,000 GHS`. */
+  readonly inCountry: (country: string, value: string) => string;
   readonly facts: FactStrings;
   readonly coverage: CoverageStrings;
   /** The fold that hides a section's sources: `Sources (3)`. */
@@ -52,10 +54,11 @@ export interface SectionStrings {
   readonly settlements: string;
   readonly integration: string;
   readonly onboarding: string;
+  readonly operations: string;
   readonly licences: string;
 }
 
-/** Labels of the lines of the integration and onboarding sections. */
+/** Labels of the lines of the integration, onboarding and operations sections. */
 export interface FactStrings {
   readonly publicDocs: string;
   readonly testMode: string;
@@ -68,6 +71,11 @@ export interface FactStrings {
   readonly documents: string;
   readonly timeToOpen: string;
   readonly securityDeposit: string;
+  readonly limits: string;
+  readonly recurring: string;
+  readonly plugins: string;
+  readonly payoutRequirements: string;
+  readonly prohibited: string;
 }
 
 export interface CoverageStrings {

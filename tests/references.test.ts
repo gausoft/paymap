@@ -68,6 +68,19 @@ describe('claim references', () => {
     );
   });
 
+  it('flags unknown country and currencies in payment limits', () => {
+    const value = [{ country: 'SN', minimum: { amount: 1, currency: 'ZZZ' }, maximum: { amount: 9, currency: 'ZZZ' } }];
+    const issues = issuesFor({ operations: { transaction_limits: { value, source: 'evidence' } } });
+
+    expect(paths(issues)).toEqual(
+      expect.arrayContaining([
+        'operations.transaction_limits.value.0.country',
+        'operations.transaction_limits.value.0.minimum.currency',
+        'operations.transaction_limits.value.0.maximum.currency',
+      ]),
+    );
+  });
+
   it('flags an unknown licence country and regulator', () => {
     const licences = [{ country: 'SN', regulator: 'cbn', type: 'bank', holder: 'Acme', source: 'evidence' }];
 

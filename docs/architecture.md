@@ -86,6 +86,8 @@ A provider belongs to one or more families:
 - **integration**: public docs, test mode, webhook signature, official SDKs,
   public pricing, status page.
 - **onboarding**: individuals allowed, documents, delay, deposit.
+- **operations**: amount limits per payment, recurring payments, e-commerce plugins, what a payout needs, activities
+  the terms refuse.
 - **incidents**: dated and sourced outages, breaches, sanctions.
 
 ## Glossary

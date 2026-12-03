@@ -7,7 +7,7 @@ export const PROVIDER_EN: ProviderStrings = {
   breadcrumbLabel: 'Breadcrumb',
   providers: 'Providers',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Settlement', integration: 'Integration', onboarding: 'Opening an account', licences: 'Licences' },
+  sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Settlement', integration: 'Integration', onboarding: 'Opening an account', operations: 'Operations', licences: 'Licences' },
   integrationIntro: 'The six points of the transparency index: what the provider publishes and anyone can check.',
   basedIn: (country) => `Based in ${country}`,
   checkedOn: (date) => `Checked against its sources on ${date}`,
@@ -20,6 +20,7 @@ export const PROVIDER_EN: ProviderStrings = {
   no: 'No',
   none: 'None',
   days: (min, max) => (min === max ? `${min} days` : `${min} to ${max} days`),
+  inCountry: (country, value) => `${country}: ${value}`,
   facts: {
     publicDocs: 'Public documentation',
     testMode: 'Sandbox (test mode)',
@@ -32,6 +33,11 @@ export const PROVIDER_EN: ProviderStrings = {
     documents: 'Documents asked',
     timeToOpen: 'Time to open an account',
     securityDeposit: 'Security deposit',
+    limits: 'Amount per payment',
+    recurring: 'Recurring payments',
+    plugins: 'E-commerce plugins',
+    payoutRequirements: 'Before sending money',
+    prohibited: 'Activities refused',
   },
   coverage: {
     country: 'Country',

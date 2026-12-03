@@ -2,7 +2,7 @@ import type { Locale } from '../i18n/locales';
 import type { Provider } from '../schema/provider';
 
 /** Sections of a provider sheet a result can open, by anchor. */
-export type SheetSection = 'coverage' | 'fees' | 'settlements' | 'integration' | 'onboarding' | 'licences';
+export type SheetSection = 'coverage' | 'fees' | 'settlements' | 'integration' | 'onboarding' | 'operations' | 'licences';
 
 /** A text in each language of the site. */
 export type Localised = Readonly<Record<Locale, string>>;
