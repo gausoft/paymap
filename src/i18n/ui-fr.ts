@@ -1,4 +1,5 @@
-import { CONTRIBUTING_URL, CORRECTION_URL, EXPERIENCE_URL, NEW_PROVIDER_URL } from '../lib/site-links';
+import { REPORT_PATH } from '../contribute/links';
+import { CONTRIBUTING_URL, EXPERIENCE_URL, NEW_PROVIDER_URL } from '../lib/site-links';
 import type { UiStrings } from './ui-types';
 
 export const UI_FR: UiStrings = {
@@ -46,14 +47,14 @@ export const UI_FR: UiStrings = {
     loading: 'Chargement…',
     unavailable: 'La recherche n’a pas pu se charger',
     unavailableHint: 'Vérifiez votre connexion, puis fermez et rouvrez cette fenêtre.',
-    suggest: 'Proposer un service',
+    suggest: 'Référencer une solution',
     keys: '↑↓ naviguer · ↵ ouvrir · échap fermer',
   },
   contribute: {
     guided: {
       eyebrow: 'Pour tout le monde',
       title: 'Sans compte, pas à pas',
-      text: 'Un formulaire guidé : une info, un tarif ou un avis. 2 minutes.',
+      text: 'Référencer une solution ou corriger une info. 2 minutes.',
     },
     github: {
       eyebrow: 'Développeurs',
@@ -84,8 +85,8 @@ export const UI_FR: UiStrings = {
     contribute: {
       title: 'Participer',
       links: [
-        { label: 'Proposer un service', href: NEW_PROVIDER_URL },
-        { label: 'Signaler un tarif', href: CORRECTION_URL },
+        { label: 'Référencer une solution', href: NEW_PROVIDER_URL },
+        { label: 'Signaler une info', href: REPORT_PATH },
         { label: 'Donner un avis', href: EXPERIENCE_URL },
         { label: 'Contribuer sur GitHub', href: CONTRIBUTING_URL },
       ],

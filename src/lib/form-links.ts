@@ -1,9 +1,4 @@
-import { CORRECTION_URL, EXPERIENCE_URL } from './site-links';
-
-/** Correction form opened from a provider sheet, with the provider already filled in. */
-export function correctionUrl(providerName: string): string {
-  return prefilled(CORRECTION_URL, 'Correction', providerName);
-}
+import { EXPERIENCE_URL } from './site-links';
 
 /** Experience form opened from a provider sheet, with the provider already filled in. */
 export function experienceUrl(providerName: string): string {

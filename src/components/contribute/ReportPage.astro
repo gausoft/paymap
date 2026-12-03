@@ -1,0 +1,106 @@
+---
+import { providerOptions } from '../../contribute/build-options';
+import { TOPICS } from '../../contribute/constants';
+import { TOPIC_LOOK } from '../../contribute/icons';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, contributeStrings } from '../../i18n/translate';
+import type { Family } from '../../lib/catalogue-types';
+import { FAMILY_LOOK } from '../../lib/family-look';
+import { currentSite } from '../../lib/site-data';
+import ChoiceCard from './ChoiceCard.astro';
+import ChoiceField from './ChoiceField.astro';
+import ConsentField from './ConsentField.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import FieldError from './FieldError.astro';
+import PickerBox from './PickerBox.astro';
+import TextField from './TextField.astro';
+import WizardPage from './WizardPage.astro';
+import YouStep from './YouStep.astro';
+
+/** "Report a fact": which provider, what is wrong, where it is written. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.report;
+const families = Object.fromEntries(Object.entries(catalogueStrings(locale).families).map(([id, { one }]) => [id, { label: one, icon: FAMILY_LOOK[id as Family].icon }]));
+const providers = providerOptions(currentSite(), locale);
+---
+
+<WizardPage locale={locale} kind="report" options={{ providers, families }}>
+  <Fragment slot="step-1">
+    <div class="cf-f" data-field="service">
+      <label for="service-search">{t.service}</label>
+      <input type="hidden" name="service" />
+      <PickerBox id="service-search" label={t.service} placeholder={t.servicePlaceholder} none={t.serviceNone} describedBy="service-error" />
+      <div class="cf-chosen" data-service-chosen hidden>
+        <span class="cf-logo" data-service-logo></span>
+        <span class="m"><strong data-service-name></strong><span class="cf-tag" data-service-family><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" /><span></span></span></span>
+        <button type="button" class="cf-link" data-service-change>{t.change}</button>
+      </div>
+      <FieldError field="service" />
+    </div>
+
+    <ChoiceField name="topic" label={t.topic} odd>
+      {TOPICS.map((topic) => (
+        <ChoiceCard name="topic" value={topic} label={t.topics[topic]}><ContributeIcon name={TOPIC_LOOK[topic].icon} tone={TOPIC_LOOK[topic].tone} /></ChoiceCard>
+      ))}
+    </ChoiceField>
+
+    <div class="cf-f" data-fee hidden>
+      <label for="fee-search">{t.shown}<span class="cf-opt"> ({strings.common.optional})</span></label>
+      <input type="hidden" name="shown" />
+      <input type="hidden" name="shown_rate" />
+      <PickerBox id="fee-search" label={t.shown} placeholder={t.shownPlaceholder} none={t.shownNone} />
+      <div class="cf-chosen fee" data-fee-chosen hidden>
+        <img data-fee-flag alt="" width="26" height="26" />
+        <span class="m"><span data-fee-label></span><small data-fee-detail></small></span>
+        <span class="v" data-fee-rate></span>
+        <button type="button" class="cf-link" data-fee-change>{t.change}</button>
+      </div>
+    </div>
+
+    <TextField locale={locale} name="value" label={t.value} placeholder={t.valuePlaceholder} />
+  </Fragment>
+
+  <Fragment slot="step-2">
+    <TextField locale={locale} name="source" type="url" label={t.source} placeholder={t.sourcePlaceholder} help={t.sourceHelp} />
+    <TextField locale={locale} name="seen_on" type="date" label={t.seenOn} optional />
+  </Fragment>
+
+  <YouStep slot="step-3" locale={locale} linked={t.linked} />
+
+  <Fragment slot="step-4">
+    <section class="cf-change">
+      <div class="top">
+        <span class="cf-logo" data-recap-logo></span>
+        <span class="m"><strong data-recap="service"></strong><span data-recap="about"></span></span>
+        <button type="button" class="cf-link" data-go="1" aria-label={`${strings.common.edit}: ${t.steps[0]}`}>{strings.common.edit}</button>
+      </div>
+      <div class="cf-ba">
+        <div class="old" data-recap-old><span class="label">{t.before}</span><b data-recap="before"></b></div>
+        <span class="arrow" data-recap-arrow aria-hidden="true">→</span>
+        <div class="new"><span class="label">{t.after}</span><b data-recap="after"></b></div>
+      </div>
+    </section>
+    <div class="cf-lines">
+      <div class="cf-line">
+        <ContributeIcon name="link" tone="rules" /><span class="m"><span data-recap="source"></span><small data-recap="seen"></small></span>
+        <button type="button" class="cf-link" data-go="2" aria-label={`${strings.common.edit}: ${t.steps[1]}`}>{strings.common.edit}</button>
+      </div>
+      <div class="cf-line">
+        <ContributeIcon name="user" tone="actors" /><span class="m"><span data-recap="credit"></span><small data-recap="you"></small></span>
+        <button type="button" class="cf-link" data-go="3" aria-label={`${strings.common.edit}: ${t.steps[2]}`}>{strings.common.edit}</button>
+      </div>
+    </div>
+    <ConsentField locale={locale} />
+  </Fragment>
+</WizardPage>
+
+<script>
+  import { openReportForm } from '../../contribute/report-form';
+
+  openReportForm();
+</script>

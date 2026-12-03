@@ -1,4 +1,5 @@
-import { CONTRIBUTING_URL, CORRECTION_URL, EXPERIENCE_URL, NEW_PROVIDER_URL } from '../lib/site-links';
+import { REPORT_PATH } from '../contribute/links';
+import { CONTRIBUTING_URL, EXPERIENCE_URL, NEW_PROVIDER_URL } from '../lib/site-links';
 import type { UiStrings } from './ui-types';
 
 export const UI_EN: UiStrings = {
@@ -53,7 +54,7 @@ export const UI_EN: UiStrings = {
     guided: {
       eyebrow: 'For everyone',
       title: 'No account, step by step',
-      text: 'A guided form: a fact, a fee or a review. 2 minutes.',
+      text: 'Suggest a provider or correct a fact. 2 minutes.',
     },
     github: {
       eyebrow: 'Developers',
@@ -85,7 +86,7 @@ export const UI_EN: UiStrings = {
       title: 'Contribute',
       links: [
         { label: 'Suggest a provider', href: NEW_PROVIDER_URL },
-        { label: 'Report a fee', href: CORRECTION_URL },
+        { label: 'Report a fact', href: REPORT_PATH },
         { label: 'Share a review', href: EXPERIENCE_URL },
         { label: 'Contribute on GitHub', href: CONTRIBUTING_URL },
       ],

@@ -1,0 +1,28 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import ContributeIcon from './ContributeIcon.astro';
+
+/** What happens to a contribution: a panel next to the form, folded under it on phones. */
+interface Props {
+  locale: Locale;
+  first: string;
+  githubUrl: string;
+}
+
+const { locale, first, githubUrl } = Astro.props;
+const t = contributeStrings(locale).common;
+const rows = [
+  { icon: 'pen', title: first, text: t.howSend },
+  { icon: 'shield', title: t.howCheck, text: t.howCheckText },
+  { icon: 'check', title: t.howPublish, text: t.howPublishText },
+] as const;
+---
+
+<details class="cf-how" data-how>
+  <summary><ContributeIcon name="ask" /><span>{t.how}</span><svg class="fold" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 4.5l3 3 3-3" /></svg></summary>
+  <ol>
+    {rows.map(({ icon, title, text }) => <li><span class="k"><ContributeIcon name={icon} /></span><span><b>{title}</b>{text}</span></li>)}
+  </ol>
+  <a href={githubUrl}>{t.developer} <span aria-hidden="true">→</span></a>
+</details>

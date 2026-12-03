@@ -1,0 +1,17 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import FieldError from './FieldError.astro';
+
+/** The licence the visitor accepts before sending. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<div data-field="licence">
+  <label class="cf-check"><input type="checkbox" name="licence" value="yes" aria-describedby="licence-error" /><span>{contributeStrings(locale).common.licence}</span></label>
+  <FieldError field="licence" />
+</div>

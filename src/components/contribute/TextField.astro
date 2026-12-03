@@ -1,0 +1,30 @@
+---
+import { MAX_LENGTH } from '../../contribute/constants';
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import FieldError from './FieldError.astro';
+
+/** A labelled field of one line, or of several when `lines` is given. */
+interface Props {
+  locale: Locale;
+  name: string;
+  label: string;
+  type?: 'text' | 'url' | 'email' | 'date';
+  placeholder?: string;
+  help?: string;
+  optional?: boolean;
+  lines?: number;
+  autocomplete?: 'email' | 'nickname' | 'off';
+}
+
+const { locale, name, label, type = 'text', placeholder, help, optional = false, lines, autocomplete = 'off' } = Astro.props;
+const described = [help === undefined ? '' : `${name}-help`, `${name}-error`].filter(Boolean).join(' ');
+const shared = { id: name, name, class: 'cf-in', placeholder, autocomplete, maxlength: MAX_LENGTH[name], 'aria-describedby': described };
+---
+
+<div class="cf-f" data-field={name}>
+  <label for={name}>{label}{optional && <span class="cf-opt"> ({contributeStrings(locale).common.optional})</span>}</label>
+  {lines === undefined ? <input {...shared} type={type} /> : <textarea {...shared} rows={lines} />}
+  {help !== undefined && <p class="cf-help" id={`${name}-help`}>{help}</p>}
+  <FieldError field={name} />
+</div>

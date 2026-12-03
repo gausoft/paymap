@@ -1,0 +1,20 @@
+---
+/** A search field and the list it filters. The script fills the list. */
+interface Props {
+  id: string;
+  label: string;
+  placeholder: string;
+  none: string;
+  describedBy?: string;
+}
+
+const { id, label, placeholder, none, describedBy } = Astro.props;
+---
+
+<div class="cf-picker" data-picker>
+  <input id={id} class="cf-in" type="text" role="combobox" aria-label={label} aria-expanded="false" aria-autocomplete="list" aria-controls={`${id}-list`} aria-describedby={describedBy} placeholder={placeholder} autocomplete="off" spellcheck="false" data-picker-input />
+  <div class="cf-list" data-picker-panel hidden>
+    <ul id={`${id}-list`} role="listbox" aria-label={label} data-picker-list></ul>
+    <p class="cf-none" role="status" data-picker-none hidden>{none}</p>
+  </div>
+</div>

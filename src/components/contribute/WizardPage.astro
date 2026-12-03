@@ -1,0 +1,84 @@
+---
+import type { ContributionKind } from '../../contribute/types';
+import { REPORT_PATH, SUGGEST_PATH } from '../../contribute/links';
+import { STEPS } from '../../contribute/constants';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, contributeStrings, localePath } from '../../i18n/translate';
+import { inlineJson } from '../../lib/inline-json';
+import { CORRECTION_URL, NEW_PROVIDER_URL } from '../../lib/site-links';
+import Breadcrumb from '../Breadcrumb.astro';
+import CheckIcon from '../CheckIcon.astro';
+import Layout from '../Layout.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import DonePanel from './DonePanel.astro';
+import HowItWorks from './HowItWorks.astro';
+import '../../styles/contribute.css';
+
+/** The frame of a guided form: steps on the left, one step at a time, help on the right. Each step is a named slot. */
+interface Props {
+  locale: Locale;
+  kind: ContributionKind;
+  /** What the script of this form needs, written at build time. */
+  options: unknown;
+}
+
+const { locale, kind, options } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.common;
+const form = strings[kind];
+const trail = catalogueStrings(locale);
+const githubUrl = kind === 'report' ? CORRECTION_URL : NEW_PROVIDER_URL;
+const texts = { errors: t.errors, toFix: t.toFix, send: t.send, sending: t.sending, retry: t.retry, common: t, form };
+---
+
+<Layout title={form.title} description={form.description} noindex>
+  <div class="shell cf" data-wizard={kind}>
+    <Breadcrumb
+      label={trail.breadcrumbLabel}
+      back={trail.back}
+      items={[{ label: trail.home, href: localePath(locale, '/') }, { label: t.contribute, href: localePath(locale, '/contribute') }, { label: form.heading }]}
+    />
+
+    <div class="cf-page" data-page>
+      <header class="cf-intro">
+        <h1>{form.heading}</h1>
+        <p>{form.intro}</p>
+        <div class="cf-progress" data-progress hidden><span data-progress-text></span><i aria-hidden="true"><b></b></i></div>
+      </header>
+
+      <noscript><p class="cf-note info">{t.noScript} <a href={githubUrl}>GitHub →</a></p></noscript>
+
+      <div class="cf-grid">
+        <ol class="cf-steps" aria-label={t.stepsLabel}>
+          {STEPS.map((step) => <li data-step-mark={step}><span class="n"><span class="num">{step}</span><CheckIcon /></span>{form.steps[step - 1]}</li>)}
+        </ol>
+
+        <form class="cf-form" novalidate data-form hidden>
+          <div class="cf-note bad" role="alert" tabindex="-1" data-failed hidden><ContributeIcon name="alert" /><span><b>{t.failed}</b>{t.failedText}</span></div>
+          <div class="cf-note bad" role="alert" data-to-fix hidden><ContributeIcon name="alert" /><span><b data-to-fix-count></b>{t.toFixText}</span></div>
+          {STEPS.map((step) => (
+            <section data-step={step} hidden>
+              <h2 tabindex="-1">{form.steps[step - 1]}</h2>
+              {step === 1 && <slot name="step-1" />}
+              {step === 2 && <slot name="step-2" />}
+              {step === 3 && <slot name="step-3" />}
+              {step === 4 && <slot name="step-4" />}
+            </section>
+          ))}
+          <div class="cf-challenge" data-challenge={import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] ?? ''}></div>
+          <div class="cf-actions">
+            <span class="cf-saved" data-saved hidden><CheckIcon />{t.saved}</span>
+            <a class="cf-btn g" href={localePath(locale, '/contribute')} data-back><span aria-hidden="true">←</span>{t.back}</a>
+            <button class="cf-btn p" type="submit" data-next><span data-next-label>{t.next}</span> <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+
+        <HowItWorks locale={locale} first={form.how} githubUrl={githubUrl} />
+      </div>
+    </div>
+
+    <DonePanel locale={locale} heading={form.done.heading} again={form.done.again} againHref={localePath(locale, kind === 'report' ? REPORT_PATH : SUGGEST_PATH)} />
+    <script is:inline type="application/json" data-options set:html={inlineJson(options)} />
+    <script is:inline type="application/json" data-texts set:html={inlineJson(texts)} />
+  </div>
+</Layout>
