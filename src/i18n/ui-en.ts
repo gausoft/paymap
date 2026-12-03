@@ -60,6 +60,7 @@ export const UI_EN: UiStrings = {
         { label: 'Our method', href: '/method' },
         { label: 'Transparency index', href: '/method#transparency-index', highlight: true },
         { label: 'Sources and updates', href: '/method#sources' },
+        { label: 'Glossary', href: '/glossary' },
       ],
     },
     contribute: {

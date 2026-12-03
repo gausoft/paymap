@@ -16,7 +16,8 @@ const site = 'https://paymap.africa';
 const isLanguagePicker = (page) => page === `${site}/`;
 
 /** Dates come from the records, never from the build time: a page without a record date has no lastmod. */
-const lastmods = lastmodByUrl(site, ['en', 'fr'], loadSite(currentDataRoot()).published);
+const { published, glossary } = loadSite(currentDataRoot());
+const lastmods = lastmodByUrl(site, ['en', 'fr'], published, glossary);
 
 export default defineConfig({
   site,

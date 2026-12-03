@@ -1,0 +1,87 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { glossaryStrings } from '../../i18n/translate';
+import type { GlossaryGroup } from '../../schema/glossary';
+import GlossaryIcon from './GlossaryIcon.astro';
+
+/** Every term in one look, by section. Folded behind a button on small screens. */
+interface Props {
+  locale: Locale;
+  groups: readonly GlossaryGroup[];
+}
+
+const { locale, groups } = Astro.props;
+const t = glossaryStrings(locale);
+const total = groups.reduce((sum, group) => sum + group.terms.length, 0);
+const counted = (count: number): string => t.count[count === 1 ? 'one' : 'other'].replace('{count}', String(count));
+---
+
+<nav class="index" aria-label={t.indexLabel} data-glossary-index>
+  <button type="button" class="toggle" aria-expanded="false" aria-controls="glossary-index" data-glossary-toggle>
+    {t.showIndex(total)}
+    <svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5l3 3 3-3" /></svg>
+  </button>
+
+  <div class="sections" id="glossary-index">
+    {
+      groups.map((group) => (
+        <div class="section">
+          <p class="title"><span id={`index-${group.id}`}>{group.name[locale]}</span><span class="count">{counted(group.terms.length)}</span></p>
+          <ul aria-labelledby={`index-${group.id}`}>
+            {group.terms.map((term) => (
+              <li>
+                <a href={`#${term.id}`}>
+                  <GlossaryIcon term={term} tone={group.tone} />
+                  {term[locale].name}
+                  <svg class="to" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h14M11.5 4.5L16 9l-4.5 4.5" /></svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</nav>
+
+<noscript><style is:inline>#glossary-index { display: grid !important; } .index .toggle { display: none !important; }</style></noscript>
+
+<style>
+  .toggle { display: none; }
+  .sections { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+  .section { grid-column: span 2; padding: 24px 24px 16px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); }
+  /* The sections after the third share the last row, each with two columns of terms. */
+  .section:nth-child(n + 4) { grid-column: span 3; }
+  .section:nth-child(n + 4) ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+
+  .title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 10px; font: 500 24px/1.2 var(--display); letter-spacing: -0.01em; }
+  .count { flex: none; font: 400 12px var(--mono); letter-spacing: 0; color: var(--ink-2); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  a {
+    --icon-disc: 28px; display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0 -10px; padding: 4px 10px; border-radius: 12px;
+    font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--ink); text-decoration: none;
+  }
+  a:hover { background: var(--sable); }
+  .to { flex: none; margin-left: auto; color: var(--lagune); opacity: 0; }
+  a:hover .to, a:focus-visible .to { opacity: 1; }
+
+  @media (max-width: 1099px) {
+    .section, .section:nth-child(n + 4) { grid-column: span 3; }
+    .section:nth-child(n + 4) ul { display: block; }
+    .section:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+
+  @media (max-width: 899px) {
+    .index { border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); }
+    .toggle {
+      display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; padding: 0 20px; border: 0; border-radius: 20px; background: none;
+      font: 600 15px var(--ui); color: var(--ink); cursor: pointer;
+    }
+    .toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+    .toggle[aria-expanded='false'] + .sections { display: none; }
+    .sections { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .section, .section:nth-child(n + 4) { grid-column: auto; padding: 4px 20px 12px; border-radius: 0; background: none; box-shadow: none; }
+    .title { margin: 6px 0 4px; font-size: 20px; }
+    .to { display: none; }
+  }
+</style>

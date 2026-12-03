@@ -1,0 +1,73 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { glossaryStrings, providerStrings } from '../../i18n/translate';
+import type { GlossaryTone } from '../../schema/constants';
+import type { GlossaryTerm } from '../../schema/glossary';
+import { formatDate } from '../../lib/site-format';
+import GlossaryIcon from './GlossaryIcon.astro';
+
+/** One definition. Its id is the anchor the list of terms leads to. */
+interface Props {
+  locale: Locale;
+  term: GlossaryTerm;
+  tone: GlossaryTone;
+  wide: boolean;
+}
+
+const { locale, term, tone, wide } = Astro.props;
+const t = glossaryStrings(locale);
+const text = term[locale];
+const heading = `${term.id}-name`;
+---
+
+<article class:list={['term', { wide }]} id={term.id} tabindex="-1" aria-labelledby={heading} data-glossary-term>
+  <div class="head">
+    <GlossaryIcon term={term} tone={tone} />
+    <div>
+      <h3 id={heading}>{text.name}</h3>
+      {text.alias && <p class="alias">{text.alias}</p>}
+    </div>
+  </div>
+  <p class="definition">{text.definition}</p>
+  {text.example && <p class="example"><em>{t.forExample}</em> {text.example}</p>}
+  {
+    term.sources && (
+      <p class="src">
+        {term.sources.map((source, i) => (
+          <span class="source">
+            <a href={source.url} rel="nofollow noopener" target="_blank">
+              {t.source}{term.sources && term.sources.length > 1 ? ` ${i + 1}` : ''} <span class="visually-hidden">{text.name} {providerStrings(locale).newTab}</span>
+            </a>
+            {' · '}{formatDate(source.observed_at, locale)}
+          </span>
+        ))}
+      </p>
+    )
+  }
+</article>
+
+<style>
+  .term {
+    display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 26px 28px; border-radius: 24px;
+    background: var(--surface); box-shadow: var(--shadow); scroll-margin-top: 24px;
+  }
+  .wide { grid-column: 1 / -1; }
+  .term:focus { outline: none; }
+  .term:target { outline: 2px solid var(--lagune); outline-offset: 3px; }
+
+  .head { display: flex; align-items: center; gap: 14px; min-height: 44px; }
+  h3 { font-size: 26px; line-height: 1.1; letter-spacing: -0.01em; }
+  .alias { margin: 3px 0 0; font: 400 12px/1.4 var(--mono); color: var(--ink-2); }
+  .definition { margin: 0; line-height: 25px; }
+  .example { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--sable-creux); font-size: 15px; line-height: 23px; color: var(--ink-2); }
+  .example em { margin-right: 2px; font: italic 500 17px/1 var(--display); color: var(--lagune); }
+  .src { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
+
+  @media (max-width: 899px) {
+    .term { --icon-disc: 38px; gap: 10px; padding: 18px 20px; border-radius: 20px; }
+    .head { gap: 12px; min-height: 38px; }
+    h3 { font-size: 22px; }
+    .definition { font-size: 15.5px; line-height: 23px; }
+    .example { padding-top: 10px; font-size: 14.5px; line-height: 21px; }
+  }
+</style>

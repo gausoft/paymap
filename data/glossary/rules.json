@@ -1,0 +1,199 @@
+{
+  "id": "rules",
+  "order": 4,
+  "tone": "rules",
+  "name": {
+    "en": "Rules and licences",
+    "fr": "Les règles et les agréments"
+  },
+  "terms": [
+    {
+      "id": "licence",
+      "icon": "seal",
+      "en": {
+        "name": "Licence",
+        "alias": "authorisation",
+        "definition": "The permission a regulator gives to a company to offer payment services in a country or a zone. Paymap shows the ones found in an official register, with the date.",
+        "example": "a payment institution licence number listed by a central bank."
+      },
+      "fr": {
+        "name": "Agrément",
+        "alias": "licence",
+        "definition": "L’autorisation qu’un régulateur donne à une société pour proposer des services de paiement dans un pays ou une zone. Paymap affiche ceux trouvés dans un registre officiel, avec la date.",
+        "example": "un numéro d’agrément publié par une banque centrale."
+      },
+      "keywords": [
+        "license",
+        "regulator",
+        "régulateur",
+        "autorisation"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "payment-institution",
+      "icon": "bank",
+      "en": {
+        "name": "Payment institution",
+        "alias": "PI",
+        "definition": "A company a regulator has authorised to provide payment services. The conditions depend on the zone."
+      },
+      "fr": {
+        "name": "Établissement de paiement",
+        "alias": "EP",
+        "definition": "Une société autorisée par un régulateur à fournir des services de paiement. Les conditions de l’autorisation dépendent de la zone."
+      },
+      "keywords": [
+        "agréé",
+        "licence"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "e-money-institution",
+      "icon": "coins",
+      "en": {
+        "name": "E-money institution",
+        "alias": "EMI",
+        "definition": "A company a regulator has authorised to issue electronic money, the money held in a mobile wallet. The conditions depend on the zone."
+      },
+      "fr": {
+        "name": "Établissement de monnaie électronique",
+        "alias": "EME",
+        "definition": "Une société autorisée par un régulateur à émettre de la monnaie électronique, celle gardée dans un portefeuille mobile. Les conditions dépendent de la zone."
+      },
+      "keywords": [
+        "emoney"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "bceao",
+      "icon": "shield",
+      "en": {
+        "name": "BCEAO",
+        "alias": "Central Bank of West African States",
+        "definition": "The central bank shared by the eight countries of the West African Monetary Union: Benin, Burkina Faso, Côte d’Ivoire, Guinea-Bissau, Mali, Niger, Senegal and Togo. It publishes lists of licensed e-money and payment institutions."
+      },
+      "fr": {
+        "name": "BCEAO",
+        "alias": "Banque Centrale des États de l’Afrique de l’Ouest",
+        "definition": "La banque centrale commune aux huit pays de l’Union monétaire ouest-africaine : Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo. Elle publie les listes d’établissements de monnaie électronique et de paiement agréés."
+      },
+      "keywords": [
+        "uemoa",
+        "umoa",
+        "waemu",
+        "xof",
+        "franc cfa"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bceao.int/fr/content/presentation-de-la-bceao",
+          "observed_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.bceao.int/fr/content/etablissements-de-monnaie-electronique",
+          "observed_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+          "observed_at": "2026-10-20"
+        }
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "beac",
+      "icon": "shield",
+      "en": {
+        "name": "BEAC",
+        "alias": "Bank of Central African States",
+        "definition": "The central bank shared by the six CEMAC countries: Cameroon, Central African Republic, Chad, Congo, Equatorial Guinea and Gabon."
+      },
+      "fr": {
+        "name": "BEAC",
+        "alias": "Banque des États de l’Afrique centrale",
+        "definition": "La banque centrale commune aux six pays de la CEMAC : Cameroun, Centrafrique, Congo, Gabon, Guinée équatoriale et Tchad."
+      },
+      "keywords": [
+        "cemac",
+        "xaf",
+        "franc cfa"
+      ],
+      "sources": [
+        {
+          "url": "https://www.beac.int",
+          "observed_at": "2026-12-03"
+        }
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "not-found-in-register",
+      "icon": "search",
+      "en": {
+        "name": "Not found in the register",
+        "definition": "We looked for the name in the official list on the date shown and did not find it. This does not say the service has no licence: it may work through a licensed partner or be listed under another name."
+      },
+      "fr": {
+        "name": "Non trouvé dans le registre",
+        "definition": "Nous avons cherché le nom dans la liste officielle à la date indiquée, sans le trouver. Cela ne dit pas que le service est sans autorisation : il peut passer par un partenaire agréé ou être inscrit sous un autre nom."
+      },
+      "keywords": [
+        "registre",
+        "register",
+        "agréé"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "kyc",
+      "icon": "id-card",
+      "en": {
+        "name": "KYC",
+        "alias": "identity check",
+        "definition": "The checks a provider makes before opening or activating an account.",
+        "example": "company registration, the manager’s identity document."
+      },
+      "fr": {
+        "name": "KYC",
+        "alias": "vérification d’identité",
+        "definition": "Les contrôles qu’un prestataire fait avant d’ouvrir ou d’activer un compte.",
+        "example": "registre du commerce, pièce d’identité du gérant."
+      },
+      "keywords": [
+        "kyb",
+        "know your customer",
+        "documents",
+        "pièces"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "pci-dss",
+      "icon": "lock",
+      "en": {
+        "name": "PCI DSS",
+        "definition": "The card industry’s security standard for anyone who stores, processes or transmits card data. With a hosted payment page, the customer types the card on the provider’s page, not on your site.",
+        "example": "a provider shows its compliance certificate."
+      },
+      "fr": {
+        "name": "PCI DSS",
+        "definition": "La norme de sécurité du secteur des cartes pour ceux qui stockent, traitent ou transmettent des données de carte. Avec une page de paiement hébergée, le client saisit sa carte chez le prestataire, pas sur votre site.",
+        "example": "un prestataire présente son attestation de conformité."
+      },
+      "keywords": [
+        "security",
+        "sécurité"
+      ],
+      "sources": [
+        {
+          "url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+          "observed_at": "2026-12-03"
+        }
+      ],
+      "updated_at": "2026-12-03"
+    }
+  ]
+}

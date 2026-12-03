@@ -1,3 +1,4 @@
+import type { GlossaryGroup } from '../schema/glossary';
 import type { Provider } from '../schema/provider';
 
 /** Pages that list every published provider, so they change when any record does. */
@@ -11,7 +12,7 @@ export function recordDate(provider: Provider): string {
 }
 
 /** Date to publish as `lastmod` for each site address, taken from record dates only, never from the build time. */
-export function lastmodByUrl(site: string, locales: readonly string[], providers: readonly Provider[]): Map<string, string> {
+export function lastmodByUrl(site: string, locales: readonly string[], providers: readonly Provider[], glossary: readonly GlossaryGroup[] = []): Map<string, string> {
   const dates = new Map<string, string>();
 
   for (const locale of locales) {
@@ -21,6 +22,12 @@ export function lastmodByUrl(site: string, locales: readonly string[], providers
       if (date !== '') {
         dates.set(`${site}/${locale}/providers/${provider.slug}`, date);
       }
+    }
+
+    const glossaryDate = latestTermDate(glossary);
+
+    if (glossaryDate !== '') {
+      dates.set(`${site}/${locale}/glossary`, glossaryDate);
     }
 
     const latest = providers.map(recordDate).reduce((a, b) => (a > b ? a : b), '');
@@ -33,4 +40,9 @@ export function lastmodByUrl(site: string, locales: readonly string[], providers
   }
 
   return dates;
+}
+
+/** Date of the last change to any term of the glossary. Empty when it has none. */
+function latestTermDate(glossary: readonly GlossaryGroup[]): string {
+  return glossary.flatMap((group) => group.terms.map((term) => term.updated_at)).reduce((a, b) => (a > b ? a : b), '');
 }

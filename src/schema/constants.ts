@@ -115,3 +115,46 @@ export const BRAND_LOGO_FILE = /^logos\/brands\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg
 
 /** `logos/methods/<kind>-<variant>.<ext>`, the kind spelt with hyphens, same formats. */
 export const METHOD_LOGO_FILE = /^logos\/methods\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;
+
+/** Icons a glossary term can show, drawn in `src/lib/glossary-look.ts`. */
+export const GLOSSARY_ICONS = [
+  'bank',
+  'bell',
+  'box',
+  'calendar',
+  'card',
+  'cash',
+  'check',
+  'code',
+  'coins',
+  'dispute',
+  'download',
+  'flask',
+  'hash',
+  'id-card',
+  'key',
+  'link',
+  'lock',
+  'pen',
+  'percent',
+  'phone',
+  'pulse',
+  'qr',
+  'repeat',
+  'seal',
+  'search',
+  'shield',
+  'shop',
+  'stack',
+  'to-bank',
+  'undo',
+  'upload',
+  'window',
+] as const;
+
+export type GlossaryIcon = (typeof GLOSSARY_ICONS)[number];
+
+/** Colours of a glossary section. */
+export const GLOSSARY_TONES = ['money', 'methods', 'actors', 'rules', 'technical'] as const;
+
+export type GlossaryTone = (typeof GLOSSARY_TONES)[number];

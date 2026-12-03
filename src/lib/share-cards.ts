@@ -1,5 +1,5 @@
 import { LOCALES, type Locale } from '../i18n/locales';
-import { catalogueStrings, dataText, homeStrings, providerStrings, ui } from '../i18n/translate';
+import { catalogueStrings, dataText, glossaryStrings, homeStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import type { ShareCardPage } from './share-card-types';
 import { shorten } from './shorten';
@@ -23,6 +23,7 @@ export function shareCardPages(site: SiteData): ShareCardPage[] {
   return LOCALES.flatMap((locale) => [
     catalogueCard(locale, site.published.length),
     countriesCard(locale, countryCount),
+    glossaryCard(locale),
     ...site.published.map((provider) => providerCard(locale, provider, site)),
   ]);
 }
@@ -48,6 +49,12 @@ function countriesCard(locale: Locale, count: number): ShareCardPage {
     path: `${locale}/countries`,
     card: { locale, eyebrow: page.eyebrow, title: page.heading, detail: shorten(`${ui(locale).search.countries(count)} · ${page.intro}`, DETAIL_MAX) },
   };
+}
+
+function glossaryCard(locale: Locale): ShareCardPage {
+  const t = glossaryStrings(locale);
+
+  return { path: `${locale}/glossary`, card: { locale, eyebrow: t.eyebrow, title: t.heading, detail: shorten(t.intro, DETAIL_MAX) } };
 }
 
 function providerCard(locale: Locale, provider: Provider, site: SiteData): ShareCardPage {

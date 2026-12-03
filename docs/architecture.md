@@ -8,6 +8,7 @@ Status: living document. Settled decisions are in `adr/`.
 data/
   providers/<slug>.json   one file per provider, every claim sourced
   reference/              countries, currencies, regulators, payment brands
+  glossary/               terms of the glossary page, one file per section
   registers/              official registers, extracted from the source PDF
   LICENSE                 CC BY-SA 4.0
 src/
@@ -72,6 +73,14 @@ A provider belongs to one or more families:
   public pricing, status page.
 - **onboarding**: individuals allowed, documents, delay, deposit.
 - **incidents**: dated and sourced outages, breaches, sanctions.
+
+## Glossary
+
+One file per section in `data/glossary/`, in English and French side by side.
+A definition is editorial, but one that states facts about a named
+institution or standard gives its `sources`. A term's `id` is its public
+anchor: it never changes. Search reads names in both languages, `keywords`,
+then definitions.
 
 ## Transparency index
 

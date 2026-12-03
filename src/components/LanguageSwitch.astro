@@ -29,11 +29,11 @@ const options = SWITCH_ORDER.map((code) => {
   {
     options.map((option) => (
       option.live ? (
-        <a class="option" href={option.href} hreflang={option.code} lang={option.code} aria-current={option.current ? 'true' : undefined} aria-label={option.name} title={option.name}>
+        <a class="option" href={option.href} hreflang={option.code} lang={option.code} aria-current={option.current ? 'true' : undefined} aria-label={`${option.code.toUpperCase()}, ${option.name}`} title={option.name}>
           {option.code.toUpperCase()}
         </a>
       ) : (
-        <span class="option off" lang={option.code} aria-disabled="true" aria-label={`${option.name}, ${strings.soon}`} title={`${option.name}, ${strings.soon}`}>
+        <span class="option off" lang={option.code} aria-disabled="true" aria-label={`${option.code.toUpperCase()}, ${option.name}, ${strings.soon}`} title={`${option.name}, ${strings.soon}`}>
           {option.code.toUpperCase()}
         </span>
       )

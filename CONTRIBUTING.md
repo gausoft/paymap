@@ -67,6 +67,14 @@ Always give the exact URL and the date you looked at it. An archived copy
   press kit or official social media page, with the exact URL and date, never
   from a third-party logo site. Owners can have it removed at any time.
 
+## Glossary terms
+
+Edit the section's file in [`data/glossary`](data/glossary), or add a file for
+a new section. A term needs an `id`, an `icon` (or a provider `family`), an
+English and a French text, and the date in `updated_at`. Write one or two plain
+sentences, no jargon. Add `sources` when you state a fact about an institution
+or a standard, and put other spellings people search for in `keywords`.
+
 ## Experience reviews
 
 A review is an opinion, so it lives apart from the facts. Reviews are not shown

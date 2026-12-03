@@ -1,5 +1,5 @@
 import type { Locale } from '../i18n/locales';
-import type { ListEntry, ProviderEntity, StructuredData, TrailStep } from './structured-data-types';
+import type { ListEntry, ProviderEntity, StructuredData, TermEntry, TrailStep } from './structured-data-types';
 
 /** Name the site is known by in search results. */
 const SITE_NAME = 'Paymap';
@@ -61,5 +61,25 @@ export function itemListData(entries: readonly ListEntry[]): StructuredData {
     '@type': 'ItemList',
     numberOfItems: entries.length,
     itemListElement: entries.map((entry, index) => ({ '@type': 'ListItem', position: index + 1, name: entry.name, url: entry.url })),
+  };
+}
+
+/** The glossary and its definitions, so a search engine can quote one term. */
+export function glossaryData(name: string, url: string, locale: Locale, terms: readonly TermEntry[]): StructuredData {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    '@id': `${url}#glossary`,
+    name,
+    url,
+    inLanguage: locale,
+    hasDefinedTerm: terms.map((term) => ({
+      '@type': 'DefinedTerm',
+      name: term.name,
+      ...(term.aliases.length === 0 ? {} : { alternateName: term.aliases }),
+      description: term.description,
+      url: term.url,
+      inDefinedTermSet: `${url}#glossary`,
+    })),
   };
 }
