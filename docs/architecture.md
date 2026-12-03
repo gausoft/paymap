@@ -60,7 +60,7 @@ A provider belongs to one or more families:
 | `operator_api` | Direct mobile money operator APIs |
 | `wallet` | Wallets and neobanks with a merchant offer |
 | `aggregator` | One API for several payment methods |
-| `orchestrator` | Routing between several providers |
+| `orchestrator` | Routes payments between several providers without holding the merchant's funds |
 | `merchant_of_record` | Platforms that sell on the merchant's behalf |
 
 ## Data model
@@ -78,7 +78,8 @@ A provider belongs to one or more families:
 - **fees**: one row per country, method and direction, with percent, fixed
   amount, cap, minimum, tiers, VAT, payer, plan. A rate a standard
   online payment does not pay is marked `restricted_to` (`in_person`,
-  `merchant_app`, `segment`) and left out of the home fee card.
+  `merchant_app`, `segment`) and left out of the home fee card. So is a rate
+  the source gives only as a floor ("from X%"), marked `starting_rate`.
 - **settlements**: how long collected money takes to reach the merchant, per
   destination (mobile money, bank account) and country when the source names
   one, automatic or on request. One entry per statement: a provider whose

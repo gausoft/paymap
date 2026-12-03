@@ -139,6 +139,7 @@ export interface FeeStrings {
   readonly range: (from: string, to: string) => string;
   readonly upTo: (to: string) => string;
   readonly from: (from: string) => string;
+  readonly startingAt: (rate: string) => string;
   readonly cardOrigins: Names<typeof CARD_ORIGINS>;
   readonly payers: Names<typeof FEE_PAYERS>;
 }

@@ -4,11 +4,12 @@ import type { MethodChoice } from './offer-types';
 
 /**
  * The online collection fees of a provider as quote rules. Payout, refund and other directions are left
- * out, and so are the rates restricted to in-person payments, a merchant app or a segment.
+ * out, and so are the rates restricted to in-person payments, a merchant app or a segment, and the
+ * starting rates, which are not a price every merchant gets.
  */
 export function feeRules(provider: Provider): FeeRule[] {
   return provider.fees
-    .filter((fee) => fee.direction === 'collection' && fee.restricted_to === undefined)
+    .filter((fee) => fee.direction === 'collection' && fee.restricted_to === undefined && fee.starting_rate !== true)
     .map((fee) => ({
       country: fee.country,
       kind: fee.method.kind,

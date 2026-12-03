@@ -86,6 +86,8 @@ export const feeSchema = z
     card_origin: z.enum(CARD_ORIGINS).optional(),
     percent: z.number().min(0).max(100).optional(),
     fixed: moneySchema.optional(),
+    /** The source gives this only as the lowest rate ("from 1.8%"), not as what every merchant pays. */
+    starting_rate: z.literal(true).optional(),
     cap: moneySchema.optional(),
     minimum: moneySchema.optional(),
     /** Transaction amount band the fee applies to, for tiered pricing. */
