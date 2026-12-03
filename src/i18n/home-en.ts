@@ -31,7 +31,7 @@ export const HOME_EN: HomeStrings = {
       points: { docs: 'Documentation', sandbox: 'Test mode', webhooks: 'Webhooks', sdks: 'SDKs', pricing: 'Pricing', status: 'Status page' },
       levels: { yes: 'yes', partial: 'partly', no: 'not published' },
       feesOn: 'Fees on {amount}',
-      noFees: 'No published online pricing for this choice',
+      noFees: 'No firm online rate published for this choice',
       vat: { included: 'incl. VAT', excluded: 'excl. VAT', unknown: 'VAT ?' },
       pricedOn: 'Online payment rates, read on {date}',
       pricedBetween: 'Online payment rates, read from {from} to {to}',

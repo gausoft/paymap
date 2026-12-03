@@ -31,7 +31,7 @@ export const HOME_FR: HomeStrings = {
       points: { docs: 'Documentation', sandbox: 'Mode test', webhooks: 'Notifications', sdks: 'Kits dév.', pricing: 'Tarifs', status: 'Page d’état' },
       levels: { yes: 'oui', partial: 'en partie', no: 'non publié' },
       feesOn: 'Frais sur {amount}',
-      noFees: 'Aucun tarif en ligne publié pour ce choix',
+      noFees: 'Aucun tarif en ligne ferme publié pour ce choix',
       vat: { included: 'TTC', excluded: 'HT', unknown: 'TVA ?' },
       pricedOn: 'Paiement en ligne, tarifs relevés le {date}',
       pricedBetween: 'Paiement en ligne, tarifs relevés du {from} au {to}',

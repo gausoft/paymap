@@ -564,8 +564,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Le bouton pour commencer de la page d’accueil mène à la page de contact.",
   'Payment API aimed at SaaS businesses, with hosted checkout, direct payment and payment links for mobile money and cards.':
     "API de paiement destinée aux éditeurs SaaS, avec page de paiement hébergée, paiement direct et liens de paiement pour le mobile money et les cartes.",
-  "Listed on the home page, not in the network catalogue of the docs.":
-    "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation.",
+  'Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.':
+    "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API.",
   "Listed in the network catalogue of the docs, not on the home page.":
     "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil.",
   "Applies to every payment method, even where the activity is legal in the country.":
@@ -582,4 +582,5 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Vente ou revente de services IPTV",
   'Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.':
     "Taux annoncé sur la page d’accueil ; pour le mobile money, celui du moyen le moins cher du pays. La page mentionne aussi 100 FCFA fixes par transaction sans dire à quels taux ils s’ajoutent. Vérifiez le taux appliqué à votre compte avant de vous engager.",
+  'Card taken from the home page.': 'Carte reprise de la page d’accueil.',
 };

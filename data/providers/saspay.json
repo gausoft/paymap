@@ -17,7 +17,7 @@
       "url": "https://saspay.me",
       "kind": "official_page",
       "observed_at": "2026-12-03",
-      "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Operator names left without a brand: YAS (SN, TZ), AirtelTigo and Telecel (GH), Vodacom and HaloTel (TZ), Vodacom (CD), Movitel (MZ), TNM (MW), Ethio Telecom (ET). Currencies are each country's default currency in the public country catalogue of the API. Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
+      "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Operator names left without a brand: YAS (SN, TZ), AirtelTigo and Telecel (GH), Vodacom and HaloTel (TZ), Vodacom (CD), Movitel (MZ), TNM (MW), Ethio Telecom (ET). Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
     },
     "legal-notice": {
       "url": "https://saspay.me/mentions-legales",
@@ -113,7 +113,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "SN",
@@ -141,7 +142,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "TG",
@@ -161,7 +163,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "BJ",
@@ -186,7 +189,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "CM",
@@ -207,7 +211,8 @@
       "currencies": [
         "XAF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "BF",
@@ -228,7 +233,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "ML",
@@ -252,7 +258,8 @@
       "currencies": [
         "XOF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "GA",
@@ -274,7 +281,7 @@
         "XAF"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "GH",
@@ -294,7 +301,8 @@
       "currencies": [
         "GHS"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "KE",
@@ -311,7 +319,8 @@
       "currencies": [
         "KES"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "NG",
@@ -335,7 +344,8 @@
       "currencies": [
         "NGN"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "TZ",
@@ -359,7 +369,8 @@
       "currencies": [
         "TZS"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "UG",
@@ -380,7 +391,8 @@
       "currencies": [
         "UGX"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "RW",
@@ -401,7 +413,8 @@
       "currencies": [
         "RWF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "CD",
@@ -425,7 +438,8 @@
       "currencies": [
         "CDF"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "CG",
@@ -447,7 +461,7 @@
         "XAF"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "MZ",
@@ -468,7 +482,7 @@
         "MZN"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "MW",
@@ -488,7 +502,8 @@
       "currencies": [
         "MWK"
       ],
-      "source": "docs-networks"
+      "source": "docs-networks",
+      "note": "Card taken from the home page."
     },
     {
       "country": "LS",
@@ -506,7 +521,7 @@
         "LSL"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "SL",
@@ -524,7 +539,7 @@
         "SLE"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "ET",
@@ -545,7 +560,7 @@
         "ETB"
       ],
       "source": "home",
-      "note": "Listed on the home page, not in the network catalogue of the docs."
+      "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
     },
     {
       "country": "NE",
@@ -644,6 +659,7 @@
       },
       "direction": "collection",
       "percent": 2.25,
+      "starting_rate": true,
       "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.",
       "source": "home"
     },
@@ -664,6 +680,7 @@
       },
       "direction": "collection",
       "percent": 2.25,
+      "starting_rate": true,
       "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.",
       "source": "home"
     },
@@ -988,6 +1005,7 @@
       },
       "direction": "collection",
       "percent": 2,
+      "starting_rate": true,
       "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.",
       "source": "home"
     },
@@ -1008,6 +1026,7 @@
       },
       "direction": "collection",
       "percent": 3.3,
+      "starting_rate": true,
       "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.",
       "source": "home"
     },
