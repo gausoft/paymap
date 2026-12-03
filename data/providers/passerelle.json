@@ -11,7 +11,7 @@
     "value": "TG",
     "source": "terms"
   },
-  "summary": "Lome-based routing layer: one API sends each mobile money or card payment in XOF to a partner aggregator and fails over to a backup one. Sandbox from sign-up, signed webhooks and an MCP server. Partners and fees are not public.",
+  "summary": "Lome-based routing layer: one API sends each mobile money or card payment in XOF to a partner aggregator and fails over to a backup one. Sandbox from sign-up, signed webhooks and an MCP server. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. No public fees found.",
   "sources": {
     "products": {
       "url": "https://passerelle.abecedaire.tg/produits",
@@ -23,13 +23,13 @@
       "url": "https://passerelle.abecedaire.tg/conditions-utilisation",
       "kind": "official_page",
       "observed_at": "2026-12-02",
-      "note": "Revised 2026-09-28. Operated by Abecedaire Ent, a single-member limited company registered in Lome, Togo. Says passerelle. never holds merchant or customer funds, which move on partner aggregators' rails under a contract held by the merchant or by passerelle., depending on the setup. Fees are those shown at sign-up or in the dashboard. No availability commitment (SLA) at this stage. Production needs further information, in proportion to the volume processed. The settlements guide (docs.passerelle.abecedaire.tg/guides/settlements) describes fees deducted from each successful payment and a periodic payment of the balance due to the merchant's chosen account."
+      "note": "Revised 2026-09-28. Operated by Abecedaire Ent, a single-member limited company registered in Lome, Togo. Says passerelle. never holds merchant or customer funds, which move on partner aggregators' rails under a contract held by the merchant or by passerelle., depending on the setup. Fees are those shown at sign-up or in the dashboard. No availability commitment (SLA) at this stage. Production needs further information, in proportion to the volume processed. The settlements guide (docs.passerelle.abecedaire.tg/guides/settlements) describes fees deducted from each successful payment and a periodic payment of the balance due to the merchant's chosen account. The privacy policy (https://passerelle.abecedaire.tg/confidentialite, revised 2026-09-28, read 2026-12-03) says transaction data is shared with the aggregator a given transaction is routed to, and names PaygateGlobal, MoneyFusion or KKiaPay, as the case may be. It does not say which one serves which country or method."
     },
     "docs-payments": {
       "url": "https://docs.passerelle.abecedaire.tg/guides/payments",
       "kind": "official_docs",
       "observed_at": "2026-12-02",
-      "note": "POST /payments routes to the most suitable partner and fails over to the next. Countries TG, BJ, CI, SN, BF, GW, ML, NE; methods MOBILE_MONEY, CARD or ALL; XOF is the only currency. Partners are not named. The home page also lists Guinea, outside this list."
+      "note": "POST /payments routes to the most suitable partner and fails over to the next. Countries TG, BJ, CI, SN, BF, GW, ML, NE; methods MOBILE_MONEY, CARD or ALL; XOF is the only currency. This guide names no partner; the API reference does (PAYGATE_GLOBAL, MONEYFUSION, KKIAPAY at https://docs.passerelle.abecedaire.tg/api/health-controller-list, read 2026-12-03). The home page also lists Guinea, outside this list. The status guide (https://docs.passerelle.abecedaire.tg/quickstart/verifier-statut, read 2026-12-03) contradicts XOF as the only currency: its example payment is in GNF for country GN, and it says the requested amount is in XOF, or GNF for a customer in Guinea-Conakry."
     },
     "docs-account": {
       "url": "https://docs.passerelle.abecedaire.tg/quickstart/creer-un-compte",
@@ -71,7 +71,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -88,7 +88,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -105,7 +105,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -122,7 +122,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -139,7 +139,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -156,7 +156,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -173,7 +173,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
@@ -190,7 +190,7 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Methods are offered through partner aggregators the docs do not name.",
+      "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     }
   ],
