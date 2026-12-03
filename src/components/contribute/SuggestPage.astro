@@ -1,0 +1,96 @@
+---
+import { countryOptions, listedProviders, methodLabel } from '../../contribute/build-options';
+import { METHODS } from '../../contribute/constants';
+import { METHOD_ICON } from '../../contribute/icons';
+import { REPORT_PATH } from '../../contribute/links';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, contributeStrings, localePath } from '../../i18n/translate';
+import { FAMILY_ORDER } from '../../lib/catalogue-constants';
+import { familyColours } from '../../lib/family-look';
+import { currentSite } from '../../lib/site-data';
+import FamilyIcon from '../FamilyIcon.astro';
+import ChoiceCard from './ChoiceCard.astro';
+import ChoiceField from './ChoiceField.astro';
+import ConsentField from './ConsentField.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import PickerBox from './PickerBox.astro';
+import TextField from './TextField.astro';
+import WizardPage from './WizardPage.astro';
+import YouStep from './YouStep.astro';
+
+/** "Suggest a provider": its name, its site, what the visitor knows about it. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.suggest;
+const families = catalogueStrings(locale).families;
+const site = currentSite();
+const recap = [
+  { step: 1, rows: ['name', 'website', 'family', 'countries'] },
+  { step: 2, rows: ['methods', 'links'] },
+  { step: 3, rows: ['linked', 'email', 'credit'] },
+] as const;
+---
+
+<WizardPage locale={locale} kind="suggest" options={{ listed: listedProviders(site, locale), countries: countryOptions(site, locale) }}>
+  <Fragment slot="step-1">
+    <TextField locale={locale} name="name" label={t.name} placeholder={t.namePlaceholder} />
+    <div class="cf-note info" role="status" data-listed hidden>
+      <ContributeIcon name="alert" />
+      <span><b data-listed-name></b>{t.listedText}<span class="links"><a data-listed-sheet>{t.seeSheet} <span aria-hidden="true">→</span></a><a data-listed-report href={localePath(locale, REPORT_PATH)}>{t.reportIt} <span aria-hidden="true">→</span></a></span></span>
+    </div>
+    <TextField locale={locale} name="website" type="url" label={t.website} placeholder={t.websitePlaceholder} />
+
+    <ChoiceField name="family" label={t.family} explained>
+      {FAMILY_ORDER.map((family) => (
+        <ChoiceCard name="family" value={family} label={families[family].one} help={t.familyHelp[family]}>
+          <span class="cf-icon cf-disc family" style={familyColours(family)} aria-hidden="true"><FamilyIcon family={family} /></span>
+        </ChoiceCard>
+      ))}
+      <ChoiceCard name="family" value="unknown" label={t.unknown.label} help={t.unknown.help}><ContributeIcon name="ask" tone="plain" /></ChoiceCard>
+    </ChoiceField>
+
+    <fieldset class="cf-f">
+      <legend>{t.countries}<span class="cf-opt"> ({strings.common.optional})</span></legend>
+      <div class="cf-pills" data-countries>
+        <button type="button" class="cf-pill add" aria-expanded="false" data-country-add>+ {t.addCountry}</button>
+      </div>
+      <div data-country-box hidden><PickerBox id="country-search" label={t.addCountry} placeholder={t.countryPlaceholder} none={t.countryNone} /></div>
+    </fieldset>
+  </Fragment>
+
+  <Fragment slot="step-2">
+    <fieldset class="cf-f">
+      <legend>{t.methods}<span class="cf-opt"> ({strings.common.optional})</span></legend>
+      <div class="cf-pills">
+        {METHODS.map((method) => {
+          const label = method === 'other' ? t.otherMethod : methodLabel(locale, method);
+
+          return <label class="cf-pill tick"><input type="checkbox" name="methods" value={method} data-label={label} /><ContributeIcon name={METHOD_ICON[method]} />{label}</label>;
+        })}
+      </div>
+    </fieldset>
+    <TextField locale={locale} name="links" label={t.links} placeholder={t.linksPlaceholder} help={t.linksHelp} lines={4} />
+  </Fragment>
+
+  <YouStep slot="step-3" locale={locale} linked={t.linked} />
+
+  <Fragment slot="step-4">
+    {recap.map(({ step, rows }) => (
+      <section class="cf-rec">
+        <div class="h"><h3 class="label">{t.steps[step - 1]}</h3><button type="button" class="cf-link" data-go={step} aria-label={`${strings.common.edit}: ${t.steps[step - 1]}`}>{strings.common.edit}</button></div>
+        <dl>{rows.map((row) => <><dt>{t.recap[row]}</dt><dd data-recap={row}></dd></>)}</dl>
+      </section>
+    ))}
+    <ConsentField locale={locale} />
+  </Fragment>
+</WizardPage>
+
+<script>
+  import { openSuggestForm } from '../../contribute/suggest-form';
+
+  openSuggestForm();
+</script>
