@@ -542,4 +542,24 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier.",
   "Business":
     "Offre Business",
+  "Togo: the docs list Mixx by Yas under its former name, T-Money.":
+    "Togo : la documentation liste Mixx by Yas sous son ancien nom, T-Money.",
+  "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD.":
+    "Congo-Kinshasa : le tableau indique seulement le CDF. Un exemple de réponse de la même documentation montre aussi l’USD.",
+  "Central African Republic: the docs list Orange and Telecel.":
+    "République centrafricaine : la documentation liste Orange et Telecel.",
+  "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only.":
+    "La documentation dit sa liste indicative et nomme 14 pays ; le site en annonce plus de 20. Côte d’Ivoire : Djamo est décrit pour l’encaissement seulement.",
+  "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only.":
+    "Sénégal : la documentation liste Mixx by Yas sous son ancien nom, Free, ainsi qu’Expresso. Djamo est décrit pour l’encaissement seulement.",
+  "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found.":
+    "Encaissement et envoi par mobile money via une seule API, avec liens de paiement et page de paiement hébergée. La documentation prévient que les transactions du bac à sable peuvent engager de l’argent réel. Aucune grille de tarifs publique trouvée.",
+  "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace.":
+    "Page d’encaissement : en moins de 72 heures. La page tarifs indique que le marchand demande ses reversements à son rythme.",
+  "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access.":
+    "La documentation décrit un bac à sable avec des numéros de test et prévient que ses transactions peuvent engager de l’argent réel. Elle ne dit pas qui peut y accéder.",
+  "No rate table. Another page gives rates from 1%, without country or operator.":
+    "Aucune grille de taux. Une autre page donne des taux à partir de 1 %, sans pays ni opérateur.",
+  "The start button of the home page leads to the contact page.":
+    "Le bouton pour commencer de la page d’accueil mène à la page de contact.",
 };
