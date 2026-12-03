@@ -127,6 +127,7 @@ describe('checkProviderMarks', () => {
 
   it('refuses a verified provider without a logo', () => {
     expect(markIssues(verified, [])).toEqual(['data/providers/acme-pay.json']);
+    expect(markIssues(verified, [{ ...MARK, provider: 'ghost-pay', file: 'logos/ghost-pay-mark.svg' }])).toEqual(['data/providers/acme-pay.json']);
     expect(markIssues(verified, [{ ...MARK, variant: 'wordmark', file: 'logos/acme-pay-wordmark.png' }])).toEqual(['data/providers/acme-pay.json']);
   });
 

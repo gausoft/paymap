@@ -75,7 +75,8 @@ See `docs/adr/0002-every-value-is-sourced.md`.
   social media page of the provider, with its URL and date in
   `data/reference/logos.json`, and removed on request. A verified sheet needs
   its `mark` logo; drafts may keep the letter badge. See
-  `docs/adr/0004-provider-logos.md`.
+  `docs/adr/0004-provider-logos.md` and
+  `docs/adr/0005-verified-sheets-need-a-logo.md`.
 
 ---
 

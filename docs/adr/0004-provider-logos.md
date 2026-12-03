@@ -22,10 +22,8 @@ A provider logo may be published when:
 - it is removed on request of its owner, with no discussion.
 
 Two variants exist: `mark`, the square symbol shown in place of the letter
-badge, and `wordmark`, the full logo with the name. A draft keeps the letter
-badge until a file meets these rules. Since 2026-12-03, a sheet cannot be
-verified without its `mark`; a removal request on a verified sheet therefore
-also calls for a decision on that sheet.
+badge, and `wordmark`, the full logo with the name. The letter badge stays the
+default when no file meets these rules.
 
 The same rules apply to the logos of payment brands (such as a mobile money
 wallet or a card network), taken from the brand's or its operator's website and
@@ -37,7 +35,7 @@ owners and are not covered by the data or code licences.
 
 ## Consequences
 
-- The build fails when a verified provider has no `mark`, when an entry points to a missing file, an unknown provider
+- The build fails when an entry points to a missing file, an unknown provider
   or brand, or a file not named as its entry implies, and when a logo file has
   no entry.
 - That the URL is on a domain of the provider is checked in review, not by the

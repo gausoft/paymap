@@ -23,7 +23,7 @@ export function checkDataset(dataset: Dataset): Issue[] {
     const report = reporter(issues, file);
 
     checkSlug(file, provider, report);
-    checkProviderMarks(dataset.logos, file, provider, issues);
+    checkProviderMarks(dataset.logos, provider, report);
     checkSources(provider, report);
     checkReferences(provider, { known, report });
     checkLicencesAgainstRegisters(provider, dataset.registers, report);

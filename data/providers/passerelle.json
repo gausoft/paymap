@@ -11,7 +11,7 @@
     "value": "TG",
     "source": "terms"
   },
-  "summary": "Lome-based service: one API routes XOF mobile money and card payments to a partner aggregator, with a backup, and pays merchants out periodically after fees. Partners: PaygateGlobal, MoneyFusion, KKiaPay. Sandbox, signed webhooks, MCP server. No public fees found.",
+  "summary": "Lome-based service: one API routes XOF mobile money and card payments to a partner aggregator, with a backup one. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. Sandbox from sign-up, signed webhooks and an MCP server. No public fees found.",
   "sources": {
     "products": {
       "url": "https://passerelle.abecedaire.tg/produits",
