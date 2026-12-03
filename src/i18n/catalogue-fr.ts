@@ -15,7 +15,7 @@ export const CATALOGUE_FR: CatalogueStrings = {
   all: 'Tous',
   families: {
     aggregator: { one: 'Agrégateur', plural: 'Agrégateurs' },
-    operator_api: { one: 'Opérateur mobile money', plural: 'Opérateurs mobile money' },
+    operator_api: { one: 'Opérateur', plural: 'Opérateurs' },
     wallet: { one: 'Portefeuille', plural: 'Portefeuilles' },
     orchestrator: { one: 'Orchestrateur', plural: 'Orchestrateurs' },
     merchant_of_record: { one: 'Merchant of record', plural: 'Merchants of record' },

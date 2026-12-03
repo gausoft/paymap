@@ -44,6 +44,11 @@
       "url": "https://docs.lomi.africa/start/sandbox-payments",
       "kind": "official_docs",
       "observed_at": "2026-12-01"
+    },
+    "pricing-settlement": {
+      "url": "https://lomi.africa/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -219,6 +224,16 @@
       "fixed": { "amount": 10000, "currency": "XOF" },
       "note": "Per dispute, whatever the outcome.",
       "source": "pricing"
+    }
+  ],
+  "settlements": [
+    {
+      "destination": "mobile_money",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "note": "Payouts to mobile money. Bank transfers follow the destination bank’s timelines; the page gives no figure.",
+      "source": "pricing-settlement"
     }
   ],
   "integration": {

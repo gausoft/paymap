@@ -1,0 +1,23 @@
+---
+import { glossaryLook } from '../../lib/glossary-look';
+import type { GlossaryTone } from '../../schema/constants';
+import type { GlossaryTerm } from '../../schema/glossary';
+
+/** A term's drawing on its coloured disc. Decorative: the name is always next to it. */
+interface Props {
+  term: GlossaryTerm;
+  tone: GlossaryTone;
+}
+
+const { term, tone } = Astro.props;
+const look = glossaryLook(term, tone);
+---
+
+<span class="glossary-icon" style={`background: ${look.background}; color: ${look.foreground}`} aria-hidden="true">
+  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" set:html={look.icon} />
+</span>
+
+<style>
+  .glossary-icon { display: grid; place-items: center; flex: none; width: var(--icon-disc, 44px); height: var(--icon-disc, 44px); border-radius: 50%; }
+  svg { width: 50%; height: 50%; }
+</style>

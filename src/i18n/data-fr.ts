@@ -390,4 +390,176 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule.",
   "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.":
     "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher.",
+
+  "Payment aggregator licensed by the BCEAO as CINETPAY AFRICA (Cote d'Ivoire). On 2026-12-01 its pricing page listed mobile money and card collection in 10 West and Central African countries, with bulk payout in 9 of them.":
+    "Agrégateur de paiement agréé par la BCEAO sous le nom CINETPAY AFRICA (Côte d’Ivoire). Le 01/12/2026, sa page de tarifs listait l’encaissement par mobile money et par carte dans 10 pays d’Afrique de l’Ouest et centrale, et l’envoi en masse dans 9 d’entre eux.",
+  "Wave payout is listed, its rate is unclear.":
+    "L’envoi vers Wave est listé, mais son taux n’est pas clair.",
+  "Payout and card listed as coming soon on 2026-12-01.":
+    "Envoi et carte annoncés « bientôt disponibles » le 01/12/2026.",
+  "Express Union is not listed for payout.":
+    "Express Union n’est pas listé pour l’envoi.",
+  "Currency per the service terms, which accept only the local legal currency.":
+    "Devise déduite des conditions du service, qui n’acceptent que la monnaie légale du pays.",
+  "Published rate": "Tarif publié",
+  "Collect, Payment Links and School Fees tables show the same rate.":
+    "Les grilles Collect, Payment Links et School Fees affichent le même taux.",
+  "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.":
+    "Visa et Mastercard, comme indiqué sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux.",
+  "Mass Payout table.": "Grille Mass Payout.",
+  "Labelled Free Money on the page. Collect, Payment Links and School Fees tables show the same rate.":
+    "Libellé Free Money sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux.",
+  "Labelled TMoney Togo on the page. Collect, Payment Links and School Fees tables show the same rate.":
+    "Libellé TMoney Togo sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux.",
+  "Labelled TMoney Togo on the page. Mass Payout table.":
+    "Libellé TMoney Togo sur la page. Grille Mass Payout.",
+  "Express Union, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.":
+    "Express Union, comme indiqué sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux.",
+  "The documentation is in the merchant account. The older public docs site no longer resolved on 2026-11-19.":
+    "La documentation se trouve dans le compte marchand. L’ancien site public de documentation ne répondait plus le 19/11/2026.",
+  "Sign-up form on the site, then KYC documents.":
+    "Formulaire d’inscription sur le site, puis pièces KYC.",
+  "An individual with an identity document only starts at 400,000 / 700,000 / 1,000,000 FCFA a day / week / month, funds available for payout 7 days after collection. For individuals, 45% of card collections is held as a rolling reserve for 180 days.":
+    "Un particulier qui ne fournit qu’une pièce d’identité démarre à 400 000 / 700 000 / 1 000 000 FCFA par jour / semaine / mois, avec des fonds disponibles 7 jours après l’encaissement. Pour les particuliers, 45 % des encaissements par carte sont retenus en réserve roulante pendant 180 jours.",
+  "Other documents are requested at account opening; the terms do not list them.":
+    "D’autres pièces sont demandées à l’ouverture du compte ; les conditions ne les listent pas.",
+  "Identity card, passport or consular card (individual with identity document only)":
+    "Carte d’identité, passeport ou carte consulaire (particulier avec pièce d’identité seule)",
+  "Help-centre payout schedule, English version: T+3.":
+    "Calendrier des reversements du centre d’aide, version anglaise : T+3.",
+  "Help-centre payout schedule, French version.":
+    "Calendrier des reversements du centre d’aide, version française.",
+  "Pricing page: free automatic settlement within 24 hours.":
+    "Page pricing : reversement automatique et gratuit sous 24 heures.",
+  "Pricing page FAQ: the next working day (T+1).":
+    "FAQ de la page pricing : le jour ouvré suivant (T+1).",
+  "Help-centre payout schedule, naira payouts: T+1.":
+    "Calendrier des reversements du centre d’aide, reversements en naira : T+1.",
+  "Help-centre payout schedule: T+1.":
+    "Calendrier des reversements du centre d’aide : T+1.",
+  "Help-centre payout schedule, shilling payouts: T+2.":
+    "Calendrier des reversements du centre d’aide, reversements en shilling : T+2.",
+  "Help-centre payout schedule: T+2.":
+    "Calendrier des reversements du centre d’aide : T+2.",
+  "Pricing page FAQ: the next day for local payments.":
+    "FAQ de la page pricing : le lendemain pour les paiements locaux.",
+  "Mobile money help article: local settlements within 24 hours.":
+    "Article d’aide sur le mobile money : reversements locaux sous 24 heures.",
+  "Settlement help article. A manual transfer to the bank account is also possible at any time.":
+    "Article d’aide sur les reversements. Un virement manuel vers le compte bancaire reste possible à tout moment.",
+  "Credited to the Jèko balance instantly, every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.":
+    "Crédité instantanément sur le solde Jèko, tous les jours, jours fériés compris. Le marchand envoie ensuite l’argent vers un compte mobile money ou bancaire quand il le décide ; la page ne donne aucun délai pour ce transfert.",
+  "Payouts to mobile money. Bank transfers follow the destination bank’s timelines; the page gives no figure.":
+    "Reversements vers le mobile money. Les virements bancaires suivent les délais de la banque destinataire ; la page ne donne aucun chiffre.",
+  "An approved transaction reaches the FedaPay balance after 72 hours. The merchant then requests a withdrawal from the dashboard.":
+    "Une transaction approuvée arrive sur le solde FedaPay après 72 heures. Le marchand demande ensuite un retrait depuis son tableau de bord.",
+  "Withdrawal of the balance: up to 72 working hours for bank accounts. For mobile money, the FAQ says a few minutes, with no figure. The FAQ names no country.":
+    "Retrait du solde : jusqu’à 72 heures ouvrées vers un compte bancaire. Vers le mobile money, la FAQ parle de quelques minutes, sans chiffre. La FAQ ne nomme aucun pays.",
+  "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.":
+    "Comptes Marchand Pro uniquement : reversement instantané sur demande. Autres comptes : les reversements suivent la période choisie par le marchand, tous les 3 jours, chaque semaine ou chaque mois.",
+  "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.":
+    "Conditions d’utilisation : en général pas plus de 24 heures après la demande de retrait. La même limite vaut pour les retraits en espèces.",
+  "Terms of service: in general no more than 72 hours after the withdrawal request, for a bank account in the UEMOA zone.":
+    "Conditions d’utilisation : en général pas plus de 72 heures après la demande de retrait, vers un compte bancaire de la zone UEMOA.",
+  "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.":
+    "Contrat marchand : les fonds sont normalement disponibles dès qu’ils sont crédités. Le service peut imposer un délai de disponibilité aux nouveaux comptes ou à certaines activités, affiché dans le tableau de bord.",
+  "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.":
+    "Reversement en temps réel : les fonds arrivent à la banque dès la demande de retrait. La page ne nomme aucune banque éligible.",
+
+  'Lome-based routing layer: one API sends each mobile money or card payment in XOF to a partner aggregator and fails over to a backup one. Sandbox from sign-up, signed webhooks and an MCP server. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. No public fees found.':
+    'Couche de routage basée à Lomé : une seule API envoie chaque paiement mobile money ou carte en XOF vers un agrégateur partenaire, et bascule vers un autre en cas d’échec. Mode test dès l’inscription, webhooks signés et serveur MCP. Partenaires nommés : PaygateGlobal, MoneyFusion, KKiaPay. Frais publics non trouvés.',
+  'Methods are offered through partner aggregators; the docs do not say which one serves this country.': 'Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays.',
+  'Signing can be turned off per account.': 'La signature peut être désactivée pour un compte.',
+  'Lists a REST API and an MCP server; names no SDK.': 'Présente une API REST et un serveur MCP ; aucun SDK nommé.',
+
+  "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.":
+    "Paiements mobile money et carte en Côte d’Ivoire, au Cameroun et en RD Congo : encaissement, paiements de masse et par API, page de paiement hébergée, mode test, webhooks signés, SDK et extensions e-commerce. Les taux baissent avec le volume mensuel.",
+  "Card payments are collection only.":
+    "La carte sert à l’encaissement uniquement.",
+  "The API docs list operator codes for Cote d'Ivoire and Cameroon only.":
+    "La documentation de l’API ne donne de codes opérateurs que pour la Côte d’Ivoire et le Cameroun.",
+  "Goes down to 3% with monthly volume.":
+    "Dégressif jusqu’à 3 % selon le volume mensuel.",
+  "Goes down to 2% with monthly volume.":
+    "Dégressif jusqu’à 2 % selon le volume mensuel.",
+  "Terms of service: withdrawing the balance is free.":
+    "Conditions d’utilisation : le retrait du solde est gratuit.",
+  "Described as instant.":
+    "Présenté comme instantané.",
+  "Pricing page: within 72 hours.":
+    "Page tarifs : sous 72 heures.",
+  "Country home page: within 24 hours.":
+    "Page d’accueil du pays : sous 24 heures.",
+  "Country home page: within 72 hours.":
+    "Page d’accueil du pays : sous 72 heures.",
+  "Country home page: described as instant.":
+    "Page d’accueil du pays : présenté comme instantané.",
+  "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.":
+    "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque.",
+  "Free test account. API keys are reserved to portal administrators.":
+    "Compte test gratuit. Les clés d’API sont réservées aux administrateurs du portail.",
+  "The docs mark the PHP SDK as not yet published.":
+    "La documentation indique que le SDK PHP n’est pas encore publié.",
+  "Production access follows a review of the company file.":
+    "L’accès en production suit l’examen du dossier de l’entreprise.",
+  "Through the NovaSend Mobile app. Companies use the business offer.":
+    "Via l’application NovaSend Mobile. Les entreprises passent par l’offre Business.",
+  "Trade register extract (RCCM)":
+    "Extrait du registre du commerce (RCCM)",
+  "National identification number (Id. Nat.)":
+    "Numéro d’identification nationale (Id. Nat.)",
+  "Tax identification number (NIF)":
+    "Numéro d’identification fiscale (NIF)",
+  "Articles of association":
+    "Statuts",
+  "Identity document of the legal representative":
+    "Pièce d’identité du représentant légal",
+  "Beneficial owners identification":
+    "Identification des bénéficiaires effectifs",
+  "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents.":
+    "Liste des conditions de la RD Congo, reprise en des termes proches par celles du Cameroun, qui ajoutent une description de l’activité et un justificatif de l’origine des fonds. Les conditions de Côte d’Ivoire ne listent aucun document d’entreprise.",
+  "NovaSend Mobile app":
+    "Application NovaSend Mobile",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 2,00 % / 1,90 % / 1,80 % / 1,70 % / 1,65 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,75 % / 1,70 % / 1,65 % / 1,60 % / 1,55 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,60 % / 1,50 % / 1,40 % / 1,30 % / 1,20 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M FCFA) : 1,30 % / 1,25 % / 1,20 % / 1,15 % / 1,10 %.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,00 % / 3,75 % / 3,50 % / 3,25 % / 3,00 %. Chaque tranche de volume est facturée au taux de son palier.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %. Chaque tranche de volume est facturée au taux de son palier.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %. Chaque tranche de volume est facturée au taux de son palier.",
+  "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.":
+    "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier.",
+  "Business":
+    "Offre Business",
+  "Togo: the docs list Mixx by Yas under its former name, T-Money.":
+    "Togo : la documentation liste Mixx by Yas sous son ancien nom, T-Money.",
+  "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD.":
+    "Congo-Kinshasa : le tableau indique seulement le CDF. Un exemple de réponse de la même documentation montre aussi l’USD.",
+  "Central African Republic: the docs list Orange and Telecel.":
+    "République centrafricaine : la documentation liste Orange et Telecel.",
+  "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only.":
+    "La documentation dit sa liste indicative et nomme 14 pays ; le site en annonce plus de 20. Côte d’Ivoire : Djamo est décrit pour l’encaissement seulement.",
+  "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only.":
+    "Sénégal : la documentation liste Mixx by Yas sous son ancien nom, Free, ainsi qu’Expresso. Djamo est décrit pour l’encaissement seulement.",
+  "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found.":
+    "Encaissement et envoi par mobile money via une seule API, avec liens de paiement et page de paiement hébergée. La documentation prévient que les transactions du bac à sable peuvent engager de l’argent réel. Aucune grille de tarifs publique trouvée.",
+  "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace.":
+    "Page d’encaissement : en moins de 72 heures. La page tarifs indique que le marchand demande ses reversements à son rythme.",
+  "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access.":
+    "La documentation décrit un bac à sable avec des numéros de test et prévient que ses transactions peuvent engager de l’argent réel. Elle ne dit pas qui peut y accéder.",
+  "No rate table. Another page gives rates from 1%, without country or operator.":
+    "Aucune grille de taux. Une autre page donne des taux à partir de 1 %, sans pays ni opérateur.",
+  "The start button of the home page leads to the contact page.":
+    "Le bouton pour commencer de la page d’accueil mène à la page de contact.",
 };

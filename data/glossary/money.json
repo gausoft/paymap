@@ -1,0 +1,209 @@
+{
+  "id": "money",
+  "order": 1,
+  "tone": "money",
+  "name": {
+    "en": "The money",
+    "fr": "L’argent"
+  },
+  "terms": [
+    {
+      "id": "collect",
+      "icon": "download",
+      "en": {
+        "name": "Collect",
+        "alias": "pay-in",
+        "definition": "Receive a payment from a customer. Some providers say “cash-in”, a word that also means depositing cash with an agent.",
+        "example": "a spectator buys a ticket online with mobile money."
+      },
+      "fr": {
+        "name": "Encaisser",
+        "alias": "pay-in",
+        "definition": "Recevoir le paiement d’un client. Certains prestataires disent « cash-in », un mot qui désigne aussi le dépôt d’espèces chez un agent.",
+        "example": "un spectateur achète son billet en ligne avec son mobile money."
+      },
+      "keywords": [
+        "cash-in",
+        "cashin",
+        "payin",
+        "collection",
+        "collecte",
+        "encaissement"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "payout",
+      "icon": "upload",
+      "en": {
+        "name": "Send",
+        "alias": "payout, disbursement",
+        "definition": "Move money from your merchant account to someone else. Some providers say “cash-out”, a word that also means withdrawing cash from an agent.",
+        "example": "paying the salaries of 40 agents on their mobile money."
+      },
+      "fr": {
+        "name": "Envoyer",
+        "alias": "payout, décaissement",
+        "definition": "Faire partir de l’argent de votre compte marchand vers une autre personne. Certains prestataires disent « cash-out », un mot qui désigne aussi le retrait d’espèces chez un agent.",
+        "example": "payer les salaires de 40 agents sur leur mobile money."
+      },
+      "keywords": [
+        "cash-out",
+        "cashout",
+        "transfer",
+        "transfert",
+        "pay-out",
+        "envoi"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "bulk-payout",
+      "icon": "stack",
+      "en": {
+        "name": "Bulk payout",
+        "alias": "mass payment",
+        "definition": "Send money to many recipients in one operation, usually from a file or a single request.",
+        "example": "paying 200 delivery riders at the end of the week."
+      },
+      "fr": {
+        "name": "Envoi en masse",
+        "alias": "bulk payout",
+        "definition": "Envoyer de l’argent à de nombreux bénéficiaires en une seule opération, le plus souvent à partir d’un fichier ou d’une seule demande.",
+        "example": "payer 200 livreurs en fin de semaine."
+      },
+      "keywords": [
+        "mass payout",
+        "paiement de masse"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "settlement",
+      "icon": "to-bank",
+      "en": {
+        "name": "Settlement",
+        "definition": "The collected money moving from the provider to you. It can be automatic or on request, and take from a few minutes to several days.",
+        "example": "Monday’s sales reach your bank account on Thursday."
+      },
+      "fr": {
+        "name": "Reversement",
+        "alias": "settlement",
+        "definition": "Le passage de l’argent encaissé par le prestataire jusqu’à vous. Il peut être automatique ou à votre demande, et prendre de quelques minutes à plusieurs jours.",
+        "example": "vos ventes du lundi arrivent sur votre compte bancaire le jeudi."
+      },
+      "keywords": [
+        "règlement",
+        "versement"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "withdrawal",
+      "icon": "cash",
+      "en": {
+        "name": "Withdrawal",
+        "definition": "A settlement you ask for yourself, from your balance with the provider.",
+        "example": "you move your balance to your own mobile money number."
+      },
+      "fr": {
+        "name": "Retrait",
+        "alias": "withdrawal",
+        "definition": "Le reversement que vous demandez vous-même, depuis votre solde chez le prestataire.",
+        "example": "vous transférez votre solde vers votre propre numéro mobile money."
+      },
+      "keywords": [
+        "solde",
+        "balance"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "refund",
+      "icon": "undo",
+      "en": {
+        "name": "Refund",
+        "definition": "Give a customer back all or part of what they paid.",
+        "example": "a concert is cancelled, the tickets are refunded."
+      },
+      "fr": {
+        "name": "Remboursement",
+        "alias": "refund",
+        "definition": "Rendre à un client tout ou partie de ce qu’il a payé.",
+        "example": "un concert est annulé, les billets sont remboursés."
+      },
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "chargeback",
+      "icon": "dispute",
+      "en": {
+        "name": "Chargeback",
+        "alias": "dispute",
+        "definition": "A payment the customer contests with their bank. If the bank agrees, the amount is taken back from the merchant.",
+        "example": "a customer does not recognise a card payment on their statement."
+      },
+      "fr": {
+        "name": "Contestation de paiement",
+        "alias": "chargeback, litige",
+        "definition": "Un paiement que le client conteste auprès de sa banque. Si la banque lui donne raison, le montant est repris au marchand.",
+        "example": "un client ne reconnaît pas un paiement par carte sur son relevé."
+      },
+      "keywords": [
+        "dispute",
+        "opposition",
+        "impayé",
+        "rétrofacturation"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "fee",
+      "icon": "percent",
+      "en": {
+        "name": "Fee",
+        "alias": "commission",
+        "definition": "What a provider takes on an operation: a percentage, a fixed amount, or both. Check who pays it, you or the customer, and whether VAT is included.",
+        "example": "a 2% fee on a 10,000 F sale is 200 F."
+      },
+      "fr": {
+        "name": "Frais",
+        "alias": "commission",
+        "definition": "Ce qu’un prestataire prélève sur une opération : un pourcentage, un montant fixe, ou les deux. Vérifiez qui les paie, vous ou le client, et si la TVA est incluse.",
+        "example": "2 % de frais sur une vente de 10 000 F font 200 F."
+      },
+      "keywords": [
+        "tarif",
+        "price",
+        "pricing",
+        "rate",
+        "taux",
+        "tva",
+        "vat",
+        "ht",
+        "ttc"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "security-deposit",
+      "icon": "lock",
+      "en": {
+        "name": "Security deposit",
+        "definition": "Money some providers ask you to leave with them to open or keep an account, to cover possible losses.",
+        "example": "a deposit paid before the first sale, returned when the account closes."
+      },
+      "fr": {
+        "name": "Dépôt de garantie",
+        "alias": "caution",
+        "definition": "La somme que certains prestataires demandent de laisser chez eux pour ouvrir ou garder un compte, afin de couvrir d’éventuelles pertes.",
+        "example": "un dépôt versé avant la première vente, rendu à la fermeture du compte."
+      },
+      "keywords": [
+        "reserve",
+        "réserve"
+      ],
+      "updated_at": "2026-12-03"
+    }
+  ]
+}

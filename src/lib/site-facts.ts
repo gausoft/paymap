@@ -62,7 +62,6 @@ export function operationsFacts(provider: Provider, strings: ProviderStrings): F
   const texts = (values: string[]): string => values.map((text) => dataText(strings.locale, text)).join(', ');
 
   return [
-    fact(facts.settlement, operations.settlement_days, ({ min, max }) => strings.days(min, max), strings),
     fact(facts.limits, operations.transaction_limits, (limits) => limits.map((limit) => limitLine(limit, strings)).join(' · '), strings),
     fact(facts.recurring, operations.recurring_payments, (value) => yesNo(value, strings), strings, operations.recurring_payments?.value === true ? 'good' : 'bad'),
     fact(facts.plugins, operations.ecommerce_plugins, (value) => (value.length === 0 ? strings.none : value.join(', ')), strings, operations.ecommerce_plugins?.value.length === 0 ? 'bad' : undefined),

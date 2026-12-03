@@ -3,9 +3,10 @@ import { join, relative } from 'node:path';
 
 import type { z } from 'zod';
 
+import { glossaryGroupSchema } from '../schema/glossary';
 import { brandLogosFileSchema, logosFileSchema, methodLogosFileSchema } from '../schema/logo';
 import { providerSchema } from '../schema/provider';
-import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, regulatorsFileSchema } from '../schema/reference';
+import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, placesFileSchema, regulatorsFileSchema } from '../schema/reference';
 import { registerSchema } from '../schema/register';
 import {
   BRAND_LOGOS_DIR,
@@ -13,16 +14,18 @@ import {
   BRANDS_FILE,
   COUNTRIES_FILE,
   CURRENCIES_FILE,
+  GLOSSARY_DIR,
   LOGOS_DIR,
   LOGOS_FILE,
   METHOD_LOGOS_DIR,
   METHOD_LOGOS_FILE,
+  PLACES_FILE,
   PROVIDERS_DIR,
   PUBLIC_DIR,
   REGISTERS_DIR,
   REGULATORS_FILE,
 } from './data-paths';
-import type { LoadResult, ProviderFile, RegisterFile } from './dataset-types';
+import type { GlossaryFile, LoadResult, ProviderFile, RegisterFile } from './dataset-types';
 import type { LoadContext, LogoList } from './load-types';
 
 /** Reads and parses every data file. Unreadable files and schema errors are returned, never thrown. */
@@ -31,6 +34,7 @@ export function loadDataset(root: string): LoadResult {
 
   const countries = parseFile(ctx, COUNTRIES_FILE, countriesFileSchema) ?? [];
   const currencies = parseFile(ctx, CURRENCIES_FILE, currenciesFileSchema) ?? [];
+  const places = parseFile(ctx, PLACES_FILE, placesFileSchema) ?? [];
   const brands = parseFile(ctx, BRANDS_FILE, brandsFileSchema) ?? [];
   const regulators = parseFile(ctx, REGULATORS_FILE, regulatorsFileSchema) ?? [];
   const providers = loadProviders(ctx);
@@ -38,9 +42,10 @@ export function loadDataset(root: string): LoadResult {
   const logos = loadLogos(ctx, { file: LOGOS_FILE, dir: LOGOS_DIR, schema: logosFileSchema });
   const brandLogos = loadLogos(ctx, { file: BRAND_LOGOS_FILE, dir: BRAND_LOGOS_DIR, schema: brandLogosFileSchema });
   const methodLogos = loadLogos(ctx, { file: METHOD_LOGOS_FILE, dir: METHOD_LOGOS_DIR, schema: methodLogosFileSchema });
+  const glossary = loadGlossary(ctx);
 
   return {
-    dataset: { providers, countries, currencies, brands, regulators, registers, logos, brandLogos, methodLogos },
+    dataset: { providers, countries, places, currencies, brands, regulators, registers, logos, brandLogos, methodLogos, glossary },
     issues: ctx.issues,
   };
 }
@@ -104,6 +109,21 @@ function loadRegisters(ctx: LoadContext): RegisterFile[] {
   }
 
   return registers;
+}
+
+/** Sections of the glossary, in the order they are shown. */
+function loadGlossary(ctx: LoadContext): GlossaryFile[] {
+  const files: GlossaryFile[] = [];
+
+  for (const file of listJson(ctx, GLOSSARY_DIR, false)) {
+    const group = parseFile(ctx, file, glossaryGroupSchema);
+
+    if (group !== undefined) {
+      files.push({ file, group });
+    }
+  }
+
+  return files.sort((a, b) => a.group.order - b.group.order);
 }
 
 /** Logo entries of one list, each pointing to a file that exists under `public/`. */

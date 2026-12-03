@@ -40,6 +40,11 @@
       "kind": "official_page",
       "observed_at": "2026-12-01",
       "note": "Redirects to the login page, which states that registrations are temporarily closed."
+    },
+    "terms-settlement": {
+      "url": "https://paydunya.com/terms-of-service",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
@@ -122,6 +127,26 @@
       "currencies": ["XOF"],
       "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
       "source": "docs-operators"
+    }
+  ],
+  "settlements": [
+    {
+      "destination": "mobile_money",
+      "trigger": "on_request",
+      "min": 0,
+      "max": 24,
+      "unit": "hours",
+      "note": "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.",
+      "source": "terms-settlement"
+    },
+    {
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "note": "Terms of service: in general no more than 72 hours after the withdrawal request, for a bank account in the UEMOA zone.",
+      "source": "terms-settlement"
     }
   ],
   "integration": {

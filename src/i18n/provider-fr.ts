@@ -2,12 +2,12 @@ import type { ProviderStrings } from './provider-types';
 
 export const PROVIDER_FR: ProviderStrings = {
   locale: 'fr',
-  title: (name) => `${name} · Paymap`,
+  title: (name) => `${name} : frais, pays couverts et ouverture de compte · Paymap`,
   descriptionFallback: (name) => `${name} : informations sourcées sur Paymap.`,
   breadcrumbLabel: 'Fil d’Ariane',
   providers: 'Services',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Couverture', fees: 'Frais', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
+  sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Reversement', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
   integrationIntro: 'Les six points de l’indice de transparence : ce que le service publie et que chacun peut vérifier.',
   basedIn: (country) => `Siège : ${country}`,
   checkedOn: (date) => `Vérifié auprès de ses sources le ${date}`,
@@ -33,7 +33,6 @@ export const PROVIDER_FR: ProviderStrings = {
     documents: 'Documents demandés',
     timeToOpen: 'Délai d’ouverture du compte',
     securityDeposit: 'Dépôt de garantie',
-    settlement: 'Délai de versement des fonds',
     limits: 'Montant par paiement',
     recurring: 'Paiements récurrents',
     plugins: 'Plugins e-commerce',
@@ -77,6 +76,21 @@ export const PROVIDER_FR: ProviderStrings = {
     from: (from) => `À partir de ${from}`,
     cardOrigins: { local: 'Cartes locales', regional: 'Cartes régionales', international: 'Cartes internationales' },
     payers: { merchant: 'Payés par le marchand', customer: 'Payés par le client', configurable: 'Payeur au choix' },
+  },
+  settlements: {
+    intro: 'Le temps que met l’argent encaissé à devenir le vôtre, tel que le service l’annonce.',
+    destinations: { balance: 'Crédit sur votre solde chez le service', mobile_money: 'Vers votre compte mobile money', bank_account: 'Vers votre compte bancaire', any: 'Reversement' },
+    destinationsAfterCountry: { balance: 'crédit sur votre solde', mobile_money: 'vers votre compte mobile money', bank_account: 'vers votre compte bancaire', any: 'reversement' },
+    triggers: { automatic: 'Automatique', on_request: 'Sur demande' },
+    delay: (min, max, unit) => {
+      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['heure', 'heures'], business_hours: ['heure ouvrée', 'heures ouvrées'], days: ['jour', 'jours'], business_days: ['jour ouvré', 'jours ouvrés'] }[unit];
+      if (max === 0) return 'Immédiat';
+      if (min === 0) return `Jusqu’à ${max} ${max > 1 ? many : one}`;
+      return min === max ? `${min} ${min > 1 ? many : one}` : `${min} à ${max} ${many}`;
+    },
+    contradiction: (places) => `Le service n’annonce pas le même délai d’une page à l’autre (${places}). Chaque déclaration est affichée avec sa page.`,
+    noCountry: 'sans pays précisé',
+    per: (page) => `Selon ${page}`,
   },
   licences: {
     holder: (holder) => `titulaire : ${holder}`,

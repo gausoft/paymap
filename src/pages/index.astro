@@ -1,15 +1,25 @@
 ---
-import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales';
-import { localePath, ui } from '../i18n/translate';
+import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
+import { homeStrings, localePath, ui } from '../i18n/translate';
+import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
+
+/** Language of the preview shown when the bare address is shared: the launch audience reads French first. */
+const PREVIEW_LOCALE: Locale = 'fr';
 
 /**
  * The bare address has no language: it sends the visitor to the home page in the first
  * language of their browser that the site speaks, English otherwise. Static hosting
  * cannot read the request headers, so the choice is made in the page; without script,
  * the refresh lands on the default language and both links stay on screen.
+ * Link previews do not run the script, so the page carries the share tags of one home page.
  */
+const absolute = (path: string): string => new URL(path, Astro.site).href;
 const fallback = localePath(DEFAULT_LOCALE, '/');
 const homes = LOCALES.map((locale) => ({ locale, href: localePath(locale, '/'), name: ui(locale).languageName }));
+
+const preview = homeStrings(PREVIEW_LOCALE);
+const image = absolute(shareImagePath(`/${PREVIEW_LOCALE}`));
+const url = absolute('/');
 ---
 
 <!doctype html>
@@ -17,10 +27,32 @@ const homes = LOCALES.map((locale) => ({ locale, href: localePath(locale, '/'), 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Paymap</title>
+    <title>{preview.title}</title>
+    <meta name="description" content={preview.description} />
     <meta name="robots" content="noindex" />
-    {homes.map((home) => <link rel="alternate" hreflang={home.locale} href={home.href} />)}
-    <link rel="alternate" hreflang="x-default" href={fallback} />
+    {homes.map((home) => <link rel="alternate" hreflang={home.locale} href={absolute(home.href)} />)}
+    <link rel="alternate" hreflang="x-default" href={absolute(fallback)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:site_name" content="Paymap" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={preview.title} />
+    <meta property="og:description" content={preview.description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={String(SHARE_CARD_WIDTH)} />
+    <meta property="og:image:height" content={String(SHARE_CARD_HEIGHT)} />
+    <meta property="og:image:alt" content={preview.title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={preview.title} />
+    <meta name="twitter:description" content={preview.description} />
+    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={preview.title} />
+
     <script is:inline define:vars={{ locales: LOCALES, fallback }}>
       const wanted = (navigator.languages ?? [navigator.language]).map((tag) => tag.slice(0, 2).toLowerCase());
       const found = wanted.find((code) => locales.includes(code));

@@ -4,20 +4,23 @@ import CoverageList from '../CoverageList.astro';
 import EmptySection from './EmptySection.astro';
 import FactList from '../FactList.astro';
 import FeeTable from '../FeeTable.astro';
+import IdentityBadges from './IdentityBadges.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
 import SourceRecap from '../SourceRecap.astro';
 import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
-import { catalogueStrings, dataText, localePath, providerStrings } from '../../i18n/translate';
+import { dataText, localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
 import { integrationFacts, onboardingFacts, operationsFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
+import { disputedCountries, settlementFacts } from '../../lib/site-settlements';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { correctionUrl, experienceUrl } from '../../lib/form-links';
 import { ownRegulators } from '../../lib/own-licences';
-import { breadcrumbData } from '../../lib/structured-data';
+import { providerDescription } from '../../lib/provider-description';
+import { breadcrumbData, providerData } from '../../lib/structured-data';
 import type { Lookups } from '../../lib/site-types';
 
 /** A provider sheet, in the language of `locale`. */
@@ -30,33 +33,45 @@ interface Props {
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
+const logoPath = lookups.marks.get(provider.slug);
 const structuredData = [
   breadcrumbData([
-    { name: catalogueStrings(locale).home, url: absolute('/') },
+    { name: 'Paymap', url: absolute('/') },
     { name: strings.providers, url: absolute('/providers') },
     { name: provider.name, url: absolute(`/providers/${provider.slug}`) },
   ]),
+  providerData(
+    {
+      name: provider.name,
+      website: provider.website,
+      description: provider.summary === undefined ? undefined : dataText(locale, provider.summary),
+      logo: logoPath === undefined ? undefined : new URL(logoPath, Astro.site).href,
+    },
+    absolute(`/providers/${provider.slug}`),
+  ),
 ];
-const families = catalogueStrings(locale).families;
 const mark = lookups.marks.get(provider.slug);
 const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
 const onboarding = onboardingFacts(provider, strings);
 const operations = operationsFacts(provider, strings);
+const settlements = settlementFacts(provider, strings);
+const disputes = disputedCountries(provider, strings).map((place) => (place === '' ? strings.settlements.noCountry : place));
 const empty = {
   coverage: provider.coverage.length + provider.capabilities.length === 0,
   fees: provider.fees.length === 0,
+  settlements: settlements.length === 0,
   onboarding: onboarding.every((fact) => fact.value === null),
   operations: operations.every((fact) => fact.value === null),
   integration: transparency.every((fact) => fact.value === null),
   licences: provider.licences.length + provider.not_found_in.length === 0,
 };
 const sourceKeys = sectionSourceKeys(provider, onboarding, operations, transparency);
-const sections = (['coverage', 'fees', 'onboarding', 'operations', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
+const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations', 'integration', 'licences'] as const).map((id) => ({ id, title: strings.sections[id] }));
 ---
 
-<Layout title={strings.title(provider.name)} structuredData={structuredData} description={provider.summary === undefined ? strings.descriptionFallback(provider.name) : dataText(locale, provider.summary)}>
+<Layout title={strings.title(provider.name)} structuredData={structuredData} description={providerDescription(locale, provider)}>
   <div class="wrap">
     <nav class="crumbs label" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
 
@@ -73,7 +88,7 @@ const sections = (['coverage', 'fees', 'onboarding', 'operations', 'integration'
           <h1>{provider.name}</h1>
           {regulators.map((regulator) => <LicenceSeal locale={locale} regulator={regulator} name={lookups.regulators.get(regulator)} size={22} />)}
         </div>
-        <p class="muted">{provider.families.map((family) => families[family].one).join(' · ')}</p>
+        <IdentityBadges locale={locale} provider={provider} />
         <p class="identity-meta">
           <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
           {
@@ -104,6 +119,21 @@ const sections = (['coverage', 'fees', 'onboarding', 'operations', 'integration'
       <h2>{strings.sections.fees}</h2>
       {empty.fees ? <EmptySection locale={locale} providerName={provider.name} section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.fees} />
+    </section>
+    <section id="settlements" class="card">
+      <h2>{strings.sections.settlements}</h2>
+      {
+        empty.settlements ? (
+          <EmptySection locale={locale} providerName={provider.name} section={strings.sections.settlements} />
+        ) : (
+          <>
+            <p class="muted section-sub">{strings.settlements.intro}</p>
+            {disputes.length > 0 && <p class="section-sub settlement-dispute">{strings.settlements.contradiction(disputes.join(', '))}</p>}
+            <FactList locale={locale} facts={settlements} />
+          </>
+        )
+      }
+      <SourceRecap locale={locale} provider={provider} keys={sourceKeys.settlements} />
     </section>
     <section id="onboarding" class="card">
       <h2>{strings.sections.onboarding}</h2>
@@ -170,6 +200,7 @@ const sections = (['coverage', 'fees', 'onboarding', 'operations', 'integration'
   section.card { margin-top: 16px; scroll-margin-top: 88px; }
   section.card h2 { font-size: 30px; margin-bottom: 8px; }
   .section-sub { margin: 0 0 8px; }
+  .settlement-dispute { padding: 8px 12px; border-radius: 12px; background: var(--safran-50); color: var(--safran-text); font-size: 14px; }
 
   @media (max-width: 640px) {
     .identity { padding: 20px; gap: 16px; }

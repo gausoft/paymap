@@ -2,6 +2,9 @@ import { CATALOGUE_EN } from './catalogue-en';
 import { CATALOGUE_FR } from './catalogue-fr';
 import type { CatalogueStrings } from './catalogue-types';
 import { DATA_FR } from './data-fr';
+import { GLOSSARY_EN } from './glossary-en';
+import { GLOSSARY_FR } from './glossary-fr';
+import type { GlossaryStrings } from './glossary-types';
 import { HOME_EN } from './home-en';
 import { HOME_FR } from './home-fr';
 import type { HomeStrings } from './home-types';
@@ -16,6 +19,7 @@ import type { UiStrings } from './ui-types';
 const DICTIONARIES: Record<Locale, UiStrings> = { en: UI_EN, fr: UI_FR };
 const HOME: Record<Locale, HomeStrings> = { en: HOME_EN, fr: HOME_FR };
 const CATALOGUE: Record<Locale, CatalogueStrings> = { en: CATALOGUE_EN, fr: CATALOGUE_FR };
+const GLOSSARY: Record<Locale, GlossaryStrings> = { en: GLOSSARY_EN, fr: GLOSSARY_FR };
 const PROVIDER: Record<Locale, ProviderStrings> = { en: PROVIDER_EN, fr: PROVIDER_FR };
 
 /** Interface strings for a locale. */
@@ -31,6 +35,11 @@ export function homeStrings(locale: Locale): HomeStrings {
 /** Catalogue page strings for a locale. */
 export function catalogueStrings(locale: Locale): CatalogueStrings {
   return CATALOGUE[locale];
+}
+
+/** Glossary page strings for a locale. */
+export function glossaryStrings(locale: Locale): GlossaryStrings {
+  return GLOSSARY[locale];
 }
 
 /** Provider sheet strings for a locale. */

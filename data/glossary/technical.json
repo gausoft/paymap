@@ -1,0 +1,247 @@
+{
+  "id": "technical",
+  "order": 5,
+  "tone": "technical",
+  "name": {
+    "en": "The technical side",
+    "fr": "La technique"
+  },
+  "terms": [
+    {
+      "id": "api",
+      "icon": "code",
+      "en": {
+        "name": "API",
+        "definition": "The door through which your software talks to the provider’s.",
+        "example": "your site requests a payment with no human involved."
+      },
+      "fr": {
+        "name": "API",
+        "definition": "La porte par laquelle votre logiciel parle à celui du prestataire.",
+        "example": "votre site demande un paiement sans intervention humaine."
+      },
+      "keywords": [
+        "rest",
+        "endpoint"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "api-key",
+      "icon": "key",
+      "en": {
+        "name": "API key",
+        "definition": "The secret code that identifies your account with each request. It is never placed in an app or a public page.",
+        "example": "a test key to try, a live key to collect."
+      },
+      "fr": {
+        "name": "Clé API",
+        "alias": "API key",
+        "definition": "Le code secret qui identifie votre compte à chaque demande. Il ne se met jamais dans une application ou une page publique.",
+        "example": "une clé de test pour essayer, une clé de production pour encaisser."
+      },
+      "keywords": [
+        "secret",
+        "token",
+        "jeton",
+        "live",
+        "production"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "sandbox",
+      "icon": "flask",
+      "en": {
+        "name": "Test mode",
+        "alias": "sandbox",
+        "definition": "A trial environment with fake money.",
+        "example": "checking a successful and a declined payment before opening to the public."
+      },
+      "fr": {
+        "name": "Mode test",
+        "alias": "sandbox",
+        "definition": "Un environnement d’essai avec de l’argent fictif.",
+        "example": "vérifier un paiement réussi et un paiement refusé avant d’ouvrir au public."
+      },
+      "keywords": [
+        "bac à sable"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "webhook",
+      "icon": "bell",
+      "en": {
+        "name": "Payment notification",
+        "alias": "webhook",
+        "definition": "The message the provider sends to your system when the status of a payment changes.",
+        "example": "the order becomes “paid” as soon as the message arrives."
+      },
+      "fr": {
+        "name": "Notification de paiement",
+        "alias": "webhook",
+        "definition": "Le message que le prestataire envoie à votre système quand le statut d’un paiement change.",
+        "example": "la commande passe à « payée » dès la réception du message."
+      },
+      "keywords": [
+        "callback",
+        "ipn"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "webhook-signature",
+      "icon": "pen",
+      "en": {
+        "name": "Notification signature",
+        "alias": "webhook signature",
+        "definition": "A proof attached to the notification that lets your system check it really comes from the provider.",
+        "example": "a message with a wrong signature is ignored."
+      },
+      "fr": {
+        "name": "Signature de notification",
+        "alias": "signature de webhook",
+        "definition": "Une preuve jointe à la notification qui permet à votre système de vérifier qu’elle vient bien du prestataire.",
+        "example": "un message dont la signature est fausse est ignoré."
+      },
+      "keywords": [
+        "hmac"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "idempotency",
+      "icon": "repeat",
+      "en": {
+        "name": "Idempotency",
+        "definition": "A request sent twice with the same key counts only once, so a retry does not charge the customer again.",
+        "example": "the connection drops, your site tries again without paying twice."
+      },
+      "fr": {
+        "name": "Idempotence",
+        "alias": "idempotency",
+        "definition": "Une demande envoyée deux fois avec la même clé ne compte qu’une fois, pour qu’une nouvelle tentative ne débite pas le client à nouveau.",
+        "example": "la connexion coupe, votre site réessaie sans payer deux fois."
+      },
+      "keywords": [
+        "double",
+        "retry"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "sdk",
+      "icon": "box",
+      "en": {
+        "name": "SDK",
+        "alias": "library",
+        "definition": "Ready-made code a provider publishes so developers connect faster in their language.",
+        "example": "a PHP or Flutter package."
+      },
+      "fr": {
+        "name": "SDK",
+        "alias": "bibliothèque",
+        "definition": "Du code prêt à l’emploi que le prestataire publie pour que les développeurs se branchent plus vite dans leur langage.",
+        "example": "un paquet PHP ou Flutter."
+      },
+      "keywords": [
+        "library",
+        "plugin",
+        "extension"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "hosted-checkout",
+      "icon": "window",
+      "en": {
+        "name": "Hosted payment page",
+        "alias": "checkout",
+        "definition": "A payment page run by the provider. The customer pays there, then returns to your site.",
+        "example": "the “Pay” button opens the provider’s page."
+      },
+      "fr": {
+        "name": "Page de paiement hébergée",
+        "alias": "checkout",
+        "definition": "Une page de paiement gérée par le prestataire. Le client y paie, puis revient sur votre site.",
+        "example": "le bouton « Payer » ouvre la page du prestataire."
+      },
+      "keywords": [
+        "redirect",
+        "redirection"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "3-d-secure",
+      "icon": "shield",
+      "en": {
+        "name": "3-D Secure",
+        "alias": "3DS",
+        "definition": "A step that lets the bank that issued the card check the customer during an online payment.",
+        "example": "the customer confirms with a code or in their bank’s app."
+      },
+      "fr": {
+        "name": "3-D Secure",
+        "alias": "3DS",
+        "definition": "Une étape qui permet à la banque émettrice de la carte de vérifier le client pendant un paiement en ligne.",
+        "example": "le client confirme avec un code ou dans l’application de sa banque."
+      },
+      "keywords": [
+        "otp",
+        "authentication",
+        "authentification"
+      ],
+      "sources": [
+        {
+          "url": "https://www.emvco.com/emv-technologies/3-d-secure/",
+          "observed_at": "2026-12-03"
+        }
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "reconciliation",
+      "icon": "check",
+      "en": {
+        "name": "Reconciliation",
+        "definition": "Comparing your orders with what the provider collected and settled, to spot any difference.",
+        "example": "an order marked paid that does not appear in the provider’s statement."
+      },
+      "fr": {
+        "name": "Rapprochement",
+        "alias": "réconciliation",
+        "definition": "Comparer vos commandes avec ce que le prestataire a encaissé et reversé, pour repérer les écarts.",
+        "example": "une commande notée payée qui n’apparaît pas dans le relevé du prestataire."
+      },
+      "keywords": [
+        "comptabilité",
+        "accounting"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "status-page",
+      "icon": "pulse",
+      "en": {
+        "name": "Status page",
+        "definition": "A public page where the provider says whether its service works and lists its incidents.",
+        "example": "checking whether an outage comes from the provider or from your site."
+      },
+      "fr": {
+        "name": "Page d’état",
+        "alias": "status page",
+        "definition": "Une page publique où le prestataire indique si son service fonctionne et liste ses incidents.",
+        "example": "vérifier si une panne vient du prestataire ou de votre site."
+      },
+      "keywords": [
+        "uptime",
+        "incident",
+        "panne",
+        "outage"
+      ],
+      "updated_at": "2026-12-03"
+    }
+  ]
+}

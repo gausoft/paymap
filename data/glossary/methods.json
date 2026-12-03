@@ -1,0 +1,167 @@
+{
+  "id": "methods",
+  "order": 2,
+  "tone": "methods",
+  "name": {
+    "en": "Payment methods",
+    "fr": "Les moyens de paiement"
+  },
+  "terms": [
+    {
+      "id": "mobile-money",
+      "icon": "phone",
+      "en": {
+        "name": "Mobile money",
+        "definition": "Money held on an account tied to a phone number. The customer approves the payment on their phone, often with a secret code.",
+        "example": "paying for a purchase with MTN MoMo, Moov Money or Orange Money."
+      },
+      "fr": {
+        "name": "Mobile money",
+        "alias": "argent mobile",
+        "definition": "De l’argent gardé sur un compte lié à un numéro de téléphone. Le client approuve le paiement sur son téléphone, souvent avec un code secret.",
+        "example": "régler un achat avec MTN MoMo, Moov Money ou Orange Money."
+      },
+      "keywords": [
+        "momo",
+        "flooz",
+        "mixx",
+        "wave",
+        "tmoney"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "card",
+      "icon": "card",
+      "en": {
+        "name": "Local or international card",
+        "definition": "A card issued in the merchant’s country is called local, one issued elsewhere international. Some providers add a regional rate for cards of the same monetary union. The fee often changes with the origin.",
+        "example": "the same purchase costs the merchant more with a foreign Visa card."
+      },
+      "fr": {
+        "name": "Carte locale ou internationale",
+        "definition": "Une carte émise dans le pays du marchand est dite locale, une carte émise ailleurs internationale. Certains prestataires ajoutent un tarif régional pour les cartes d’une même union monétaire. Les frais changent souvent selon l’origine.",
+        "example": "le même achat coûte plus cher au marchand avec une carte Visa étrangère."
+      },
+      "keywords": [
+        "visa",
+        "mastercard",
+        "credit",
+        "debit",
+        "bancaire",
+        "régionale",
+        "regional"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "bank-transfer",
+      "icon": "to-bank",
+      "en": {
+        "name": "Bank transfer",
+        "definition": "The customer sends money from their bank account to an account number given at the time of payment.",
+        "example": "a company pays an invoice from its bank."
+      },
+      "fr": {
+        "name": "Virement bancaire",
+        "alias": "bank transfer",
+        "definition": "Le client envoie de l’argent depuis son compte bancaire vers un numéro de compte indiqué au moment de payer.",
+        "example": "une entreprise règle une facture depuis sa banque."
+      },
+      "keywords": [
+        "iban",
+        "rib"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "direct-debit",
+      "icon": "calendar",
+      "en": {
+        "name": "Direct debit",
+        "definition": "The customer authorises the merchant once to take payments from their account.",
+        "example": "a subscription taken every month without a new approval."
+      },
+      "fr": {
+        "name": "Prélèvement",
+        "alias": "direct debit",
+        "definition": "Le client autorise une fois le marchand à prélever des paiements sur son compte.",
+        "example": "un abonnement prélevé chaque mois sans nouvelle validation."
+      },
+      "keywords": [
+        "abonnement",
+        "recurring",
+        "récurrent",
+        "mandat"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "virtual-account",
+      "icon": "hash",
+      "en": {
+        "name": "Virtual account",
+        "definition": "A bank account number created for one customer or one payment, so the merchant knows who paid.",
+        "example": "each order shows its own account number."
+      },
+      "fr": {
+        "name": "Compte virtuel",
+        "alias": "virtual account",
+        "definition": "Un numéro de compte bancaire créé pour un client ou un paiement, pour que le marchand sache qui a payé.",
+        "example": "chaque commande affiche son propre numéro de compte."
+      },
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "ussd",
+      "icon": "phone",
+      "en": {
+        "name": "USSD",
+        "alias": "short code",
+        "definition": "A menu opened by dialling a short code starting with * and ending with #, with no internet and no smartphone.",
+        "example": "dialling a code to approve a payment from a basic phone."
+      },
+      "fr": {
+        "name": "USSD",
+        "alias": "code court",
+        "definition": "Un menu ouvert en composant un code court qui commence par * et finit par #, sans internet ni smartphone.",
+        "example": "composer un code pour approuver un paiement depuis un téléphone simple."
+      },
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "qr-code",
+      "icon": "qr",
+      "en": {
+        "name": "QR code",
+        "definition": "A square image the customer scans with their app to pay without typing a number.",
+        "example": "a customer scans the code shown at a shop counter."
+      },
+      "fr": {
+        "name": "QR code",
+        "definition": "Une image carrée que le client scanne avec son application pour payer sans saisir de numéro.",
+        "example": "un client scanne le code affiché au comptoir d’une boutique."
+      },
+      "keywords": [
+        "scan"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "payment-link",
+      "icon": "link",
+      "en": {
+        "name": "Payment link",
+        "definition": "A web address to share that opens a page ready to be paid, with no website needed.",
+        "example": "a seller sends the link on WhatsApp."
+      },
+      "fr": {
+        "name": "Lien de paiement",
+        "alias": "payment link",
+        "definition": "Une adresse web à partager qui ouvre une page prête à payer, sans avoir de site.",
+        "example": "une vendeuse envoie le lien sur WhatsApp."
+      },
+      "updated_at": "2026-12-03"
+    }
+  ]
+}

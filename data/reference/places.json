@@ -1,0 +1,21 @@
+[
+  {"country": "BF", "aliases": ["Ouagadougou", "Bobo-Dioulasso"]},
+  {"country": "BJ", "aliases": ["Cotonou", "Porto-Novo"]},
+  {"country": "CD", "aliases": ["RDC", "DRC", "RD Congo", "DR Congo", "Congo Kinshasa", "Kinshasa", "Lubumbashi"]},
+  {"country": "CG", "aliases": ["Congo Brazzaville", "Brazzaville", "Pointe-Noire"]},
+  {"country": "CI", "aliases": ["Abidjan", "Yamoussoukro", "RCI"]},
+  {"country": "CM", "aliases": ["Douala", "Yaoundé"]},
+  {"country": "GA", "aliases": ["Libreville"]},
+  {"country": "GH", "aliases": ["Accra", "Kumasi"]},
+  {"country": "KE", "aliases": ["Nairobi", "Mombasa"]},
+  {"country": "ML", "aliases": ["Bamako"]},
+  {"country": "NE", "aliases": ["Niamey"]},
+  {"country": "NG", "aliases": ["Lagos", "Abuja"]},
+  {"country": "RW", "aliases": ["Kigali"]},
+  {"country": "SN", "aliases": ["Dakar"]},
+  {"country": "TD", "aliases": ["N'Djamena"]},
+  {"country": "TG", "aliases": ["Lomé"]},
+  {"country": "TZ", "aliases": ["Dar es Salaam", "Dodoma"]},
+  {"country": "UG", "aliases": ["Kampala"]},
+  {"country": "ZA", "aliases": ["Johannesburg", "Le Cap", "Cape Town", "Pretoria"]}
+]

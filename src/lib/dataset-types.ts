@@ -1,5 +1,6 @@
+import type { GlossaryGroup } from '../schema/glossary';
 import type { BrandLogo, Logo, MethodLogo } from '../schema/logo';
-import type { Brand, Country, Currency, Regulator } from '../schema/reference';
+import type { Brand, Country, Currency, Place, Regulator } from '../schema/reference';
 import type { Register } from '../schema/register';
 import type { Provider } from '../schema/provider';
 
@@ -14,9 +15,16 @@ export interface RegisterFile {
   register: Register;
 }
 
+/** A section of the glossary and the file it was read from. */
+export interface GlossaryFile {
+  file: string;
+  group: GlossaryGroup;
+}
+
 export interface Dataset {
   providers: ProviderFile[];
   countries: Country[];
+  places: Place[];
   currencies: Currency[];
   brands: Brand[];
   regulators: Regulator[];
@@ -24,6 +32,8 @@ export interface Dataset {
   logos: Logo[];
   brandLogos: BrandLogo[];
   methodLogos: MethodLogo[];
+  /** Sections of the glossary, in page order. */
+  glossary: GlossaryFile[];
 }
 
 export interface Issue {

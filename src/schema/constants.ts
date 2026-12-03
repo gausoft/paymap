@@ -81,6 +81,18 @@ export const SIGNUP_ROUTES = ['online', 'on_request'] as const;
 /** `shared_secret`: a static secret echoed in a header, not a signature of the payload. */
 export const WEBHOOK_SIGNATURES = ['hmac', 'asymmetric', 'shared_secret', 'ip_allowlist', 'none'] as const;
 
+/**
+ * Where collected money becomes the merchant's: `balance` is the merchant's account with the
+ * provider, the others are accounts the merchant holds elsewhere; `any` when the source names none.
+ */
+export const SETTLEMENT_DESTINATIONS = ['balance', 'mobile_money', 'bank_account', 'any'] as const;
+
+/** `on_request`: the merchant asks for a withdrawal; `automatic`: the provider sends it on its own. */
+export const SETTLEMENT_TRIGGERS = ['automatic', 'on_request'] as const;
+
+/** `business_hours`: working hours, whose length per day the sources do not state. */
+export const DELAY_UNITS = ['minutes', 'hours', 'business_hours', 'days', 'business_days'] as const;
+
 export const INCIDENT_TYPES = ['outage', 'fraud', 'breach', 'sanction', 'payout_delay'] as const;
 
 export const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -103,3 +115,47 @@ export const BRAND_LOGO_FILE = /^logos\/brands\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg
 
 /** `logos/methods/<kind>-<variant>.<ext>`, the kind spelt with hyphens, same formats. */
 export const METHOD_LOGO_FILE = /^logos\/methods\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|webp|jpg)$/;
+
+/** Icons a glossary term can show, drawn in `src/lib/glossary-look.ts`. */
+export const GLOSSARY_ICONS = [
+  'bank',
+  'bell',
+  'box',
+  'calendar',
+  'card',
+  'cash',
+  'check',
+  'code',
+  'coins',
+  'dispute',
+  'download',
+  'flask',
+  'globe',
+  'hash',
+  'id-card',
+  'key',
+  'link',
+  'lock',
+  'pen',
+  'percent',
+  'phone',
+  'pulse',
+  'qr',
+  'repeat',
+  'seal',
+  'search',
+  'shield',
+  'shop',
+  'stack',
+  'to-bank',
+  'undo',
+  'upload',
+  'window',
+] as const;
+
+export type GlossaryIcon = (typeof GLOSSARY_ICONS)[number];
+
+/** Colours of a glossary section. */
+export const GLOSSARY_TONES = ['money', 'methods', 'actors', 'rules', 'technical'] as const;
+
+export type GlossaryTone = (typeof GLOSSARY_TONES)[number];

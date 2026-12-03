@@ -47,6 +47,8 @@ export function selectSite(dataset: Dataset): SiteData {
     countriesInScope: dataset.countries.length,
     scope: dataset.countries.map((country) => country.code),
     lookups: lookups(dataset),
+    glossary: dataset.glossary.map(({ group }) => group),
+    reference: { countries: dataset.countries, places: dataset.places, brands: dataset.brands, regulators: dataset.regulators },
   };
 }
 

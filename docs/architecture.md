@@ -7,12 +7,14 @@ Status: living document. Settled decisions are in `adr/`.
 ```
 data/
   providers/<slug>.json   one file per provider, every claim sourced
-  reference/              countries, currencies, regulators, payment brands
+  reference/              countries, places, currencies, regulators, payment brands
+  glossary/               terms of the glossary page, one file per section
   registers/              official registers, extracted from the source PDF
   LICENSE                 CC BY-SA 4.0
 src/
   schema/                 zod schemas: the single definition of valid data
   lib/                    loading and cross-file checks
+  search/                 site search: declarations, index, query reading, window
   pages/                  static site
 scripts/validate-data.ts  runs every check, used by CI
 tests/                    vitest
@@ -21,6 +23,19 @@ tests/                    vitest
 
 The site is a static build of `data/`. Only `verified` records are published;
 drafts stay in the repository until a maintainer checks them.
+
+## Search
+
+The search window runs in the browser on one JSON file per language, built
+from the same data as the pages. To make something a sheet states searchable,
+add an entry to `src/search/features.ts`: its words, its section and a test on
+the record. Languages of official SDKs, currencies and regulators are read from
+the records and need no declaration.
+
+A method or a currency is matched in the country it is stated for. Unknown is
+never a yes, and "without X" is not answered: a silent sheet states nothing.
+`reference/places.json` holds other names of a country (cities, acronyms). It
+only helps a search understand a word; it asserts nothing about a provider.
 
 ## How a contribution becomes a published fact
 
@@ -64,13 +79,24 @@ A provider belongs to one or more families:
   amount, cap, minimum, tiers, VAT, payer, plan. A rate a standard
   online payment does not pay is marked `restricted_to` (`in_person`,
   `merchant_app`, `segment`) and left out of the home fee card.
+- **settlements**: how long collected money takes to reach the merchant, per
+  destination (mobile money, bank account) and country when the source names
+  one, automatic or on request. One entry per statement: a provider whose
+  pages disagree keeps both.
 - **integration**: public docs, test mode, webhook signature, official SDKs,
   public pricing, status page.
 - **onboarding**: individuals allowed, documents, delay, deposit.
-- **operations**: time to receive funds, amount limits per payment,
-  recurring payments, e-commerce plugins, what a payout needs, activities
+- **operations**: amount limits per payment, recurring payments, e-commerce plugins, what a payout needs, activities
   the terms refuse.
 - **incidents**: dated and sourced outages, breaches, sanctions.
+
+## Glossary
+
+One file per section in `data/glossary/`, in English and French side by side.
+A definition is editorial, but one that states facts about a named
+institution or standard gives its `sources`. A term's `id` is its public
+anchor: it never changes. Search reads names in both languages, `keywords`,
+then definitions.
 
 ## Transparency index
 

@@ -1,7 +1,9 @@
 import { LOCALES, type Locale } from '../i18n/locales';
-import { catalogueStrings, dataText, homeStrings, providerStrings, ui } from '../i18n/translate';
+import { catalogueStrings, dataText, glossaryStrings, homeStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import type { ShareCardPage } from './share-card-types';
+import { shorten } from './shorten';
+import { activeCountries } from './site-countries';
 import type { SiteData } from './site-types';
 
 /** Size recommended by the major social networks for a large link preview. */
@@ -11,11 +13,17 @@ export const SHARE_CARD_HEIGHT = 630;
 /** Longest detail line before it is cut, so it stays on three lines of the image. */
 export const DETAIL_MAX = 150;
 
-/** One preview image per indexed page: each home, each list of providers, each provider sheet. */
+/**
+ * One preview image per indexed page: each list, each provider sheet. The home pages are
+ * the exception: their preview is a capture of the home itself, kept in `public/og/`.
+ */
 export function shareCardPages(site: SiteData): ShareCardPage[] {
+  const countryCount = activeCountries(site.published).length;
+
   return LOCALES.flatMap((locale) => [
-    homeCard(locale),
     catalogueCard(locale, site.published.length),
+    countriesCard(locale, countryCount),
+    glossaryCard(locale),
     ...site.published.map((provider) => providerCard(locale, provider, site)),
   ]);
 }
@@ -25,15 +33,6 @@ export function shareImagePath(pathname: string): string {
   return `/og${pathname.replace(/\/$/, '')}.png`;
 }
 
-function homeCard(locale: Locale): ShareCardPage {
-  const home = homeStrings(locale);
-
-  return {
-    path: locale,
-    card: { locale, eyebrow: 'paymap.africa', title: `${home.hero.lead} ${home.hero.accent}`, detail: home.hero.sub },
-  };
-}
-
 function catalogueCard(locale: Locale, count: number): ShareCardPage {
   const catalogue = catalogueStrings(locale);
 
@@ -41,6 +40,21 @@ function catalogueCard(locale: Locale, count: number): ShareCardPage {
     path: `${locale}/providers`,
     card: { locale, eyebrow: catalogue.eyebrow, title: catalogue.heading, detail: `${ui(locale).search.found[count === 1 ? 'one' : 'other'].replace('{count}', String(count))} · ${catalogue.intro}` },
   };
+}
+
+function countriesCard(locale: Locale, count: number): ShareCardPage {
+  const page = homeStrings(locale).countries.page;
+
+  return {
+    path: `${locale}/countries`,
+    card: { locale, eyebrow: page.eyebrow, title: page.heading, detail: shorten(`${ui(locale).search.countries(count)} · ${page.intro}`, DETAIL_MAX) },
+  };
+}
+
+function glossaryCard(locale: Locale): ShareCardPage {
+  const t = glossaryStrings(locale);
+
+  return { path: `${locale}/glossary`, card: { locale, eyebrow: t.eyebrow, title: t.heading, detail: shorten(t.intro, DETAIL_MAX) } };
 }
 
 function providerCard(locale: Locale, provider: Provider, site: SiteData): ShareCardPage {
@@ -54,20 +68,8 @@ function providerCard(locale: Locale, provider: Provider, site: SiteData): Share
       locale,
       eyebrow: ui(locale).search.countries(countries),
       title: provider.name,
-      detail: shorten(summary),
+      detail: shorten(summary, DETAIL_MAX),
       ...(logo === undefined ? {} : { logo }),
     },
   };
-}
-
-/** Cuts a long text at a word boundary and marks the cut. */
-function shorten(text: string): string {
-  if (text.length <= DETAIL_MAX) {
-    return text;
-  }
-
-  const space = text.lastIndexOf(' ', DETAIL_MAX);
-  const cut = space > 0 ? space : DETAIL_MAX;
-
-  return `${text.slice(0, cut).replace(/[,.;:]$/, '')}…`;
 }

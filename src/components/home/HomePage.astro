@@ -3,7 +3,7 @@ import type { Locale } from '../../i18n/locales';
 import { homeStrings, localePath } from '../../i18n/translate';
 import { activeCountries } from '../../lib/site-countries';
 import { currentSite } from '../../lib/site-data';
-import { websiteData } from '../../lib/structured-data';
+import { organizationData, websiteData } from '../../lib/structured-data';
 import Layout from '../Layout.astro';
 import Band from './Band.astro';
 import HomeCountries from './HomeCountries.astro';
@@ -21,7 +21,7 @@ const { locale } = Astro.props;
 const t = homeStrings(locale);
 const site = currentSite();
 const countries = activeCountries(site.published);
-const structuredData = [websiteData(locale, new URL(localePath(locale, '/'), Astro.site).href, t.description)];
+const structuredData = [organizationData(), websiteData(locale, new URL(localePath(locale, '/'), Astro.site).href, t.description)];
 ---
 
 <Layout title={t.title} description={t.description} structuredData={structuredData} flush>

@@ -42,6 +42,7 @@ export const CLAIMS: Array<{ name: string; overrides: Record<string, unknown> }>
     },
   },
   { name: 'fee', overrides: { fees: [FEE] } },
+  { name: 'settlement', overrides: { settlements: [{ country: 'TG', destination: 'bank_account', min: 1, max: 2, unit: 'business_days', source: 'evidence' }] } },
   { name: 'integration fact', overrides: { integration: { sandbox: { value: 'self_serve', source: 'evidence' } } } },
   { name: 'onboarding fact', overrides: { onboarding: { days: { value: { min: 1, max: 5 }, source: 'evidence' } } } },
   { name: 'headquarters', overrides: { headquarters: { value: 'TG', source: 'evidence' } } },
@@ -54,6 +55,7 @@ export const REFERENCE_DATA: Omit<Dataset, 'providers' | 'registers'> = {
     { code: 'TG', name_en: 'Togo', name_fr: 'Togo', region: 'west', currency: 'XOF' },
     { code: 'CM', name_en: 'Cameroon', name_fr: 'Cameroun', region: 'central', currency: 'XAF' },
   ],
+  places: [{ country: 'TG', aliases: ['Lomé'] }],
   currencies: [
     { code: 'XOF', name: 'West African CFA franc' },
     { code: 'XAF', name: 'Central African CFA franc' },
@@ -66,6 +68,7 @@ export const REFERENCE_DATA: Omit<Dataset, 'providers' | 'registers'> = {
   logos: [],
   brandLogos: [],
   methodLogos: [],
+  glossary: [],
 };
 
 export const REGISTER: RegisterFile = {

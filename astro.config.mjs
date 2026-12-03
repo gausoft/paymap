@@ -4,6 +4,8 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
 import { localizedNotFound } from './scripts/localized-not-found.mjs';
+import { dataRoot as currentDataRoot, loadSite } from './src/lib/site-data';
+import { lastmodByUrl } from './src/lib/sitemap-lastmod';
 
 /** Logos are checked under the data root, so the site serves the static files of that same root. */
 const dataRoot = process.env.PAYMAP_DATA_ROOT;
@@ -12,6 +14,10 @@ const site = 'https://paymap.africa';
 
 /** The bare address only picks a language and is not indexed, so it stays out of the sitemap. */
 const isLanguagePicker = (page) => page === `${site}/`;
+
+/** Dates come from the records, never from the build time: a page without a record date has no lastmod. */
+const { published, glossary } = loadSite(currentDataRoot());
+const lastmods = lastmodByUrl(site, ['en', 'fr'], published, glossary);
 
 export default defineConfig({
   site,
@@ -26,6 +32,11 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !isLanguagePicker(page),
+      serialize: (item) => {
+        const lastmod = lastmods.get(item.url);
+
+        return lastmod === undefined ? item : { ...item, lastmod };
+      },
       i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
     }),
     localizedNotFound(),

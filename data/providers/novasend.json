@@ -1,0 +1,920 @@
+{
+  "slug": "novasend",
+  "name": "NovaSend",
+  "status": "verified",
+  "verified_at": "2026-12-02",
+  "families": [
+    "aggregator"
+  ],
+  "website": "https://novasend.app",
+  "headquarters": {
+    "value": "CI",
+    "source": "legal-ci"
+  },
+  "summary": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.",
+  "sources": {
+    "home-ci": {
+      "url": "https://novasend.app/ci",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161115/https://novasend.app/ci",
+      "note": "Says funds are handled with banks and operators licensed in the UMOA zone, naming none. Gives bank payout within 24 hours, where the pricing page gives 72."
+    },
+    "home-cm": {
+      "url": "https://novasend.app/cm",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161422/https://novasend.app/cm",
+      "note": "Says funds are handled with banks and operators licensed in the CEMAC zone, naming none. Gives bank payout within 24 hours, where the pricing page gives 72."
+    },
+    "home-rdc": {
+      "url": "https://novasend.app/rdc",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161930/https://novasend.app/rdc"
+    },
+    "pricing-ci": {
+      "url": "https://novasend.app/ci/tarifs",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161301/https://novasend.app/ci/tarifs",
+      "note": "Rates depend on the monthly volume of each product and include mobile money operator fees. Does not say whether tax is included."
+    },
+    "pricing-cm": {
+      "url": "https://novasend.app/cm/tarifs",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161735/https://novasend.app/cm/tarifs",
+      "note": "Rates depend on the monthly volume of each product and include mobile money operator fees. An example for individuals quotes 2.5%, with no matching offer on the page: not recorded."
+    },
+    "pricing-rdc": {
+      "url": "https://novasend.app/rdc/tarifs",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202162042/https://novasend.app/rdc/tarifs",
+      "note": "Each slice of monthly volume is charged at its own tier rate. Same rates in CDF and USD, mobile money operator fees included."
+    },
+    "legal-ci": {
+      "url": "https://novasend.app/ci/mentions-legales",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161227/https://novasend.app/ci/mentions-legales",
+      "note": "Operated by AROAPP, a public limited company registered in Abidjan, Cote d'Ivoire."
+    },
+    "terms-ci": {
+      "url": "https://novasend.app/ci/cgu",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161155/https://novasend.app/ci/cgu",
+      "note": "AROAPP runs the technical platform with licensed e-money issuers and aggregators it does not name. States PCI DSS compliance on a SecurityMetrics self-assessment, as of 2025-12-16."
+    },
+    "terms-cm": {
+      "url": "https://novasend.app/cm/cgu",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161536/https://novasend.app/cm/cgu",
+      "note": "Operated by MOON SARLU, Douala, an aggregator of digital payment services holding a value-added services declaration receipt from the telecom regulator (ART), 2025-09-12. States fees include all taxes, and that fees charged by partners (mobile operators, banks, e-money institutions) may be added."
+    },
+    "terms-rdc": {
+      "url": "https://novasend.app/rdc/cgu",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202162008/https://novasend.app/rdc/cgu",
+      "note": "Operated by MOON RDC SARLU, Kinshasa. Funds are held by a partner e-money institution licensed by the central bank (BCC), not named."
+    },
+    "developers": {
+      "url": "https://novasend.app/developpeurs",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161812/https://novasend.app/developpeurs",
+      "note": "REST API, webhooks, SDKs, WooCommerce and PrestaShop plugins, free sandbox account. Lists a PHP SDK that the docs mark as not yet published."
+    },
+    "docs-intro": {
+      "url": "https://docs.novasend.app/fr/docs/introduction",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161039/https://docs.novasend.app/fr/docs/introduction",
+      "note": "Operator codes and amount limits cover Cote d'Ivoire and Cameroon only. Payin from 500 to 2,000,000 FCFA in Cote d'Ivoire and 500 to 500,000 in Cameroon; payout up to 1,500,000 and 500,000."
+    },
+    "docs-webhooks": {
+      "url": "https://docs.novasend.app/fr/docs/integrations/webhook",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202161005/https://docs.novasend.app/fr/docs/integrations/webhook"
+    },
+    "docs-sdk-node": {
+      "url": "https://docs.novasend.app/fr/docs/integrations/sdks/nodejs",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202160927/https://docs.novasend.app/fr/docs/integrations/sdks/nodejs",
+      "note": "Go and React SDKs have their own pages next to this one."
+    },
+    "umoa-ep-register-2026-08": {
+      "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-02",
+      "archived_url": "https://web.archive.org/web/20261202162114/https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+      "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Looked for NovaSend, AROAPP and Sankofa."
+    }
+  },
+  "coverage": [
+    {
+      "country": "CI",
+      "merchant_onboarding": true,
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "wave"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "home-ci",
+      "note": "Card payments are collection only."
+    },
+    {
+      "country": "CM",
+      "merchant_onboarding": true,
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "home-cm",
+      "note": "Card payments are collection only."
+    },
+    {
+      "country": "CD",
+      "merchant_onboarding": true,
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "card"
+        }
+      ],
+      "currencies": [
+        "CDF",
+        "USD"
+      ],
+      "source": "home-rdc",
+      "note": "Card payments are collection only."
+    }
+  ],
+  "capabilities": [
+    {
+      "kind": "bulk_payout",
+      "source": "pricing-ci"
+    },
+    {
+      "kind": "refund",
+      "source": "docs-intro"
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-02",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ],
+  "fees": [
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "card_origin": "local",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 4.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "card_origin": "international",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 1.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.75,
+      "plan": "Business",
+      "source": "pricing-ci",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 1.6,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 1.6,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.75,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "card_origin": "local",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 4.75,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "card_origin": "international",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.3,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.3,
+      "plan": "Business",
+      "source": "pricing-cm",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 3.75,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "card_origin": "local",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "card"
+      },
+      "direction": "collection",
+      "percent": 4.75,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "card_origin": "international",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "Business",
+      "source": "pricing-rdc",
+      "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci",
+      "restricted_to": "merchant_app"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci",
+      "restricted_to": "merchant_app"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "wave"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci",
+      "restricted_to": "merchant_app"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci",
+      "restricted_to": "merchant_app"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-ci"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "restricted_to": "merchant_app",
+      "note": "Goes down to 3% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "note": "Goes down to 2% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "Business",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "restricted_to": "merchant_app",
+      "note": "Goes down to 3% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "note": "Goes down to 2% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "Business",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "restricted_to": "merchant_app",
+      "note": "Goes down to 3% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 3.0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc",
+      "note": "Goes down to 2% with monthly volume."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "Business",
+      "source": "pricing-rdc"
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "terms-cm",
+      "note": "Terms of service: withdrawing the balance is free.",
+      "vat_included": true
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "withdrawal",
+      "percent": 0,
+      "plan": "NovaSend Mobile app",
+      "source": "terms-cm",
+      "note": "Terms of service: withdrawing the balance is free.",
+      "vat_included": true
+    }
+  ],
+  "settlements": [
+    {
+      "country": "CI",
+      "destination": "mobile_money",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "source": "pricing-ci",
+      "note": "Described as instant."
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "source": "pricing-ci",
+      "note": "Pricing page: within 72 hours."
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 24,
+      "unit": "hours",
+      "source": "home-ci",
+      "note": "Country home page: within 24 hours."
+    },
+    {
+      "country": "CM",
+      "destination": "mobile_money",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "source": "pricing-cm",
+      "note": "Described as instant."
+    },
+    {
+      "country": "CM",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "source": "pricing-cm",
+      "note": "Pricing page: within 72 hours."
+    },
+    {
+      "country": "CM",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 24,
+      "unit": "hours",
+      "source": "home-cm",
+      "note": "Country home page: within 24 hours."
+    },
+    {
+      "country": "CD",
+      "destination": "mobile_money",
+      "min": 0,
+      "max": 3,
+      "unit": "business_days",
+      "source": "pricing-rdc",
+      "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+    },
+    {
+      "country": "CD",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 3,
+      "unit": "business_days",
+      "source": "pricing-rdc",
+      "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+    },
+    {
+      "country": "CD",
+      "destination": "mobile_money",
+      "min": 0,
+      "max": 0,
+      "unit": "minutes",
+      "source": "home-rdc",
+      "note": "Country home page: described as instant."
+    },
+    {
+      "country": "CD",
+      "destination": "bank_account",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "source": "home-rdc",
+      "note": "Country home page: within 72 hours."
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-intro",
+      "note": "The API docs list operator codes for Cote d'Ivoire and Cameroon only."
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "developers",
+      "note": "Free test account. API keys are reserved to portal administrators."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks"
+    },
+    "official_sdks": {
+      "value": [
+        "Node.js",
+        "Go",
+        "React"
+      ],
+      "source": "docs-sdk-node",
+      "note": "The docs mark the PHP SDK as not yet published."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing-ci"
+    },
+    "docs_url": "https://docs.novasend.app/fr/docs/introduction"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "developers",
+      "note": "Production access follows a review of the company file."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "terms-ci",
+      "note": "Through the NovaSend Mobile app. Companies use the business offer."
+    },
+    "documents": {
+      "value": [
+        "Trade register extract (RCCM)",
+        "National identification number (Id. Nat.)",
+        "Tax identification number (NIF)",
+        "Articles of association",
+        "Identity document of the legal representative",
+        "Beneficial owners identification"
+      ],
+      "source": "terms-rdc",
+      "note": "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents."
+    }
+  }
+}
