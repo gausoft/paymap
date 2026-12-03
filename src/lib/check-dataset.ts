@@ -1,7 +1,7 @@
 import type { Provider } from '../schema/provider';
 import { checkGlossary } from './check-glossary';
 import { checkLicencesAgainstRegisters } from './check-licences';
-import { checkBrandLogos, checkLogos, checkMethodLogos } from './check-logos';
+import { checkBrandLogos, checkLogos, checkMethodLogos, checkProviderMarks } from './check-logos';
 import { checkReferenceData, reporter } from './check-reference-data';
 import { checkReferences } from './check-references';
 import { checkSources } from './check-sources';
@@ -23,6 +23,7 @@ export function checkDataset(dataset: Dataset): Issue[] {
     const report = reporter(issues, file);
 
     checkSlug(file, provider, report);
+    checkProviderMarks(dataset.logos, file, provider, issues);
     checkSources(provider, report);
     checkReferences(provider, { known, report });
     checkLicencesAgainstRegisters(provider, dataset.registers, report);

@@ -112,3 +112,26 @@ describe('checkMethodLogos', () => {
     ]);
   });
 });
+
+describe('checkProviderMarks', () => {
+  const verified = provider({ status: 'verified', verified_at: '2026-12-03' });
+  const message = 'A verified provider needs a "mark" logo';
+
+  function markIssues(record: Record<string, unknown>, logos: Array<Record<string, unknown>>): string[] {
+    const data = { ...dataset(record), logos: logos.map((logo) => logoSchema.parse(logo)) };
+
+    return checkDataset(data)
+      .filter((issue) => issue.message === message)
+      .map((issue) => issue.file);
+  }
+
+  it('refuses a verified provider without a logo', () => {
+    expect(markIssues(verified, [])).toEqual(['data/providers/acme-pay.json']);
+    expect(markIssues(verified, [{ ...MARK, variant: 'wordmark', file: 'logos/acme-pay-wordmark.png' }])).toEqual(['data/providers/acme-pay.json']);
+  });
+
+  it('accepts a verified provider with its mark, and a draft without one', () => {
+    expect(markIssues(verified, [MARK])).toEqual([]);
+    expect(markIssues(provider(), [])).toEqual([]);
+  });
+});
