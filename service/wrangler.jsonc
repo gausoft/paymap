@@ -15,6 +15,6 @@
   "triggers": { "crons": ["17 3 * * *"] },
   // ACCESS_TEAM and ACCESS_AUD are filled when the Access application is created. Empty, they let nobody in.
   "vars": { "CHALLENGE_HOST": "paymap.africa", "REVIEW_HOST": "review.paymap.africa", "GITHUB_REPO": "gausoft/paymap", "ACCESS_TEAM": "", "ACCESS_AUD": "" },
-  // The database id is added when the database is created. Secrets: TURNSTILE_SECRET, SENDER_KEY, REVIEWER, GITHUB_TOKEN.
+  // The deployed copy, wrangler.production.jsonc, adds the database id and the Access values. It is not versioned. Secrets: TURNSTILE_SECRET, SENDER_KEY, REVIEWER, GITHUB_TOKEN.
   "d1_databases": [{ "binding": "DB", "database_name": "paymap-contributions", "migrations_dir": "migrations" }]
 }

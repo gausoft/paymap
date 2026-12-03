@@ -33,5 +33,6 @@ list changes, deploy the service first, then the site.
 
 Create the Access application for `review.paymap.africa` first, then fill
 `ACCESS_TEAM` (`https://<team>.cloudflareaccess.com`, no final slash) and
-`ACCESS_AUD` in `wrangler.jsonc`, or the next deployment empties them. Secrets: `TURNSTILE_SECRET`, `SENDER_KEY`,
+`ACCESS_AUD` in `wrangler.production.jsonc`, an unversioned copy of
+`wrangler.jsonc` that also names the database. Always deploy with that copy. Secrets: `TURNSTILE_SECRET`, `SENDER_KEY`,
 `REVIEWER` (the admitted e-mail) and `GITHUB_TOKEN` (issues of this repository).
