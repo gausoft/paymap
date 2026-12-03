@@ -30,7 +30,7 @@ body:
         - It sells on my behalf and pays me out (merchant of record, hosted shop)
         - It is a mobile money operator API
         - It is a wallet or a neobank with a merchant offer
-        - It routes payments between several providers (orchestrator)
+        - It routes payments between several providers without holding the money (orchestrator)
         - It is a bank or a card acquirer
         - It is an interbank switch
         - I am not sure

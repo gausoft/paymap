@@ -81,6 +81,7 @@
   {"provider": "pesapal", "variant": "wordmark", "file": "logos/pesapal-wordmark.png", "url": "https://www.pesapal.com/media/118158/pesapal-logo.png", "observed_at": "2026-11-19"},
   {"provider": "precium", "variant": "mark", "file": "logos/precium-mark.jpg", "url": "https://cdn.prod.website-files.com/6643078e91520dbe756739f2/68bad9a6662a64f25c2524ee_webclip.jpg", "observed_at": "2026-11-19"},
   {"provider": "sama-money", "variant": "mark", "file": "logos/sama-money-mark.png", "url": "https://sama.money/favicon-32.png", "observed_at": "2026-11-19"},
+  {"provider": "saspay", "variant": "mark", "file": "logos/saspay-mark.svg", "url": "https://saspay.me/favicon.svg", "observed_at": "2026-12-01"},
   {"provider": "satim", "variant": "wordmark", "file": "logos/satim-wordmark.png", "url": "https://www.satim.dz/media/templates/site/cassiopeia_cassiopeia_child/images/logo.png", "observed_at": "2026-11-19"},
   {"provider": "selar", "variant": "mark", "file": "logos/selar-mark.png", "url": "https://files.selar.co/website-assets/images/favicon-retina-ipad.png", "observed_at": "2026-11-19"},
   {"provider": "semoa", "variant": "wordmark", "file": "logos/semoa-wordmark.png", "url": "https://www.semoa-group.com/assets/semoa-logo-BTnHkkDF.png", "observed_at": "2026-11-19"},

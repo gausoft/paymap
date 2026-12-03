@@ -60,7 +60,7 @@ A provider belongs to one or more families:
 | `operator_api` | Direct mobile money operator APIs |
 | `wallet` | Wallets and neobanks with a merchant offer |
 | `aggregator` | One API for several payment methods |
-| `orchestrator` | Routing between several providers |
+| `orchestrator` | Routes payments between several providers without holding the merchant's funds |
 | `merchant_of_record` | Platforms that sell on the merchant's behalf |
 
 ## Data model
