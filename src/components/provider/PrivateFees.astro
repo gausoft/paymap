@@ -1,0 +1,29 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { dataText, localePath, providerStrings } from '../../i18n/translate';
+import { reportPath } from '../../contribute/links';
+import { SECTION_ICONS } from '../../lib/section-icons';
+import { sourceLink } from '../../lib/site-format';
+import type { Provider } from '../../schema/provider';
+import GapPanel from './GapPanel.astro';
+
+/** The provider was seen not to publish its fees. */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  /** The sourced "no public pricing"; the source key `pricing` is a pricing page. */
+  statement: NonNullable<Provider['integration']['public_pricing']>;
+}
+
+const { locale, provider, statement } = Astro.props;
+const { source, note } = statement;
+const strings = providerStrings(locale);
+const t = strings.gaps.privateFees;
+const { url, observedAt } = sourceLink(provider, source, strings);
+const onPricing = source === 'pricing';
+---
+
+<GapPanel stated drawing={SECTION_ICONS.privateFees} title={t.title} text={t.text(provider.name)} seen={onPricing ? t.seenOnPricing(observedAt) : t.seen(observedAt)} {...(note === undefined ? {} : { note: dataText(locale, note) })}>
+  <a class="gap-go" href={url} rel="nofollow noopener noreferrer" target="_blank">{onPricing ? t.openPricing : t.openSource} <span aria-hidden="true">→</span><span class="visually-hidden">{strings.newTab}</span></a>
+  <a href={localePath(locale, reportPath(provider.slug, 'fees'))}>{t.report} <span aria-hidden="true">→</span></a>
+</GapPanel>

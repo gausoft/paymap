@@ -24,6 +24,7 @@ export interface ProviderStrings {
   readonly unknown: string;
   /** Link of an empty section to the correction form. */
   readonly suggestSource: string;
+  readonly gaps: GapStrings;
   readonly yes: string;
   readonly no: string;
   readonly none: string;
@@ -46,6 +47,25 @@ export interface ProviderStrings {
   readonly signupRoutes: Names<typeof SIGNUP_ROUTES>;
   readonly signatures: Names<typeof WEBHOOK_SIGNATURES>;
   readonly licenceTypes: Names<typeof LICENCE_TYPES>;
+}
+
+/** What a section says when the sheet has nothing to show in it. */
+export interface GapStrings {
+  readonly notChecked: string;
+  /** What is missing, per section. */
+  readonly texts: Readonly<Record<Exclude<keyof SectionStrings, 'operations'>, string>>;
+  /** Answer of one point of the operations section. */
+  readonly toCheck: string;
+  readonly operations: (name: string) => string;
+  readonly privateFees: {
+    readonly title: string;
+    readonly text: (name: string) => string;
+    readonly seenOnPricing: (date: string) => string;
+    readonly seen: (date: string) => string;
+    readonly openPricing: string;
+    readonly openSource: string;
+    readonly report: string;
+  };
 }
 
 export interface SectionStrings {
@@ -86,6 +106,8 @@ export interface CoverageStrings {
   /** Title of each family of methods in a country row, when the sheet has several. */
   readonly families: Readonly<Record<MethodFamily, string>>;
   readonly unknown: string;
+  /** An operator the source does not name, next to operators it names. */
+  readonly otherOperator: string;
   /** Shown once above the table when every country uses the same currency. */
   readonly singleCurrency: (code: string, name: string) => string;
   /** Heading of the row of extra services (bulk payouts, refunds...). */

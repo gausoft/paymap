@@ -2,6 +2,9 @@ import { METHOD_KINDS } from '../schema/constants';
 import type { Provider } from '../schema/provider';
 import type { BestMatches, MethodChoice, MethodKind, OfferChoice, OfferWish, Profile } from './offer-types';
 
+/** Keys a method had before it was filed elsewhere: shared addresses keep working. */
+const MOVED: ReadonlyMap<string, string> = new Map([['mobile_money.wave', 'wallet.wave']]);
+
 const PROFILES: readonly Profile[] = ['individual', 'company'];
 
 /** `card`, or `mobile_money.orange-money`: the form a method takes in an address and in offer keys. */
@@ -11,7 +14,7 @@ export function methodKey(method: MethodChoice): string {
 
 /** The method a key names, or `null` when the kind is unknown. */
 export function parseMethodKey(key: string): MethodChoice | null {
-  const [kind, brand, extra] = key.split('.');
+  const [kind, brand, extra] = (MOVED.get(key) ?? key).split('.');
   const known = METHOD_KINDS.find((value): value is MethodKind => value === kind);
 
   if (known === undefined || extra !== undefined || brand === '') return null;

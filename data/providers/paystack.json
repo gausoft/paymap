@@ -208,7 +208,7 @@
           "kind": "card"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
@@ -267,7 +267,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",

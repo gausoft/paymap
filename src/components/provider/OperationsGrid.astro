@@ -1,0 +1,68 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { localePath, providerStrings } from '../../i18n/translate';
+import { reportPath } from '../../contribute/links';
+import { OPERATION_ICONS } from '../../lib/section-icons';
+import type { Fact } from '../../lib/site-types';
+import type { Provider } from '../../schema/provider';
+import NoteText from '../NoteText.astro';
+import SectionIcon from './SectionIcon.astro';
+
+/** The points of the operations section: tinted when known, grey when no source says. */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  /** In the order of `operationsFacts`. */
+  facts: readonly Fact[];
+}
+
+const { locale, provider, facts } = Astro.props;
+const strings = providerStrings(locale);
+const none = facts.every((fact) => fact.value === null);
+---
+
+<ul class="points" role="list">
+  {
+    facts.map((fact, i) => (
+      <li class:list={{ 'is-known': fact.value !== null, 'is-absent': fact.pill === 'bad' }}>
+        <SectionIcon drawing={OPERATION_ICONS[i] ?? ''} />
+        <strong>{fact.label}</strong>
+        <span class="point-value">
+          {fact.value ?? strings.gaps.toCheck}
+          {fact.note !== undefined && <small><NoteText locale={locale} note={fact.note} /></small>}
+        </span>
+      </li>
+    ))
+  }
+</ul>
+{
+  none && (
+    <p class="points-foot">
+      <span>{strings.gaps.operations(provider.name)}</span>
+      <a href={localePath(locale, reportPath(provider.slug, 'other'))} aria-label={`${strings.suggestSource} (${strings.sections.operations})`}>{strings.suggestSource} <span aria-hidden="true">→</span></a>
+    </p>
+  )
+}
+
+<style>
+  .points { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 16px 0 0; padding: 0; }
+  .points li { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 18px; border-radius: 18px; background: var(--sable-creux); }
+  .points li.is-known { background: var(--lagune-50); }
+  .points li.is-absent { background: var(--bad-bg); }
+  .points :global(svg) { flex: none; width: 22px; height: 22px; color: var(--ink-2); }
+  .is-known :global(svg) { color: var(--lagune); }
+  .is-absent :global(svg), .is-absent .point-value { color: var(--bad); }
+  .points strong { font-size: 15px; line-height: 1.3; }
+  .point-value { font-size: 13.5px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+  .is-known .point-value { color: var(--ink); }
+  .point-value small { display: block; margin-top: 6px; font-size: 13px; color: var(--ink-2); }
+  .points-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; margin: 14px 0 0; font-size: 15px; color: var(--ink-2); }
+  .points-foot a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; text-decoration: none; }
+
+  @media (max-width: 1099px) {
+    .points { grid-template-columns: 1fr; gap: 8px; }
+    .points li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; padding: 14px 16px; }
+    .points li.is-known { grid-template-columns: 22px minmax(0, 1fr); }
+    .is-known .point-value { grid-column: 2; }
+  }
+</style>

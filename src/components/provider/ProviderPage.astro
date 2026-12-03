@@ -8,6 +8,8 @@ import IdentityBadges from './IdentityBadges.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
+import OperationsGrid from './OperationsGrid.astro';
+import PrivateFees from './PrivateFees.astro';
 import SourceRecap from '../SourceRecap.astro';
 import SourceRef from '../SourceRef.astro';
 import type { Locale } from '../../i18n/locales';
@@ -64,7 +66,6 @@ const empty = {
   fees: provider.fees.length === 0,
   settlements: settlements.length === 0,
   onboarding: onboarding.every((fact) => fact.value === null),
-  operations: operations.every((fact) => fact.value === null),
   integration: transparency.every((fact) => fact.value === null),
   licences: provider.licences.length + provider.not_found_in.length === 0,
 };
@@ -113,19 +114,27 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
 
     <section id="coverage" class="card">
       <h2>{strings.sections.coverage}</h2>
-      {empty.coverage ? <EmptySection locale={locale} slug={provider.slug} topic="coverage" section={strings.sections.coverage} /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
+      {empty.coverage ? <EmptySection locale={locale} slug={provider.slug} topic="coverage" section="coverage" /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.coverage} />
     </section>
     <section id="fees" class="card">
       <h2>{strings.sections.fees}</h2>
-      {empty.fees ? <EmptySection locale={locale} slug={provider.slug} topic="fees" section={strings.sections.fees} /> : <FeeTable locale={locale} provider={provider} lookups={lookups} />}
+      {
+        !empty.fees ? (
+          <FeeTable locale={locale} provider={provider} lookups={lookups} />
+        ) : provider.integration.public_pricing?.value === false ? (
+          <PrivateFees locale={locale} provider={provider} statement={provider.integration.public_pricing} />
+        ) : (
+          <EmptySection locale={locale} slug={provider.slug} topic="fees" section="fees" />
+        )
+      }
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.fees} />
     </section>
     <section id="settlements" class="card">
       <h2>{strings.sections.settlements}</h2>
       {
         empty.settlements ? (
-          <EmptySection locale={locale} slug={provider.slug} topic="other" section={strings.sections.settlements} />
+          <EmptySection locale={locale} slug={provider.slug} topic="other" section="settlements" />
         ) : (
           <>
             <p class="muted section-sub">{strings.settlements.intro}</p>
@@ -138,19 +147,19 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
     </section>
     <section id="onboarding" class="card">
       <h2>{strings.sections.onboarding}</h2>
-      {empty.onboarding ? <EmptySection locale={locale} slug={provider.slug} topic="onboarding" section={strings.sections.onboarding} /> : <FactList locale={locale} facts={onboarding} />}
+      {empty.onboarding ? <EmptySection locale={locale} slug={provider.slug} topic="onboarding" section="onboarding" /> : <FactList locale={locale} facts={onboarding} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.onboarding} />
     </section>
     <section id="operations" class="card">
       <h2>{strings.sections.operations}</h2>
-      {empty.operations ? <EmptySection locale={locale} slug={provider.slug} topic="other" section={strings.sections.operations} /> : <FactList locale={locale} facts={operations} />}
+      <OperationsGrid locale={locale} provider={provider} facts={operations} />
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.operations} />
     </section>
     <section id="integration" class="card">
       <h2>{strings.sections.integration}</h2>
       {
         empty.integration ? (
-          <EmptySection locale={locale} slug={provider.slug} topic="integration" section={strings.sections.integration} />
+          <EmptySection locale={locale} slug={provider.slug} topic="integration" section="integration" />
         ) : (
           <>
             <p class="muted section-sub">{strings.integrationIntro}</p>
@@ -162,7 +171,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
     </section>
     <section id="licences" class="card">
       <h2>{strings.sections.licences}</h2>
-      {empty.licences ? <EmptySection locale={locale} slug={provider.slug} topic="licences" section={strings.sections.licences} /> : <LicenceList locale={locale} provider={provider} lookups={lookups} />}
+      {empty.licences ? <EmptySection locale={locale} slug={provider.slug} topic="licences" section="licences" /> : <LicenceList locale={locale} provider={provider} lookups={lookups} />}
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.licences} />
     </section>
   </div>

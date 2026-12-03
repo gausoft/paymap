@@ -1,0 +1,50 @@
+---
+import SectionIcon from './SectionIcon.astro';
+
+/** The panel of a section without data: what is missing, and what to do about it in the default slot. */
+interface Props {
+  drawing: string;
+  title: string;
+  text: string;
+  /** What else the source says. */
+  note?: string;
+  /** Said under the text, such as where and when it was seen. */
+  seen?: string;
+  /** The provider itself keeps the data private, as opposed to data not checked yet. */
+  stated?: boolean;
+}
+
+const { drawing, title, text, note, seen, stated = false } = Astro.props;
+---
+
+<div class:list={['gap', { 'is-stated': stated }]}>
+  <span class="gap-icon"><SectionIcon drawing={drawing} /></span>
+  <div>
+    <h3>{title}</h3>
+    <p>{text}</p>
+    {note !== undefined && <p>{note}</p>}
+    {seen !== undefined && <p class="gap-seen">{seen}</p>}
+  </div>
+  <div class="gap-actions"><slot /></div>
+</div>
+
+<style>
+  .gap { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 6px 22px; align-items: center; margin-top: 16px; padding: 26px 28px; border-radius: 22px; background: var(--sable-creux); }
+  .gap.is-stated { background: var(--safran-50); }
+  .gap-icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: #e2d9c8; color: var(--ink-2); }
+  .is-stated .gap-icon { background: #f4dc9f; color: var(--safran-text); }
+  .gap-icon :global(svg) { width: 30px; height: 30px; }
+  .gap h3 { margin: 0 0 6px; font: 500 25px/1.2 var(--display); }
+  .gap p { margin: 0; max-width: 58ch; font-size: 15.5px; line-height: 1.5; color: var(--ink-2); }
+  .gap .gap-seen { margin-top: 12px; font-size: 13.5px; }
+  .gap-actions { display: flex; flex-direction: column; gap: 8px; }
+  .gap-actions :global(a) { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; }
+  .gap-actions :global(.gap-go) { padding: 0 22px; border-radius: 999px; background: var(--lagune); color: var(--on-dark); }
+  .gap-actions :global(.gap-go:hover) { background: var(--lagune-deep); }
+
+  @media (max-width: 720px) {
+    .gap { grid-template-columns: 1fr; gap: 16px; padding: 20px 18px; }
+    .gap-icon { width: 52px; height: 52px; border-radius: 16px; }
+    .gap h3 { font-size: 22px; }
+  }
+</style>

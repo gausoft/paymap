@@ -353,7 +353,7 @@
           "brand": "moov-money"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
