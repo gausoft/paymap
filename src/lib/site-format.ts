@@ -67,7 +67,13 @@ export function rateText(fee: Fee, strings: ProviderStrings): string {
 
   const free = (fee.percent ?? 0) === 0 && (fee.fixed?.amount ?? 0) === 0;
 
-  return free ? strings.fees.free : parts.filter((part) => part !== undefined).join(' + ');
+  if (free) {
+    return strings.fees.free;
+  }
+
+  const rate = parts.filter((part) => part !== undefined).join(' + ');
+
+  return fee.starting_rate === true ? strings.fees.startingAt(rate) : rate;
 }
 
 /** The floor and the cap of a fee, `min 50 XOF, max 2,000 XOF`, or an empty string. */

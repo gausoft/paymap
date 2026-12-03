@@ -101,12 +101,13 @@ describe('feeRules', () => {
   const fee = { country: 'CI', method: { kind: 'card' }, direction: 'collection', percent: 1, source: 'page' } as const;
   const source = { url: 'https://example.com', kind: 'pricing', observed_at: '2026-11-04' };
 
-  it('keeps online rates and their VAT status, and leaves restricted rates out', () => {
+  it('keeps firm online rates and their VAT status, and leaves restricted and starting rates out', () => {
     const fees = [
       { ...fee, percent: 1.5, vat_included: true },
       { ...fee, restricted_to: 'in_person' },
       { ...fee, restricted_to: 'merchant_app' },
       { ...fee, restricted_to: 'segment' },
+      { ...fee, percent: 0.5, starting_rate: true },
     ];
     const rules = feeRules({ slug: 'a', fees, sources: { page: source } } as unknown as Provider);
 

@@ -76,4 +76,12 @@ describe('site formatting', () => {
 
     expect(fee === undefined ? '' : feeText(fee, providerStrings('fr'))).toBe('1,8 %');
   });
+
+  it('says a starting rate is only a starting rate', () => {
+    const record = provider({ sources: { evidence: SOURCE }, fees: [{ ...FEE, starting_rate: true }] });
+    const fee = providerSchema.parse(record).fees[0];
+
+    expect(fee === undefined ? '' : feeText(fee, providerStrings('fr'))).toBe('Dès 1,8 %');
+    expect(fee === undefined ? '' : feeText(fee, providerStrings('en'))).toBe('From 1.8 %');
+  });
 });

@@ -97,6 +97,7 @@ export const PROVIDER_FR: ProviderStrings = {
     range: (from, to) => `${from} à ${to}`,
     upTo: (to) => `Jusqu’à ${to}`,
     from: (from) => `À partir de ${from}`,
+    startingAt: (rate) => `Dès ${rate}`,
     cardOrigins: { local: 'Cartes locales', regional: 'Cartes régionales', international: 'Cartes internationales' },
     payers: { merchant: 'Payés par le marchand', customer: 'Payés par le client', configurable: 'Payeur au choix' },
   },
