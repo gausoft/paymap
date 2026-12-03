@@ -7,7 +7,7 @@
     "wallet"
   ],
   "website": "https://www.wave.com",
-  "summary": "Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
+  "summary": "Payment wallet. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
   "sources": {
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",

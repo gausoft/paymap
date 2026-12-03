@@ -5,8 +5,8 @@
 export const DATA_FR: Readonly<Record<string, string>> = {
   "Payment aggregator operated by Open SI, registered in Benin. Accepts mobile money and cards in XOF; its pricing page lists Benin, Togo, Cote d'Ivoire, Senegal, Niger and Burkina Faso, with rates that depend on the plan.":
     'Agrégateur de paiement exploité par Open SI, société immatriculée au Bénin. Accepte le mobile money et les cartes en XOF ; sa page de tarifs liste le Bénin, le Togo, la Côte d’Ivoire, le Sénégal, le Niger et le Burkina Faso, avec des taux qui dépendent de la formule.',
-  'Mobile money service. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.':
-    'Service de mobile money. Wave Digital Finance figure comme établissement de monnaie électronique au Sénégal. Wave Business accepte les paiements marchands ; sa documentation développeur décrit un accès API avec un compte Wave Business, une API de paiement et des webhooks.',
+  'Payment wallet. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.':
+    'Portefeuille de paiement. Wave Digital Finance figure comme établissement de monnaie électronique au Sénégal. Wave Business accepte les paiements marchands ; sa documentation développeur décrit un accès API avec un compte Wave Business, une API de paiement et des webhooks.',
 
   'Appli mobile': 'Appli mobile',
   Integration: 'Intégration',
@@ -546,8 +546,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Togo : la documentation liste Mixx by Yas sous son ancien nom, T-Money.",
   "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD.":
     "Congo-Kinshasa : le tableau indique seulement le CDF. Un exemple de réponse de la même documentation montre aussi l’USD.",
-  "Central African Republic: the docs list Orange and Telecel.":
-    "République centrafricaine : la documentation liste Orange et Telecel.",
+  "Central African Republic: the docs list Orange and Telecel, whose mobile money is called Telecel Money (https://telecel-rca.com/?p=177, observed 2026-12-03).":
+    "République centrafricaine : la documentation liste Orange et Telecel, dont le mobile money s’appelle Telecel Money (https://telecel-rca.com/?p=177, consulté le 2026-12-03).",
   "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only.":
     "La documentation dit sa liste indicative et nomme 14 pays ; le site en annonce plus de 20. Côte d’Ivoire : Djamo est décrit pour l’encaissement seulement.",
   "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only.":

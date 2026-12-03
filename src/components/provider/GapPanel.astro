@@ -6,13 +6,15 @@ interface Props {
   drawing: string;
   title: string;
   text: string;
+  /** What else the source says. */
+  note?: string;
   /** Said under the text, such as where and when it was seen. */
   seen?: string;
   /** The provider itself keeps the data private, as opposed to data not checked yet. */
   stated?: boolean;
 }
 
-const { drawing, title, text, seen, stated = false } = Astro.props;
+const { drawing, title, text, note, seen, stated = false } = Astro.props;
 ---
 
 <div class:list={['gap', { 'is-stated': stated }]}>
@@ -20,6 +22,7 @@ const { drawing, title, text, seen, stated = false } = Astro.props;
   <div>
     <h3>{title}</h3>
     <p>{text}</p>
+    {note !== undefined && <p>{note}</p>}
     {seen !== undefined && <p class="gap-seen">{seen}</p>}
   </div>
   <div class="gap-actions"><slot /></div>

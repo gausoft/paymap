@@ -123,7 +123,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
         !empty.fees ? (
           <FeeTable locale={locale} provider={provider} lookups={lookups} />
         ) : provider.integration.public_pricing?.value === false ? (
-          <PrivateFees locale={locale} provider={provider} source={provider.integration.public_pricing.source} />
+          <PrivateFees locale={locale} provider={provider} statement={provider.integration.public_pricing} />
         ) : (
           <EmptySection locale={locale} slug={provider.slug} topic="fees" section="fees" />
         )
