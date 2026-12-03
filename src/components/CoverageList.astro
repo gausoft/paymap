@@ -7,7 +7,7 @@ import { dataText, providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { CAPABILITY_KINDS } from '../schema/constants';
 import { coverageView } from '../lib/site-coverage';
-import { methodGroups } from '../lib/method-groups';
+import { isOtherOperator, methodGroups } from '../lib/method-groups';
 import { flagUrl } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 import CheckIcon from './CheckIcon.astro';
@@ -62,7 +62,7 @@ const capabilities = [...provider.capabilities]
                 {groups[r]?.map((group) => (
                   <div class="coverage-family">
                     <i>{labels.families[group.family]}</i>
-                    {group.methods.map((method) => <MethodChip method={method} lookups={lookups} strings={strings} />)}
+                    {group.methods.map((method) => <MethodChip method={method} lookups={lookups} strings={strings} {...(isOtherOperator(method, group.methods) ? { label: labels.otherOperator } : {})} />)}
                   </div>
                 ))}
               </div>

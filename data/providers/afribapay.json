@@ -81,7 +81,7 @@
           "brand": "mtn-momo"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
@@ -109,7 +109,7 @@
           "brand": "moov-money"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -151,7 +151,7 @@
           "brand": "mixx-by-yas"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
@@ -159,7 +159,8 @@
           "brand": "djamo"
         },
         {
-          "kind": "mobile_money"
+          "kind": "mobile_money",
+          "brand": "expresso"
         }
       ],
       "currencies": [
@@ -336,7 +337,8 @@
           "brand": "orange-money"
         },
         {
-          "kind": "mobile_money"
+          "kind": "mobile_money",
+          "brand": "telecel-money"
         }
       ],
       "currencies": [

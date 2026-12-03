@@ -1,0 +1,10 @@
+---
+/** A drawing of a sheet section. Decorative: its name is always next to it. */
+interface Props {
+  drawing: string;
+}
+
+const { drawing } = Astro.props;
+---
+
+<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" set:html={drawing} />

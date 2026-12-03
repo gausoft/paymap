@@ -129,7 +129,7 @@
           "brand": "orange-money"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
@@ -238,7 +238,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -310,7 +310,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",
@@ -537,7 +537,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -549,7 +549,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "withdrawal",

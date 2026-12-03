@@ -8,7 +8,7 @@ import type { CoverageRow, Lookups } from '../lib/site-types';
  * A payment method with its published logo, or the pictogram of its kind when none is
  * published: a brand is never shown by an initial the brand does not use. A wordmark already
  * spells the name, so it stands alone and carries the name for screen readers. `label` names
- * a card without brand by its origin.
+ * a card without brand by its origin, or an operator the source leaves unnamed.
  */
 interface Props {
   method: CoverageRow['methods'][number];
@@ -40,9 +40,9 @@ const alone = logo?.wide === true;
   .method-chip { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px 0 6px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 13.5px; font-weight: 500; line-height: 1; white-space: nowrap; color: var(--ink); }
   .method-chip.is-logo { padding: 0 11px; }
   .method-chip-badge { display: grid; place-items: center; width: 20px; height: 20px; flex: none; }
-  .method-chip-badge img { width: 18px; height: 18px; object-fit: contain; }
+  .method-chip-badge img { width: 18px; height: 18px; object-fit: contain; border-radius: 5px; }
   .method-chip-badge.is-wide { width: auto; }
-  .method-chip-badge.is-wide img { width: 34px; height: 20px; object-fit: contain; }
+  .method-chip-badge.is-wide img { width: 34px; height: 20px; object-fit: contain; border-radius: 0; }
   .method-chip-badge.is-icon { border-radius: 50%; background: var(--lagune-50); color: var(--lagune); }
   .method-chip-badge.is-icon :global(svg) { width: 13px; height: 13px; }
 </style>

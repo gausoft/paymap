@@ -54,7 +54,7 @@
       "payout": true,
       "methods": [
         { "kind": "mobile_money", "brand": "orange-money" },
-        { "kind": "mobile_money", "brand": "wave" },
+        { "kind": "wallet", "brand": "wave" },
         { "kind": "mobile_money", "brand": "mixx-by-yas" },
         { "kind": "wallet", "brand": "wizall-money" },
         { "kind": "wallet", "brand": "djamo" },
@@ -72,7 +72,7 @@
         { "kind": "mobile_money", "brand": "orange-money" },
         { "kind": "mobile_money", "brand": "mtn-momo" },
         { "kind": "mobile_money", "brand": "moov-money" },
-        { "kind": "mobile_money", "brand": "wave" },
+        { "kind": "wallet", "brand": "wave" },
         { "kind": "wallet", "brand": "djamo" },
         { "kind": "card" }
       ],

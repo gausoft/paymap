@@ -57,7 +57,7 @@
       "collection": true,
       "payout": true,
       "methods": [
-        { "kind": "mobile_money", "brand": "wave" },
+        { "kind": "wallet", "brand": "wave" },
         { "kind": "mobile_money", "brand": "mtn-momo" },
         { "kind": "card" },
         { "kind": "apple_pay" },

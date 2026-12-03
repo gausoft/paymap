@@ -71,7 +71,7 @@ describe('operations facts', () => {
     const facts = operationsFacts(record, providerStrings('fr'));
 
     expect(valueOf(facts, 'Montant par paiement')).toBe('200 XOF à 1\u202f000\u202f000 XOF · Ghana : Jusqu’à 5\u202f000 GHS');
-    expect(valueOf(facts, 'Plugins e-commerce')).toBe('Aucun');
+    expect(valueOf(facts, 'Extensions e-commerce')).toBe('Aucun');
     expect(valueOf(facts, 'Paiements récurrents')).toBeNull();
   });
 

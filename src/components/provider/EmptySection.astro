@@ -1,29 +1,26 @@
 ---
+import type { GapStrings } from '../../i18n/provider-types';
 import type { Locale } from '../../i18n/locales';
 import { localePath, providerStrings } from '../../i18n/translate';
 import { reportPath } from '../../contribute/links';
 import type { Topic } from '../../contribute/types';
+import { SECTION_ICONS } from '../../lib/section-icons';
+import GapPanel from './GapPanel.astro';
 
-/** The one empty state of a sheet section: nothing sourced yet, and where to suggest a source. */
+/** A sheet section nothing is sourced in yet, and where to suggest a source. */
 interface Props {
   locale: Locale;
   /** Provider the report form opens about. */
   slug: string;
   /** Subject of the report form the link opens. */
   topic: Topic;
-  /** Title of the section, so that each link has its own name. */
-  section: string;
+  section: keyof GapStrings['texts'];
 }
 
 const { locale, slug, topic, section } = Astro.props;
 const strings = providerStrings(locale);
 ---
 
-<p class="empty-section">
-  <span class="muted">{strings.noSourcedValue}</span>
-  <a href={localePath(locale, reportPath(slug, topic))} aria-label={`${strings.suggestSource} (${section})`}>{strings.suggestSource}</a>
-</p>
-
-<style>
-  .empty-section { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
-</style>
+<GapPanel drawing={SECTION_ICONS[section]} title={strings.gaps.notChecked} text={strings.gaps.texts[section]}>
+  <a class="gap-go" href={localePath(locale, reportPath(slug, topic))} aria-label={`${strings.suggestSource} (${strings.sections[section]})`}>{strings.suggestSource} <span aria-hidden="true">→</span></a>
+</GapPanel>

@@ -87,7 +87,7 @@
       "collection": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -101,7 +101,7 @@
       "payout": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -116,7 +116,7 @@
       "collection": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -130,7 +130,7 @@
       "payout": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -145,7 +145,7 @@
       "collection": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -159,7 +159,7 @@
       "payout": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -174,7 +174,7 @@
       "collection": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -188,7 +188,7 @@
       "payout": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -203,7 +203,7 @@
       "collection": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -217,7 +217,7 @@
       "payout": true,
       "methods": [
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         }
       ],
@@ -247,7 +247,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -260,7 +260,7 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",
@@ -273,7 +273,7 @@
     {
       "country": "SN",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -286,7 +286,7 @@
     {
       "country": "SN",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",
@@ -299,7 +299,7 @@
     {
       "country": "ML",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -312,7 +312,7 @@
     {
       "country": "ML",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",
@@ -325,7 +325,7 @@
     {
       "country": "BF",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -338,7 +338,7 @@
     {
       "country": "BF",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",
@@ -351,7 +351,7 @@
     {
       "country": "NE",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "collection",
@@ -364,7 +364,7 @@
     {
       "country": "NE",
       "method": {
-        "kind": "mobile_money",
+        "kind": "wallet",
         "brand": "wave"
       },
       "direction": "payout",

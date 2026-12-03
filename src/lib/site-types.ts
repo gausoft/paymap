@@ -81,8 +81,8 @@ export interface CoverageRow {
   currencies: string[];
 }
 
-/** Where a method sits in a country row: cards first, then mobile money, then the rest. */
-export type MethodFamily = 'cards' | 'mobile' | 'other';
+/** Where a method sits in a country row: cards first, then mobile money, wallets, and the rest. */
+export type MethodFamily = 'cards' | 'mobile' | 'wallets' | 'other';
 
 /** The methods of one family in a country row, in data order. */
 export interface MethodGroup {
