@@ -1,0 +1,20 @@
+{
+  // Private service of ADR 0003. Deployed apart from the site, which stays static.
+  "name": "paymap-contributions",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "paymap.africa/api/contributions", "zone_name": "paymap.africa" },
+    // Behind an Access application that lets one e-mail in.
+    { "pattern": "review.paymap.africa", "custom_domain": true }
+  ],
+  // The worker answers first: nothing is served before the visitor is known.
+  "assets": { "directory": "assets", "binding": "ASSETS", "run_worker_first": true },
+  "triggers": { "crons": ["17 3 * * *"] },
+  // ACCESS_TEAM and ACCESS_AUD are filled when the Access application is created. Empty, they let nobody in.
+  "vars": { "CHALLENGE_HOST": "paymap.africa", "REVIEW_HOST": "review.paymap.africa", "GITHUB_REPO": "gausoft/paymap", "ACCESS_TEAM": "", "ACCESS_AUD": "" },
+  // The deployed copy, wrangler.production.jsonc, adds the database id and the Access values. It is not versioned. Secrets: TURNSTILE_SECRET, SENDER_KEY, REVIEWER, GITHUB_TOKEN.
+  "d1_databases": [{ "binding": "DB", "database_name": "paymap-contributions", "migrations_dir": "migrations" }]
+}

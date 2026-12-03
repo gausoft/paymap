@@ -2,7 +2,8 @@
 import type { Locale } from '../../i18n/locales';
 import { homeStrings, localePath } from '../../i18n/translate';
 import { isLive } from '../../lib/live-pages';
-import { EXPERIENCE_URL, NEW_PROVIDER_URL } from '../../lib/site-links';
+import { SUGGEST_PATH } from '../../contribute/links';
+import { EXPERIENCE_URL } from '../../lib/site-links';
 import SoonLink from '../SoonLink.astro';
 
 /** How a value is published, then the invitation to contribute. */
@@ -35,7 +36,7 @@ const { method, contribute } = homeStrings(locale);
     <p>{contribute.text}</p>
   </div>
   <div class="actions">
-    <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{contribute.suggest}</a>
+    <a class="btn btn-primary" href={localePath(locale, SUGGEST_PATH)}>{contribute.suggest}</a>
     <a class="btn btn-ghost" href={EXPERIENCE_URL}>{contribute.review}</a>
   </div>
 </div>
