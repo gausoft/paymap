@@ -1,0 +1,45 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { REPORT_PATH, SUGGEST_PATH } from '../../contribute/links';
+import { catalogueStrings, contributeStrings, localePath } from '../../i18n/translate';
+import { CONTRIBUTING_URL, EXPERIENCE_URL } from '../../lib/site-links';
+import Breadcrumb from '../Breadcrumb.astro';
+import Layout from '../Layout.astro';
+import '../../styles/contribute.css';
+
+/** The three ways to take part, for people without a GitHub account first. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.choose;
+const trail = catalogueStrings(locale);
+const cards = [
+  { ...t.suggest, cta: t.start, href: localePath(locale, SUGGEST_PATH), main: true, icon: 'M11 4v14M4 11h14' },
+  { ...t.report, cta: t.start, href: localePath(locale, REPORT_PATH), main: false, icon: 'M5 19V4M5 5h11l-2.5 3.5L16 12H5' },
+  { ...t.review, cta: t.reviewCta, href: EXPERIENCE_URL, main: false, icon: 'M11 3.5l2.3 4.7 5.2.8-3.8 3.6.9 5.2-4.6-2.5-4.6 2.5.9-5.2L3.5 9l5.2-.8z' },
+];
+---
+
+<Layout title={t.title} description={t.description} noindex>
+  <div class="shell cf">
+    <Breadcrumb label={trail.breadcrumbLabel} back={trail.back} items={[{ label: trail.home, href: localePath(locale, '/') }, { label: strings.common.contribute }]} />
+    <header class="cf-intro">
+      <h1>{t.heading}</h1>
+      <p>{t.intro}</p>
+    </header>
+    <div class="cf-choice">
+      {cards.map((card) => (
+        <a class:list={[{ main: card.main }]} href={card.href}>
+          <span class="i"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={card.icon} /></svg></span>
+          <h2>{card.title}</h2>
+          <p>{card.text}</p>
+          <span class="go">{card.cta} <span aria-hidden="true">→</span></span>
+        </a>
+      ))}
+    </div>
+    <a class="cf-dev" href={CONTRIBUTING_URL}>{t.developer} <span aria-hidden="true">→</span></a>
+  </div>
+</Layout>

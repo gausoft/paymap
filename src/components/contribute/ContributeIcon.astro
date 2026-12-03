@@ -1,0 +1,16 @@
+---
+import { CONTRIBUTE_ICONS, CONTRIBUTE_TONES, type ContributeIconName, type ContributeTone } from '../../contribute/icons';
+
+/** A drawing of the contribution pages, on its coloured disc when a tone is given. Decorative: a name is always next to it. */
+interface Props {
+  name: ContributeIconName;
+  tone?: ContributeTone;
+}
+
+const { name, tone } = Astro.props;
+const look = tone === undefined ? undefined : CONTRIBUTE_TONES[tone];
+---
+
+<span class:list={['cf-icon', { 'cf-disc': look !== undefined }]} style={look === undefined ? undefined : `background: ${look[0]}; color: ${look[1]}`} aria-hidden="true">
+  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" set:html={CONTRIBUTE_ICONS[name]} />
+</span>

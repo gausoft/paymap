@@ -1,0 +1,25 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import ChoiceCard from './ChoiceCard.astro';
+import ChoiceField from './ChoiceField.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import TextField from './TextField.astro';
+
+/** Third step of both forms: who is writing. */
+interface Props {
+  locale: Locale;
+  linked: string;
+}
+
+const { locale, linked } = Astro.props;
+const t = contributeStrings(locale).common;
+---
+
+<ChoiceField name="linked" label={linked} explained>
+  <ChoiceCard name="linked" value="no" label={t.no} help={t.noHelp}><ContributeIcon name="user" tone="actors" /></ChoiceCard>
+  <ChoiceCard name="linked" value="yes" label={t.yes} help={t.yesHelp}><ContributeIcon name="brief" tone="methods" /></ChoiceCard>
+</ChoiceField>
+<TextField locale={locale} name="email" type="email" label={t.email} placeholder={t.emailPlaceholder} help={t.emailHelp} autocomplete="email" optional />
+<label class="cf-check"><input type="checkbox" name="credit" value="yes" data-credit /><span>{t.credit}</span></label>
+<div data-credit-name hidden><TextField locale={locale} name="credit_name" label={t.creditName} placeholder={t.creditPlaceholder} autocomplete="nickname" /></div>

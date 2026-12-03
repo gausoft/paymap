@@ -2,9 +2,9 @@
 import '../../styles/search.css';
 
 import type { Locale } from '../../i18n/locales';
-import { ui } from '../../i18n/translate';
+import { localePath, ui } from '../../i18n/translate';
 import { inlineJson } from '../../lib/inline-json';
-import { NEW_PROVIDER_URL } from '../../lib/site-links';
+import { SUGGEST_PATH } from '../../contribute/links';
 
 /** Search window opened from the header bar, the mobile magnifier or ⌘K. See `src/search/`. */
 interface Props {
@@ -59,7 +59,7 @@ const t = strings.search;
   <div class="empty" data-search-empty hidden>
     <p class="title" data-search-empty-title></p>
     <p class="hint" data-search-empty-hint></p>
-    <a class="suggest" href={NEW_PROVIDER_URL} data-search-suggest>
+    <a class="suggest" href={localePath(locale, SUGGEST_PATH)} data-search-suggest>
       {t.suggest}
       <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"></path></svg>
     </a>

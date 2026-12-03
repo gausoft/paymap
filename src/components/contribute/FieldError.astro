@@ -1,0 +1,12 @@
+---
+import ContributeIcon from './ContributeIcon.astro';
+
+/** Where the message of a refused answer is written. Empty until then. */
+interface Props {
+  field: string;
+}
+
+const { field } = Astro.props;
+---
+
+<p class="cf-err" id={`${field}-error`} data-error={field} hidden><ContributeIcon name="alert" /><span></span></p>

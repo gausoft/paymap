@@ -1,0 +1,35 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings, localePath } from '../../i18n/translate';
+import CheckIcon from '../CheckIcon.astro';
+
+/** Shown in place of the form once it is sent. */
+interface Props {
+  locale: Locale;
+  heading: string;
+  again: string;
+  againHref: string;
+}
+
+const { locale, heading, again, againHref } = Astro.props;
+const t = contributeStrings(locale).common;
+---
+
+<section class="cf-done" data-done hidden>
+  <svg width="84" height="76" viewBox="0 0 40 36" fill="none" aria-hidden="true">
+    <rect x="4" y="2.5" width="22" height="29" rx="4" fill="var(--surface)" stroke="var(--lagune)" stroke-width="1.6" />
+    <path d="M9 9.5h12M9 14h12M9 18.5h7" stroke="var(--lagune)" stroke-width="1.6" stroke-linecap="round" />
+    <g transform="rotate(-14 28 25)"><circle cx="28" cy="25" r="9" fill="var(--safran)" /><path d="M24.8 25.2l2.2 2.2 4.2-4.6" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+  </svg>
+  <h1 tabindex="-1">{heading}</h1>
+  <ol class="cf-tl">
+    <li class="ok"><span class="n"><CheckIcon /></span><span><b>{t.received}</b><span data-received></span></span></li>
+    <li><span class="n">2</span><span><b>{t.reviewed}</b><span>{t.reviewedText}</span></span></li>
+    <li><span class="n">3</span><span><b>{t.published}</b><span>{t.publishedText}</span></span></li>
+  </ol>
+  <p class="cf-help">{t.noMail}</p>
+  <div class="cf-actions start">
+    <a class="cf-btn p" href={againHref}>{again}</a>
+    <a class="cf-btn g" href={localePath(locale, '/')}>{t.home}</a>
+  </div>
+</section>

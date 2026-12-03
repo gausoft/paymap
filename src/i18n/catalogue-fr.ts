@@ -61,7 +61,7 @@ export const CATALOGUE_FR: CatalogueStrings = {
   noResultHint: 'Essayez une autre orthographe, ou une autre famille.',
   noFilterResult: 'Aucun service ne correspond à ces filtres',
   reset: 'Afficher tous les services',
-  suggest: 'Proposer un service',
+  suggest: 'Référencer une solution',
   empty: {
     title: 'Aucun service vérifié pour l’instant',
     text: (drafts) =>

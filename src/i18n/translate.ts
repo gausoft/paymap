@@ -1,6 +1,9 @@
 import { CATALOGUE_EN } from './catalogue-en';
 import { CATALOGUE_FR } from './catalogue-fr';
 import type { CatalogueStrings } from './catalogue-types';
+import { CONTRIBUTE_EN } from './contribute-en';
+import { CONTRIBUTE_FR } from './contribute-fr';
+import type { ContributeStrings } from './contribute-types';
 import { DATA_FR } from './data-fr';
 import { GLOSSARY_EN } from './glossary-en';
 import { GLOSSARY_FR } from './glossary-fr';
@@ -19,6 +22,7 @@ import type { UiStrings } from './ui-types';
 const DICTIONARIES: Record<Locale, UiStrings> = { en: UI_EN, fr: UI_FR };
 const HOME: Record<Locale, HomeStrings> = { en: HOME_EN, fr: HOME_FR };
 const CATALOGUE: Record<Locale, CatalogueStrings> = { en: CATALOGUE_EN, fr: CATALOGUE_FR };
+const CONTRIBUTE: Record<Locale, ContributeStrings> = { en: CONTRIBUTE_EN, fr: CONTRIBUTE_FR };
 const GLOSSARY: Record<Locale, GlossaryStrings> = { en: GLOSSARY_EN, fr: GLOSSARY_FR };
 const PROVIDER: Record<Locale, ProviderStrings> = { en: PROVIDER_EN, fr: PROVIDER_FR };
 
@@ -35,6 +39,11 @@ export function homeStrings(locale: Locale): HomeStrings {
 /** Catalogue page strings for a locale. */
 export function catalogueStrings(locale: Locale): CatalogueStrings {
   return CATALOGUE[locale];
+}
+
+/** Contribution form strings for a locale. */
+export function contributeStrings(locale: Locale): ContributeStrings {
+  return CONTRIBUTE[locale];
 }
 
 /** Glossary page strings for a locale. */

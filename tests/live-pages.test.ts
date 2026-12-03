@@ -9,6 +9,8 @@ describe('isLive', () => {
     expect(isLive('/fr/providers/')).toBe(true);
     expect(isLive('/fr/countries')).toBe(true);
     expect(isLive('/en/glossary#webhook')).toBe(true);
+    expect(isLive('/contribute')).toBe(true);
+    expect(isLive('/fr/contribute/report?provider=some-provider')).toBe(true);
     expect(isLive('/en/providers/some-provider')).toBe(true);
     expect(isLive('/fr/providers/some-provider')).toBe(true);
   });
@@ -17,7 +19,6 @@ describe('isLive', () => {
     expect(isLive('/compare')).toBe(false);
     expect(isLive('/fr/method')).toBe(false);
     expect(isLive('/method#transparency-index')).toBe(false);
-    expect(isLive('/contribute')).toBe(false);
   });
 
   it('takes absolute URLs as live', () => {

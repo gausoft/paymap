@@ -9,7 +9,7 @@ import type { CatalogueItem, CatalogueLabels, CatalogueOffers } from '../../lib/
 import { heroData } from '../../lib/hero-data';
 import { inlineJson } from '../../lib/inline-json';
 import { currentSite } from '../../lib/site-data';
-import { NEW_PROVIDER_URL } from '../../lib/site-links';
+import { SUGGEST_PATH } from '../../contribute/links';
 import { breadcrumbData, itemListData } from '../../lib/structured-data';
 import Breadcrumb from '../Breadcrumb.astro';
 import Layout from '../Layout.astro';
@@ -72,7 +72,7 @@ const offers: CatalogueOffers = {
         <section class="none">
           <h2>{t.empty.title}</h2>
           <p>{t.empty.text(site.draftCount)}</p>
-          <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{t.suggest}</a>
+          <a class="btn btn-primary" href={localePath(locale, SUGGEST_PATH)}>{t.suggest}</a>
         </section>
       ) : (
         <>
@@ -145,7 +145,7 @@ const offers: CatalogueOffers = {
               <p>{t.noResultHint}</p>
               <div class="actions">
                 <button class="btn btn-light" type="button" data-catalogue-reset>{t.reset}</button>
-                <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{t.suggest}</a>
+                <a class="btn btn-primary" href={localePath(locale, SUGGEST_PATH)}>{t.suggest}</a>
               </div>
             </div>
 

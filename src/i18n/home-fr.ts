@@ -85,7 +85,7 @@ export const HOME_FR: HomeStrings = {
   contribute: {
     title: 'Vous connaissez un service ?',
     text: 'Proposez-le, ou racontez comment ça s’est passé pour vous.',
-    suggest: 'Proposer un service',
+    suggest: 'Référencer une solution',
     review: 'Donner un avis',
   },
 };

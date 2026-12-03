@@ -7,3 +7,4 @@ dist/
 .DS_Store
 .cache/
 .wrangler/
+service/wrangler.production.jsonc

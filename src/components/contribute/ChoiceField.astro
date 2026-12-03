@@ -1,0 +1,21 @@
+---
+import FieldError from './FieldError.astro';
+
+/** A question answered by picking one card. The cards are the slot. */
+interface Props {
+  name: string;
+  label: string;
+  /** Explanations stay visible on phones. */
+  explained?: boolean;
+  /** An odd number of cards: the last one takes the whole row. */
+  odd?: boolean;
+}
+
+const { name, label, explained = false, odd = false } = Astro.props;
+---
+
+<fieldset class="cf-f" data-field={name} aria-describedby={`${name}-error`}>
+  <legend>{label}</legend>
+  <div class:list={['cf-radios', { explained, odd }]}><slot /></div>
+  <FieldError field={name} />
+</fieldset>

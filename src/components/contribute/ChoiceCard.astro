@@ -1,0 +1,17 @@
+---
+/** One answer of a question: its drawing (the slot), its name, what it means. */
+interface Props {
+  name: string;
+  value: string;
+  label: string;
+  help?: string;
+}
+
+const { name, value, label, help } = Astro.props;
+---
+
+<label class="cf-radio">
+  <input type="radio" name={name} value={value} data-label={label} />
+  <slot />
+  <span class="t">{label}{help !== undefined && <small>{help}</small>}</span>
+</label>

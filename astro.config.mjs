@@ -15,6 +15,9 @@ const site = 'https://paymap.africa';
 /** The bare address only picks a language and is not indexed, so it stays out of the sitemap. */
 const isLanguagePicker = (page) => page === `${site}/`;
 
+/** The contribution forms are tools, not content: they are not indexed. */
+const isContributionForm = (page) => /\/contribute(\/|$)/.test(new URL(page).pathname);
+
 /** Dates come from the records, never from the build time: a page without a record date has no lastmod. */
 const { published, glossary } = loadSite(currentDataRoot());
 const lastmods = lastmodByUrl(site, ['en', 'fr'], published, glossary);
@@ -31,7 +34,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !isLanguagePicker(page),
+      filter: (page) => !isLanguagePicker(page) && !isContributionForm(page),
       serialize: (item) => {
         const lastmod = lastmods.get(item.url);
 
