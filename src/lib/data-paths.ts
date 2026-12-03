@@ -1,6 +1,7 @@
 /** Data files and directories, relative to the repository root. */
 export const COUNTRIES_FILE = 'data/reference/countries.json';
 export const CURRENCIES_FILE = 'data/reference/currencies.json';
+export const PLACES_FILE = 'data/reference/places.json';
 export const BRANDS_FILE = 'data/reference/brands.json';
 export const REGULATORS_FILE = 'data/reference/regulators.json';
 export const LOGOS_FILE = 'data/reference/logos.json';

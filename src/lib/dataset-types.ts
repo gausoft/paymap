@@ -1,6 +1,6 @@
 import type { GlossaryGroup } from '../schema/glossary';
 import type { BrandLogo, Logo, MethodLogo } from '../schema/logo';
-import type { Brand, Country, Currency, Regulator } from '../schema/reference';
+import type { Brand, Country, Currency, Place, Regulator } from '../schema/reference';
 import type { Register } from '../schema/register';
 import type { Provider } from '../schema/provider';
 
@@ -24,6 +24,7 @@ export interface GlossaryFile {
 export interface Dataset {
   providers: ProviderFile[];
   countries: Country[];
+  places: Place[];
   currencies: Currency[];
   brands: Brand[];
   regulators: Regulator[];

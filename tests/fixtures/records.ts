@@ -55,6 +55,7 @@ export const REFERENCE_DATA: Omit<Dataset, 'providers' | 'registers'> = {
     { code: 'TG', name_en: 'Togo', name_fr: 'Togo', region: 'west', currency: 'XOF' },
     { code: 'CM', name_en: 'Cameroon', name_fr: 'Cameroun', region: 'central', currency: 'XAF' },
   ],
+  places: [{ country: 'TG', aliases: ['Lomé'] }],
   currencies: [
     { code: 'XOF', name: 'West African CFA franc' },
     { code: 'XAF', name: 'Central African CFA franc' },

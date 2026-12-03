@@ -1,12 +1,12 @@
 ---
+import '../../styles/search.css';
+
 import type { Locale } from '../../i18n/locales';
 import { ui } from '../../i18n/translate';
 import { inlineJson } from '../../lib/inline-json';
-import { searchIndex } from '../../lib/search-index';
-import { currentSite } from '../../lib/site-data';
 import { NEW_PROVIDER_URL } from '../../lib/site-links';
 
-/** Search window opened from the header bar, the mobile magnifier or ⌘K. Finds verified providers only. */
+/** Search window opened from the header bar, the mobile magnifier or ⌘K. See `src/search/`. */
 interface Props {
   locale: Locale;
 }
@@ -14,21 +14,14 @@ interface Props {
 const { locale } = Astro.props;
 const strings = ui(locale);
 const t = strings.search;
-const site = currentSite();
-
-const entries = searchIndex({
-  providers: site.published,
-  locale,
-  brands: site.lookups.brands,
-  marks: site.lookups.marks,
-  meta: (provider) => t.countries(new Set(provider.coverage.map((entry) => entry.country)).size),
-});
 ---
 
-<dialog class="search-dialog" id="site-search" aria-label={t.dialogLabel}>
+<dialog class="search-dialog" id="site-search" aria-label={t.dialogLabel} data-search-url={`/search/${locale}.json`}>
   <div class="field">
-    <label class="box">
-    <svg width="24" height="24" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+    <button class="back" type="button" aria-label={strings.header.closeLabel} data-search-close>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12H3M9 6l-6 6 6 6"></path></svg>
+    </button>
+    <svg class="glass" width="24" height="24" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
       <circle cx="8" cy="8" r="5.5"></circle><path d="M12.2 12.2L16 16"></path>
     </svg>
     <input
@@ -39,203 +32,46 @@ const entries = searchIndex({
       aria-expanded="false"
       aria-controls="site-search-results"
       aria-autocomplete="list"
-      placeholder={strings.header.searchPlaceholder}
+      placeholder={t.placeholder}
       autocomplete="off"
+      autocapitalize="off"
       spellcheck="false"
+      autofocus
       data-search-input
     />
-    </label>
-    <button class="escape" type="button" data-search-close>
-      <kbd>{t.escape}</kbd><span class="cancel">{strings.header.closeLabel}</span>
+    <button class="clear" type="button" aria-label={t.clear} data-search-clear hidden>
+      <span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"></path></svg></span>
     </button>
+    <button class="escape" type="button" data-search-close><kbd>{t.escape}</kbd><span class="visually-hidden">, {strings.header.closeLabel}</span></button>
   </div>
 
-  <div class="body">
-    <p class="idle" data-search-idle>{t.idle}</p>
-    <p class="visually-hidden" role="status" data-one={t.found.one} data-other={t.found.other} data-search-status></p>
+  <p class="visually-hidden" role="status" data-search-status></p>
 
-    <div class="results" data-search-results hidden>
-      <span class="group" id="site-search-group">{t.providers}</span>
-      <ul id="site-search-results" role="listbox" aria-labelledby="site-search-group" data-search-list></ul>
-    </div>
+  <div class="idle" data-search-idle>
+    <div class="logos" aria-hidden="true" data-search-logos></div>
+    <p class="title">{t.idleTitle}</p>
+    <p class="hint">{t.idle}</p>
+  </div>
 
-    <div class="empty" data-search-empty hidden>
-      <p class="empty-title" data-template={t.noResult} data-search-empty-title></p>
-      <p class="empty-hint">{t.noResultHint}</p>
-      <a class="btn btn-primary" href={NEW_PROVIDER_URL}>{t.suggest}</a>
-    </div>
+  <div class="notes" data-search-notes hidden></div>
+  <div class="results" id="site-search-results" role="listbox" aria-label={t.dialogLabel} data-search-list hidden></div>
+
+  <div class="empty" data-search-empty hidden>
+    <p class="title" data-search-empty-title></p>
+    <p class="hint" data-search-empty-hint></p>
+    <a class="suggest" href={NEW_PROVIDER_URL} data-search-suggest>
+      {t.suggest}
+      <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"></path></svg>
+    </a>
   </div>
 
   <p class="keys" aria-hidden="true">{t.keys}</p>
 
-  <template data-search-option>
-    <li role="none">
-      <a role="option" aria-selected="false" tabindex="-1">
-        <span class="badge" aria-hidden="true"><img alt="" width="34" height="34" loading="lazy" decoding="async" hidden /></span>
-        <span class="name"></span>
-        <span class="meta"></span>
-      </a>
-    </li>
-  </template>
-
-  <script type="application/json" data-search-entries set:html={inlineJson(entries)} />
+  <script is:inline type="application/json" data-search-strings set:html={inlineJson(t)} />
 </dialog>
 
 <script>
-  import { OVERLAY_EVENT } from '../../lib/disclosure';
-  import { searchEntries } from '../../lib/search-match';
-  import type { SearchEntry } from '../../lib/search-types';
-
-  const LIMIT = 8;
-
-  class SiteSearch {
-    private readonly input: HTMLInputElement;
-    private readonly list: HTMLUListElement;
-    private readonly entries: SearchEntry[];
-    private options: HTMLAnchorElement[] = [];
-    private active = -1;
-
-    constructor(private readonly dialog: HTMLDialogElement) {
-      this.input = this.find<HTMLInputElement>('[data-search-input]');
-      this.list = this.find<HTMLUListElement>('[data-search-list]');
-      this.entries = JSON.parse(this.find('[data-search-entries]').textContent ?? '[]') as SearchEntry[];
-
-      this.input.addEventListener('input', () => this.render());
-      this.input.addEventListener('keydown', (event) => this.onKey(event));
-      this.find('[data-search-close]').addEventListener('click', () => this.dialog.close());
-      this.closeOnBackdrop();
-
-      document.querySelectorAll('[data-search-open]').forEach((trigger) => trigger.addEventListener('click', () => this.open()));
-      document.addEventListener('keydown', (event) => {
-        if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
-          event.preventDefault();
-          this.open();
-        }
-      });
-    }
-
-    open(): void {
-      if (this.dialog.open) return;
-
-      document.dispatchEvent(new CustomEvent(OVERLAY_EVENT));
-      this.dialog.showModal();
-      this.input.select();
-      this.render();
-    }
-
-    /** Closes on a click on the backdrop, not when a text selection started in the field ends outside it. */
-    private closeOnBackdrop(): void {
-      let pressedOnBackdrop = false;
-
-      this.dialog.addEventListener('pointerdown', (event) => (pressedOnBackdrop = event.target === this.dialog));
-      this.dialog.addEventListener('click', (event) => {
-        if (pressedOnBackdrop && event.target === this.dialog) this.dialog.close();
-      });
-    }
-
-    private render(): void {
-      const query = this.input.value.trim();
-      const matches = searchEntries(this.entries, query).slice(0, LIMIT);
-
-      this.options = matches.map((entry, index) => this.option(entry, index));
-      this.list.replaceChildren(...this.options.map((link) => link.parentElement as HTMLLIElement));
-      this.select(matches.length > 0 ? 0 : -1);
-
-      this.find('[data-search-idle]').hidden = query !== '';
-      this.find('[data-search-results]').hidden = matches.length === 0;
-      this.find('[data-search-empty]').hidden = query === '' || matches.length > 0;
-      this.input.setAttribute('aria-expanded', String(matches.length > 0));
-
-      const title = this.find('[data-search-empty-title]');
-      title.textContent = (title.dataset.template ?? '').replace('{query}', () => query);
-      this.announce(query, matches.length, title.textContent);
-    }
-
-    private announce(query: string, count: number, noResult: string): void {
-      const status = this.find('[data-search-status]');
-      const found = (count === 1 ? status.dataset.one : status.dataset.other) ?? '';
-
-      status.textContent = query === '' ? '' : count === 0 ? noResult : found.replace('{count}', String(count));
-    }
-
-    private option(entry: SearchEntry, index: number): HTMLAnchorElement {
-      const template = this.find<HTMLTemplateElement>('[data-search-option]');
-      const item = template.content.firstElementChild?.cloneNode(true) as HTMLLIElement;
-      const link = item.querySelector('a') as HTMLAnchorElement;
-
-      link.id = `site-search-option-${index}`;
-      link.href = entry.href;
-      this.badge(link.querySelector('.badge') as HTMLElement, entry);
-      (link.querySelector('.name') as HTMLElement).textContent = entry.name;
-      (link.querySelector('.meta') as HTMLElement).textContent = entry.meta;
-      link.addEventListener('mousemove', () => this.select(index));
-
-      return link;
-    }
-
-    /** The provider's logo, as on its catalogue card, or its letter in the card's colour. */
-    private badge(badge: HTMLElement, entry: SearchEntry): void {
-      const image = badge.querySelector('img') as HTMLImageElement;
-
-      if (entry.mark === null) {
-        image.remove();
-        badge.classList.add(`tone-${entry.tone}`);
-        badge.append(entry.initial);
-      } else {
-        image.src = entry.mark;
-        image.hidden = false;
-        badge.classList.add('has-mark');
-      }
-    }
-
-    private onKey(event: KeyboardEvent): void {
-      const count = this.options.length;
-
-      if (event.isComposing) return;
-
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        this.dialog.close();
-      } else if (event.key === 'ArrowDown' && count > 0) {
-        event.preventDefault();
-        this.select((this.active + 1) % count);
-      } else if (event.key === 'ArrowUp' && count > 0) {
-        event.preventDefault();
-        this.select((this.active - 1 + count) % count);
-      } else if (event.key === 'Enter') {
-        const link = this.options[this.active];
-
-        if (!link) return;
-
-        event.preventDefault();
-        if (event.metaKey || event.ctrlKey || event.shiftKey) window.open(link.href, '_blank', 'noopener');
-        else link.click();
-      }
-    }
-
-    private select(index: number): void {
-      const option = this.options[index];
-
-      this.active = option ? index : -1;
-      this.options.forEach((item) => item.setAttribute('aria-selected', String(item === option)));
-
-      if (!option) {
-        this.input.removeAttribute('aria-activedescendant');
-        return;
-      }
-
-      this.input.setAttribute('aria-activedescendant', option.id);
-      option.scrollIntoView({ block: 'nearest' });
-    }
-
-    private find<T extends HTMLElement = HTMLElement>(selector: string): T {
-      const element = this.dialog.querySelector<T>(selector);
-
-      if (!element) throw new Error(`Search dialog is missing ${selector}`);
-
-      return element;
-    }
-  }
+  import { SearchWindow } from '../../search/window';
 
   const dialog = document.querySelector<HTMLDialogElement>('#site-search');
   const apple = /Mac|iPhone|iPad/.test(navigator.userAgent);
@@ -244,72 +80,20 @@ const entries = searchIndex({
     document.querySelectorAll('[data-search-shortcut]').forEach((key) => (key.textContent = 'Ctrl K'));
   }
 
-  if (dialog) new SiteSearch(dialog);
+  if (dialog) {
+    const search = new SearchWindow(dialog);
+
+    document.querySelectorAll('[data-search-open]').forEach((trigger) => {
+      trigger.addEventListener('click', () => search.open());
+      // The data is usually there by the time the window opens.
+      trigger.addEventListener('pointerenter', () => void search.load(), { once: true });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        search.open();
+      }
+    });
+  }
 </script>
-
-<style>
-  .search-dialog {
-    width: min(720px, calc(100% - 32px)); max-height: calc(100dvh - 168px); margin: 84px auto auto; padding: 0;
-    border: 0; border-radius: 28px; background: var(--surface); color: var(--ink);
-    box-shadow: var(--shadow-float); overflow: hidden;
-  }
-  .search-dialog[open] { display: flex; flex-direction: column; }
-  .search-dialog::backdrop { background: rgba(7, 40, 38, 0.5); }
-
-  .field { flex: none; display: flex; align-items: center; gap: 14px; height: 72px; padding: 0 24px; box-shadow: inset 0 -1px 0 var(--line); }
-  .box { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; height: 100%; color: var(--ink-3); }
-  .box svg { flex: none; }
-  .box input {
-    flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: transparent;
-    font: 400 30px var(--display); color: var(--ink); outline: none; caret-color: var(--lagune);
-  }
-  .box input::placeholder { color: var(--ink-3); opacity: 1; }
-
-  .escape { flex: none; padding: 0; border: 0; background: none; cursor: pointer; }
-  .escape kbd { display: inline-block; font: 400 12px/1.5 var(--mono); color: var(--ink-2); background: var(--sable-creux); border-radius: 8px; padding: 4px 8px; }
-  .cancel { display: none; }
-
-  .body { flex: 1; min-height: 0; overflow-y: auto; padding: 8px 12px 12px; }
-  .idle { margin: 0; padding: 20px 12px; color: var(--ink-2); font-size: 15px; }
-
-  .group { display: block; padding: 12px 12px 4px; font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
-  .results ul { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
-  .results a {
-    display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 12px; border-radius: 12px;
-    color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500;
-  }
-  .results a[aria-selected='true'] { background: var(--sable); }
-  .results .badge { width: 34px; height: 34px; border-radius: 10px; font-size: 18px; }
-  /* Same logo and letter colours as the catalogue cards. */
-  .results .badge.has-mark { overflow: hidden; padding: 3px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
-  .results .badge img { width: 100%; height: 100%; object-fit: contain; border-radius: 7px; }
-  .badge.tone-0 { background: var(--lagune); color: var(--surface); }
-  .badge.tone-1 { background: var(--lagune-deep); color: var(--surface); }
-  .badge.tone-2 { background: var(--safran); color: var(--ink); }
-  .badge.tone-3 { background: var(--lagune-50); color: var(--lagune-deep); }
-  .badge.tone-4 { background: var(--safran-50); color: var(--safran-text); }
-  .badge.tone-5 { background: var(--sable-creux); color: var(--ink); }
-  .name { margin-right: auto; }
-  .meta { font: 400 12px var(--mono); color: var(--ink-2); }
-
-  .empty { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px 12px; }
-  .empty p { margin: 0; }
-  .empty-title { font: 400 26px/1.15 var(--display); }
-  .empty .empty-hint { margin-bottom: 8px; color: var(--ink-2); font-size: 15px; }
-
-  .keys { flex: none; margin: 0; padding: 12px 24px; box-shadow: inset 0 1px 0 var(--line); font: 400 12px var(--mono); color: var(--ink-3); }
-
-  @media (max-width: 899px) {
-    .search-dialog { width: 100%; max-width: none; height: 100dvh; padding-top: env(safe-area-inset-top); max-height: none; margin: 0; border-radius: 0; background: var(--sable); box-shadow: none; }
-    .field { gap: 10px; height: auto; padding: 12px 16px 0; box-shadow: none; }
-    .box {
-      height: 54px; padding: 0 16px; border-radius: 18px; background: var(--surface);
-      box-shadow: 0 0 0 2px var(--lagune), 0 8px 20px rgba(8, 40, 38, 0.08);
-    }
-    .box svg { width: 18px; height: 18px; }
-    .box input { font-size: 22px; }
-    .escape kbd { display: none; }
-    .cancel { display: inline; font: 600 15px var(--ui); color: var(--lagune); padding: 0 4px; }
-    .keys { display: none; }
-  }
-</style>

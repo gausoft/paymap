@@ -45,7 +45,16 @@ export const regulatorSchema = z.strictObject({
 
 export type Regulator = z.infer<typeof regulatorSchema>;
 
+/** Other names a country is searched by: capitals, large cities, acronyms. */
+export const placeSchema = z.strictObject({
+  country: countryCodeSchema,
+  aliases: z.array(z.string().min(1)).min(1),
+});
+
+export type Place = z.infer<typeof placeSchema>;
+
 export const countriesFileSchema = z.array(countrySchema);
 export const currenciesFileSchema = z.array(currencySchema);
 export const brandsFileSchema = z.array(brandSchema);
 export const regulatorsFileSchema = z.array(regulatorSchema);
+export const placesFileSchema = z.array(placeSchema);
