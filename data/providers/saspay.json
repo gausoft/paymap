@@ -99,7 +99,7 @@
           "brand": "mtn-momo"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
@@ -125,11 +125,11 @@
           "brand": "orange-money"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wave"
         },
         {
-          "kind": "mobile_money",
+          "kind": "wallet",
           "brand": "wizall-money"
         },
         {
@@ -634,23 +634,12 @@
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money"
-      },
-      "direction": "collection",
-      "percent": 1.8,
-      "starting_rate": true,
-      "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.",
-      "source": "home"
-    },
-    {
-      "country": "CI",
-      "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 5,
       "source": "home",
-      "note": "Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing."
+      "note": "Card rate advertised on the home page. Mobile money rate not established: the home page advertises from 1.8%; asked by e-mail on 2026-12-03, SasPay answered 3% to 3.5% for Côte d'Ivoire, without naming the method. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing."
     },
     {
       "country": "SN",

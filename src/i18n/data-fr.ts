@@ -580,6 +580,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Vente ou revente de services VPN",
   "Sale or resale of IPTV services":
     "Vente ou revente de services IPTV",
+  "Card rate advertised on the home page. Mobile money rate not established: the home page advertises from 1.8%; asked by e-mail on 2026-12-03, SasPay answered 3% to 3.5% for Côte d'Ivoire, without naming the method. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.":
+    "Taux carte annoncé sur la page d’accueil. Taux mobile money non établi : la page d’accueil annonce dès 1,8 % ; interrogé par e-mail le 3 décembre 2026, SasPay répond 3 % à 3,5 % pour la Côte d’Ivoire, sans nommer le moyen de paiement. La page indique aussi 100 FCFA fixes par transaction sans préciser à quels taux ils s’ajoutent. Vérifiez le taux appliqué à votre compte avant de vous engager.",
   'Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.':
     "Taux annoncé sur la page d’accueil ; pour le mobile money, celui du moyen le moins cher du pays. La page mentionne aussi 100 FCFA fixes par transaction sans dire à quels taux ils s’ajoutent. Vérifiez le taux appliqué à votre compte avant de vous engager.",
   'Card taken from the home page.': 'Carte reprise de la page d’accueil.',
