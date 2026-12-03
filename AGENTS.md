@@ -71,11 +71,12 @@ See `docs/adr/0002-every-value-is-sourced.md`.
   if any, are always labelled and never change a rating or an order.
 - **Facts, not opinions, in data.** Reviews are opinions and are stored
   separately, attributed, dated and backed by evidence of a real integration.
-- **Logos are trademarks.** Default to a colour badge with the provider's
-  initial. A logo is added only from a domain or an official social media
-  page of the provider, with its URL and date in `data/reference/logos.json`,
-  and removed on request. See
-  `docs/adr/0004-provider-logos.md`.
+- **Logos are trademarks.** A logo is added only from a domain or an official
+  social media page of the provider, with its URL and date in
+  `data/reference/logos.json`, and removed on request. A verified sheet needs
+  its `mark` logo; drafts may keep the letter badge. See
+  `docs/adr/0004-provider-logos.md` and
+  `docs/adr/0005-verified-sheets-need-a-logo.md`.
 
 ---
 

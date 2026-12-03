@@ -466,8 +466,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.":
     "Reversement en temps réel : les fonds arrivent à la banque dès la demande de retrait. La page ne nomme aucune banque éligible.",
 
-  'Lome-based routing layer: one API sends each mobile money or card payment in XOF to a partner aggregator and fails over to a backup one. Sandbox from sign-up, signed webhooks and an MCP server. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. No public fees found.':
-    'Couche de routage basée à Lomé : une seule API envoie chaque paiement mobile money ou carte en XOF vers un agrégateur partenaire, et bascule vers un autre en cas d’échec. Mode test dès l’inscription, webhooks signés et serveur MCP. Partenaires nommés : PaygateGlobal, MoneyFusion, KKiaPay. Frais publics non trouvés.',
+  'Lome-based service: one API routes XOF mobile money and card payments to a partner aggregator, with a backup one. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. Sandbox from sign-up, signed webhooks and an MCP server. No public fees found.':
+    "Service basé à Lomé : une seule API envoie les paiements mobile money et carte en XOF à un agrégateur partenaire, avec un partenaire de secours. Partenaires nommés : PaygateGlobal, MoneyFusion, KKiaPay. Mode test dès l’inscription, webhooks signés et serveur MCP. Frais publics non trouvés.",
   'Methods are offered through partner aggregators; the docs do not say which one serves this country.': 'Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays.',
   'Signing can be turned off per account.': 'La signature peut être désactivée pour un compte.',
   'Lists a REST API and an MCP server; names no SDK.': 'Présente une API REST et un serveur MCP ; aucun SDK nommé.',

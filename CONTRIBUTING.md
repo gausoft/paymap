@@ -33,7 +33,7 @@ account. You can answer in English or French.
 
 Records start as drafts and only verified ones appear on the site. A draft
 becomes **verified** once each value has been checked against the page it
-cites. Filling in drafts is the most useful thing you can do right now.
+cites and it has the provider's logo (see "Writing rules"). Filling in drafts is the most useful thing you can do right now.
 
 1. Pick an issue labelled `good first issue` and say you are on it.
 2. Collect what the issue lists (countries, fees, account opening, developer
