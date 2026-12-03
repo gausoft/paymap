@@ -26,6 +26,7 @@ const ICONS: Readonly<Record<GlossaryIcon, string>> = {
   dispute: '<path d="M9 2.8l6.8 12H2.2zM9 7.3v3.4M9 12.7v.1"/>',
   download: '<path d="M9 2.5v8M5.8 7.5L9 10.7l3.2-3.2M2.5 11v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/>',
   flask: '<path d="M7 2.5h4M7.7 2.5v4.6L3.6 14a1 1 0 0 0 .9 1.5h9a1 1 0 0 0 .9-1.5l-4.1-6.9V2.5M5.5 11.5h7"/>',
+  globe: '<circle cx="9" cy="9" r="6.5"/><path d="M2.5 9h13M9 2.5c4.2 4 4.2 9 0 13M9 2.5c-4.2 4-4.2 9 0 13"/>',
   hash: '<path d="M6.8 3L5.4 15M12.6 3l-1.4 12M3 6.8h12.4M2.6 11.2H15"/>',
   'id-card': '<rect x="2" y="4" width="14" height="10.5" rx="2"/><circle cx="6.4" cy="8" r="1.5"/><path d="M4 12c.4-1.4 1.3-2 2.4-2s2 .6 2.4 2M11 7.5h3M11 10.5h3"/>',
   key: '<circle cx="5.8" cy="12.2" r="3.2"/><path d="M8.1 9.9L15 3M12 6l2.2 2.2M10 8l1.5 1.5"/>',

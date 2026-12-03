@@ -130,6 +130,7 @@ export const GLOSSARY_ICONS = [
   'dispute',
   'download',
   'flask',
+  'globe',
   'hash',
   'id-card',
   'key',

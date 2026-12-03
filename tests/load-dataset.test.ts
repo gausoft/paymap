@@ -24,6 +24,7 @@ function repository(files: Record<string, string>): string {
 
 const REFERENCE_FILES = {
   'data/reference/countries.json': JSON.stringify(REFERENCE_DATA.countries),
+  'data/reference/places.json': JSON.stringify(REFERENCE_DATA.places),
   'data/reference/currencies.json': JSON.stringify(REFERENCE_DATA.currencies),
   'data/reference/brands.json': JSON.stringify(REFERENCE_DATA.brands),
   'data/reference/regulators.json': JSON.stringify(REFERENCE_DATA.regulators),

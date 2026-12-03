@@ -56,14 +56,38 @@ export interface FooterLink {
 export interface SearchStrings {
   readonly dialogLabel: string;
   readonly escape: string;
+  readonly placeholder: string;
+  readonly clear: string;
   readonly providers: string;
   readonly countries: (count: number) => string;
+  readonly glossary: string;
+  readonly idleTitle: string;
   readonly idle: string;
   /** Read out by screen readers after each keystroke; `{count}` is replaced in the browser. */
   readonly found: { readonly one: string; readonly other: string };
+  /** `{shown}` of `{total}` providers, above a shortened list. */
+  readonly partial: string;
+  readonly more: { readonly one: string; readonly other: string };
+  /** The words typed stand for something spelt otherwise: `{name}`, `{query}`. */
+  readonly corrected: string;
+  /** Words the search does not know: `{words}`. */
+  readonly ignored: string;
+  readonly or: string;
   /** `{query}` is replaced in the browser by what the visitor typed. */
   readonly noResult: string;
   readonly noResultHint: string;
+  /** Everything typed is understood (`{criteria}`), but no sheet states it all. */
+  readonly notStated: string;
+  readonly notStatedHint: string;
+  /** A section such as "fees" was asked for without a provider: `{section}`. */
+  readonly sectionAlone: string;
+  readonly sectionAloneHint: string;
+  /** A word such as "without" was used: `{criterion}`. */
+  readonly negation: string;
+  readonly negationHint: string;
+  readonly loading: string;
+  readonly unavailable: string;
+  readonly unavailableHint: string;
   readonly suggest: string;
   readonly keys: string;
 }

@@ -1,5 +1,5 @@
 import type { Dataset, Issue, KnownIds, ReferenceContext, Report } from './dataset-types';
-import { BRANDS_FILE, COUNTRIES_FILE, CURRENCIES_FILE, REGULATORS_FILE } from './data-paths';
+import { BRANDS_FILE, COUNTRIES_FILE, CURRENCIES_FILE, PLACES_FILE, REGULATORS_FILE } from './data-paths';
 import { requireCountry, requireCurrency, requireRegulator } from './require-known';
 
 /** Reference lists and register snapshots: no duplicates, no dangling identifier. */
@@ -39,6 +39,10 @@ function checkCountryCurrencies(dataset: Dataset, ctx: ReferenceContext): void {
 }
 
 function checkListedCountries(dataset: Dataset, context: (file: string) => ReferenceContext): void {
+  const places = context(PLACES_FILE);
+  reportDuplicates(dataset.places.map(({ country }) => country), 'country code', places.report);
+  dataset.places.forEach((place, i) => requireCountry(places, place.country, `${i}.country`));
+
   const brands = context(BRANDS_FILE);
   const regulators = context(REGULATORS_FILE);
 

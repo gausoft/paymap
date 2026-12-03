@@ -6,7 +6,7 @@ import type { z } from 'zod';
 import { glossaryGroupSchema } from '../schema/glossary';
 import { brandLogosFileSchema, logosFileSchema, methodLogosFileSchema } from '../schema/logo';
 import { providerSchema } from '../schema/provider';
-import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, regulatorsFileSchema } from '../schema/reference';
+import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, placesFileSchema, regulatorsFileSchema } from '../schema/reference';
 import { registerSchema } from '../schema/register';
 import {
   BRAND_LOGOS_DIR,
@@ -19,6 +19,7 @@ import {
   LOGOS_FILE,
   METHOD_LOGOS_DIR,
   METHOD_LOGOS_FILE,
+  PLACES_FILE,
   PROVIDERS_DIR,
   PUBLIC_DIR,
   REGISTERS_DIR,
@@ -33,6 +34,7 @@ export function loadDataset(root: string): LoadResult {
 
   const countries = parseFile(ctx, COUNTRIES_FILE, countriesFileSchema) ?? [];
   const currencies = parseFile(ctx, CURRENCIES_FILE, currenciesFileSchema) ?? [];
+  const places = parseFile(ctx, PLACES_FILE, placesFileSchema) ?? [];
   const brands = parseFile(ctx, BRANDS_FILE, brandsFileSchema) ?? [];
   const regulators = parseFile(ctx, REGULATORS_FILE, regulatorsFileSchema) ?? [];
   const providers = loadProviders(ctx);
@@ -43,7 +45,7 @@ export function loadDataset(root: string): LoadResult {
   const glossary = loadGlossary(ctx);
 
   return {
-    dataset: { providers, countries, currencies, brands, regulators, registers, logos, brandLogos, methodLogos, glossary },
+    dataset: { providers, countries, places, currencies, brands, regulators, registers, logos, brandLogos, methodLogos, glossary },
     issues: ctx.issues,
   };
 }

@@ -59,7 +59,7 @@ function nearAny(terms: readonly string[], word: string): boolean {
 }
 
 /** Whether one added, missing, changed or swapped letter turns one word into the other. */
-function isOneEditAway(a: string, b: string): boolean {
+export function isOneEditAway(a: string, b: string): boolean {
   if (Math.abs(a.length - b.length) > 1) return false;
 
   const start = commonPrefix(a, b);
