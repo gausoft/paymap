@@ -72,20 +72,20 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
 
 <style>
   .catalogue-card {
-    display: flex; align-items: center; gap: 16px; height: 100%; padding: 18px 20px; border-radius: 24px;
+    display: flex; align-items: center; gap: var(--space-4); height: 100%; padding: var(--space-4-5) var(--space-5); border-radius: var(--radius-2xl);
     background: var(--surface); box-shadow: var(--shadow); color: var(--ink); text-decoration: none;
   }
   .catalogue-card:hover .go { background: var(--lagune-50); }
 
   .pastille {
     flex: none; display: inline-flex; align-items: center; justify-content: center;
-    width: 56px; height: 56px; border-radius: 18px; font: 500 28px/1 var(--display);
+    width: 56px; height: 56px; border-radius: var(--radius-lg); font: 500 var(--text-3xl)/1 var(--display);
   }
   /* A logo sits on the card surface, inside the same rounded square as the letter. */
-  .mark { overflow: hidden; padding: 6px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
-  .mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 12px; }
+  .mark { overflow: hidden; padding: var(--space-1-5); background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+  .mark img { width: 100%; height: 100%; object-fit: contain; border-radius: var(--radius-md); }
   /* A disc logo gets a wider margin, so the circle sits inside the tile instead of touching its edges. */
-  .mark.round { padding: 10px; }
+  .mark.round { padding: var(--space-2-5); }
   .tone-0 { background: var(--lagune); color: var(--surface); }
   .tone-1 { background: var(--lagune-deep); color: var(--surface); }
   .tone-2 { background: var(--safran); color: var(--ink); }
@@ -93,55 +93,55 @@ const rest = entry.flags.slice(shown.length).map((code) => countryName(locale, c
   .tone-4 { background: var(--safran-50); color: var(--safran-text); }
   .tone-5 { background: var(--sable-creux); color: var(--ink); }
 
-  .body { display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; }
-  .title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
-  .name { font: 500 24px/1.05 var(--display); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+  .body { display: flex; flex-direction: column; gap: var(--space-2); flex: 1; min-width: 0; }
+  .title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2-5); }
+  .name { font: 500 var(--text-2xl)/1.05 var(--display); letter-spacing: -0.01em; overflow-wrap: anywhere; }
 
 
-  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-  .flags { display: inline-flex; align-items: center; gap: 4px; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+  .flags { display: inline-flex; align-items: center; gap: var(--space-1); }
   .more {
-    display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 6px;
-    border-radius: 999px; background: var(--sable-creux);
-    font: 600 11px/1 var(--mono); color: var(--ink-2);
+    display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 var(--space-1-5);
+    border-radius: var(--radius-pill); background: var(--sable-creux);
+    font: 600 var(--text-3xs)/1 var(--mono); color: var(--ink-2);
   }
-  .kinds { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+  .kinds { display: inline-flex; flex-wrap: wrap; gap: var(--space-1-5); }
 
   .go {
     flex: none; display: flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; border-radius: 50%; background: var(--sable-creux); color: var(--lagune);
   }
 
-  :global([data-layout='grid']) .catalogue-card { position: relative; flex-direction: column; align-items: flex-start; gap: 18px; padding: 22px; }
+  :global([data-layout='grid']) .catalogue-card { position: relative; flex-direction: column; align-items: flex-start; gap: var(--space-4-5); padding: var(--space-5); }
   :global([data-layout='grid']) .go { position: absolute; top: 22px; right: 22px; }
   :global([data-layout='grid']) .body { width: 100%; }
   /* The family stays right under the name and the flags drop to the bottom, aligned across a row. */
   :global([data-layout='grid']) .meta { display: contents; }
   :global([data-layout='grid']) .kinds { align-self: flex-start; }
-  :global([data-layout='grid']) .flags { margin-top: auto; padding-top: 6px; }
+  :global([data-layout='grid']) .flags { margin-top: auto; padding-top: var(--space-1-5); }
 
   @media (max-width: 899px) {
-    .catalogue-card { padding: 16px; }
-    .pastille { width: 48px; height: 48px; border-radius: 15px; font-size: 24px; }
-    .mark.round { padding: 8px; }
+    .catalogue-card { padding: var(--space-4); }
+    .pastille { width: 48px; height: 48px; border-radius: var(--radius-lg); font-size: var(--text-2xl); }
+    .mark.round { padding: var(--space-2); }
 
-    .body { gap: 6px; }
-    .meta { gap: 6px 10px; }
+    .body { gap: var(--space-1-5); }
+    .meta { gap: var(--space-1-5) var(--space-2-5); }
 
     /* Two narrow columns: smaller logo, arrow, name and flags, and the seal without its acronym, flowing after the name. */
-    :global([data-layout='grid']) .catalogue-card { gap: 12px; padding: 12px; border-radius: 20px; }
-    :global([data-layout='grid']) .pastille { width: 36px; height: 36px; border-radius: 11px; font-size: 18px; }
-    :global([data-layout='grid']) .mark { padding: 4px; }
-    :global([data-layout='grid']) .mark img { border-radius: 8px; }
-    :global([data-layout='grid']) .mark.round { padding: 6px; }
+    :global([data-layout='grid']) .catalogue-card { gap: var(--space-3); padding: var(--space-3); border-radius: var(--radius-xl); }
+    :global([data-layout='grid']) .pastille { width: 36px; height: 36px; border-radius: var(--radius-md); font-size: var(--text-lg); }
+    :global([data-layout='grid']) .mark { padding: var(--space-1); }
+    :global([data-layout='grid']) .mark img { border-radius: var(--radius-sm); }
+    :global([data-layout='grid']) .mark.round { padding: var(--space-1-5); }
     :global([data-layout='grid']) .go { top: 12px; right: 12px; width: 28px; height: 28px; }
     :global([data-layout='grid']) .go svg { width: 14px; height: 14px; }
     :global([data-layout='grid']) .title { display: block; }
-    :global([data-layout='grid']) .name { font-size: 17px; line-height: 1.15; overflow-wrap: normal; }
-    :global([data-layout='grid']) .title :global(.seal) { margin-left: 4px; vertical-align: -2px; }
+    :global([data-layout='grid']) .name { font-size: var(--text-base); line-height: 1.15; overflow-wrap: normal; }
+    :global([data-layout='grid']) .title :global(.seal) { margin-left: var(--space-1); vertical-align: -2px; }
     :global([data-layout='grid']) .title :global(.seal > span[aria-hidden]) { display: none; }
-    :global([data-layout='grid']) .flags { gap: 2px; padding-top: 4px; }
+    :global([data-layout='grid']) .flags { gap: var(--space-0-5); padding-top: var(--space-1); }
     :global([data-layout='grid']) .flags :global(.flag) { width: 16px !important; height: 16px !important; }
-    :global([data-layout='grid']) .more { min-width: 16px; height: 16px; padding: 0 4px; font-size: 9px; }
+    :global([data-layout='grid']) .more { min-width: 16px; height: 16px; padding: 0 var(--space-1); font-size: var(--text-4xs); }
   }
 </style>

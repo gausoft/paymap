@@ -1,71 +1,71 @@
 /* Search window. Its rows are built in the browser, so these rules are global, under `.search-dialog`. */
 .search-dialog {
   width: min(720px, calc(100% - 32px)); max-width: none; height: min(600px, calc(100dvh - 48px)); max-height: none; margin: auto; padding: 0;
-  border: 0; border-radius: 28px; background: var(--surface); color: var(--ink);
+  border: 0; border-radius: var(--radius-3xl); background: var(--surface); color: var(--ink);
   box-shadow: var(--shadow-float); overflow: hidden;
 }
 .search-dialog[open] { display: flex; flex-direction: column; }
 .search-dialog::backdrop { background: rgba(7, 40, 38, 0.5); }
 .search-dialog [hidden] { display: none; }
 
-.search-dialog .field { flex: none; display: flex; align-items: center; gap: 14px; height: 72px; padding: 0 24px; box-shadow: inset 0 -1px 0 var(--line); }
+.search-dialog .field { flex: none; display: flex; align-items: center; gap: var(--space-3-5); height: 72px; padding: 0 var(--space-6); box-shadow: inset 0 -1px 0 var(--line); }
 .search-dialog .glass { flex: none; color: var(--ink-3); }
 .search-dialog input {
   flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: transparent;
-  font: 400 30px var(--display); color: var(--ink); outline: none; caret-color: var(--lagune);
+  font: 400 var(--text-3xl) var(--display); color: var(--ink); outline: none; caret-color: var(--lagune);
 }
 .search-dialog input::placeholder { color: var(--ink-3); opacity: 1; }
 .search-dialog .back, .search-dialog .clear { display: none; }
 .search-dialog .escape { flex: none; padding: 0; border: 0; background: none; cursor: pointer; }
-.search-dialog .escape kbd { display: inline-block; padding: 4px 8px; border-radius: 8px; background: var(--sable-creux); color: var(--ink-2); font: 400 12px/1.5 var(--mono); }
+.search-dialog .escape kbd { display: inline-block; padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); background: var(--sable-creux); color: var(--ink-2); font: 400 var(--text-2xs)/1.5 var(--mono); }
 
-.search-dialog .idle, .search-dialog .empty { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
-.search-dialog .idle { justify-content: center; padding: 0 60px 10px; }
-.search-dialog .empty { padding: 130px 60px 24px; }
-.search-dialog .title { margin: 0; font: 400 30px/1.15 var(--display); overflow-wrap: anywhere; }
-.search-dialog .empty .title { font-size: 28px; line-height: 1.2; }
-.search-dialog .hint { margin: 0; max-width: 400px; color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+.search-dialog .idle, .search-dialog .empty { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: var(--space-2-5); text-align: center; }
+.search-dialog .idle { justify-content: center; padding: 0 var(--space-14) var(--space-2-5); }
+.search-dialog .empty { padding: var(--space-24) var(--space-14) var(--space-6); }
+.search-dialog .title { margin: 0; font: 400 var(--text-3xl)/1.15 var(--display); overflow-wrap: anywhere; }
+.search-dialog .empty .title { font-size: var(--text-3xl); line-height: 1.2; }
+.search-dialog .hint { margin: 0; max-width: 400px; color: var(--ink-2); font-size: var(--text-md); line-height: 1.5; }
 .search-dialog .idle .hint { max-width: 380px; }
-.search-dialog .suggest { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--lagune); font-size: 14px; font-weight: 600; text-decoration: none; }
+.search-dialog .suggest { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; color: var(--lagune); font-size: var(--text-sm); font-weight: 600; text-decoration: none; }
 
-.search-dialog .logos { display: flex; height: 52px; margin-bottom: 12px; }
-.search-dialog .logos .badge.has-mark { width: 52px; height: 52px; margin: 0 -5px; padding: 5px; border-radius: 15px; background: #fff; box-shadow: 0 0 0 1px var(--sable-creux), 0 6px 16px rgba(8, 40, 38, 0.08); }
+.search-dialog .logos { display: flex; height: 52px; margin-bottom: var(--space-3); }
+.search-dialog .logos .badge.has-mark { width: 52px; height: 52px; margin: 0 calc(-1 * var(--space-1)); padding: var(--space-1); border-radius: var(--radius-lg); background: #fff; box-shadow: 0 0 0 1px var(--sable-creux), 0 6px 16px rgba(8, 40, 38, 0.08); }
 .search-dialog .logos .badge:nth-child(1) { transform: rotate(-8deg); }
 .search-dialog .logos .badge:nth-child(2) { transform: translateY(-6px) rotate(3deg); }
 .search-dialog .logos .badge:nth-child(3) { z-index: 1; transform: translateY(2px) rotate(-3deg); }
 .search-dialog .logos .badge:nth-child(4) { transform: translateY(-5px) rotate(8deg); }
 
-.search-dialog .notes { flex: none; padding: 14px 24px 0; }
-.search-dialog .notes p { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.search-dialog .notes { flex: none; padding: var(--space-3-5) var(--space-6) 0; }
+.search-dialog .notes p { margin: 0; color: var(--ink-2); font-size: var(--text-sm); line-height: 1.45; overflow-wrap: anywhere; }
 .search-dialog .notes b { color: var(--ink); font-weight: 600; }
-.search-dialog .results { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 12px; }
-.search-dialog .notes:not([hidden]) + .results { padding-top: 12px; }
-.search-dialog .group-head { display: flex; justify-content: space-between; padding: 12px 12px 6px; color: var(--ink-3); font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.search-dialog .results { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: var(--space-3-5) var(--space-3); }
+.search-dialog .notes:not([hidden]) + .results { padding-top: var(--space-3); }
+.search-dialog .group-head { display: flex; justify-content: space-between; padding: var(--space-3) var(--space-3) var(--space-1-5); color: var(--ink-3); font: 400 var(--text-3xs) var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
 
-.search-dialog .row { position: relative; display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 12px; border-radius: 14px; color: var(--ink); text-decoration: none; }
+.search-dialog .row { position: relative; display: flex; align-items: center; gap: var(--space-3-5); min-height: 64px; padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); color: var(--ink); text-decoration: none; }
 .search-dialog [aria-selected='true'] { background: var(--sable); }
 .search-dialog .row .badge, .search-dialog .disc { flex: none; width: 40px; height: 40px; }
-.search-dialog .badge { display: grid; place-items: center; border-radius: 11px; font-size: 20px; }
-.search-dialog .badge.has-mark { overflow: hidden; padding: 3px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
-.search-dialog .badge img { width: 100%; height: 100%; min-height: 0; border-radius: 8px; object-fit: contain; }
+.search-dialog .badge { display: grid; place-items: center; border-radius: var(--radius-md); font-size: var(--text-xl); }
+.search-dialog .badge.has-mark { overflow: hidden; padding: var(--space-0-5); background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
+.search-dialog .badge img { width: 100%; height: 100%; min-height: 0; border-radius: var(--radius-sm); object-fit: contain; }
 .search-dialog .disc { display: grid; place-items: center; border-radius: 50%; }
 .search-dialog .disc svg { width: 20px; height: 20px; }
-.search-dialog .main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-.search-dialog .name { font-size: 16px; font-weight: 600; line-height: 1.2; }
-.search-dialog .reasons { display: flex; flex-wrap: wrap; gap: 3px 12px; color: var(--ink-2); font-size: 13.5px; line-height: 1.3; }
-.search-dialog .reason { display: inline-flex; align-items: baseline; gap: 5px; }
+.search-dialog .main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.search-dialog .name { font-size: var(--text-base); font-weight: 600; line-height: 1.2; }
+.search-dialog .reasons { display: flex; flex-wrap: wrap; gap: var(--space-0-5) var(--space-3); color: var(--ink-2); font-size: var(--text-xs); line-height: 1.3; }
+.search-dialog .reason { display: inline-flex; align-items: baseline; gap: var(--space-1); }
 .search-dialog .tick { color: var(--ok); font-weight: 700; }
-.search-dialog .section { flex: none; display: inline-flex; align-items: center; gap: 6px; color: var(--lagune); font-size: 13.5px; font-weight: 600; }
-.search-dialog .definition { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; color: var(--ink-2); font-size: 13.5px; line-height: 19px; }
+.search-dialog .section { flex: none; display: inline-flex; align-items: center; gap: var(--space-1-5); color: var(--lagune); font-size: var(--text-xs); font-weight: 600; }
+.search-dialog .definition { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; color: var(--ink-2); font-size: var(--text-xs); line-height: 19px; }
 
-.search-dialog .sections { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; padding: 8px 0; }
-.search-dialog .section-row { min-height: 60px; padding: 0 14px 0 12px; }
-.search-dialog .section-row .name { flex: 1; font-size: 15px; font-weight: 500; }
+.search-dialog .sections { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-1-5) var(--space-2); padding: var(--space-2) 0; }
+.search-dialog .section-row { min-height: 60px; padding: 0 var(--space-3-5) 0 var(--space-3); }
+.search-dialog .section-row .name { flex: 1; font-size: var(--text-md); font-weight: 500; }
 .search-dialog .arrow { display: inline-flex; }
 .search-dialog .arrow svg { width: 14px; height: auto; }
-.search-dialog .more { display: flex; align-items: center; width: 100%; min-height: 44px; padding: 0 12px 0 66px; border: 0; border-radius: 14px; background: none; color: var(--lagune); font: 600 14px var(--ui); cursor: pointer; }
+.search-dialog .more { display: flex; align-items: center; width: 100%; min-height: 44px; padding: 0 var(--space-3) 0 var(--space-16); border: 0; border-radius: var(--radius-md); background: none; color: var(--lagune); font: 600 var(--text-sm) var(--ui); cursor: pointer; }
 
-.search-dialog .keys { flex: none; margin: 0; padding: 12px 24px; box-shadow: inset 0 1px 0 var(--line); color: var(--ink-3); font: 400 12px var(--mono); }
+.search-dialog .keys { flex: none; margin: 0; padding: var(--space-3) var(--space-6); box-shadow: inset 0 1px 0 var(--line); color: var(--ink-3); font: 400 var(--text-2xs) var(--mono); }
 
 .search-dialog .badge.tone-0 { background: var(--lagune); color: var(--surface); }
 .search-dialog .badge.tone-1 { background: var(--lagune-deep); color: var(--surface); }
@@ -76,30 +76,30 @@
 
 @media (max-width: 899px) {
   .search-dialog { width: 100%; height: 100dvh; margin: 0; padding-top: env(safe-area-inset-top); border-radius: 0; box-shadow: none; }
-  .search-dialog .field { gap: 4px; height: 68px; padding: 0 8px 0 4px; }
+  .search-dialog .field { gap: var(--space-1); height: 68px; padding: 0 var(--space-2) 0 var(--space-1); }
   .search-dialog .glass, .search-dialog .escape, .search-dialog .keys, .search-dialog .row > .section { display: none; }
   .search-dialog .back, .search-dialog .clear { flex: none; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
   .search-dialog .clear span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--sable-creux); color: var(--ink-2); }
-  .search-dialog input { font-size: 24px; }
+  .search-dialog input { font-size: var(--text-2xl); }
 
-  .search-dialog .idle { flex: 0 1 416px; padding: 0 40px; }
-  .search-dialog .idle .hint { font-size: 16px; }
-  .search-dialog .empty { padding: 96px 32px 24px; }
+  .search-dialog .idle { flex: 0 1 416px; padding: 0 var(--space-10); }
+  .search-dialog .idle .hint { font-size: var(--text-base); }
+  .search-dialog .empty { padding: var(--space-24) var(--space-8) var(--space-6); }
 
-  .search-dialog .notes { padding: 16px 20px 0; }
-  .search-dialog .results { padding: 8px 0 calc(32px + env(safe-area-inset-bottom)); }
-  .search-dialog .notes:not([hidden]) + .results { padding-top: 4px; }
-  .search-dialog .group-head { padding: 16px 20px 4px; }
-  .search-dialog .row { min-height: 72px; padding: 10px 20px; border-radius: 0; }
+  .search-dialog .notes { padding: var(--space-4) var(--space-5) 0; }
+  .search-dialog .results { padding: var(--space-2) 0 calc(var(--space-8) + env(safe-area-inset-bottom)); }
+  .search-dialog .notes:not([hidden]) + .results { padding-top: var(--space-1); }
+  .search-dialog .group-head { padding: var(--space-4) var(--space-5) var(--space-1); }
+  .search-dialog .row { min-height: 72px; padding: var(--space-2-5) var(--space-5); border-radius: 0; }
   .search-dialog .row::after { content: ''; position: absolute; left: 78px; right: 20px; bottom: 0; height: 1px; background: var(--line); }
   .search-dialog [aria-selected='true'] { background: none; }
   .search-dialog .row .badge, .search-dialog .disc { width: 44px; height: 44px; }
-  .search-dialog .name { font-size: 17px; }
-  .search-dialog .reasons, .search-dialog .definition { font-size: 14px; }
-  .search-dialog .sections { grid-template-columns: 1fr; gap: 0; padding: 4px 0; }
-  .search-dialog .section-row { min-height: 64px; padding: 0 20px; }
-  .search-dialog .section-row .name { font-size: 16px; }
-  .search-dialog .more { min-height: 56px; padding: 0 20px 0 78px; border-radius: 0; font-size: 16px; }
+  .search-dialog .name { font-size: var(--text-base); }
+  .search-dialog .reasons, .search-dialog .definition { font-size: var(--text-sm); }
+  .search-dialog .sections { grid-template-columns: 1fr; gap: 0; padding: var(--space-1) 0; }
+  .search-dialog .section-row { min-height: 64px; padding: 0 var(--space-5); }
+  .search-dialog .section-row .name { font-size: var(--text-base); }
+  .search-dialog .more { min-height: 56px; padding: 0 var(--space-5) 0 var(--space-16); border-radius: 0; font-size: var(--text-base); }
 }
 
 /* A keyboard on a narrow window still needs to see which row it is on. */

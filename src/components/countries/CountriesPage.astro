@@ -41,19 +41,19 @@ const structuredData = [
 </Layout>
 
 <style>
-  .countries { --country-card: var(--surface); display: flex; flex-direction: column; gap: 56px; padding-top: 6px; }
-  .countries > :global(.breadcrumb) { margin-bottom: -38px; }
+  .countries { --country-card: var(--surface); display: flex; flex-direction: column; gap: var(--space-14); padding-top: var(--space-1-5); }
+  .countries > :global(.breadcrumb) { margin-bottom: calc(-1 * var(--space-10)); }
 
-  .intro { display: flex; flex-direction: column; gap: 14px; padding: 40px 48px; border-radius: 32px; background: var(--sable-creux); }
+  .intro { display: flex; flex-direction: column; gap: var(--space-3-5); padding: var(--space-10) var(--space-12); border-radius: var(--radius-3xl); background: var(--sable-creux); }
   .intro .label { font-weight: 400; line-height: 1.45; }
-  .intro h1 { font-size: 60px; line-height: 1.02; letter-spacing: -0.025em; }
+  .intro h1 { font-size: var(--text-6xl); line-height: 1.02; letter-spacing: -0.025em; }
   .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
 
   @media (max-width: 899px) {
-    .countries { gap: 36px; padding-top: 2px; }
-    .countries > :global(.breadcrumb) { margin-bottom: -18px; }
+    .countries { gap: var(--space-8); padding-top: var(--space-0-5); }
+    .countries > :global(.breadcrumb) { margin-bottom: calc(-1 * var(--space-4-5)); }
 
-    .intro { gap: 12px; padding: 22px 20px; border-radius: 28px; }
-    .intro h1 { font-size: 38px; }
+    .intro { gap: var(--space-3); padding: var(--space-5) var(--space-5); border-radius: var(--radius-3xl); }
+    .intro h1 { font-size: var(--text-5xl); }
   }
 </style>

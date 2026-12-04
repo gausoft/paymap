@@ -34,15 +34,15 @@ const style = `--seal-size:${size}px`;
 <style>
   /* A licence is the strongest claim about a provider: a seal beside the name, not one more badge. */
   .seal {
-    display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
-    font: 600 12px/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2);
+    display: inline-flex; align-items: center; gap: var(--space-1); white-space: nowrap;
+    font: 600 var(--text-2xs)/1 var(--mono); letter-spacing: 0.04em; color: var(--ink-2);
   }
   .seal svg { flex: none; width: var(--seal-size); height: var(--seal-size); }
   .rosette { fill: var(--ok); stroke: var(--ok); stroke-width: 1.2; stroke-linejoin: round; }
   .check { fill: none; stroke: var(--surface); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   @media (max-width: 899px) {
-    .seal { font-size: 11px; }
+    .seal { font-size: var(--text-3xs); }
     .seal svg { width: calc(var(--seal-size) * 0.85); height: calc(var(--seal-size) * 0.85); }
   }
 </style>

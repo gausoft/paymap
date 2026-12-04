@@ -27,6 +27,54 @@
   --shadow-pill: 0 1px 2px rgba(20, 17, 15, 0.05), 0 6px 16px rgba(20, 17, 15, 0.07);
   --shadow-switch: 0 1px 2px rgba(20, 17, 15, 0.08), 0 3px 8px rgba(20, 17, 15, 0.08);
   --shadow-float: 0 1px 2px rgba(20, 17, 15, 0.06), 0 24px 60px rgba(8, 40, 38, 0.18);
+  /* Type scale. Every font size in the site uses one of these steps. */
+  --text-4xs: 10px;
+  --text-3xs: 11px;
+  --text-2xs: 12px;
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-md: 15px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 28px;
+  --text-4xl: 34px;
+  --text-5xl: 40px;
+  --text-6xl: 56px;
+
+  /* Corner radii. */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 28px;
+  --radius-pill: 999px;
+
+  /* Spacing for gaps, padding and margins. The suffix is the size in quarters of 16px: --space-4 is 16px. */
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-3-5: 14px;
+  --space-4: 16px;
+  --space-4-5: 18px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Breakpoints, written as numbers in media queries because CSS variables cannot be used there:
+     max-width 359px (small phones), 640px (phones), 899px (tablets), 1179px (small laptops). */
   --gutter: 64px;
   /* --display, --ui and --mono are defined by the font configuration in astro.config.mjs. */
 }
@@ -53,8 +101,8 @@
 
 /* Hidden until the keyboard reaches it: the first Tab of a page lands here. */
 .skip-link {
-  position: fixed; z-index: 100; top: 12px; left: 12px; padding: 10px 18px; border-radius: 999px;
-  background: var(--lagune-deep); color: var(--on-dark); font: 600 15px var(--ui); text-decoration: none;
+  position: fixed; z-index: 100; top: 12px; left: 12px; padding: var(--space-2-5) var(--space-4-5); border-radius: var(--radius-pill);
+  background: var(--lagune-deep); color: var(--on-dark); font: 600 var(--text-md) var(--ui); text-decoration: none;
   transform: translateY(-200%);
 }
 .skip-link:focus { transform: none; }
@@ -71,7 +119,7 @@ body {
   margin: 0;
   background: var(--sable);
   color: var(--ink);
-  font: 16px/normal var(--ui);
+  font: var(--text-base)/normal var(--ui);
   overflow-x: hidden;
   display: flex;
   flex-direction: column;
@@ -81,11 +129,11 @@ body {
 /* Air between the last block of a page and the footer, on every page. */
 body > main {
   flex: 1;
-  padding-bottom: 96px;
+  padding-bottom: var(--space-24);
 }
 
 @media (max-width: 640px) {
-  body > main { padding-bottom: 56px; }
+  body > main { padding-bottom: var(--space-14); }
 }
 
 body > main.flush { padding-bottom: 0; }
@@ -98,18 +146,18 @@ p { text-wrap: pretty; }
 
 .shell { width: 100%; max-width: 1440px; margin: 0 auto; padding-inline: var(--gutter); }
 
-.wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+.wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 var(--space-4); }
 
-.label { font: 500 12px/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.label { font: 500 var(--text-2xs)/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
 
 .muted { color: var(--ink-2); }
 
-.card { background: var(--surface); border-radius: 24px; box-shadow: var(--shadow); padding: 24px; }
+.card { background: var(--surface); border-radius: var(--radius-2xl); box-shadow: var(--shadow); padding: var(--space-6); }
 
 .btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 48px; padding: 0 22px; border-radius: 14px;
-  font: 600 15px/1 var(--ui); text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 48px; padding: 0 var(--space-5); border-radius: var(--radius-md);
+  font: 600 var(--text-md)/1 var(--ui); text-decoration: none;
 }
 
 .btn-primary { background: var(--safran); color: var(--ink); }
@@ -120,21 +168,21 @@ p { text-wrap: pretty; }
 
 .badge {
   flex: none; display: inline-flex; align-items: center; justify-content: center;
-  width: 48px; height: 48px; border-radius: 14px;
+  width: 48px; height: 48px; border-radius: var(--radius-md);
   background: var(--lagune); color: var(--on-dark);
-  font: 500 24px/1 var(--display);
+  font: 500 var(--text-2xl)/1 var(--display);
 }
 
 .flag { width: 20px; height: 20px; border-radius: 50%; flex: none; vertical-align: middle; }
 
 .chip {
-  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
-  border-radius: 999px; background: var(--sable-creux); font-size: 13px; color: var(--ink);
+  display: inline-flex; align-items: center; gap: var(--space-1-5); padding: var(--space-1) var(--space-2-5);
+  border-radius: var(--radius-pill); background: var(--sable-creux); font-size: var(--text-xs); color: var(--ink);
 }
 
 .chip-ok { background: var(--ok-bg); color: var(--ok); }
 
-.src { font: 400 12px/1.4 var(--mono); color: var(--ink-3); }
+.src { font: 400 var(--text-2xs)/1.4 var(--mono); color: var(--ink-3); }
 
 .src a { color: var(--ink-2); }
 
@@ -144,5 +192,5 @@ p { text-wrap: pretty; }
 }
 
 @media (max-width: 640px) {
-  .card { padding: 20px; border-radius: 20px; }
+  .card { padding: var(--space-5); border-radius: var(--radius-xl); }
 }

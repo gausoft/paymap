@@ -75,43 +75,43 @@ const structuredData = [breadcrumbData([{ name: trail.home, url: absolute('/') }
 </Layout>
 
 <style>
-  .glossary { display: flex; flex-direction: column; gap: 56px; padding-top: 6px; }
-  .glossary > :global(.breadcrumb) { margin-bottom: -38px; }
+  .glossary { display: flex; flex-direction: column; gap: var(--space-14); padding-top: var(--space-1-5); }
+  .glossary > :global(.breadcrumb) { margin-bottom: calc(-1 * var(--space-10)); }
 
-  .intro { display: flex; flex-direction: column; gap: 14px; padding: 40px 48px; border-radius: 32px; background: var(--sable-creux); }
+  .intro { display: flex; flex-direction: column; gap: var(--space-3-5); padding: var(--space-10) var(--space-12); border-radius: var(--radius-3xl); background: var(--sable-creux); }
   .intro .label { font-weight: 400; line-height: 1.45; }
-  .intro h1 { font-size: 60px; line-height: 1.02; letter-spacing: -0.025em; }
+  .intro h1 { font-size: var(--text-6xl); line-height: 1.02; letter-spacing: -0.025em; }
   .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
 
   .tools {
-    display: flex; align-items: center; gap: 10px; height: 50px; margin-bottom: -28px; padding: 0 16px 0 0; border-radius: 16px;
+    display: flex; align-items: center; gap: var(--space-2-5); height: 50px; margin-bottom: calc(-1 * var(--space-7)); padding: 0 var(--space-4) 0 0; border-radius: var(--radius-lg);
     background: var(--surface); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.06), 0 8px 20px rgba(20, 17, 15, 0.08);
   }
   .tools:has(input:focus-visible) { outline: 2px solid var(--lagune); outline-offset: 2px; }
-  .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; height: 100%; padding-left: 16px; color: var(--ink-3); cursor: text; }
+  .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--space-2-5); height: 100%; padding-left: var(--space-4); color: var(--ink-3); cursor: text; }
   .search svg { flex: none; }
-  .search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; font: 16px var(--ui); color: var(--ink); }
+  .search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; font: var(--text-base) var(--ui); color: var(--ink); }
   .search input::placeholder { color: var(--ink-2); }
-  .clear { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: 12px; background: none; color: var(--ink-2); cursor: pointer; }
+  .clear { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: var(--radius-md); background: none; color: var(--ink-2); cursor: pointer; }
   .clear:hover { color: var(--ink); }
-  .count { flex: none; font: 400 12px var(--mono); color: var(--ink-2); }
+  .count { flex: none; font: 400 var(--text-2xs) var(--mono); color: var(--ink-2); }
 
-  .groups { display: flex; flex-direction: column; gap: 48px; min-width: 0; }
-  .group { display: flex; flex-direction: column; gap: 20px; }
-  .group h2 { font-size: 40px; line-height: 1.05; scroll-margin-top: 24px; }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .none { margin: 0; padding: 24px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); }
+  .groups { display: flex; flex-direction: column; gap: var(--space-12); min-width: 0; }
+  .group { display: flex; flex-direction: column; gap: var(--space-5); }
+  .group h2 { font-size: var(--text-5xl); line-height: 1.05; scroll-margin-top: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3-5); }
+  .none { margin: 0; padding: var(--space-6); border-radius: var(--radius-2xl); background: var(--surface); box-shadow: var(--shadow); }
 
   @media (max-width: 899px) {
-    .glossary { gap: 28px; padding-top: 2px; }
-    .glossary > :global(.breadcrumb) { margin-bottom: -10px; }
-    .intro { gap: 12px; padding: 22px 20px; border-radius: 28px; }
-    .intro h1 { font-size: 38px; }
-    .tools { margin: 8px 0 -6px; }
-    .groups { gap: 32px; }
-    .group { gap: 14px; }
-    .group h2 { font-size: 28px; }
-    .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .glossary { gap: var(--space-7); padding-top: var(--space-0-5); }
+    .glossary > :global(.breadcrumb) { margin-bottom: calc(-1 * var(--space-2-5)); }
+    .intro { gap: var(--space-3); padding: var(--space-5) var(--space-5); border-radius: var(--radius-3xl); }
+    .intro h1 { font-size: var(--text-5xl); }
+    .tools { margin: var(--space-2) 0 calc(-1 * var(--space-1-5)); }
+    .groups { gap: var(--space-8); }
+    .group { gap: var(--space-3-5); }
+    .group h2 { font-size: var(--text-3xl); }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-2-5); }
   }
 </style>
 

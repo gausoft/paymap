@@ -42,15 +42,15 @@ const options = SWITCH_ORDER.map((code) => {
 </span>
 
 <style>
-  .switch { display: inline-flex; gap: 2px; padding: 4px; border-radius: 999px; background: var(--sable-creux); }
+  .switch { display: inline-flex; gap: var(--space-0-5); padding: var(--space-1); border-radius: var(--radius-pill); background: var(--sable-creux); }
   .option {
     display: inline-flex; align-items: center; justify-content: center;
-    width: 44px; height: 36px; border-radius: 999px;
-    font: 500 13px var(--mono); text-decoration: none; color: var(--ink-3);
+    width: 44px; height: 36px; border-radius: var(--radius-pill);
+    font: 500 var(--text-xs) var(--mono); text-decoration: none; color: var(--ink-3);
   }
   .option[aria-current='true'] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-switch); }
 
-  .switch-dark { gap: 0; padding: 3px; background: rgba(246, 241, 231, 0.08); }
+  .switch-dark { gap: 0; padding: var(--space-0-5); background: rgba(246, 241, 231, 0.08); }
   .switch-dark .option { height: 34px; font-weight: 400; color: var(--on-dark-muted); }
   .switch-dark .option[aria-current='true'] { background: var(--sable); color: var(--night); box-shadow: none; }
   .off { opacity: 0.45; cursor: default; }

@@ -58,7 +58,7 @@ const structuredData = [organizationData(), websiteData(locale, new URL(localePa
 
 <style>
   .opening {
-    padding: 24px 0 48px;
+    padding: var(--space-6) 0 var(--space-12);
     background-image: radial-gradient(circle at 9px 9px, rgba(20, 17, 15, 0.05) 2.1px, transparent 2.2px);
     background-size: 18px 18px;
   }
@@ -70,6 +70,6 @@ const structuredData = [organizationData(), websiteData(locale, new URL(localePa
   }
 
   @media (max-width: 899px) {
-    .opening { padding: 16px 0 40px; }
+    .opening { padding: var(--space-4) 0 var(--space-10); }
   }
 </style>

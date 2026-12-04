@@ -48,18 +48,18 @@ const counted = (count: number): string => t.count[count === 1 ? 'one' : 'other'
 
 <style>
   .toggle { display: none; }
-  .sections { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
-  .section { grid-column: span 2; padding: 24px 24px 16px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); }
+  .sections { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-3-5); }
+  .section { grid-column: span 2; padding: var(--space-6) var(--space-6) var(--space-4); border-radius: var(--radius-2xl); background: var(--surface); box-shadow: var(--shadow); }
   /* The sections after the third share the last row, each with two columns of terms. */
   .section:nth-child(n + 4) { grid-column: span 3; }
-  .section:nth-child(n + 4) ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  .section:nth-child(n + 4) ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
 
-  .title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 10px; font: 500 24px/1.2 var(--display); letter-spacing: -0.01em; }
-  .count { flex: none; font: 400 12px var(--mono); letter-spacing: 0; color: var(--ink-2); }
+  .title { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); margin: 0 0 var(--space-2-5); font: 500 var(--text-2xl)/1.2 var(--display); letter-spacing: -0.01em; }
+  .count { flex: none; font: 400 var(--text-2xs) var(--mono); letter-spacing: 0; color: var(--ink-2); }
   ul { margin: 0; padding: 0; list-style: none; }
   a {
-    --icon-disc: 28px; display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0 -10px; padding: 4px 10px; border-radius: 12px;
-    font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--ink); text-decoration: none;
+    --icon-disc: 28px; display: flex; align-items: center; gap: var(--space-3); min-height: 44px; margin: 0 calc(-1 * var(--space-2-5)); padding: var(--space-1) var(--space-2-5); border-radius: var(--radius-md);
+    font-size: var(--text-md); line-height: 1.25; font-weight: 600; color: var(--ink); text-decoration: none;
   }
   a:hover { background: var(--sable); }
   .to { flex: none; margin-left: auto; color: var(--lagune); opacity: 0; }
@@ -72,16 +72,16 @@ const counted = (count: number): string => t.count[count === 1 ? 'one' : 'other'
   }
 
   @media (max-width: 899px) {
-    .index { border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); }
+    .index { border-radius: var(--radius-xl); background: var(--surface); box-shadow: var(--shadow); }
     .toggle {
-      display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; padding: 0 20px; border: 0; border-radius: 20px; background: none;
-      font: 600 15px var(--ui); color: var(--ink); cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; padding: 0 var(--space-5); border: 0; border-radius: var(--radius-xl); background: none;
+      font: 600 var(--text-md) var(--ui); color: var(--ink); cursor: pointer;
     }
     .toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
     .toggle[aria-expanded='false'] + .sections { display: none; }
     .sections { grid-template-columns: minmax(0, 1fr); gap: 0; }
-    .section, .section:nth-child(n + 4) { grid-column: auto; padding: 4px 20px 12px; border-radius: 0; background: none; box-shadow: none; }
-    .title { margin: 6px 0 4px; font-size: 20px; }
+    .section, .section:nth-child(n + 4) { grid-column: auto; padding: var(--space-1) var(--space-5) var(--space-3); border-radius: 0; background: none; box-shadow: none; }
+    .title { margin: var(--space-1-5) 0 var(--space-1); font-size: var(--text-xl); }
     .to { display: none; }
   }
 </style>

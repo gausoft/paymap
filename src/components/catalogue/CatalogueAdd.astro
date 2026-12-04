@@ -49,27 +49,27 @@ const limitLabel = strings.limitLabel.replace('{n}', String(MAX_COUNTRIES));
 </div>
 
 <style>
-  .add { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .add { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2-5); }
   .add[hidden], .add [hidden] { display: none; }
 
   .open {
-    display: inline-flex; flex: none; align-items: center; gap: 8px; height: 44px; padding: 0 16px 0 12px;
-    border: 0; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill); cursor: pointer;
-    font: 600 15px var(--ui); color: var(--lagune); white-space: nowrap;
+    display: inline-flex; flex: none; align-items: center; gap: var(--space-2); height: 44px; padding: 0 var(--space-4) 0 var(--space-3);
+    border: 0; border-radius: var(--radius-pill); background: var(--surface); box-shadow: var(--shadow-pill); cursor: pointer;
+    font: 600 var(--text-md) var(--ui); color: var(--lagune); white-space: nowrap;
   }
   .open:hover { background: var(--lagune-50); }
-  .limit { padding: 2px 7px; border-radius: 999px; background: var(--sable-creux); font: 600 11px/1.4 var(--mono); color: var(--ink-2); }
+  .limit { padding: var(--space-0-5) var(--space-1-5); border-radius: var(--radius-pill); background: var(--sable-creux); font: 600 var(--text-3xs)/1.4 var(--mono); color: var(--ink-2); }
 
-  .panel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .panel { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2-5); }
   .pick { position: relative; display: inline-flex; }
 
   .pill {
-    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 10px 0 8px;
-    border: 0; border-radius: 999px; background: var(--surface); cursor: pointer;
+    display: inline-flex; align-items: center; gap: var(--space-2-5); height: 44px; padding: 0 var(--space-2-5) 0 var(--space-2);
+    border: 0; border-radius: var(--radius-pill); background: var(--surface); cursor: pointer;
     box-shadow: 0 0 0 1px rgba(20, 17, 15, 0.08), 0 6px 16px rgba(20, 17, 15, 0.08);
-    font: 600 15px var(--ui); color: var(--ink); white-space: nowrap;
+    font: 600 var(--text-md) var(--ui); color: var(--ink); white-space: nowrap;
   }
-  .pill.is-text { padding-left: 16px; }
+  .pill.is-text { padding-left: var(--space-4); }
   .pill:hover, .pill:focus-visible, .pill[aria-expanded='true'] { outline: none; box-shadow: 0 0 0 2px var(--lagune), 0 8px 20px rgba(14, 107, 102, 0.18); }
   .pill[aria-expanded='true'] .caret svg { transform: rotate(180deg); }
 
@@ -77,7 +77,7 @@ const limitLabel = strings.limitLabel.replace('{n}', String(MAX_COUNTRIES));
   .caret { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--lagune-50); }
   .caret svg { fill: none; stroke: var(--lagune); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.15s; }
 
-  .submit { min-height: 44px; border: 0; border-radius: 999px; cursor: pointer; }
-  .cancel { height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: none; cursor: pointer; font: 600 15px var(--ui); color: var(--ink-2); }
+  .submit { min-height: 44px; border: 0; border-radius: var(--radius-pill); cursor: pointer; }
+  .cancel { height: 44px; padding: 0 var(--space-3); border: 0; border-radius: var(--radius-pill); background: none; cursor: pointer; font: 600 var(--text-md) var(--ui); color: var(--ink-2); }
   .cancel:hover { background: var(--sable-creux); color: var(--ink); }
 </style>

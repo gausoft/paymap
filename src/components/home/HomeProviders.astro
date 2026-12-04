@@ -29,13 +29,13 @@ const t = homeStrings(locale).providers;
 </div>
 
 <style>
-  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
-  h2 { font-size: 52px; line-height: 1.05; }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
+  h2 { font-size: var(--text-6xl); line-height: 1.05; }
   .head a { font-weight: 600; text-decoration: none; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-top: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--space-4); margin-top: var(--space-7); }
 
   @media (max-width: 899px) {
-    h2 { font-size: 34px; }
+    h2 { font-size: var(--text-4xl); }
     .grid { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
