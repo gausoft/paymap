@@ -583,8 +583,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
   'Card taken from the home page.': 'Carte reprise de la page d’accueil.',
   "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.":
     "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte.",
-  "Mobile money: merchant dashboard, 2026-12-04. Home page: from 1.8%.":
-    "Mobile money : tableau de bord, 04/12/2026. Page d’accueil : dès 1,8 %.",
+  "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.":
+    "Mobile money : tableau de bord, 04/12/2026, frais ajoutés au montant. Page d’accueil : dès 1,8 %.",
   "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.":
     "Tableau de bord, 04/12/2026. Frais affichés comme ajoutés au montant envoyé.",
 };

@@ -90,19 +90,26 @@ function isPrivate(fee: Fee, provider: Provider): boolean {
   return provider.sources[fee.source]?.kind === 'integrator_evidence';
 }
 
+/** Published and private rates side by side, every private one saying where it comes from: otherwise the published note would seem to cover it. */
+function setsApart(fees: Fee[], provider: Provider): boolean {
+  const hidden = fees.filter((fee) => isPrivate(fee, provider));
+
+  return hidden.length > 0 && hidden.length < fees.length && hidden.every((fee) => fee.note !== undefined);
+}
+
 /** Beside private rates, the note the published ones share still counts as the direction's. */
 function directionLift(fees: Fee[], provider: Provider): Lift {
   const published = fees.filter((fee) => !isPrivate(fee, provider));
   const lift = sharedLift(fees, NOTHING);
 
-  return published.length === 0 || published.length === fees.length ? lift : { ...lift, note: shared(published, (fee) => fee.note) };
+  return setsApart(fees, provider) ? { ...lift, note: shared(published, (fee) => fee.note) } : lift;
 }
 
-/** The note the private rates of a card share, when published rates sit beside them. */
-function privateNote(fees: Fee[], provider: Provider): string | undefined {
-  const hidden = fees.filter((fee) => isPrivate(fee, provider));
+/** The note the private rates of a card share, when its direction also has published rates. */
+function privateNote(card: Fee[], direction: Fee[], provider: Provider): string | undefined {
+  const hidden = card.filter((fee) => isPrivate(fee, provider));
 
-  return hidden.length === 0 || hidden.length === fees.length ? undefined : shared(hidden, (fee) => fee.note);
+  return hidden.length > 0 && setsApart(direction, provider) ? shared(hidden, (fee) => fee.note) : undefined;
 }
 
 /** What every fee shares and is not said by `above` yet. */
@@ -135,7 +142,7 @@ function countryOrder(fees: Fee[], provider: Provider): string[] {
 /** A country with a single fee keeps its conditions on the line rather than above it. */
 function countryCard(country: string, all: Fee[], section: { lift: Lift; single: boolean }, context: SheetContext): FeeCountry {
   const here = all.filter((fee) => fee.country === country);
-  const apart = privateNote(here, context.provider);
+  const apart = privateNote(here, all, context.provider);
   const fees = apart === undefined ? here : here.map((fee) => (isPrivate(fee, context.provider) ? { ...fee, note: undefined } : fee));
   const own = fees.length > 1 ? sharedLift(fees, section.lift) : NOTHING;
   const said = merge(section.lift, own);

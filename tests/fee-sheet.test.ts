@@ -178,4 +178,19 @@ describe('rates read from a merchant account', () => {
     expect(togo?.blocks.flatMap((block) => block.lines.map((line) => line.note))).toEqual(['', '']);
     expect(collection?.cards.find((card) => card.country === 'BJ')?.unpublished).toBe('');
   });
+
+  const read = (list: object[]) =>
+    feeSections(providerSchema.parse(provider({ slug: 'two-pay', sources: { ...sources, evidence: { ...SOURCE, kind: 'official_page' } }, fees: list, coverage: [] })), LOOKUPS, PROVIDER_EN)[0];
+
+  it('heads a card holding only private rates with their note', () => {
+    const section = read([fee('SN', MOMO, 3, { source: 'account', note: 'Dashboard' }), fee('SN', CARD, 4, { source: 'account', note: 'Dashboard' }), fee('BJ', CARD, 5, { note: 'Home page' })]);
+
+    expect(section?.cards.find((card) => card.country === 'SN')?.unpublished).toBe('Dashboard.');
+  });
+
+  it('never lets the published note cover a private rate that has none', () => {
+    const section = read([fee('TG', MOMO, 3, { source: 'account' }), fee('BJ', CARD, 5, { note: 'Home page' })]);
+
+    expect(section?.shared).toBe('Paid by the merchant.');
+  });
 });

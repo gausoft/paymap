@@ -16,7 +16,9 @@ interface Props {
 }
 
 const { locale, provider, statement } = Astro.props;
-const { source, note } = statement;
+const { note } = statement;
+// The sentence, its link and its date must come from the page that states it.
+const { source } = provider.integration.pricing_route ?? statement;
 const strings = providerStrings(locale);
 const t = strings.gaps.privateFees;
 const { url, observedAt } = sourceLink(provider, source, strings);
