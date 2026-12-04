@@ -42,7 +42,7 @@ const { drawing, title, text, note, seen, stated = false } = Astro.props;
   .gap-actions :global(.gap-go) { padding: 0 var(--space-5); border-radius: var(--radius-pill); background: var(--lagune); color: var(--on-dark); }
   .gap-actions :global(.gap-go:hover) { background: var(--lagune-deep); }
 
-  @media (max-width: 720px) {
+  @media (max-width: 640px) {
     .gap { grid-template-columns: 1fr; gap: var(--space-4); padding: var(--space-5) var(--space-4-5); }
     .gap-icon { width: 52px; height: 52px; border-radius: var(--radius-lg); }
     .gap h3 { font-size: var(--text-xl); }

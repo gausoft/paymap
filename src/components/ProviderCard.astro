@@ -51,7 +51,7 @@ const shown = countries.slice(0, 6);
   .provider-card-flags { display: flex; align-items: center; gap: var(--space-1); flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
 
   /* On a phone the flags always sit under the family, aligned with the name. */
-  @media (max-width: 599px) {
+  @media (max-width: 640px) {
     .provider-card { display: grid; grid-template-columns: auto minmax(0, 1fr); }
     .provider-card-body { min-width: 0; }
     .provider-card-flags { grid-column: 2; justify-content: flex-start; margin-left: 0; }
