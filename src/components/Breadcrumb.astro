@@ -66,7 +66,7 @@ const previous = items.findLast((item) => item.href !== undefined)?.href;
   li { display: inline-flex; align-items: center; gap: var(--space-1-5); }
   .step {
     display: inline-flex; align-items: center; gap: var(--space-1-5); font-weight: 500;
-    text-decoration: underline; text-decoration-color: rgba(14, 107, 102, 0.35); text-underline-offset: 4px;
+    text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--lagune) 35%, transparent); text-underline-offset: 4px;
   }
   .sep { color: var(--ink-3); }
   [aria-current='page'] { font-weight: 600; color: var(--ink); }

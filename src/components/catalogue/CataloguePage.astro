@@ -195,7 +195,7 @@ const offers: CatalogueOffers = {
   .search {
     display: flex; flex: 1; align-items: center; gap: var(--space-2-5); min-width: 0; height: 50px; padding: 0 var(--space-4);
     border-radius: var(--radius-lg); background: var(--surface); color: var(--ink-3);
-    box-shadow: 0 1px 2px rgba(20, 17, 15, 0.06), 0 8px 20px rgba(20, 17, 15, 0.08);
+    box-shadow: var(--shadow-field);
   }
   .search:focus-within { outline: 2px solid var(--lagune); outline-offset: 2px; }
   .search input { flex: 1; min-width: 0; border: 0; background: none; font: var(--text-base) var(--ui); color: var(--ink); outline: none; }
@@ -206,7 +206,7 @@ const offers: CatalogueOffers = {
     height: 38px; padding: 0 var(--space-4-5); border: 0; border-radius: var(--radius-pill); background: none;
     font: 600 var(--text-sm) var(--ui); color: var(--ink-2); white-space: nowrap; cursor: pointer;
   }
-  .sort button[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.08), 0 4px 10px rgba(20, 17, 15, 0.06); }
+  .sort button[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-switch); }
   .layout button { display: inline-flex; align-items: center; justify-content: center; width: 44px; padding: 0; }
 
   /* Families on the left, "Add a country" on the right; the open panel wraps below when it lacks room. */

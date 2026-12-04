@@ -31,8 +31,8 @@ const { drawing, title, text, note, seen, stated = false } = Astro.props;
 <style>
   .gap { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: var(--space-1-5) var(--space-5); align-items: center; margin-top: var(--space-4); padding: var(--space-6) var(--space-7); border-radius: var(--radius-xl); background: var(--sable-creux); }
   .gap.is-stated { background: var(--safran-50); }
-  .gap-icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--radius-xl); background: #e2d9c8; color: var(--ink-2); }
-  .is-stated .gap-icon { background: #f4dc9f; color: var(--safran-text); }
+  .gap-icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--radius-xl); background: var(--line); color: var(--ink-2); }
+  .is-stated .gap-icon { background: var(--safran-100); color: var(--safran-text); }
   .gap-icon :global(svg) { width: 30px; height: 30px; }
   .gap h3 { margin: 0 0 var(--space-1-5); font: 500 var(--text-2xl)/1.2 var(--display); }
   .gap p { margin: 0; max-width: 58ch; font-size: var(--text-md); line-height: 1.5; color: var(--ink-2); }

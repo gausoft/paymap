@@ -66,11 +66,11 @@ const limitLabel = strings.limitLabel.replace('{n}', String(MAX_COUNTRIES));
   .pill {
     display: inline-flex; align-items: center; gap: var(--space-2-5); height: 44px; padding: 0 var(--space-2-5) 0 var(--space-2);
     border: 0; border-radius: var(--radius-pill); background: var(--surface); cursor: pointer;
-    box-shadow: 0 0 0 1px rgba(20, 17, 15, 0.08), 0 6px 16px rgba(20, 17, 15, 0.08);
+    box-shadow: var(--shadow-control);
     font: 600 var(--text-md) var(--ui); color: var(--ink); white-space: nowrap;
   }
   .pill.is-text { padding-left: var(--space-4); }
-  .pill:hover, .pill:focus-visible, .pill[aria-expanded='true'] { outline: none; box-shadow: 0 0 0 2px var(--lagune), 0 8px 20px rgba(14, 107, 102, 0.18); }
+  .pill:hover, .pill:focus-visible, .pill[aria-expanded='true'] { outline: none; box-shadow: var(--shadow-focus); }
   .pill[aria-expanded='true'] .caret svg { transform: rotate(180deg); }
 
   .flag { flex: none; width: 28px; height: 28px; border-radius: 50%; }

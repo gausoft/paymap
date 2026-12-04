@@ -5,7 +5,7 @@
   box-shadow: var(--shadow-float); overflow: hidden;
 }
 .search-dialog[open] { display: flex; flex-direction: column; }
-.search-dialog::backdrop { background: rgba(7, 40, 38, 0.5); }
+.search-dialog::backdrop { background: color-mix(in srgb, var(--night) 50%, transparent); }
 .search-dialog [hidden] { display: none; }
 
 .search-dialog .field { flex: none; display: flex; align-items: center; gap: var(--space-3-5); height: 72px; padding: 0 var(--space-6); box-shadow: inset 0 -1px 0 var(--line); }
@@ -29,7 +29,7 @@
 .search-dialog .suggest { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; color: var(--lagune); font-size: var(--text-sm); font-weight: 600; text-decoration: none; }
 
 .search-dialog .logos { display: flex; height: 52px; margin-bottom: var(--space-3); }
-.search-dialog .logos .badge.has-mark { width: 52px; height: 52px; margin: 0 calc(-1 * var(--space-1)); padding: var(--space-1); border-radius: var(--radius-lg); background: #fff; box-shadow: 0 0 0 1px var(--sable-creux), 0 6px 16px rgba(8, 40, 38, 0.08); }
+.search-dialog .logos .badge.has-mark { width: 52px; height: 52px; margin: 0 calc(-1 * var(--space-1)); padding: var(--space-1); border-radius: var(--radius-lg); background: var(--white); box-shadow: 0 0 0 1px var(--sable-creux), 0 6px 16px color-mix(in srgb, var(--night) 8%, transparent); }
 .search-dialog .logos .badge:nth-child(1) { transform: rotate(-8deg); }
 .search-dialog .logos .badge:nth-child(2) { transform: translateY(-6px) rotate(3deg); }
 .search-dialog .logos .badge:nth-child(3) { z-index: 1; transform: translateY(2px) rotate(-3deg); }

@@ -88,7 +88,7 @@ const columns: readonly FooterColumn[] = [t.explore, t.method, t.contribute];
 <style>
   .site-footer {
     position: relative; overflow: hidden; color: var(--on-dark); background-color: var(--night);
-    background-image: radial-gradient(circle at 9px 9px, rgba(246, 241, 231, 0.05) 2.1px, transparent 2.2px);
+    background-image: var(--dots-on-dark);
     background-size: 18px 18px;
   }
   .footer-shell { position: relative; padding-top: var(--space-16); padding-bottom: var(--space-8); }
@@ -111,14 +111,14 @@ const columns: readonly FooterColumn[] = [t.explore, t.method, t.contribute];
 
   .bottom {
     position: relative; display: flex; justify-content: space-between; align-items: center;
-    margin-top: var(--space-14); padding-top: var(--space-6); box-shadow: inset 0 1px 0 rgba(246, 241, 231, 0.12);
+    margin-top: var(--space-14); padding-top: var(--space-6); box-shadow: inset 0 1px 0 var(--on-dark-line);
     font: 400 var(--text-2xs)/1.5 var(--mono); color: var(--on-dark-muted);
   }
   .github { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--on-dark); text-decoration: none; font-size: var(--text-xs); }
 
   .site-footer :global(.soon-link) { color: var(--on-dark-muted); }
   .site-footer :global(.soon-link) svg { display: none; }
-  .site-footer :global(.soon-tag) { background: rgba(246, 241, 231, 0.08); color: var(--on-dark-muted); }
+  .site-footer :global(.soon-tag) { background: var(--on-dark-fill); color: var(--on-dark-muted); }
 
   .narrow-only { display: none; }
 
@@ -138,8 +138,8 @@ const columns: readonly FooterColumn[] = [t.explore, t.method, t.contribute];
     .brand { gap: var(--space-3-5); }
     .tagline { font-size: var(--text-3xl); line-height: 1.08; max-width: 220px; }
 
-    .accordions { margin-top: var(--space-1-5); box-shadow: inset 0 1px 0 rgba(246, 241, 231, 0.12); }
-    .accordion { box-shadow: inset 0 -1px 0 rgba(246, 241, 231, 0.12); }
+    .accordions { margin-top: var(--space-1-5); box-shadow: inset 0 1px 0 var(--on-dark-line); }
+    .accordion { box-shadow: inset 0 -1px 0 var(--on-dark-line); }
     .accordion-toggle {
       display: flex; justify-content: space-between; align-items: center; width: 100%; height: 52px; padding: 0; border: 0; background: none; cursor: pointer;
       font: 400 var(--text-2xs) var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-dark-muted);

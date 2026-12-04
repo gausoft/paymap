@@ -36,10 +36,10 @@ const providers = localePath(locale, '/providers');
     display: flex; flex-direction: column; gap: var(--space-4-5); padding: var(--space-8); border-radius: var(--radius-3xl);
     text-decoration: none;
   }
-  .door-light { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20, 17, 15, 0.05), 0 18px 44px rgba(20, 17, 15, 0.1); }
+  .door-light { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-raised); }
   .door-dark {
     color: var(--on-dark); background-color: var(--lagune-deep);
-    background-image: radial-gradient(circle at 9px 9px, rgba(246, 241, 231, 0.06) 2.1px, transparent 2.2px);
+    background-image: var(--dots-on-dark);
     background-size: 18px 18px;
   }
   .eyebrow { font: 400 var(--text-2xs)/1.5 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--lagune); }
@@ -52,7 +52,7 @@ const providers = localePath(locale, '/providers');
   a.door:hover .more { text-decoration: underline; text-underline-offset: 3px; }
   .door-soon { cursor: default; }
   .soon-pill {
-    display: inline-block; padding: var(--space-1) var(--space-2-5); border-radius: var(--radius-pill); background: rgba(246, 241, 231, 0.1);
+    display: inline-block; padding: var(--space-1) var(--space-2-5); border-radius: var(--radius-pill); background: var(--on-dark-fill);
     font: 500 var(--text-2xs)/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--on-dark-muted);
   }
 
