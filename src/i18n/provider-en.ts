@@ -31,6 +31,11 @@ export const PROVIDER_EN: ProviderStrings = {
     privateFees: {
       title: 'Fees not public',
       text: (name) => `${name} does not publish a fee table. Contact the provider to know the fees for your business.`,
+      routes: {
+        sales: (name) => `${name} does not publish a fee table. It refers merchants to its sales team.`,
+        local_operator: (name) => `${name} does not publish a fee table. Ask the operator in your country for the fees.`,
+        dashboard: (name) => `${name} does not publish a fee table. Fees are shown at sign-up or in the dashboard.`,
+      },
       seenOnPricing: (date) => `Seen on its pricing page on ${date}`,
       seen: (date) => `Seen on ${date}`,
       openPricing: 'See its pricing page',

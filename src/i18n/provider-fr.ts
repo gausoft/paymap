@@ -31,6 +31,11 @@ export const PROVIDER_FR: ProviderStrings = {
     privateFees: {
       title: 'Tarifs non publics',
       text: (name) => `${name} ne publie pas de grille tarifaire. Contactez le service pour connaître les frais de votre activité.`,
+      routes: {
+        sales: (name) => `${name} ne publie pas de grille tarifaire. Il renvoie vers son service commercial.`,
+        local_operator: (name) => `${name} ne publie pas de grille tarifaire. Les frais s’obtiennent auprès de l’opérateur de votre pays.`,
+        dashboard: (name) => `${name} ne publie pas de grille tarifaire. Les frais sont affichés à l’inscription ou dans le tableau de bord.`,
+      },
       seenOnPricing: (date) => `Constaté sur sa page Tarifs, le ${date}`,
       seen: (date) => `Constaté le ${date}`,
       openPricing: 'Voir sa page Tarifs',

@@ -156,3 +156,26 @@ describe('feeSections', () => {
     expect(section?.cards.map((card) => card.country)).toEqual(['SN', 'BJ', 'TG']);
   });
 });
+
+describe('rates read from a merchant account', () => {
+  const sources = { evidence: SOURCE, account: { ...SOURCE, kind: 'integrator_evidence' } };
+  const fees = [
+    fee('TG', MOMO, 3, { source: 'account', note: 'Dashboard' }),
+    fee('TG', CARD, 5, { note: 'Home page' }),
+    fee('BJ', CARD, 5, { note: 'Home page' }),
+  ];
+  const record = providerSchema.parse(provider({ slug: 'two-pay', sources: { ...sources, evidence: { ...SOURCE, kind: 'official_page' } }, fees, coverage: [] }));
+  const [collection] = feeSections(record, LOOKUPS, PROVIDER_EN);
+
+  it('says the published note once, above the countries', () => {
+    expect(collection?.shared).toBe('Paid by the merchant. Home page.');
+  });
+
+  it('says where the private rates come from at the top of their card, and nowhere else', () => {
+    const togo = collection?.cards.find((card) => card.country === 'TG');
+
+    expect(togo?.unpublished).toBe('Dashboard.');
+    expect(togo?.blocks.flatMap((block) => block.lines.map((line) => line.note))).toEqual(['', '']);
+    expect(collection?.cards.find((card) => card.country === 'BJ')?.unpublished).toBe('');
+  });
+});

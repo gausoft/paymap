@@ -166,8 +166,11 @@
   "integration": {
     "public_pricing": {
       "value": false,
-      "source": "faq",
-      "note": "The FAQ sends merchants to their local Orange operator for costs."
+      "source": "faq"
+    },
+    "pricing_route": {
+      "value": "local_operator",
+      "source": "faq"
     }
   },
   "onboarding": {

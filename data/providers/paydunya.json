@@ -172,6 +172,10 @@
       "value": false,
       "source": "pricing"
     },
+    "pricing_route": {
+      "value": "sales",
+      "source": "pricing"
+    },
     "docs_url": "https://developers.paydunya.com/doc/FR/introduction"
   },
   "onboarding": {
