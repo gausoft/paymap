@@ -156,3 +156,41 @@ describe('feeSections', () => {
     expect(section?.cards.map((card) => card.country)).toEqual(['SN', 'BJ', 'TG']);
   });
 });
+
+describe('rates read from a merchant account', () => {
+  const sources = { evidence: SOURCE, account: { ...SOURCE, kind: 'integrator_evidence' } };
+  const fees = [
+    fee('TG', MOMO, 3, { source: 'account', note: 'Dashboard' }),
+    fee('TG', CARD, 5, { note: 'Home page' }),
+    fee('BJ', CARD, 5, { note: 'Home page' }),
+  ];
+  const record = providerSchema.parse(provider({ slug: 'two-pay', sources: { ...sources, evidence: { ...SOURCE, kind: 'official_page' } }, fees, coverage: [] }));
+  const [collection] = feeSections(record, LOOKUPS, PROVIDER_EN);
+
+  it('says the published note once, above the countries', () => {
+    expect(collection?.shared).toBe('Paid by the merchant. Home page.');
+  });
+
+  it('says where the private rates come from at the top of their card, and nowhere else', () => {
+    const togo = collection?.cards.find((card) => card.country === 'TG');
+
+    expect(togo?.unpublished).toBe('Dashboard.');
+    expect(togo?.blocks.flatMap((block) => block.lines.map((line) => line.note))).toEqual(['', '']);
+    expect(collection?.cards.find((card) => card.country === 'BJ')?.unpublished).toBe('');
+  });
+
+  const read = (list: object[]) =>
+    feeSections(providerSchema.parse(provider({ slug: 'two-pay', sources: { ...sources, evidence: { ...SOURCE, kind: 'official_page' } }, fees: list, coverage: [] })), LOOKUPS, PROVIDER_EN)[0];
+
+  it('heads a card holding only private rates with their note', () => {
+    const section = read([fee('SN', MOMO, 3, { source: 'account', note: 'Dashboard' }), fee('SN', CARD, 4, { source: 'account', note: 'Dashboard' }), fee('BJ', CARD, 5, { note: 'Home page' })]);
+
+    expect(section?.cards.find((card) => card.country === 'SN')?.unpublished).toBe('Dashboard.');
+  });
+
+  it('never lets the published note cover a private rate that has none', () => {
+    const section = read([fee('TG', MOMO, 3, { source: 'account' }), fee('BJ', CARD, 5, { note: 'Home page' })]);
+
+    expect(section?.shared).toBe('Paid by the merchant.');
+  });
+});

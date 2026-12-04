@@ -60,6 +60,8 @@ export interface GapStrings {
   readonly privateFees: {
     readonly title: string;
     readonly text: (name: string) => string;
+    /** Replaces `text` when the provider says where its fees are found. */
+    readonly routes: Readonly<Record<'sales' | 'local_operator' | 'dashboard', (name: string) => string>>;
     readonly seenOnPricing: (date: string) => string;
     readonly seen: (date: string) => string;
     readonly openPricing: string;

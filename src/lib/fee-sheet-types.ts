@@ -12,6 +12,8 @@ export interface FeeSection {
 
 export interface FeeCountry {
   country: string;
+  /** What the rates read from a merchant account share, empty when the card has none apart. */
+  unpublished: string;
   /** What every fee of the country shares, said once at the top of its card. */
   common: string;
   /** The fees outside any plan first, then one block per plan in data order. */

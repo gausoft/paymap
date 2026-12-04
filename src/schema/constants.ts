@@ -78,6 +78,9 @@ export const SANDBOX_ACCESS = ['self_serve', 'after_kyc', 'none'] as const;
 /** How a merchant asks for an account: `online` on its own, `on_request` by contacting the provider first. */
 export const SIGNUP_ROUTES = ['online', 'on_request'] as const;
 
+/** Where a provider that publishes no fee table says its fees are found. */
+export const PRICING_ROUTES = ['sales', 'local_operator', 'dashboard'] as const;
+
 /** `shared_secret`: a static secret echoed in a header, not a signature of the payload. */
 export const WEBHOOK_SIGNATURES = ['hmac', 'asymmetric', 'shared_secret', 'ip_allowlist', 'none'] as const;
 

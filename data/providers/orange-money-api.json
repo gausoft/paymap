@@ -17,7 +17,8 @@
     "faq": {
       "url": "https://developer.orange.com/apis/om-webpay/faq",
       "kind": "official_docs",
-      "observed_at": "2026-12-01"
+      "observed_at": "2026-12-01",
+      "note": "The FAQ sends merchants to their local Orange operator for costs."
     },
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
@@ -166,8 +167,11 @@
   "integration": {
     "public_pricing": {
       "value": false,
-      "source": "faq",
-      "note": "The FAQ sends merchants to their local Orange operator for costs."
+      "source": "faq"
+    },
+    "pricing_route": {
+      "value": "local_operator",
+      "source": "faq"
     }
   },
   "onboarding": {

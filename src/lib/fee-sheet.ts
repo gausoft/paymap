@@ -67,7 +67,7 @@ export function feeSections(provider: Provider, lookups: Lookups, strings: Provi
 
     const own = distinct(fees.filter((fee) => fee.method.brand === provider.slug).map((fee) => methodKey(fee.method)));
     const context: SheetContext = { provider, lookups, strings, union: sharedUnion(fees, lookups), ownAlone: own.length === 1 };
-    const lift = sharedLift(fees, NOTHING);
+    const lift = directionLift(fees, provider);
     const plans = distinct(fees.map((fee) => fee.plan ?? null));
     const plan = plans.length === 1 ? (plans[0] ?? null) : null;
     const shared = sentences([plan === null ? undefined : strings.fees.plan(dataText(strings.locale, plan)), ...liftTexts(lift, context)]);
@@ -83,6 +83,33 @@ function sharedUnion(fees: Fee[], lookups: Lookups): string | undefined {
   const unions = distinct(fees.map((fee) => lookups.unions.get(fee.country)));
 
   return unions.length === 1 ? unions[0] : undefined;
+}
+
+/** A rate read from a merchant account rather than published. */
+function isPrivate(fee: Fee, provider: Provider): boolean {
+  return provider.sources[fee.source]?.kind === 'integrator_evidence';
+}
+
+/** Published and private rates side by side, every private one saying where it comes from: otherwise the published note would seem to cover it. */
+function setsApart(fees: Fee[], provider: Provider): boolean {
+  const hidden = fees.filter((fee) => isPrivate(fee, provider));
+
+  return hidden.length > 0 && hidden.length < fees.length && hidden.every((fee) => fee.note !== undefined);
+}
+
+/** Beside private rates, the note the published ones share still counts as the direction's. */
+function directionLift(fees: Fee[], provider: Provider): Lift {
+  const published = fees.filter((fee) => !isPrivate(fee, provider));
+  const lift = sharedLift(fees, NOTHING);
+
+  return setsApart(fees, provider) ? { ...lift, note: shared(published, (fee) => fee.note) } : lift;
+}
+
+/** The note the private rates of a card share, when its direction also has published rates. */
+function privateNote(card: Fee[], direction: Fee[], provider: Provider): string | undefined {
+  const hidden = card.filter((fee) => isPrivate(fee, provider));
+
+  return hidden.length > 0 && setsApart(direction, provider) ? shared(hidden, (fee) => fee.note) : undefined;
 }
 
 /** What every fee shares and is not said by `above` yet. */
@@ -114,13 +141,17 @@ function countryOrder(fees: Fee[], provider: Provider): string[] {
 
 /** A country with a single fee keeps its conditions on the line rather than above it. */
 function countryCard(country: string, all: Fee[], section: { lift: Lift; single: boolean }, context: SheetContext): FeeCountry {
-  const fees = all.filter((fee) => fee.country === country);
+  const here = all.filter((fee) => fee.country === country);
+  const apart = privateNote(here, all, context.provider);
+  const fees = apart === undefined ? here : here.map((fee) => (isPrivate(fee, context.provider) ? { ...fee, note: undefined } : fee));
   const own = fees.length > 1 ? sharedLift(fees, section.lift) : NOTHING;
   const said = merge(section.lift, own);
   const plans = section.single ? [null] : distinct([...(fees.some((fee) => fee.plan === undefined) ? [null] : []), ...fees.map((fee) => fee.plan ?? null)]);
   const blocks = plans.map((plan) => planBlock(plan, fees.filter((fee) => section.single || (fee.plan ?? null) === plan), said, context));
 
-  return { country, common: sentences(liftTexts(own, context)), blocks };
+  const unpublished = apart === undefined ? '' : sentences([dataText(context.strings.locale, apart)]);
+
+  return { country, unpublished, common: sentences(liftTexts(own, context)), blocks };
 }
 
 /** A plan of several fees says once, under its name, what they all share and the card does not say yet. */
@@ -147,7 +178,7 @@ function entry(fee: Fee, said: Lift, context: SheetContext): Entry {
   const left: Lift = {
     payer: said.payer === undefined ? fee.payer : undefined,
     vat: said.vat === undefined ? fee.vat_included : undefined,
-    note: said.note === undefined ? fee.note : undefined,
+    note: said.note === fee.note ? undefined : fee.note,
   };
 
   const rate = rateText(fee, strings);

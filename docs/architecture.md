@@ -79,7 +79,10 @@ A provider belongs to one or more families:
   amount, cap, minimum, tiers, VAT, payer, plan. A rate a standard
   online payment does not pay is marked `restricted_to` (`in_person`,
   `merchant_app`, `segment`) and left out of the home fee card. So is a rate
-  the source gives only as a floor ("from X%"), marked `starting_rate`.
+  the source gives only as a floor ("from X%"), marked `starting_rate`. A rate read from a merchant account cites an
+  `integrator_evidence` source; its note then heads the country card, apart
+  from the published rates. When a provider publishes no fee table but says
+  where its fees are found, `integration.pricing_route` records it.
 - **settlements**: how long collected money takes to reach the merchant, per
   destination (mobile money, bank account) and country when the source names
   one, automatic or on request. One entry per statement: a provider whose

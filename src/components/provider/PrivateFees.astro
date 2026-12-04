@@ -16,14 +16,18 @@ interface Props {
 }
 
 const { locale, provider, statement } = Astro.props;
-const { source, note } = statement;
+const { note } = statement;
+// The sentence, its link and its date must come from the page that states it.
+const { source } = provider.integration.pricing_route ?? statement;
 const strings = providerStrings(locale);
 const t = strings.gaps.privateFees;
 const { url, observedAt } = sourceLink(provider, source, strings);
 const onPricing = source === 'pricing';
+const route = provider.integration.pricing_route?.value;
+const text = route === undefined ? t.text : t.routes[route];
 ---
 
-<GapPanel stated drawing={SECTION_ICONS.privateFees} title={t.title} text={t.text(provider.name)} seen={onPricing ? t.seenOnPricing(observedAt) : t.seen(observedAt)} {...(note === undefined ? {} : { note: dataText(locale, note) })}>
+<GapPanel stated drawing={SECTION_ICONS.privateFees} title={t.title} text={text(provider.name)} seen={onPricing ? t.seenOnPricing(observedAt) : t.seen(observedAt)} {...(note === undefined ? {} : { note: dataText(locale, note) })}>
   <a class="gap-go" href={url} rel="nofollow noopener noreferrer" target="_blank">{onPricing ? t.openPricing : t.openSource} <span aria-hidden="true">→</span><span class="visually-hidden">{strings.newTab}</span></a>
   <a href={localePath(locale, reportPath(provider.slug, 'fees'))}>{t.report} <span aria-hidden="true">→</span></a>
 </GapPanel>

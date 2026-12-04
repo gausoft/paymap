@@ -9,6 +9,7 @@ import {
   INCIDENT_TYPES,
   LICENCE_TYPES,
   METHOD_KINDS,
+  PRICING_ROUTES,
   SANDBOX_ACCESS,
   SETTLEMENT_DESTINATIONS,
   SETTLEMENT_TRIGGERS,
@@ -126,6 +127,7 @@ export const integrationSchema = z.strictObject({
   webhook_signature: sourcedFact(z.enum(WEBHOOK_SIGNATURES)).optional(),
   official_sdks: sourcedFact(z.array(z.string().min(1))).optional(),
   public_pricing: sourcedFact(z.boolean()).optional(),
+  pricing_route: sourcedFact(z.enum(PRICING_ROUTES)).optional(),
   status_page: sourcedFact(webUrlSchema.nullable()).optional(),
   docs_url: webUrlSchema.optional(),
 });

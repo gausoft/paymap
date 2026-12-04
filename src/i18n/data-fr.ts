@@ -347,8 +347,6 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "API de paiement web d’Orange pour Orange Money : le client paie sur le site du marchand depuis son portefeuille, avec un code à usage unique reçu par USSD. Réservée aux marchands Orange Money enregistrés, qui s’inscrivent en boutique Orange dans leur pays ; les tarifs viennent de l’opérateur Orange local.",
   "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.":
     "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas.",
-  "The FAQ sends merchants to their local Orange operator for costs.":
-    "Pour les coûts, la FAQ renvoie le marchand vers son opérateur Orange local.",
   "Merchants sign up in an Orange store in their country and must already be registered Orange Money merchants. Integrators need Orange Money merchant status too.":
     "Le marchand s’inscrit en boutique Orange dans son pays et doit déjà être marchand Orange Money enregistré. Les intégrateurs doivent aussi avoir ce statut.",
   "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01.":
@@ -580,15 +578,13 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Vente ou revente de services VPN",
   "Sale or resale of IPTV services":
     "Vente ou revente de services IPTV",
-  "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.":
-    "Taux du tableau de bord marchand, non publié, affiché comme ajouté au montant. La page d’accueil annonce dès 1,8 %.",
-  "Merchant dashboard rate, not published, shown as added to the amount sent.":
-    "Taux du tableau de bord marchand, non publié, affiché comme ajouté au montant envoyé.",
-  "Card rate advertised on the home page. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.":
-    "Taux carte annoncé sur la page d’accueil. La page indique aussi 100 FCFA fixes par transaction sans préciser à quels taux ils s’ajoutent. Vérifiez le taux appliqué à votre compte avant de vous engager.",
   "Networks and payouts listed in the pricing table of the merchant dashboard.":
     "Réseaux et reversements listés dans la grille tarifaire du tableau de bord marchand.",
-  'Rate advertised on the home page; for mobile money, that of the cheapest method in the country. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing.':
-    "Taux annoncé sur la page d’accueil ; pour le mobile money, celui du moyen le moins cher du pays. La page mentionne aussi 100 FCFA fixes par transaction sans dire à quels taux ils s’ajoutent. Vérifiez le taux appliqué à votre compte avant de vous engager.",
   'Card taken from the home page.': 'Carte reprise de la page d’accueil.',
+  "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.":
+    "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte.",
+  "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.":
+    "Mobile money : tableau de bord, 04/12/2026, frais ajoutés au montant. Page d’accueil : dès 1,8 %.",
+  "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.":
+    "Tableau de bord, 04/12/2026. Frais affichés comme ajoutés au montant envoyé.",
 };
