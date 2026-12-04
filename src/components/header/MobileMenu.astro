@@ -83,19 +83,19 @@ const links = [
 
   .sheet {
     position: fixed; z-index: 20; inset: 68px 0 0; overflow-y: auto;
-    display: flex; flex-direction: column; gap: 20px; padding: 8px 20px 24px; background: var(--sable);
+    display: flex; flex-direction: column; gap: var(--space-5); padding: var(--space-2) var(--space-5) var(--space-6); background: var(--sable);
   }
 
   nav { display: flex; flex-direction: column; }
   nav :global(.row) {
     display: flex; align-items: center; justify-content: space-between; height: 56px;
-    border-bottom: 1px solid var(--sable-creux); font: 400 28px var(--display); color: var(--ink); text-decoration: none;
+    border-bottom: 1px solid var(--sable-creux); font: 400 var(--text-3xl) var(--display); color: var(--ink); text-decoration: none;
   }
-  nav :global(a.row) > span { font-size: 20px; color: var(--ink-3); }
+  nav :global(a.row) > span { font-size: var(--text-xl); color: var(--ink-3); }
   nav :global(.soon-link) { color: var(--ink-3); }
 
-  .language { display: flex; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 600; }
+  .language { display: flex; align-items: center; justify-content: space-between; font-size: var(--text-md); font-weight: 600; }
 
-  .contribute { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
-  .eyebrow { font: 400 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+  .contribute { display: flex; flex-direction: column; gap: var(--space-2-5); margin-top: var(--space-1); }
+  .eyebrow { font: 400 var(--text-3xs) var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 </style>

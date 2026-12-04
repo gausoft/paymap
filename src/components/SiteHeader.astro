@@ -55,25 +55,25 @@ const path = (target: string): string => localePath(locale, target);
 <SearchDialog locale={locale} />
 
 <style>
-  .header-row { display: flex; align-items: center; gap: 28px; height: 92px; }
+  .header-row { display: flex; align-items: center; gap: var(--space-7); height: 92px; }
   .home { display: flex; color: inherit; text-decoration: none; }
 
   .search {
-    display: flex; align-items: center; gap: 10px;
-    flex: 0 1 460px; min-width: 220px; height: 48px; padding: 0 8px 0 16px;
-    border: 0; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill);
-    color: var(--ink-3); font: inherit; font-size: 15px; text-align: left; cursor: pointer;
+    display: flex; align-items: center; gap: var(--space-2-5);
+    flex: 0 1 460px; min-width: 220px; height: 48px; padding: 0 var(--space-2) 0 var(--space-4);
+    border: 0; border-radius: var(--radius-pill); background: var(--surface); box-shadow: var(--shadow-pill);
+    color: var(--ink-3); font: inherit; font-size: var(--text-md); text-align: left; cursor: pointer;
   }
   .search svg { flex: none; }
   .placeholder { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .search:hover, .search:focus-visible { outline: none; box-shadow: var(--shadow-pill), 0 0 0 2px var(--lagune); }
-  .search kbd { font: 400 12px/1.5 var(--mono); color: var(--ink-2); background: var(--sable-creux); border-radius: 8px; padding: 4px 8px; }
+  .search kbd { font: 400 var(--text-2xs)/1.5 var(--mono); color: var(--ink-2); background: var(--sable-creux); border-radius: var(--radius-sm); padding: var(--space-1) var(--space-2); }
 
-  .actions { margin-left: auto; display: flex; align-items: center; gap: 14px; }
-  .links { display: flex; gap: 2px; }
+  .actions { margin-left: auto; display: flex; align-items: center; gap: var(--space-3-5); }
+  .links { display: flex; gap: var(--space-0-5); }
   .links a, .links :global(.soon-link) {
-    display: inline-flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 999px;
-    font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; white-space: nowrap;
+    display: inline-flex; align-items: center; height: 40px; padding: 0 var(--space-3-5); border-radius: var(--radius-pill);
+    font-size: var(--text-md); font-weight: 500; color: var(--ink); text-decoration: none; white-space: nowrap;
   }
   .links a:hover { background: var(--sable-creux); }
   .links :global(.soon-link) { color: var(--ink-3); }
@@ -83,16 +83,16 @@ const path = (target: string): string => localePath(locale, target);
   .compact { display: none; }
 
   @media (max-width: 1179px) {
-    .header-row { gap: 20px; }
+    .header-row { gap: var(--space-5); }
     .search { min-width: 160px; }
     .search kbd { display: none; }
   }
 
   @media (max-width: 899px) {
-    .header-row { gap: 10px; height: 68px; }
+    .header-row { gap: var(--space-2-5); height: 68px; }
     .home { margin-right: auto; }
     .search, .actions { display: none; }
-    .compact { display: flex; gap: 10px; }
+    .compact { display: flex; gap: var(--space-2-5); }
     .compact :global(.round) {
       display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
       border: 0; border-radius: 50%; background: var(--surface); box-shadow: var(--shadow-pill); cursor: pointer;

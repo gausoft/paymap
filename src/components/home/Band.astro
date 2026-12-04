@@ -14,8 +14,8 @@ const { tone, labelledby } = Astro.props;
 
 <style>
   .band {
-    padding: 96px 0 104px;
-    background-image: radial-gradient(circle at 9px 9px, rgba(20, 17, 15, 0.05) 2.1px, transparent 2.2px);
+    padding: var(--space-24) 0 var(--space-24);
+    background-image: var(--dots-on-light);
     background-size: 18px 18px;
   }
   .band-sable { background-color: var(--sable); }
@@ -23,6 +23,6 @@ const { tone, labelledby } = Astro.props;
   .band-creux { background-color: var(--sable-creux); }
 
   @media (max-width: 899px) {
-    .band { padding: 56px 0 64px; }
+    .band { padding: var(--space-14) 0 var(--space-16); }
   }
 </style>

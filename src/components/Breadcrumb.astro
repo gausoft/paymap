@@ -58,31 +58,31 @@ const previous = items.findLast((item) => item.href !== undefined)?.href;
 </div>
 
 <style>
-  .breadcrumb { display: flex; align-items: center; gap: 14px; }
+  .breadcrumb { display: flex; align-items: center; gap: var(--space-3-5); }
 
   .back { display: none; }
 
-  ol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.4; }
-  li { display: inline-flex; align-items: center; gap: 6px; }
+  ol { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); margin: 0; padding: 0; list-style: none; font-size: var(--text-sm); line-height: 1.4; }
+  li { display: inline-flex; align-items: center; gap: var(--space-1-5); }
   .step {
-    display: inline-flex; align-items: center; gap: 6px; font-weight: 500;
-    text-decoration: underline; text-decoration-color: rgba(14, 107, 102, 0.35); text-underline-offset: 4px;
+    display: inline-flex; align-items: center; gap: var(--space-1-5); font-weight: 500;
+    text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--lagune) 35%, transparent); text-underline-offset: 4px;
   }
   .sep { color: var(--ink-3); }
   [aria-current='page'] { font-weight: 600; color: var(--ink); }
 
   @media (max-width: 899px) {
-    .breadcrumb { gap: 10px; }
+    .breadcrumb { gap: var(--space-2-5); }
 
     .back {
-      display: inline-flex; flex: none; align-items: center; gap: 6px; height: 36px; padding: 0 14px 0 10px;
-      border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-pill);
-      font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap;
+      display: inline-flex; flex: none; align-items: center; gap: var(--space-1-5); height: 36px; padding: 0 var(--space-3-5) 0 var(--space-2-5);
+      border-radius: var(--radius-pill); background: var(--surface); box-shadow: var(--shadow-pill);
+      font-size: var(--text-sm); font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap;
     }
 
     nav { min-width: 0; overflow: hidden; }
-    ol { flex-wrap: nowrap; gap: 4px; font-size: 13px; line-height: normal; }
-    li { gap: 4px; white-space: nowrap; }
+    ol { flex-wrap: nowrap; gap: var(--space-1); font-size: var(--text-xs); line-height: normal; }
+    li { gap: var(--space-1); white-space: nowrap; }
     .step { text-underline-offset: 3px; }
     .home { display: none; }
   }

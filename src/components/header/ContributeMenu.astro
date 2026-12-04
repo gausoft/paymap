@@ -35,20 +35,20 @@ const t = ui(locale).header;
   .contribute-menu { position: relative; }
 
   .contribute {
-    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px 0 18px;
-    border: 0; border-radius: 999px; background: var(--ink); color: var(--sable); cursor: pointer;
-    font: 600 15px var(--ui); white-space: nowrap;
+    display: inline-flex; align-items: center; gap: var(--space-2-5); height: 44px; padding: 0 var(--space-4) 0 var(--space-4-5);
+    border: 0; border-radius: var(--radius-pill); background: var(--ink); color: var(--sable); cursor: pointer;
+    font: 600 var(--text-md) var(--ui); white-space: nowrap;
   }
   .contribute[aria-expanded='true'] { background: var(--lagune-deep); }
   .contribute svg { color: var(--on-dark-muted); transition: transform 0.15s; }
   .contribute[aria-expanded='true'] svg { transform: rotate(180deg); }
   .plus {
     display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px;
-    border-radius: 50%; background: var(--safran); color: var(--ink); font-size: 15px; line-height: 1;
+    border-radius: 50%; background: var(--safran); color: var(--ink); font-size: var(--text-md); line-height: 1;
   }
 
   .panel {
-    position: absolute; z-index: 20; top: calc(100% + 16px); right: 0; width: 600px; padding: 12px;
-    border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-float);
+    position: absolute; z-index: 20; top: calc(100% + 16px); right: 0; width: 600px; padding: var(--space-3);
+    border-radius: var(--radius-2xl); background: var(--surface); box-shadow: var(--shadow-float);
   }
 </style>

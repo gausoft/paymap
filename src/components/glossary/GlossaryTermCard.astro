@@ -48,26 +48,26 @@ const heading = `${term.id}-name`;
 
 <style>
   .term {
-    display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 26px 28px; border-radius: 24px;
+    display: flex; flex-direction: column; gap: var(--space-3-5); min-width: 0; padding: var(--space-6) var(--space-7); border-radius: var(--radius-2xl);
     background: var(--surface); box-shadow: var(--shadow); scroll-margin-top: 24px;
   }
   .wide { grid-column: 1 / -1; }
   .term:focus { outline: none; }
   .term:target { outline: 2px solid var(--lagune); outline-offset: 3px; }
 
-  .head { display: flex; align-items: center; gap: 14px; min-height: 44px; }
-  h3 { font-size: 26px; line-height: 1.1; letter-spacing: -0.01em; }
-  .alias { margin: 3px 0 0; font: 400 12px/1.4 var(--mono); color: var(--ink-2); }
+  .head { display: flex; align-items: center; gap: var(--space-3-5); min-height: 44px; }
+  h3 { font-size: var(--text-2xl); line-height: 1.1; letter-spacing: -0.01em; }
+  .alias { margin: var(--space-0-5) 0 0; font: 400 var(--text-2xs)/1.4 var(--mono); color: var(--ink-2); }
   .definition { margin: 0; line-height: 25px; }
-  .example { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--sable-creux); font-size: 15px; line-height: 23px; color: var(--ink-2); }
-  .example em { margin-right: 2px; font: italic 500 17px/1 var(--display); color: var(--lagune); }
-  .src { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
+  .example { margin: auto 0 0; padding-top: var(--space-3-5); border-top: 1px solid var(--sable-creux); font-size: var(--text-md); line-height: 23px; color: var(--ink-2); }
+  .example em { margin-right: var(--space-0-5); font: italic 500 var(--text-base)/1 var(--display); color: var(--lagune); }
+  .src { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4-5); margin: 0; }
 
   @media (max-width: 899px) {
-    .term { --icon-disc: 38px; gap: 10px; padding: 18px 20px; border-radius: 20px; }
-    .head { gap: 12px; min-height: 38px; }
-    h3 { font-size: 22px; }
-    .definition { font-size: 15.5px; line-height: 23px; }
-    .example { padding-top: 10px; font-size: 14.5px; line-height: 21px; }
+    .term { --icon-disc: 38px; gap: var(--space-2-5); padding: var(--space-4-5) var(--space-5); border-radius: var(--radius-xl); }
+    .head { gap: var(--space-3); min-height: 38px; }
+    h3 { font-size: var(--text-xl); }
+    .definition { font-size: var(--text-md); line-height: 23px; }
+    .example { padding-top: var(--space-2-5); font-size: var(--text-sm); line-height: 21px; }
   }
 </style>

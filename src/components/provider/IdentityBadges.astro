@@ -38,13 +38,13 @@ const abilities = [
 </div>
 
 <style>
-  .identity-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-  .ability { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 11px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .identity-badges { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); }
+  .ability { display: inline-flex; align-items: center; gap: var(--space-1); height: 28px; padding: 0 var(--space-2-5); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; white-space: nowrap; }
   .is-yes { background: var(--ok-bg); color: var(--ok); }
   .is-no { background: var(--bad-bg); color: var(--bad); }
   .is-unknown { border: 1px dashed var(--ink-3); color: var(--ink-2); }
 
   @media (max-width: 899px) {
-    .ability { height: 26px; font-size: 12px; }
+    .ability { height: 26px; font-size: var(--text-2xs); }
   }
 </style>

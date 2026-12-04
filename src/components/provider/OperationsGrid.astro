@@ -45,23 +45,23 @@ const none = facts.every((fact) => fact.value === null);
 }
 
 <style>
-  .points { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 16px 0 0; padding: 0; }
-  .points li { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 18px; border-radius: 18px; background: var(--sable-creux); }
+  .points { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2-5); margin: var(--space-4) 0 0; padding: 0; }
+  .points li { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; padding: var(--space-4-5); border-radius: var(--radius-lg); background: var(--sable-creux); }
   .points li.is-known { background: var(--lagune-50); }
   .points li.is-absent { background: var(--bad-bg); }
   .points :global(svg) { flex: none; width: 22px; height: 22px; color: var(--ink-2); }
   .is-known :global(svg) { color: var(--lagune); }
   .is-absent :global(svg), .is-absent .point-value { color: var(--bad); }
-  .points strong { font-size: 15px; line-height: 1.3; }
-  .point-value { font-size: 13.5px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+  .points strong { font-size: var(--text-md); line-height: 1.3; }
+  .point-value { font-size: var(--text-xs); line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
   .is-known .point-value { color: var(--ink); }
-  .point-value small { display: block; margin-top: 6px; font-size: 13px; color: var(--ink-2); }
-  .points-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; margin: 14px 0 0; font-size: 15px; color: var(--ink-2); }
-  .points-foot a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; text-decoration: none; }
+  .point-value small { display: block; margin-top: var(--space-1-5); font-size: var(--text-xs); color: var(--ink-2); }
+  .points-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-1) var(--space-4); margin: var(--space-3-5) 0 0; font-size: var(--text-md); color: var(--ink-2); }
+  .points-foot a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; font-weight: 600; text-decoration: none; }
 
-  @media (max-width: 1099px) {
-    .points { grid-template-columns: 1fr; gap: 8px; }
-    .points li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; padding: 14px 16px; }
+  @media (max-width: 1179px) {
+    .points { grid-template-columns: 1fr; gap: var(--space-2); }
+    .points li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; padding: var(--space-3-5) var(--space-4); }
     .points li.is-known { grid-template-columns: 22px minmax(0, 1fr); }
     .is-known .point-value { grid-column: 2; }
   }

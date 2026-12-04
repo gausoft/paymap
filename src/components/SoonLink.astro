@@ -12,9 +12,11 @@ interface Props {
   /** Site path without locale prefix (`/method`), or an absolute URL. */
   href: string;
   class?: string;
+  /** `dark` for links on a dark background, such as the footer. */
+  tone?: 'light' | 'dark';
 }
 
-const { locale, href, class: className } = Astro.props;
+const { locale, href, class: className, tone = 'light' } = Astro.props;
 const target = localePath(locale, href);
 const live = isLive(target);
 ---
@@ -25,7 +27,7 @@ const live = isLive(target);
       <slot />
     </a>
   ) : (
-    <span class:list={[className, 'soon-link']} aria-disabled="true">
+    <span class:list={[className, 'soon-link', { 'is-dark': tone === 'dark' }]} aria-disabled="true">
       <slot />
       <span class="soon-tag">{ui(locale).soon}</span>
     </span>
@@ -36,8 +38,10 @@ const live = isLive(target);
   /* The tag sits raised after the name, small, so the menu keeps its width. */
   .soon-link { position: relative; color: var(--ink-3); cursor: default; }
   .soon-tag {
-    display: inline-block; margin-left: 3px; padding: 1px 4px; border-radius: 4px; background: var(--sable-creux);
-    font: 500 8px/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
+    display: inline-block; margin-left: var(--space-0-5); padding: 1px var(--space-1); border-radius: var(--radius-xs); background: var(--sable-creux);
+    font: 500 var(--text-4xs)/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
     white-space: nowrap; vertical-align: super; transform: translateY(-2px);
   }
+  .soon-link.is-dark { color: var(--on-dark-muted); }
+  .is-dark .soon-tag { background: var(--on-dark-fill); color: var(--on-dark-muted); }
 </style>

@@ -58,10 +58,10 @@ const repository = REPOSITORY_URL.replace(/^https:\/\//, '');
 
 <style>
   .paths :global(.path) { display: flex; color: var(--ink); text-decoration: none; }
-  .text { display: flex; flex-direction: column; gap: 4px; }
+  .text { display: flex; flex-direction: column; gap: var(--space-1); }
   .text span { line-height: 1.45; }
   .icon { flex: none; display: inline-flex; align-items: center; justify-content: center; }
-  .eyebrow { font: 400 11px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+  .eyebrow { font: 400 var(--text-3xs) var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
 
   .paths :global(.guided) { background: var(--lagune-50); }
   .paths :global(.guided) .icon { background: var(--surface); }
@@ -72,28 +72,28 @@ const repository = REPOSITORY_URL.replace(/^https:\/\//, '');
   .paths :global(.github) .icon { background: var(--ink-raised); }
   .paths :global(.github) .eyebrow { color: var(--on-ink-muted); }
   .paths :global(.github) .text span { color: var(--on-ink-soft); }
-  .paths :global(.github) .cta { font: 400 13px var(--mono); color: var(--safran); }
+  .paths :global(.github) .cta { font: 400 var(--text-xs) var(--mono); color: var(--safran); }
 
-  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .cards :global(.path) { flex-direction: column; gap: 10px; padding: 18px; border-radius: 18px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2-5); }
+  .cards :global(.path) { flex-direction: column; gap: var(--space-2-5); padding: var(--space-4-5); border-radius: var(--radius-lg); }
   .cards .top { display: flex; align-items: center; justify-content: space-between; }
-  .cards :global(.guided) .icon { width: 52px; height: 46px; border-radius: 14px; }
-  .cards :global(.github) .icon { width: 36px; height: 36px; border-radius: 12px; }
-  .cards strong { font: 400 24px/1.1 var(--display); }
-  .cards .text { gap: 10px; font-size: 14px; }
-  .cards .cta { font-size: 14px; font-weight: 600; }
+  .cards :global(.guided) .icon { width: 52px; height: 46px; border-radius: var(--radius-md); }
+  .cards :global(.github) .icon { width: 36px; height: 36px; border-radius: var(--radius-md); }
+  .cards strong { font: 400 var(--text-2xl)/1.1 var(--display); }
+  .cards .text { gap: var(--space-2-5); font-size: var(--text-sm); }
+  .cards .cta { font-size: var(--text-sm); font-weight: 600; }
   .cards :global(.github) .cta { font-weight: 400; }
   .paths :global(.path):hover { filter: brightness(0.97); }
   .paths :global(.github):hover { filter: brightness(1.15); }
 
-  .rows { display: flex; flex-direction: column; gap: 10px; }
-  .rows :global(.path) { align-items: center; gap: 12px; padding: 14px; border-radius: 20px; box-shadow: var(--shadow-pill); }
+  .rows { display: flex; flex-direction: column; gap: var(--space-2-5); }
+  .rows :global(.path) { align-items: center; gap: var(--space-3); padding: var(--space-3-5); border-radius: var(--radius-xl); box-shadow: var(--shadow-pill); }
   .rows .top { display: contents; }
-  .rows .icon { width: 44px; height: 44px; border-radius: 14px; }
+  .rows .icon { width: 44px; height: 44px; border-radius: var(--radius-md); }
   .rows :global(.guided) .icon svg { width: 32px; }
   .rows .eyebrow, .rows .cta { display: none; }
-  .rows strong { font-size: 16px; font-weight: 600; }
-  .rows .text { gap: 2px; font-size: 13px; }
+  .rows strong { font-size: var(--text-base); font-weight: 600; }
+  .rows .text { gap: var(--space-0-5); font-size: var(--text-xs); }
 
   .paths :global(.guided.soon-link) { color: var(--ink-3); cursor: default; }
   .paths :global(.guided.soon-link):hover { filter: none; }
