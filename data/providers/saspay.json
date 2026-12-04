@@ -83,6 +83,12 @@
       "kind": "official_docs",
       "observed_at": "2026-12-03",
       "note": "Network catalogue: 18 countries with their currency and network codes; networks marked inactive are left out (CM EU Mobile Money, SN E-Money, GN Orange Money). Cards come from the home page, which shows them for the 15 countries on both lists. Operator names left without a brand: Vodacom (CD), Airtel/Tigo and Vodafone (GH), Mobi Cash (ML), TNM (MW), Free Money (SN), Togocel Money (TG), Vodacom and Tigo (TZ). The home page differs: it also lists Gabon, Congo, Mozambique, Lesotho, Sierra Leone and Ethiopia, not Niger, Guinea or Zambia, and names other operators in some countries."
+    },
+    "dashboard": {
+      "url": "https://app.saspay.me",
+      "kind": "integrator_evidence",
+      "observed_at": "2026-12-04",
+      "note": "Pricing table for Côte d'Ivoire in the SasPay merchant dashboard, behind sign-in and not public, read from a screenshot."
     }
   },
   "coverage": [
@@ -115,6 +121,38 @@
       ],
       "source": "docs-networks",
       "note": "Card taken from the home page."
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "wallet",
+          "brand": "wave"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "wallet",
+          "brand": "djamo"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "dashboard",
+      "note": "Networks and payouts listed in the pricing table of the merchant dashboard."
     },
     {
       "country": "SN",
@@ -634,12 +672,134 @@
     {
       "country": "CI",
       "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 3.9,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.9,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 3.9,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 3.9,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "djamo"
+      },
+      "direction": "collection",
+      "percent": 3.5,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount. The home page advertises from 1.8%.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 3.7,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount sent.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 3.7,
+      "note": "Merchant dashboard rate, not published, shown as added to the amount sent.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 3.2,
+      "fixed": {
+        "amount": 50,
+        "currency": "XOF"
+      },
+      "note": "Merchant dashboard rate, not published, shown as added to the amount sent.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 3.2,
+      "fixed": {
+        "amount": 50,
+        "currency": "XOF"
+      },
+      "note": "Merchant dashboard rate, not published, shown as added to the amount sent.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "djamo"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "fixed": {
+        "amount": 100,
+        "currency": "XOF"
+      },
+      "note": "Merchant dashboard rate, not published, shown as added to the amount sent.",
+      "source": "dashboard"
+    },
+    {
+      "country": "CI",
+      "method": {
         "kind": "card"
       },
       "direction": "collection",
       "percent": 5,
       "source": "home",
-      "note": "Card rate advertised on the home page. Mobile money rate not established: the home page advertises from 1.8%; asked by e-mail on 2026-12-03, SasPay answered 3% to 3.5% for Côte d'Ivoire, without naming the method. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing."
+      "note": "Card rate advertised on the home page. The page also states a fixed 100 FCFA per transaction without saying which rates it adds to. Check the rate applied to your account before committing."
     },
     {
       "country": "SN",
