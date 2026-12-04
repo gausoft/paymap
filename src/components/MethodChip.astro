@@ -15,15 +15,17 @@ interface Props {
   lookups: Lookups;
   strings: ProviderStrings;
   label?: string;
+  /** `small` fits a chip inside a dense line, such as a fee line. */
+  size?: 'regular' | 'small';
 }
 
-const { method, lookups, strings, label } = Astro.props;
+const { method, lookups, strings, label, size = 'regular' } = Astro.props;
 const logo = method.brand === undefined ? lookups.methodBadges.get(method.kind) : lookups.brandBadges.get(method.brand);
 const name = label ?? methodName(method, lookups, strings);
 const alone = logo?.wide === true;
 ---
 
-<span class:list={['method-chip', { 'is-logo': alone }]} title={alone ? name : undefined}>
+<span class:list={['method-chip', { 'is-logo': alone, 'is-small': size === 'small' }]} title={alone ? name : undefined}>
   {
     logo === undefined ? (
       <span class="method-chip-badge is-icon" set:html={methodIconSvg(method.kind, 13)} />
@@ -38,6 +40,7 @@ const alone = logo?.wide === true;
 
 <style>
   .method-chip { display: inline-flex; align-items: center; gap: var(--space-1-5); height: 30px; padding: 0 var(--space-2-5) 0 var(--space-1-5); border-radius: var(--radius-pill); background: var(--white); border: 1px solid var(--line); font-size: var(--text-xs); font-weight: 500; line-height: 1; white-space: nowrap; color: var(--ink); }
+  .method-chip.is-small { height: 26px; font-size: var(--text-2xs); }
   .method-chip.is-logo { padding: 0 var(--space-2-5); }
   .method-chip-badge { display: grid; place-items: center; width: 20px; height: 20px; flex: none; }
   .method-chip-badge img { width: 18px; height: 18px; object-fit: contain; border-radius: var(--radius-xs); }
