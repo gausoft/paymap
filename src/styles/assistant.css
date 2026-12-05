@@ -42,7 +42,7 @@
 .as .bar i{display:block;height:100%;border-radius:999px}
 .as .amt{display:flex;align-items:baseline;justify-content:flex-end;gap:6px;min-width:120px;font-family:'Newsreader',serif;font-size:17px;font-weight:500;line-height:20px;white-space:nowrap}
 .as .amt small{font-family:'DM Mono',monospace;font-size:9.5px;letter-spacing:.06em;color:var(--ink2)}
-.as .fees .src{margin-top:8px;font-family:'DM Mono',monospace;font-size:10.5px;line-height:15px;color:var(--ink2)}
+.as .fees .src{margin-top:6px;font-family:'DM Mono',monospace;font-size:9.5px;line-height:13px;color:var(--ink3)}
 .as a.ref{cursor:pointer}
 .as .ref.on{background:var(--lagune);color:var(--sable)}
 .as .tip{position:absolute;right:-16px;top:28px;z-index:5;display:flex;flex-direction:column;gap:6px;width:300px;padding:12px 14px;border-radius:14px;background:var(--surface);box-shadow:var(--shf);font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;line-height:19px;font-weight:500;color:var(--ink);text-align:left;white-space:normal}
@@ -147,9 +147,9 @@
 .as .svc .logo img{width:26px;height:26px;object-fit:contain}
 .as .svc .nm{display:flex;align-items:center;gap:10px}
 .as .svc .nm b{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:19px;line-height:22px;letter-spacing:-.01em}
-.as .svc .sc{font-family:'DM Mono',ui-monospace,monospace;font-size:11.5px;padding:3px 9px;border-radius:999px;background:#F8EBC9;color:#7A4F00}
+.as .svc .sc{font-family:'DM Mono',ui-monospace,monospace;font-size:10px;line-height:14px;padding:1px 6px;border-radius:999px;background:#F8EBC9;color:#7A4F00}
 .as .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.as .st{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.as .st{display:inline-flex;align-items:center;gap:3px;height:19px;padding:0 6px;border-radius:999px;font-size:11px;font-weight:600;white-space:nowrap}
 .as .st.ok{background:#E3EED8;color:#2E6B1F}
 .as .st.no{background:#F6E1DA;color:#9A2F1F}
 .as .st.part{background:#F8EBC9;color:#7A4F00}
@@ -171,7 +171,7 @@
 .as .fees .top{flex-wrap:wrap;row-gap:2px;column-gap:8px}
 .as .fees .ttl{white-space:nowrap}
 .as .fees .ttl{font-size:13px}
-.as .fees .src{font-size:10.5px;line-height:15px}
+.as .fees .src{font-size:9px;line-height:12px}
 .as .srcs{padding:10px 12px}
 .as .srcs .s{grid-template-columns:24px 1fr;font-size:12.5px;line-height:17px}
 .as .srcs .s .d{grid-column:2;font-size:10.5px}

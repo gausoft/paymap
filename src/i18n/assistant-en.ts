@@ -76,5 +76,4 @@ export const assistantEn: AssistantStrings = {
     silent: (name, conditions) => `The ${name} sheet does not say yet: ${conditions}.`,
     openSheet: (name) => `Open the ${name} sheet`,
   },
-  again: 'New search',
 };

@@ -76,5 +76,4 @@ export const assistantFr: AssistantStrings = {
     silent: (name, conditions) => `La fiche ${name} ne dit pas encore\u00a0: ${conditions}.`,
     openSheet: (name) => `Ouvrir la fiche ${name}`,
   },
-  again: 'Nouvelle recherche',
 };

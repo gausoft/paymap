@@ -80,5 +80,4 @@ export interface AssistantStrings {
     readonly silent: (name: string, conditions: string) => string;
     readonly openSheet: (name: string) => string;
   };
-  readonly again: string;
 }

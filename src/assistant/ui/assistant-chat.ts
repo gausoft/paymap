@@ -247,7 +247,7 @@ export class AssistantChat {
   private async answer(): Promise<void> {
     const findings = findServices(this.context.payload.services, this.criteria);
     const { inner, block } = answerHtml(this.context, this.criteria, findings);
-    const after = `<div class="after"><button class="sug" type="button" data-action="reset">${this.context.t.again}</button></div>`;
+    const after = `<div class="after"><button class="sug" type="button" data-action="reset">${this.context.t.newChat}</button></div>`;
 
     await this.say(botHtml(inner, this.now(), block, after), 'answer');
     this.focusInput();
