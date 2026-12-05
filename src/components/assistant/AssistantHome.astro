@@ -1,0 +1,105 @@
+---
+import '../../styles/assistant.css';
+import { assistantPayload } from '../../assistant/payload';
+import { assistantStrings } from '../../i18n/assistant';
+import type { Locale } from '../../i18n/locales';
+import { localePath } from '../../i18n/translate';
+import { inlineJson } from '../../lib/inline-json';
+import { methodBadgeHtml } from '../../lib/method-badge';
+import { currentSite } from '../../lib/site-data';
+import { flagUrl } from '../../lib/site-format';
+import { longDate } from '../../assistant/ui/format';
+
+/**
+ * The assistant as a page: a first message on the home screen, then the conversation. The same
+ * markup can later sit behind a floating button.
+ */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = assistantStrings(locale);
+const payload = assistantPayload(currentSite(), locale);
+const verified = payload.verified === '' ? '' : t.verifiedOn(longDate(payload.numbers, payload.verified));
+const send = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg>';
+const info = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 7.2v4M8 4.9v.1"/></svg>';
+const arrow = '<svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
+/** Sheets shown under the input, in the site's order: a way in, never a ranking. */
+const BROWSE_LOGOS = 6;
+const SUGGESTION_ICON = 20;
+const browse = payload.display.providers.filter((provider) => provider.mark !== undefined).slice(0, BROWSE_LOGOS);
+const suggestions = t.suggestions.map((suggestion) => ({
+  text: suggestion.text,
+  icons: [
+    ...suggestion.countries.map((code) => `<img src="${flagUrl(code)}" alt="">`),
+    ...suggestion.methods.flatMap((key) => {
+      const method = payload.display.methods.find((entry) => entry.key === key);
+
+      return method === undefined ? [] : [methodBadgeHtml(method, SUGGESTION_ICON)];
+    }),
+  ].join(''),
+}));
+const plus = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>';
+---
+
+<div class="as" data-assistant>
+  <script type="application/json" data-assistant-data set:html={inlineJson(payload)} />
+
+  <section class="as-home dots" data-home>
+    <span class="mk lg halo" aria-hidden="true"><i></i></span>
+    <h1 class="serif as-title">{t.hero.lead} <em>{t.hero.accent}</em></h1>
+    <p class="as-sub">{t.hero.sub}</p>
+    <form class="compose as-big" data-compose>
+      <textarea class="in" name="message" rows="2" placeholder={t.placeholder} aria-label={t.placeholder}></textarea>
+      <div class="as-row">
+        <button class="send" type="submit" aria-label={t.send} set:html={send} />
+      </div>
+    </form>
+    <div class="as-sugs">
+      {suggestions.map(({ text, icons }) => <button class="sug" type="button" data-suggest={text}><span class="as-ico" set:html={icons} />{text}</button>)}
+    </div>
+    <nav class="as-browse" aria-label={t.browse.label}>
+      <span class="lab">{t.browse.label}</span>
+      <span class="as-logos">
+        {browse.map((provider) => <a class="lm sm" href={provider.href} title={provider.name}><img src={provider.mark} alt={provider.name} /></a>)}
+      </span>
+      <a class="as-link" href={localePath(locale, '/providers')}>{t.browse.providers}<Fragment set:html={arrow} /></a>
+      <a class="as-link" href={localePath(locale, '/countries')}>{t.browse.countries}<Fragment set:html={arrow} /></a>
+    </nav>
+    <div class="disclaim as-disclaim"><span class="as-info" set:html={info} />{t.disclaimer}</div>
+  </section>
+
+  <section class="as-chat" data-chat hidden>
+    <div class="as-frame">
+      <aside class="as-side">
+        <button class="newchat as-new" type="button" data-action="reset"><Fragment set:html={plus} />{t.newChat}</button>
+        <span class="lab as-day">{t.today}</span>
+        <span class="conv on" data-title></span>
+      </aside>
+      <div class="as-main">
+        <div class="as-top">
+          <b data-title></b>
+          <span class="mono as-verified">{verified}</span>
+          <button class="newchat as-new-m" type="button" data-action="reset"><Fragment set:html={plus} />{t.newChat}</button>
+        </div>
+        <div class="as-scroll" data-scroll>
+          <div class="as-col" data-thread aria-live="polite"></div>
+        </div>
+        <div class="as-bottom">
+          <form class="compose as-small" data-compose>
+            <textarea class="in" name="message" rows="1" placeholder={t.followUp} aria-label={t.followUp}></textarea>
+            <button class="send" type="submit" aria-label={t.send} set:html={send} />
+          </form>
+          <div class="disclaim"><span class="as-info" set:html={info} />{t.disclaimer}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  import { AssistantChat } from '../../assistant/ui/assistant-chat';
+
+  document.querySelectorAll<HTMLElement>('[data-assistant]').forEach((root) => new AssistantChat(root));
+</script>

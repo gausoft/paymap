@@ -1,5 +1,7 @@
 ---
-import HomePage from '../../components/home/HomePage.astro';
+import AssistantHome from '../../components/assistant/AssistantHome.astro';
+import Layout from '../../components/Layout.astro';
+import { assistantStrings } from '../../i18n/assistant';
 import { LOCALES, type Locale } from '../../i18n/locales';
 
 export function getStaticPaths() {
@@ -7,6 +9,9 @@ export function getStaticPaths() {
 }
 
 const locale = Astro.params.locale as Locale;
+const t = assistantStrings(locale);
 ---
 
-<HomePage locale={locale} />
+<Layout title={t.title} description={t.description} flush>
+  <AssistantHome locale={locale} />
+</Layout>
