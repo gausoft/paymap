@@ -3,6 +3,14 @@ import type { Locale } from '../../i18n/locales';
 import type { AssistantPayload } from '../payload-types';
 import type { QuestionId } from '../types';
 
+/** The question waiting for an answer, and the bubble it sits in. */
+export interface Pending {
+  readonly question: QuestionId;
+  readonly bubble: HTMLElement;
+  readonly index: number;
+  readonly last: boolean;
+}
+
 /** What every piece of the chat is drawn with. */
 export interface RenderContext {
   readonly t: AssistantStrings;
@@ -30,4 +38,18 @@ export interface AskView {
   readonly confirm: string;
   /** Empty when the question cannot be skipped: the country decides who is listed. */
   readonly skip: string;
+}
+
+/** What the visitor can do on the page, as the chat answers it. */
+export interface ChatActions {
+  /** While the assistant works, everything waits. */
+  isBusy(): boolean;
+  send(text: string): void;
+  toggle(option: HTMLButtonElement): void;
+  confirm(): void;
+  skip(): void;
+  reset(): void;
+  open(id: string): void;
+  forget(id: string): void;
+  toggleHistory(): void;
 }

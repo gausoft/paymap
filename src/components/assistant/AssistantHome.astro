@@ -40,6 +40,7 @@ const suggestions = t.suggestions.map((suggestion) => ({
     }),
   ].join(''),
 }));
+const list = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h8"/></svg>';
 const plus = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>';
 ---
 
@@ -59,6 +60,7 @@ const plus = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke
     <div class="as-sugs">
       {suggestions.map(({ text, icons }) => <button class="sug" type="button" data-suggest={text}><span class="as-ico" set:html={icons} />{text}</button>)}
     </div>
+    <nav class="as-recent" data-recent aria-label={t.history.label} hidden></nav>
     <nav class="as-browse" aria-label={t.browse.label}>
       <span class="lab">{t.browse.label}</span>
       <span class="as-logos">
@@ -74,11 +76,11 @@ const plus = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke
     <div class="as-frame">
       <aside class="as-side">
         <button class="newchat as-new" type="button" data-action="reset"><Fragment set:html={plus} />{t.newChat}</button>
-        <span class="lab as-day">{t.today}</span>
-        <span class="conv on" data-title></span>
+        <nav class="as-history" data-history aria-label={t.history.label}></nav>
       </aside>
       <div class="as-main">
         <div class="as-top">
+          <button class="as-hist-m" type="button" data-action="history" aria-expanded="false" aria-label={t.history.show}><Fragment set:html={list} /></button>
           <b data-title></b>
           <span class="mono as-verified">{verified}</span>
           <button class="newchat as-new-m" type="button" data-action="reset"><Fragment set:html={plus} />{t.newChat}</button>

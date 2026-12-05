@@ -24,14 +24,22 @@ const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
  * ready at once; only its showing is paced. With reduced motion everything shows at once.
  */
 export class Reveal {
+  /** Set while a kept conversation is rebuilt: it shows at once, as it was already read. */
+  instant = false;
+
   constructor(
     private readonly thread: HTMLElement,
-    private readonly follow: (element: HTMLElement) => void,
+    private readonly scroller: HTMLElement,
   ) {}
+
+  /** Brings an element to the top of the conversation. Only the conversation scrolls, never the page. */
+  follow(element: HTMLElement): void {
+    this.scroller.scrollTo({ top: element.offsetTop - 16, behavior: matchMedia(REDUCED_MOTION).matches ? 'auto' : 'smooth' });
+  }
 
   /** Shows each line of work in turn, then clears them. */
   async think(lines: readonly string[]): Promise<void> {
-    if (still()) return;
+    if (this.instant || still()) return;
 
     this.thread.insertAdjacentHTML('beforeend', thinkingHtml());
 
@@ -53,7 +61,7 @@ export class Reveal {
 
   /** Writes the bubble's text word by word, then brings its blocks in. Its controls wait until then. */
   async show(bubble: HTMLElement): Promise<void> {
-    if (still()) return;
+    if (this.instant || still()) return;
 
     const texts = textNodes(bubble.querySelectorAll(':scope > .bub > p'));
     const blocks = [...bubble.querySelectorAll<HTMLElement>(':scope > .bub > :not(p):not(.blk), :scope > .bub > .blk > *, :scope > .after')];

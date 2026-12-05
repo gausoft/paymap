@@ -34,6 +34,15 @@ export interface AssistantStrings {
   readonly verifiedOn: (date: string) => string;
   readonly questionDone: (index: number, title: string) => string;
   readonly today: string;
+  /** The conversations kept in the visitor's browser. */
+  readonly history: {
+    readonly label: string;
+    readonly yesterday: string;
+    readonly earlier: string;
+    readonly resume: string;
+    readonly show: string;
+    readonly remove: (title: string) => string;
+  };
   readonly noted: string;
   readonly notRead: string;
   /** A message after the answer that changes nothing. */
