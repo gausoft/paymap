@@ -1,6 +1,7 @@
-import type { Quote } from './fee-quote-types';
+import type { Brand } from '../schema/reference';
+import type { Money, Quote } from './fee-quote-types';
 import type { BadgeLogo } from './site-types';
-import type { HeroLicence, HeroMethod } from './hero-types';
+import type { HeroLicence, HeroMethod, HeroProvider } from './hero-types';
 
 /** A service as one row of a country page. */
 export interface CountryService {
@@ -43,6 +44,15 @@ export interface CountryView {
   services: CountryService[];
   /** Most offered first. */
   methods: CountryMethod[];
-  /** Latest date written in the records shown. */
-  observed: string;
+  /** First and last day the quoted rates were read; absent when none is quoted. */
+  rates: { from: string; to: string } | undefined;
+}
+
+/** What every method of a country is read against. */
+export interface CountryContext {
+  code: string;
+  money: Money;
+  services: readonly CountryService[];
+  providers: readonly HeroProvider[];
+  brands: readonly Brand[];
 }

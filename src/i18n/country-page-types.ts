@@ -5,23 +5,32 @@ export interface CountryPageStrings {
   readonly inCountry: (code: string, name: string) => string;
   readonly heading: (inCountry: string) => string;
   readonly title: (inCountry: string) => string;
-  readonly description: (count: string, inCountry: string, methods: string) => string;
+  readonly description: (count: string, inCountry: string, topics: string) => string;
+  /** What the page covers, named in its description only when it does. */
+  readonly feesTopic: string;
+  readonly individualsTopic: string;
   readonly intro: (count: number, methods: string) => string;
   readonly count: (count: number) => string;
   readonly filter: (count: number) => string;
   readonly pickHeading: string;
   readonly pickLabel: string;
   readonly card: string;
-  /** Cards inside a sentence. */
-  readonly cardInline: string;
+  /** A method inside a list in a sentence. */
+  readonly inline: (key: string, name: string) => string;
   readonly fees: (amount: string) => string;
   readonly individuals: string;
   readonly individualsShort: string;
   readonly yes: string;
   readonly no: string;
-  readonly unpublished: string;
+  readonly noRate: string;
+  readonly unknown: string;
   readonly vat: { readonly included: string; readonly excluded: string; readonly unknown: string };
-  readonly help: { readonly title: string; readonly text: (date: string) => string };
+  readonly help: {
+    readonly title: string;
+    readonly text: string;
+    readonly read: (date: string) => string;
+    readonly readBetween: (from: string, to: string) => string;
+  };
   readonly questions: {
     readonly heading: string;
     /** The method inside a sentence: "la carte bancaire", "Wave". */

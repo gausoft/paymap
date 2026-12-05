@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { countryPageStrings } from '../src/i18n/translate';
-import { countryHref, countryPageCodes, countryPath, countryView } from '../src/lib/country-page';
+import { AMOUNTS, countryHref, countryPageCodes, countryPath, countryView } from '../src/lib/country-page';
 import { countryQuestions } from '../src/lib/country-questions';
 import { loadSite } from '../src/lib/site-data';
 
@@ -47,6 +47,18 @@ describe('country pages', () => {
     const [first] = countryQuestions(view, countryPageStrings('fr'), 'en Côte d’Ivoire');
 
     for (const row of method.rows.filter((candidate) => candidate.unnamed)) expect(first!.answer).not.toContain(row.service.name);
+  });
+
+  it('answers about individuals only where the source speaks', () => {
+    const individuals = (code: string, slug: string) => countryView(code, site, 'en').services.find((service) => service.slug === slug)?.individuals;
+
+    expect(individuals('NG', 'paystack')).toBe(true);
+    expect(individuals('CI', 'paystack')).toBeUndefined();
+    expect(individuals('TG', 'mixx-by-yas')).toBeUndefined();
+  });
+
+  it('has an amount to quote for the currency of every country', () => {
+    for (const currency of site.lookups.currencies.values()) expect(AMOUNTS[currency], currency).toBeGreaterThan(0);
   });
 
   it('writes the French preposition of each country', () => {

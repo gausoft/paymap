@@ -1,4 +1,5 @@
 import type { Locale } from '../i18n/locales';
+import type { Question } from './country-questions-types';
 import { DATA_LICENCE_URL, OPEN_DATA_CSV_PATH, OPEN_DATA_JSON_PATH } from './open-data';
 import type { ListEntry, ProviderEntity, StructuredData, TermEntry, TrailStep } from './structured-data-types';
 
@@ -79,7 +80,7 @@ export function breadcrumbData(steps: readonly TrailStep[]): StructuredData {
 }
 
 /** Questions a page answers on screen, in the same words. */
-export function faqData(questions: ReadonlyArray<{ question: string; answer: string }>): StructuredData {
+export function faqData(questions: readonly Question[]): StructuredData {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',

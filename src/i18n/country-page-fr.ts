@@ -7,31 +7,38 @@ const PHRASES: Readonly<Record<string, string>> = {
   card: 'la carte bancaire', mobile_money: 'le mobile money', wallet: 'un portefeuille mobile', bank_transfer: 'le virement bancaire',
 };
 
+const INLINE: Readonly<Record<string, string>> = { card: 'carte bancaire', mobile_money: 'mobile money', wallet: 'portefeuille mobile', bank_transfer: 'virement bancaire' };
+
 const count = (value: number): string => (value === 1 ? '1 service' : `${value} services`);
 
 export const COUNTRY_PAGE_FR: CountryPageStrings = {
   allCountries: 'Tous les pays',
   inCountry: (code, name) => `${AU.has(code) ? 'au' : code === 'MG' ? 'à' : 'en'} ${name}`,
   heading: (inCountry) => `Encaisser en ligne ${inCountry}`,
-  title: (inCountry) => `Encaisser en ligne ${inCountry} : services de paiement et frais · Paymap`,
-  description: (services, inCountry, methods) => `Comparez ${services} pour encaisser ${inCountry} : ${methods}, frais et ouverture aux particuliers.`,
+  title: (inCountry) => `Encaisser en ligne ${inCountry} : les services de paiement · Paymap`,
+  description: (services, inCountry, topics) => `Comparez ${services} pour encaisser ${inCountry} : ${topics}.`,
+  feesTopic: 'frais publiés',
+  individualsTopic: 'ouverture aux particuliers',
   intro: (value, methods) => `${value === 1 ? '1 service permet' : `${value} services permettent`} d’y encaisser, avec ${methods}.`,
   count,
   filter: (value) => (value === 1 ? 'Voir dans la liste' : `Filtrer les ${value} services`),
   pickHeading: 'Avec quel moyen ?',
   pickLabel: 'Moyen de paiement',
   card: 'Carte',
-  cardInline: 'carte bancaire',
+  inline: (key, name) => INLINE[key] ?? name,
   fees: (amount) => `Frais sur ${amount}`,
   individuals: 'Particuliers',
   individualsShort: 'Partic.',
   yes: 'Oui',
   no: 'Non',
-  unpublished: 'Information non publiée',
+  noRate: 'Pas de tarif en ligne comparable',
+  unknown: 'Information non vérifiée',
   vat: { included: 'TTC', excluded: 'HT', unknown: 'TVA ?' },
   help: {
     title: 'Comment lire ces frais',
-    text: (date) => `Tarif en ligne le plus bas de chaque service, hors retrait. HT : taxes en plus. TTC : taxes comprises. TVA ? : la source ne le dit pas. * : le service ne précise pas le réseau. ? : information non publiée ou non vérifiée. Vérifié le ${date}.`,
+    text: 'Tarif en ligne le plus bas de chaque service, hors retrait. HT : taxes en plus. TTC : taxes comprises. TVA ? : la source ne le dit pas. ≈ : tarif donné comme approximatif. * : le service ne précise pas le réseau. ? : pas de tarif en ligne comparable, ou information non vérifiée.',
+    read: (date) => `Tarifs lus le ${date}.`,
+    readBetween: (from, to) => `Tarifs lus du ${from} au ${to}.`,
   },
   questions: {
     heading: 'Questions fréquentes',

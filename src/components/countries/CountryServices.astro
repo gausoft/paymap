@@ -20,6 +20,12 @@ const regulators = currentSite().lookups.regulators;
 const money = (amount: number): string => formatAmount(amount, t.currency(view.currency), t.numbers);
 const label = (key: string, name: string): string => (key === 'card' ? t.card : name);
 const vat = (included: boolean | undefined): string => (included === undefined ? t.vat.unknown : included ? t.vat.included : t.vat.excluded);
+const read =
+  view.rates === undefined
+    ? ''
+    : view.rates.from === view.rates.to
+      ? t.help.read(formatDate(view.rates.to, locale))
+      : t.help.readBetween(formatDate(view.rates.from, locale), formatDate(view.rates.to, locale));
 const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:checked) [data-panel="${index}"]{display:block}`).join('');
 ---
 
@@ -30,7 +36,7 @@ const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:check
     {view.methods.map((method, index) => (
       <label>
         <input type="radio" name="method" id={`method-${index}`} checked={index === 0} />
-        <span class="badge-round" set:html={methodBadgeHtml(method, 28)} />
+        <span class="badge-round" aria-hidden="true" set:html={methodBadgeHtml(method, 28)} />
         <span class="long">{label(method.key, method.name)}</span>
         <span class="short">{label(method.key, method.short)}</span>
       </label>
@@ -60,11 +66,13 @@ const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:check
               )}
             </span>
             <span class="fee">
-              {quote === null ? <span class="unknown" title={t.unpublished}>?</span> : <strong>{money(quote.fee)}</strong>}
+              <span class="visually-hidden">{t.fees(money(view.amount))}: </span>
+              {quote === null ? <span class="unknown" title={t.noRate}><span aria-hidden="true">?</span><span class="visually-hidden">{t.noRate}</span></span> : <strong>{quote.approximate === true && '≈ '}{money(quote.fee)}</strong>}
               {(quote !== null || unnamed) && <small>{quote !== null && vat(quote.vatIncluded)}{unnamed && ' *'}</small>}
             </span>
             <span>
-              {service.individuals === undefined ? <span class="unknown" title={t.unpublished}>?</span> : <span class={service.individuals ? 'answer yes' : 'answer no'}>{service.individuals ? t.yes : t.no}</span>}
+              <span class="visually-hidden">{t.individuals}: </span>
+              {service.individuals === undefined ? <span class="unknown" title={t.unknown}><span aria-hidden="true">?</span><span class="visually-hidden">{t.unknown}</span></span> : <span class={service.individuals ? 'answer yes' : 'answer no'}>{service.individuals ? t.yes : t.no}</span>}
             </span>
             <span class="go" aria-hidden="true">→</span>
           </a>
@@ -75,7 +83,7 @@ const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:check
 
   <details class="help">
     <summary>{t.help.title}</summary>
-    <p>{t.help.text(formatDate(view.observed, locale))}</p>
+    <p>{t.help.text} {read}</p>
   </details>
 </section>
 
@@ -133,13 +141,11 @@ const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:check
     .row { grid-template-columns: minmax(0, 1fr) 68px 40px 16px; gap: var(--space-1-5); min-height: 56px; padding: var(--space-2) var(--space-3); }
     .row.head { font-size: var(--text-3xs); }
 
-    /* The seal sits on the corner of the logo, so a name keeps its line. */
     .who { position: relative; gap: var(--space-2-5); font-size: var(--text-sm); }
     .who img, .who i { width: 24px; height: 24px; }
-    /* On a phone only the icon shows, so a licence from another country would read as a local one. */
     .who .abroad { display: none; }
     .who :global(.seal) { position: absolute; left: 14px; top: 50%; padding: 1px; border-radius: var(--radius-pill); background: var(--white); line-height: 0; }
-    .who :global(.seal > span) { display: none; }
+    .who :global(.seal > span[aria-hidden]) { display: none; }
     .who :global(.seal svg) { width: 13px; height: 13px; }
 
     .fee { flex-direction: column; align-items: flex-start; gap: 0; font-size: var(--text-sm); }

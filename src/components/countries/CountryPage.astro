@@ -5,6 +5,7 @@ import { catalogueStrings, countryPageStrings, localePath } from '../../i18n/tra
 import { countryPath, countryView } from '../../lib/country-page';
 import { countryQuestions } from '../../lib/country-questions';
 import { currentSite } from '../../lib/site-data';
+import { OPEN_DATA_CSV_PATH } from '../../lib/open-data';
 import { breadcrumbData, faqData, itemListData } from '../../lib/structured-data';
 import Breadcrumb from '../Breadcrumb.astro';
 import CountryFlag from '../CountryFlag.astro';
@@ -24,10 +25,15 @@ const view = countryView(code, currentSite(), locale);
 const name = countryName(locale, code);
 const inCountry = t.inCountry(code, name);
 const list = new Intl.ListFormat(t.numbers);
-const main = list.format(view.methods.slice(0, 3).map((method) => (method.key === 'card' ? t.cardInline : method.name)));
+const main = list.format(view.methods.slice(0, 3).map((method) => t.inline(method.key, method.name)));
 const questions = countryQuestions(view, t, inCountry);
 const catalogue = `${localePath(locale, '/providers')}?offer=${code}`;
 const path = countryPath(code);
+const topics = list.format([
+  main,
+  ...(view.rates === undefined ? [] : [t.feesTopic]),
+  ...(view.services.some((service) => service.individuals !== undefined) ? [t.individualsTopic] : []),
+]);
 
 const absolute = (target: string): string => new URL(localePath(locale, target), Astro.site).href;
 const structuredData = [
@@ -37,7 +43,7 @@ const structuredData = [
 ];
 ---
 
-<Layout title={t.title(inCountry)} description={t.description(t.count(view.services.length), inCountry, main)} structuredData={structuredData}>
+<Layout title={t.title(inCountry)} description={t.description(t.count(view.services.length), inCountry, topics)} structuredData={structuredData}>
   <div class="shell country">
     <Breadcrumb label={trail.breadcrumbLabel} back={trail.back} items={[{ label: trail.home, href: localePath(locale, '/') }, { label: t.allCountries, href: localePath(locale, '/countries') }, { label: name }]} />
 
@@ -65,7 +71,7 @@ const structuredData = [
     </section>
 
     <p class="block actions">
-      <a class="btn btn-light" href="/data/coverage.csv">{t.download}</a>
+      <a class="btn btn-light" href={OPEN_DATA_CSV_PATH}>{t.download}</a>
       <a class="btn btn-primary" href={localePath(locale, '/contribute')}>{t.contribute} <span aria-hidden="true">→</span></a>
     </p>
   </div>

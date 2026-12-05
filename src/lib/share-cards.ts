@@ -64,7 +64,7 @@ function countryCard(locale: Locale, code: string, site: SiteData): ShareCardPag
   const t = countryPageStrings(locale);
   const view = countryView(code, site, locale);
   const name = countryName(locale, code);
-  const methods = new Intl.ListFormat(t.numbers).format(view.methods.slice(0, 3).map((method) => (method.key === 'card' ? t.cardInline : method.name)));
+  const methods = new Intl.ListFormat(t.numbers).format(view.methods.slice(0, 3).map((method) => t.inline(method.key, method.name)));
 
   return {
     path: `${locale}${countryPath(code)}`,
