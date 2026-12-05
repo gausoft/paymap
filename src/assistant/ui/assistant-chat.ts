@@ -11,6 +11,8 @@ import { clockLabel, listLabel } from './format';
 import { optionsFor } from './options';
 import { answerHtml } from './render-answer';
 import { askHtml, botHtml, doneHtml, foundHtml, gotHtml, meHtml } from './render-ask';
+import { Reveal } from './reveal';
+import { thinkingLines, type Work } from './thinking-lines';
 
 const EMPTY: Criteria = { country: null, methods: [], amount: null, wanted: [] };
 
@@ -35,11 +37,15 @@ export class AssistantChat {
   private criteria: Criteria = EMPTY;
   private asked: QuestionId[] = [];
   private pending: Pending | null = null;
+  private readonly reveal: Reveal;
+  /** While the assistant works, new messages and clicks wait: one turn at a time. */
+  private busy = false;
 
   constructor(private readonly root: HTMLElement) {
     const locale = document.documentElement.lang === 'fr' ? 'fr' : 'en';
 
     this.context = { t: assistantStrings(locale), payload: pageData<AssistantPayload>(root, '[data-assistant-data]'), locale };
+    this.reveal = new Reveal(this.thread(), (element) => this.follow(element));
     this.listen();
   }
 
@@ -49,7 +55,8 @@ export class AssistantChat {
 
       form.addEventListener('submit', (event) => {
         event.preventDefault();
-        this.send(field.value);
+        if (this.busy) return;
+        this.run(() => this.send(field.value));
         field.value = '';
       });
       field.addEventListener('keydown', (event) => {
@@ -69,14 +76,29 @@ export class AssistantChat {
     const option = target?.closest<HTMLButtonElement>('.opt');
     const action = target?.closest<HTMLElement>('[data-action]')?.dataset['action'];
 
-    if (suggestion !== null && suggestion !== undefined) this.send(suggestion.dataset['suggest'] ?? '');
+    if (this.busy) return;
+    if (suggestion !== null && suggestion !== undefined) this.run(() => this.send(suggestion.dataset['suggest'] ?? ''));
     else if (option !== null && option !== undefined) this.toggle(option);
-    else if (action === 'confirm') this.confirm();
-    else if (action === 'skip') this.finish(this.pending?.last === true ? this.context.t.showAnyway : this.context.t.skip);
+    else if (action === 'confirm') this.run(() => this.confirm());
+    else if (action === 'skip') this.run(() => this.finish(this.pending?.last === true ? this.context.t.showAnyway : this.context.t.skip));
     else if (action === 'reset') this.reset();
   }
 
-  private send(text: string): void {
+  /** One turn at a time. Marked busy, the live region waits for whole messages before reading them. */
+  private run(turn: () => Promise<void>): void {
+    this.setBusy(true);
+    turn()
+      .catch((error: unknown) => console.error(error))
+      .finally(() => this.setBusy(false));
+  }
+
+  private setBusy(busy: boolean): void {
+    this.busy = busy;
+    this.thread().setAttribute('aria-busy', String(busy));
+    this.root.querySelectorAll<HTMLButtonElement>('[data-compose] .send').forEach((button) => (button.disabled = busy));
+  }
+
+  private async send(text: string): Promise<void> {
     const message = text.trim();
 
     if (message === '') return;
@@ -100,14 +122,15 @@ export class AssistantChat {
 
     // Nothing new after the answer: say so, without showing the same answer again.
     if (!learnt && !waiting && !first) {
-      this.append(botHtml(`<p>${this.context.t.nothingNew}</p>`, this.now(), ''));
+      await this.say(botHtml(`<p>${this.context.t.nothingNew}</p>`, this.now(), ''), 'message');
+      this.focusInput();
 
       return;
     }
 
     const intro = learnt ? (first ? `<p>${this.context.t.noted}</p>${gotHtml(this.context, this.criteria)}` : '') : `<p>${this.context.t.notRead}</p>`;
 
-    this.advance(intro);
+    await this.advance(intro, 'message');
   }
 
   /** The conversation screen replaces the home screen, titled with the first message. */
@@ -139,12 +162,12 @@ export class AssistantChat {
   }
 
   /** Asks the next question, or answers when none is left. */
-  private advance(intro: string): void {
+  private async advance(intro: string, work: Work): Promise<void> {
     const { t, payload } = this.context;
     const question = nextQuestion(this.path, this.criteria, this.asked);
 
     if (question === null) {
-      this.answer();
+      await this.answer();
 
       return;
     }
@@ -163,7 +186,7 @@ export class AssistantChat {
       confirm: last ? t.showAnswer(candidates) : t.confirm(0),
       skip: question === 'country' ? '' : last ? t.showAnyway : t.skip,
     };
-    const bubble = this.append(botHtml(intro, this.now(), askHtml(this.context, view)));
+    const bubble = await this.say(botHtml(intro, this.now(), askHtml(this.context, view)), work);
 
     this.pending = { question, bubble, index, last };
     bubble.querySelector<HTMLElement>('.opt')?.focus({ preventScroll: true });
@@ -188,7 +211,7 @@ export class AssistantChat {
     if (multiple && this.pending?.last !== true && label !== null) label.textContent = `${this.context.t.confirm(chosen)} `;
   }
 
-  private confirm(): void {
+  private async confirm(): Promise<void> {
     const pending = this.pending;
 
     if (pending === null) return;
@@ -199,11 +222,11 @@ export class AssistantChat {
     if (values.length === 0) return;
 
     this.criteria = answered(this.criteria, pending.question, values, this.context.payload);
-    this.finish(listLabel(this.context.payload.numbers, chosen.map((option) => option.dataset['label'] ?? '')));
+    await this.finish(listLabel(this.context.payload.numbers, chosen.map((option) => option.dataset['label'] ?? '')));
   }
 
   /** The question becomes a line, the visitor's answer a message, then the next step. */
-  private finish(reply: string): void {
+  private async finish(reply: string): Promise<void> {
     const pending = this.pending;
 
     if (pending === null) return;
@@ -218,15 +241,20 @@ export class AssistantChat {
     const country = this.context.payload.display.countries.find((entry) => entry.code === this.criteria.country);
     const found = pending.question === 'methods' && country !== undefined && this.criteria.methods.length > 0;
 
-    this.advance(found ? foundHtml(this.context, findServices(this.context.payload.services, this.criteria), country.name) : '');
+    await this.advance(found ? foundHtml(this.context, findServices(this.context.payload.services, this.criteria), country.name) : '', found ? 'search' : 'reply');
   }
 
-  private answer(): void {
+  private async answer(): Promise<void> {
     const findings = findServices(this.context.payload.services, this.criteria);
     const { inner, block } = answerHtml(this.context, this.criteria, findings);
     const after = `<div class="after"><button class="sug" type="button" data-action="reset">${this.context.t.again}</button></div>`;
 
-    this.append(botHtml(inner, this.now(), block, after));
+    await this.say(botHtml(inner, this.now(), block, after), 'answer');
+    this.focusInput();
+  }
+
+  private focusInput(): void {
+    need<HTMLTextAreaElement>(this.root, '[data-chat] textarea').focus({ preventScroll: true });
   }
 
   private reset(): void {
@@ -239,18 +267,26 @@ export class AssistantChat {
     need<HTMLTextAreaElement>(this.root, '[data-home] textarea').focus();
   }
 
-  private append(html: string): HTMLElement {
+  /** The assistant works for a moment, then its message comes in. */
+  private async say(html: string, work: Work): Promise<HTMLElement> {
     const thread = this.thread();
 
+    await this.reveal.think(thinkingLines(this.context, this.criteria, work));
     thread.insertAdjacentHTML('beforeend', html);
 
     const bubble = thread.lastElementChild as HTMLElement;
-    const scroller = need(this.root, '[data-scroll]');
 
-    // Only the conversation scrolls: the page stays where it is.
-    scroller.scrollTo({ top: bubble.offsetTop - 16, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    this.follow(bubble);
+    await this.reveal.show(bubble);
 
     return bubble;
+  }
+
+  /** Only the conversation scrolls: the page stays where it is. */
+  private follow(element: HTMLElement): void {
+    const scroller = need(this.root, '[data-scroll]');
+
+    scroller.scrollTo({ top: element.offsetTop - 16, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
 
   private thread(): HTMLElement {

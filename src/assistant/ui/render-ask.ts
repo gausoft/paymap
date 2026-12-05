@@ -24,6 +24,11 @@ export function botHtml(inner: string, time: string, block = '', after = ''): st
   return `<div class="chat in"><span class="who"><span class="mk halo" aria-hidden="true"><i></i></span>Paymap<span class="stamp">${escapeHtml(time)}</span></span><div class="bub">${inner}${blockHtml}</div>${after}</div>`;
 }
 
+/** The assistant at work: its mark pulsing beside a line of what it is doing. */
+export function thinkingHtml(): string {
+  return '<div class="chat in thinking"><span class="who"><span class="mk think" aria-hidden="true"><i></i></span>Paymap</span><p class="doing" data-doing></p></div>';
+}
+
 /** What the first message said, as chips: the country and the conditions read. */
 export function gotHtml(context: RenderContext, criteria: Criteria): string {
   const chips = recapChips(context, criteria);
