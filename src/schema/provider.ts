@@ -29,6 +29,8 @@ export const providerSchema = z
     $schema: z.string().optional(),
     slug: slugSchema,
     name: z.string().min(1),
+    /** How the name reads where room is short, such as a phone row. Editorial. */
+    short_name: z.string().min(1).max(16).optional(),
     status: z.enum(RECORD_STATUSES),
     verified_at: isoDateSchema.optional(),
     /** Omitted means active. Any other state is a sourced claim. */

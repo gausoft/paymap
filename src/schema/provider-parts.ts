@@ -145,7 +145,8 @@ export const dayRangeSchema = z
 
 export const onboardingSchema = z.strictObject({
   signup: sourcedFact(z.enum(SIGNUP_ROUTES)).optional(),
-  individuals_allowed: sourcedFact(z.boolean()).optional(),
+  /** `countries` limits the answer to those countries, when the source speaks of them only. */
+  individuals_allowed: sourcedFact(z.boolean()).extend({ countries: z.array(countryCode).min(1).optional() }).optional(),
   documents: sourcedFact(z.array(z.string().min(1))).optional(),
   days: sourcedFact(dayRangeSchema).optional(),
   security_deposit: sourcedFact(z.boolean()).optional(),

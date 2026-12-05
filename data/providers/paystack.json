@@ -952,7 +952,7 @@
   },
   "onboarding": {
     "individuals_allowed": {
-      "value": true,
+      "value": true, "countries": ["NG"],
       "source": "compliance-ng",
       "note": "Starter Business type: identification, BVN and a personal bank account number, all in the same name (Nigeria)."
     },

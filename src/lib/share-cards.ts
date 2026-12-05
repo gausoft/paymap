@@ -1,6 +1,8 @@
+import { countryName } from '../i18n/country-names';
 import { LOCALES, type Locale } from '../i18n/locales';
-import { catalogueStrings, dataText, glossaryStrings, homeStrings, providerStrings, ui } from '../i18n/translate';
+import { catalogueStrings, countryPageStrings, dataText, glossaryStrings, homeStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
+import { countryPageCodes, countryPath, countryView } from './country-page';
 import type { ShareCardPage } from './share-card-types';
 import { shorten } from './shorten';
 import { activeCountries } from './site-countries';
@@ -14,7 +16,7 @@ export const SHARE_CARD_HEIGHT = 630;
 export const DETAIL_MAX = 150;
 
 /**
- * One preview image per indexed page: each list, each provider sheet. The home pages are
+ * One preview image per indexed page: each list, each country, each provider sheet. The home pages are
  * the exception: their preview is a capture of the home itself, kept in `public/og/`.
  */
 export function shareCardPages(site: SiteData): ShareCardPage[] {
@@ -24,6 +26,7 @@ export function shareCardPages(site: SiteData): ShareCardPage[] {
     catalogueCard(locale, site.published.length),
     countriesCard(locale, countryCount),
     glossaryCard(locale),
+    ...countryPageCodes(site.published).map((code) => countryCard(locale, code, site)),
     ...site.published.map((provider) => providerCard(locale, provider, site)),
   ]);
 }
@@ -55,6 +58,18 @@ function glossaryCard(locale: Locale): ShareCardPage {
   const t = glossaryStrings(locale);
 
   return { path: `${locale}/glossary`, card: { locale, eyebrow: t.eyebrow, title: t.heading, detail: shorten(t.intro, DETAIL_MAX) } };
+}
+
+function countryCard(locale: Locale, code: string, site: SiteData): ShareCardPage {
+  const t = countryPageStrings(locale);
+  const view = countryView(code, site, locale);
+  const name = countryName(locale, code);
+  const methods = new Intl.ListFormat(t.numbers).format(view.methods.slice(0, 3).map((method) => t.inline(method.key, method.name)));
+
+  return {
+    path: `${locale}${countryPath(code)}`,
+    card: { locale, eyebrow: t.count(view.services.length), title: t.heading(t.inCountry(code, name)), detail: shorten(t.intro(view.services.length, methods), DETAIL_MAX) },
+  };
 }
 
 function providerCard(locale: Locale, provider: Provider, site: SiteData): ShareCardPage {

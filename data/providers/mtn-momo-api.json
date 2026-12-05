@@ -1,6 +1,7 @@
 {
   "slug": "mtn-momo-api",
   "name": "MTN MoMo Open API",
+  "short_name": "MTN",
   "status": "verified",
   "verified_at": "2026-12-01",
   "families": [

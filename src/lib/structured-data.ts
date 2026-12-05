@@ -1,4 +1,5 @@
 import type { Locale } from '../i18n/locales';
+import type { Question } from './country-questions-types';
 import { DATA_LICENCE_URL, OPEN_DATA_CSV_PATH, OPEN_DATA_JSON_PATH } from './open-data';
 import type { ListEntry, ProviderEntity, StructuredData, TermEntry, TrailStep } from './structured-data-types';
 
@@ -75,6 +76,15 @@ export function breadcrumbData(steps: readonly TrailStep[]): StructuredData {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: steps.map((step, index) => ({ '@type': 'ListItem', position: index + 1, name: step.name, item: step.url })),
+  };
+}
+
+/** Questions a page answers on screen, in the same words. */
+export function faqData(questions: readonly Question[]): StructuredData {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: questions.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })),
   };
 }
 

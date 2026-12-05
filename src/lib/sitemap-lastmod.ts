@@ -1,5 +1,6 @@
 import type { GlossaryGroup } from '../schema/glossary';
 import type { Provider } from '../schema/provider';
+import { countryPageCodes, countryPath } from './country-page';
 
 /** Pages that list every published provider, so they change when any record does. */
 const LIST_PAGES = ['', '/providers', '/countries'] as const;
@@ -24,13 +25,21 @@ export function lastmodByUrl(site: string, locales: readonly string[], providers
       }
     }
 
+    for (const code of countryPageCodes(providers)) {
+      const date = latestRecordDate(providers.filter((provider) => provider.coverage.some((entry) => entry.country === code)));
+
+      if (date !== '') {
+        dates.set(`${site}/${locale}${countryPath(code)}`, date);
+      }
+    }
+
     const glossaryDate = latestTermDate(glossary);
 
     if (glossaryDate !== '') {
       dates.set(`${site}/${locale}/glossary`, glossaryDate);
     }
 
-    const latest = providers.map(recordDate).reduce((a, b) => (a > b ? a : b), '');
+    const latest = latestRecordDate(providers);
 
     if (latest !== '') {
       for (const path of LIST_PAGES) {
@@ -40,6 +49,10 @@ export function lastmodByUrl(site: string, locales: readonly string[], providers
   }
 
   return dates;
+}
+
+function latestRecordDate(providers: readonly Provider[]): string {
+  return providers.map(recordDate).reduce((a, b) => (a > b ? a : b), '');
 }
 
 /** Date of the last change to any term of the glossary. Empty when it has none. */
