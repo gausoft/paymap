@@ -12,7 +12,7 @@ const dataRoot = process.env.PAYMAP_DATA_ROOT;
 
 const site = 'https://paymap.africa';
 
-/** The bare address only picks a language and is not indexed, so it stays out of the sitemap. */
+/** The bare address redirects to a language home, so it stays out of the sitemap. */
 const isLanguagePicker = (page) => page === `${site}/`;
 
 /** The contribution forms are tools, not content: they are not indexed. */

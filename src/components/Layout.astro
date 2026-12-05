@@ -3,7 +3,7 @@ import { Font } from 'astro:assets';
 import '../styles/site.css';
 import '../styles/tooltip.css';
 import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
-import { localeOf, switchLocale, ui } from '../i18n/translate';
+import { localeOf, localePath, switchLocale, ui } from '../i18n/translate';
 import { inlineJson } from '../lib/inline-json';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 import type { StructuredData } from '../lib/structured-data-types';
@@ -29,6 +29,10 @@ const locale: Locale = localeOf(Astro.url.pathname);
 /** The same page in each language, absolute, so search engines pair them. */
 const pageUrl = (target: Locale): string => new URL(switchLocale(Astro.url.pathname, target), Astro.site).href;
 
+/** For other languages, the home pages fall back to the bare address, which picks one; other pages fall back to the default language. */
+const isHome = switchLocale(Astro.url.pathname, DEFAULT_LOCALE) === localePath(DEFAULT_LOCALE, '/');
+const fallbackUrl = isHome ? new URL('/', Astro.site).href : pageUrl(DEFAULT_LOCALE);
+
 /** Every indexed page has its own preview image; other pages share the home page's. */
 const image = new URL(shareImagePath(noindex ? `/${locale}` : Astro.url.pathname), Astro.site).href;
 const imageAlt = noindex ? 'Paymap' : title;
@@ -49,7 +53,7 @@ const imageAlt = noindex ? 'Paymap' : title;
           <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
           <link rel="canonical" href={pageUrl(locale)} />
           {LOCALES.map((target) => <link rel="alternate" hreflang={target} href={pageUrl(target)} />)}
-          <link rel="alternate" hreflang="x-default" href={pageUrl(DEFAULT_LOCALE)} />
+          <link rel="alternate" hreflang="x-default" href={fallbackUrl} />
         </>
       )
     }
