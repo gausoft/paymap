@@ -1,7 +1,7 @@
 [
   {"id": "mtn-momo", "name": "MTN MoMo", "kind": "mobile_money", "group": "MTN Group", "countries": ["BJ", "CG", "CI", "CM", "GH", "LR", "NG", "RW", "SS", "SZ", "UG", "ZA", "ZM"]},
   {"id": "moov-money", "name": "Moov Money", "kind": "mobile_money", "group": "Moov Africa (Maroc Telecom)", "countries": ["BF", "BJ", "CI", "GA", "ML", "NE", "TD", "TG"], "former_names": ["Flooz", "Moov Money Flooz"]},
-  {"id": "orange-money", "name": "Orange Money", "kind": "mobile_money", "group": "Orange Middle East and Africa", "countries": ["BF", "BW", "CD", "CF", "CI", "CM", "GN", "GW", "LR", "MA", "MG", "ML", "SL", "SN", "TN"]},
+  {"id": "orange-money", "name": "Orange Money", "kind": "mobile_money", "group": "Orange Middle East and Africa", "countries": ["BF", "BW", "CD", "CF", "CI", "CM", "GN", "GW", "LR", "MA", "MG", "ML", "SL", "SN", "TN"], "nicknames": ["OM"]},
   {"id": "wave", "name": "Wave", "kind": "wallet", "group": "Wave Mobile Money", "countries": ["BF", "CI", "CM", "GM", "ML", "SN", "UG"]},
   {"id": "mpesa", "name": "M-Pesa", "kind": "mobile_money", "group": "Safaricom and Vodacom", "countries": ["CD", "ET", "KE", "LS", "MZ", "TZ"]},
   {"id": "airtel-money", "name": "Airtel Money", "kind": "mobile_money", "group": "Airtel Africa", "countries": ["CD", "CG", "GA", "KE", "MG", "MW", "NE", "RW", "TD", "TZ", "UG", "ZM"]},

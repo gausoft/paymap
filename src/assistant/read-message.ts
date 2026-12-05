@@ -5,6 +5,7 @@ import { METHOD_KINDS } from '../schema/constants';
 import { parseQuery } from '../search/parse-query';
 import type { SearchEntity } from '../search/types';
 import { CONDITIONS } from './conditions';
+import { withDigits } from './number-words';
 import type { MessageReading, ReadingReference } from './read-types';
 import type { ConditionId } from './types';
 
@@ -78,12 +79,14 @@ function wantedOf(named: readonly SearchEntity[]): ConditionId[] {
 }
 
 /**
- * The first amount written with a unit ("10 000 F", "25k"), in the currency named or else the
+ * The first amount written with a unit ("10 000 F", "25k", "dix mille francs"), in the currency named or else the
  * country's. A bare number counts only when it is the whole message, as an answer to the amount
  * question: in a sentence it is more often a year, a phone number or a count. An amount in a
  * foreign currency is not converted, so it is not read.
  */
-function amountOf(text: string, country: string | null, reference: ReadingReference): Money | null {
+function amountOf(message: string, country: string | null, reference: ReadingReference): Money | null {
+  const text = withDigits(message);
+
   for (const match of text.matchAll(AMOUNT)) {
     const [whole, digits = '', thousands, unit] = match;
     const word = unit?.toLowerCase();

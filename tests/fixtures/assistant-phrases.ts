@@ -141,11 +141,4 @@ export const EN_HARD_PHRASES: readonly Phrase[] = [
 ];
 
 /** Messages read wrong today. Fixing one makes its test fail, so it moves out of this list. */
-export const KNOWN_MISSES: ReadonlySet<string> = new Set([
-  // Amounts written in words.
-  'dix mille francs par vente au Bénin',
-  'ten thousand francs per sale in Benin',
-  // "OM" for Orange Money: a nickname, not a former name, so the brand list does not carry it.
-  'paiement OM et Wave à Abidjan',
-  'OM and Wave in Abidjan',
-]);
+export const KNOWN_MISSES: ReadonlySet<string> = new Set<string>([]);
