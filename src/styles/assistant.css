@@ -220,7 +220,20 @@
 .as .as-side{display:flex;flex-direction:column;padding:18px 14px}
 .as .as-new{align-self:stretch;justify-content:center;height:44px;background:var(--deep);color:var(--sable);box-shadow:none}
 .as .as-day{display:block;padding:18px 12px 6px;font-size:10.5px}
-.as .as-side .conv{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.as .as-history{display:flex;flex-direction:column;gap:2px;min-height:0;overflow-y:auto;margin:0 -4px;padding:0 4px}
+.as .conv-row{position:relative;display:flex;align-items:center;border-radius:12px}
+.as .conv-row:hover,.as .conv-row.on{background:var(--sable)}
+.as .conv{flex:1;min-width:0;padding:9px 34px 9px 12px;border:0;background:none;font:inherit;font-size:14px;line-height:20px;color:var(--ink);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.as .conv-row.on .conv{font-weight:600}
+.as .conv-x{position:absolute;right:6px;display:grid;place-items:center;width:24px;height:24px;border:0;border-radius:8px;background:none;color:var(--ink3);cursor:pointer;opacity:0}
+.as .conv-row:hover .conv-x,.as .conv-x:focus-visible,.as .conv-row.on .conv-x{opacity:1}
+.as .conv-x:hover{background:var(--creux);color:var(--ink)}
+.as .as-recent{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;margin-top:18px;max-width:720px}
+.as .as-recent[hidden]{display:none}
+.as .as-resume{max-width:280px;padding:0;border:0;background:none;font-family:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.as .as-resume span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.as .as-resume svg{flex:none}
+.as .as-hist-m{display:none}
 .as .as-main{position:relative;display:flex;flex-direction:column;min-height:0;margin:10px 10px 10px 0;border-radius:22px;background:var(--sable);overflow:hidden}
 .as .as-top{display:flex;align-items:center;gap:14px;flex-shrink:0;height:64px;padding:0 28px;border-bottom:1px solid var(--line)}
 .as .as-top b{min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -255,6 +268,13 @@
 .as .as-top{height:48px;padding:0 16px}
 .as .as-top b{flex:1;font-size:14px}
 .as .as-new-m{display:inline-flex;height:32px;padding:0 12px 0 9px;font-size:12.5px;gap:6px}
+.as .as-frame{position:relative}
+.as .as-hist-m{display:grid;place-items:center;flex:none;width:32px;height:32px;margin-left:-6px;border:0;border-radius:10px;background:none;color:var(--ink);cursor:pointer}
+.as .as-frame.show-side .as-side{display:flex;position:absolute;inset:48px 0 0;z-index:5;padding:14px 16px;background:var(--creux);overflow-y:auto}
+.as .as-frame.show-side .as-side .as-new{display:none}
+.as .conv-x{opacity:1}
+.as .as-recent{flex-direction:column;gap:6px;margin-top:14px}
+.as .as-resume{max-width:300px;font-size:13.5px}
 .as .as-col{width:calc(100% - 32px);gap:16px}
 .as .as-bottom{padding:10px 12px 16px}
 .as .as-small{width:100%;align-items:center;padding:6px 6px 6px 16px;border-radius:22px}
