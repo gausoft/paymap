@@ -587,4 +587,74 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Mobile money : tableau de bord, 04/12/2026, frais ajoutés au montant. Page d’accueil : dès 1,8 %.",
   "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.":
     "Tableau de bord, 04/12/2026. Frais affichés comme ajoutés au montant envoyé.",
+  "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms say it is not a payment institution, a payment aggregator or a payment service provider.":
+    "Une seule API au-dessus de passerelles tierces, dont Wave, pawaPay, Paystack, CinetPay et Stripe, pour les paiements par mobile money et par carte. Les tarifs sont publiés. Ses conditions indiquent qu’il n’est ni un établissement de paiement, ni un agrégateur de paiement, ni un prestataire de services de paiement.",
+  "Gateways listed: Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.":
+    "Passerelles indiquées : Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.",
+  "Gateways listed: pawaPay, PAL, PaiementPro, CinetPay. The page calls Mixx by Yas by its former name, Free.":
+    "Passerelles indiquées : pawaPay, PAL, PaiementPro, CinetPay. La page désigne Mixx by Yas par son ancien nom, Free.",
+  "Gateways listed: pawaPay, PAL, PaiementPro.":
+    "Passerelles indiquées : pawaPay, PAL, PaiementPro.",
+  "Gateways listed: PAL, PaiementPro, CinetPay. The page names the second network Togocel.":
+    "Passerelles indiquées : PAL, PaiementPro, CinetPay. La page nomme le second réseau Togocel.",
+  "Gateways listed: PAL, PaiementPro, CinetPay. The page names the second network Mobicash.":
+    "Passerelles indiquées : PAL, PaiementPro, CinetPay. La page nomme le second réseau Mobicash.",
+  "Gateways listed: PAL, PaiementPro, CinetPay. The page also lists Mobicash.":
+    "Passerelles indiquées : PAL, PaiementPro, CinetPay. La page cite aussi Mobicash.",
+  "Gateways listed: pawaPay.":
+    "Passerelles indiquées : pawaPay.",
+  "Gateways listed: Paystack. The page calls Telecel Cash by its former name, Vodafone Cash.":
+    "Passerelles indiquées : Paystack. La page désigne Telecel Cash par son ancien nom, Vodafone Cash.",
+  "Gateways listed: Paystack. The page names no network.":
+    "Passerelles indiquées : Paystack. La page ne nomme aucun réseau.",
+  "Gateways listed: pawaPay, CinetPay. The page also lists Orange and M-Pesa for this country.":
+    "Passerelles indiquées : pawaPay, CinetPay. La page cite aussi Orange et M-Pesa pour ce pays.",
+  "Gateways listed: PaiementPro, CinetPay.":
+    "Passerelles indiquées : PaiementPro, CinetPay.",
+  "Gateways listed: PaiementPro.":
+    "Passerelles indiquées : PaiementPro.",
+  "Wave":
+    "Wave",
+  "pawaPay":
+    "pawaPay",
+  "Paystack":
+    "Paystack",
+  "PAL":
+    "PAL",
+  "PaiementPro":
+    "PaiementPro",
+  "CinetPay":
+    "CinetPay",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page.":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs.",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif.",
+  "Adults running a lawful commercial activity.":
+    "Personnes majeures exerçant une activité commerciale licite.",
+  "Cards only, through Stripe.":
+    "Par carte uniquement, via Stripe.",
+  "Unauthorised gambling":
+    "Jeux d’argent non autorisés",
+  "Counterfeit or stolen goods":
+    "Produits contrefaits ou volés",
+  "Pornography, weapons or drugs":
+    "Pornographie, armes ou drogues",
+  "Money laundering or terrorist financing":
+    "Blanchiment d’argent ou financement du terrorisme",
+  "Ponzi schemes and similar fraud":
+    "Pyramides de Ponzi et fraudes similaires",
+  "Gateways listed: pawaPay. The API reference does not list this country in its pawaPay table as of 2026-12-05.":
+    "Passerelles indiquées : pawaPay. La documentation de l’API ne liste pas ce pays dans son tableau pawaPay au 05/12/2026.",
+  "Gateways listed: pawaPay. The page calls Mixx by Yas by its former name, Tigo Pesa. The API reference does not list this country in its pawaPay table as of 2026-12-05.":
+    "Passerelles indiquées : pawaPay. La page désigne Mixx by Yas par son ancien nom, Tigo Pesa. La documentation de l’API ne liste pas ce pays dans son tableau pawaPay au 05/12/2026.",
+  "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.":
+    "Annoncé comme instantané, 24 h/24 et 7 j/7. La page des tarifs dit les retraits gratuits ; les conditions disent que les opérateurs facturent des frais de retrait, sans commission pour GeniusPay.",
+  "As listed by GeniusPay. Nothing found for Spring Boot on Maven Central on 2026-12-05; its page says to install it locally.":
+    "Liste donnée par GeniusPay. Rien trouvé pour Spring Boot sur Maven Central au 05/12/2026 ; sa page demande de l’installer en local.",
+  "Application form, with supervised access to production. The documentation describes account creation as free with immediate activation.":
+    "Formulaire de candidature, avec un accès à la production supervisé. La documentation présente la création de compte comme gratuite, avec activation immédiate.",
+  "Activities that are illegal, fraudulent or contrary to public order":
+    "Activités illégales, frauduleuses ou contraires à l’ordre public",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay. La page des tarifs liste ce pays pour Paystack, mais son tableau détaillé rattache ces lignes à la Côte d’Ivoire.",
 };
