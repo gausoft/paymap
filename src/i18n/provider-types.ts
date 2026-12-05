@@ -38,6 +38,10 @@ export interface ProviderStrings {
   /** Read by screen readers after a link that opens another tab. */
   readonly newTab: string;
   readonly fees: FeeStrings;
+  readonly prices: PriceStrings;
+  readonly hint: HintStrings;
+  /** Answers of the point saying where collected money lands. */
+  readonly balance: { readonly held: (name: string) => string; readonly direct: string };
   readonly settlements: SettlementStrings;
   readonly licences: LicenceStrings;
   readonly methods: Names<typeof METHOD_KINDS>;
@@ -93,6 +97,7 @@ export interface FactStrings {
   readonly documents: string;
   readonly timeToOpen: string;
   readonly securityDeposit: string;
+  readonly merchantBalance: string;
   readonly limits: string;
   readonly recurring: string;
   readonly plugins: string;
@@ -101,6 +106,11 @@ export interface FactStrings {
 }
 
 export interface CoverageStrings {
+  /** Above the list of countries of a sheet that only states collection. */
+  readonly listed: (count: number, name: string) => string;
+  /** A country whose source names no network or card; `kinds` are the ways of paying it states. */
+  readonly unnamed: (kinds: string) => string;
+  readonly notes: (count: number) => string;
   readonly country: string;
   readonly collect: string;
   readonly send: string;
@@ -116,6 +126,30 @@ export interface CoverageStrings {
   readonly services: string;
   /** `days` is the time limit, when the source gives one. */
   readonly capabilities: Readonly<Record<(typeof CAPABILITY_KINDS)[number], (days: number | undefined) => string>>;
+}
+
+/** The comparison table of fees, for prices that depend on who processes the payment. */
+export interface PriceStrings {
+  /** `fixed` is the amount added to every rate, empty when there is none. */
+  readonly intro: (fixed: string) => string;
+  readonly wallet: string;
+  readonly card: string;
+  /** Short heading of the mobile money column on phones. */
+  readonly mobileShort: string;
+  readonly byProvider: string;
+  readonly showAll: (count: number) => string;
+  readonly showLess: string;
+  readonly legend: string;
+  readonly unstated: string;
+  readonly notOffered: string;
+}
+
+/** The definition shown from the family badge of a sheet. */
+export interface HintStrings {
+  readonly atProvider: (name: string) => string;
+  readonly balance: string;
+  readonly glossary: string;
+  readonly close: string;
 }
 
 export interface FeeStrings {

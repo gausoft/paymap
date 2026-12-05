@@ -7,7 +7,7 @@ import { formatMoney } from './site-format';
 import { transparency } from './transparency';
 import type { PointLevel } from './transparency-types';
 import { sourceLabel } from './site-sources';
-import type { Fact, Pill } from './site-types';
+import type { Fact, OperationFact, OperationId, Pill } from './site-types';
 
 interface Sourced<T> {
   value: T;
@@ -56,17 +56,24 @@ export function onboardingFacts(provider: Provider, strings: ProviderStrings): F
   ];
 }
 
-export function operationsFacts(provider: Provider, strings: ProviderStrings): Fact[] {
+export function operationsFacts(provider: Provider, strings: ProviderStrings): OperationFact[] {
   const { operations } = provider;
   const { facts } = strings;
-  const texts = (values: string[]): string => values.map((text) => dataText(strings.locale, text)).join(', ');
+  const texts = (values: string[]): string[] => values.map((text) => dataText(strings.locale, text));
+  const balance = operations.merchant_balance;
+  const refused = operations.prohibited_activities;
+  const point = (id: OperationId, shown: Fact): OperationFact => ({ ...shown, id });
+
+  // Where the money lands is shown only when sourced: most pages do not say, and a gap there would read as a warning.
+  const held = balance === undefined ? [] : [point('balance', fact(facts.merchantBalance, balance, (value) => (value ? strings.balance.held(provider.name) : strings.balance.direct), strings))];
 
   return [
-    fact(facts.limits, operations.transaction_limits, (limits) => limits.map((limit) => limitLine(limit, strings)).join(' · '), strings),
-    fact(facts.recurring, operations.recurring_payments, (value) => yesNo(value, strings), strings, operations.recurring_payments?.value === true ? 'good' : 'bad'),
-    fact(facts.plugins, operations.ecommerce_plugins, (value) => (value.length === 0 ? strings.none : value.join(', ')), strings, operations.ecommerce_plugins?.value.length === 0 ? 'bad' : undefined),
-    fact(facts.payoutRequirements, operations.payout_requirements, texts, strings),
-    fact(facts.prohibited, operations.prohibited_activities, texts, strings),
+    ...held,
+    point('limits', fact(facts.limits, operations.transaction_limits, (limits) => limits.map((limit) => limitLine(limit, strings)).join(' · '), strings)),
+    point('recurring', fact(facts.recurring, operations.recurring_payments, (value) => yesNo(value, strings), strings, operations.recurring_payments?.value === true ? 'good' : 'bad')),
+    point('plugins', fact(facts.plugins, operations.ecommerce_plugins, (value) => (value.length === 0 ? strings.none : value.join(', ')), strings, operations.ecommerce_plugins?.value.length === 0 ? 'bad' : undefined)),
+    point('payout', fact(facts.payoutRequirements, operations.payout_requirements, (values) => texts(values).join(', '), strings)),
+    { ...point('prohibited', fact(facts.prohibited, refused, (values) => texts(values).join(', '), strings)), ...(refused === undefined ? {} : { items: texts(refused.value) }) },
   ];
 }
 

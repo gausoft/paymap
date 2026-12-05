@@ -66,19 +66,19 @@
       "family": "orchestrator",
       "en": {
         "name": "Orchestrator",
-        "definition": "A service that routes each payment to one of several providers, and can switch to another if it fails.",
+        "definition": "A service that routes each payment through provider accounts you connect yourself, without holding your money; it can switch to another if one fails.",
         "example": "if the first provider is unavailable, the payment goes through the second."
       },
       "fr": {
         "name": "Orchestrateur",
-        "definition": "Un service qui dirige chaque paiement vers l’un de plusieurs prestataires, et peut basculer vers un autre en cas d’échec.",
+        "definition": "Un service qui fait passer chaque paiement par des comptes prestataires que vous branchez vous-même, sans garder votre argent ; il peut basculer vers un autre en cas d’échec.",
         "example": "si le premier prestataire est indisponible, le paiement passe par le second."
       },
       "keywords": [
         "routage",
         "routing"
       ],
-      "updated_at": "2026-12-03"
+      "updated_at": "2026-12-05"
     },
     {
       "id": "merchant-of-record",
