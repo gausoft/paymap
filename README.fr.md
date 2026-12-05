@@ -151,6 +151,8 @@ changement qu'elle entraîne, qui renvoie au ticket.
 
 - **Données** (`data/`) : [CC BY-SA 4.0](data/LICENSE). Réutilisez-les
   librement, citez Paymap, partagez vos améliorations sous la même licence.
+- **Téléchargements** : fiches vérifiées en [JSON](https://paymap.africa/data/providers.json),
+  couverture en [CSV](https://paymap.africa/data/coverage.csv).
 - **Code** : [MIT](LICENSE).
 
 Les noms et logos des services appartiennent à leurs propriétaires. Les fichiers

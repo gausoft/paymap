@@ -145,6 +145,8 @@ they lead to, which links back to the issue.
 
 - **Data** (`data/`): [CC BY-SA 4.0](data/LICENSE). Reuse it freely, credit
   Paymap, share your improvements under the same licence.
+- **Downloads**: verified records as [JSON](https://paymap.africa/data/providers.json),
+  coverage as [CSV](https://paymap.africa/data/coverage.csv).
 - **Code**: [MIT](LICENSE).
 
 Provider names and logos belong to their owners. Logo files (`public/logos/`)

@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { homeStrings, localePath } from '../i18n/translate';
+import { DATA_LICENCE_URL, OPEN_DATA_CSV_PATH, OPEN_DATA_JSON_PATH } from '../lib/open-data';
 import { currentSite } from '../lib/site-data';
 
 /**
@@ -25,6 +26,13 @@ export const GET: APIRoute = ({ site }) => {
     '',
     `- [All providers](${url('/providers')}): the verified providers, with countries covered and payment methods`,
     `- [Glossary](${url('/glossary')}): the words of online payment in Africa, in plain language`,
+    '',
+    '## Open data',
+    '',
+    `Verified records under CC BY-SA 4.0 (${DATA_LICENCE_URL}): credit Paymap and link to it.`,
+    '',
+    `- [All records, JSON](${new URL(OPEN_DATA_JSON_PATH, site).href}): coverage, fees, settlements, onboarding, integration and licences, each factual claim with its source`,
+    `- [Coverage, CSV](${new URL(OPEN_DATA_CSV_PATH, site).href}): one line per sourced coverage entry, with its note; a provider and country can have several`,
     '',
     '## Provider sheets',
     '',
