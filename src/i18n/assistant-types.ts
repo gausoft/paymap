@@ -38,6 +38,13 @@ export interface AssistantStrings {
   readonly notRead: string;
   /** A message after the answer that changes nothing. */
   readonly nothingNew: string;
+  /** What the assistant says it is doing while it works, one line at a time. */
+  readonly thinking: {
+    readonly read: string;
+    readonly search: (country: string, count: number) => string;
+    readonly fees: (amount: string) => string;
+    readonly compare: string;
+  };
   readonly step: (index: number, total: number) => string;
   readonly lastStep: string;
   readonly questions: Readonly<Record<QuestionId, QuestionStrings>>;
