@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner.png" width="900" alt="Paymap: ways to get paid online in Africa, mapped and sourced. 95 providers, 0 paid rankings.">
+  <img src=".github/assets/banner.png" width="900" alt="Paymap: ways to get paid online in Africa, mapped and sourced. 99 providers tracked, 19 verified, 0 paid rankings.">
 </p>
 
 ## Why Paymap?
