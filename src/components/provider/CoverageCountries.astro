@@ -1,0 +1,84 @@
+---
+import { countryName } from '../../i18n/country-names';
+import { currencyName } from '../../i18n/currency-names';
+import type { Locale } from '../../i18n/locales';
+import { dataText, providerStrings } from '../../i18n/translate';
+import { coverageView } from '../../lib/site-coverage';
+import { flagUrl } from '../../lib/site-format';
+import type { Lookups } from '../../lib/site-types';
+import type { Provider } from '../../schema/provider';
+import MethodChip from '../MethodChip.astro';
+import CoverageServices from '../CoverageServices.astro';
+import NoteText from '../NoteText.astro';
+
+/**
+ * The coverage of a sheet that only states collection: one line per country, its methods named.
+ * The collect and send columns would say the same on every line; the badges under the name
+ * already say it.
+ */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  lookups: Lookups;
+}
+
+/** Notes up to this many stay in view; a note per country would bury the list and folds. */
+const OPEN_NOTES = 3;
+
+const { locale, provider, lookups } = Astro.props;
+const strings = providerStrings(locale);
+const labels = strings.coverage;
+const view = coverageView(provider);
+---
+
+<p class="muted section-sub">{labels.listed(view.rows.length, provider.name)}</p>
+{view.singleCurrency !== null && <p class="muted countries-currency">{labels.singleCurrency(view.singleCurrency, currencyName(locale, view.singleCurrency))}</p>}
+<ul class="countries" role="list">
+  {
+    view.rows.map((row) => (
+      <li>
+        <span class="countries-name">
+          <img src={flagUrl(row.country)} alt="" />
+          {countryName(locale, row.country)}
+          {view.singleCurrency === null && row.currencies.length > 0 && <small>({row.currencies.join(', ')})</small>}
+        </span>
+        <span class="countries-methods">
+          {row.methods.every((method) => method.brand === undefined) ? (
+            <span class="countries-unnamed">{row.methods.length === 0 ? strings.unknown : labels.unnamed([...new Set(row.methods.map((method) => strings.methods[method.kind]))].join(', '))}</span>
+          ) : (
+            row.methods.map((method) => <MethodChip method={method} lookups={lookups} strings={strings} />)
+          )}
+        </span>
+      </li>
+    ))
+  }
+</ul>
+{
+  view.notes.length > OPEN_NOTES ? (
+    <details class="countries-notes">
+      <summary>{labels.notes(view.notes.length)}</summary>
+      {view.notes.map((note) => <p class="muted"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
+    </details>
+  ) : (
+    view.notes.map((note) => <p class="muted countries-notes"><NoteText locale={locale} note={dataText(locale, note)} /></p>)
+  )
+}
+
+<CoverageServices locale={locale} provider={provider} />
+
+<style>
+  .countries-currency { margin: 0 0 var(--space-2); }
+  .countries { display: flex; flex-direction: column; gap: var(--space-1-5); margin: var(--space-3-5) 0 0; padding: 0; list-style: none; }
+  .countries li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--space-3-5); align-items: center; min-height: 50px; padding: var(--space-2-5) var(--space-3-5); border-radius: var(--radius-lg); background: var(--sable); }
+  .countries-name { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2-5); font-weight: 600; }
+  .countries-name img { width: 20px; height: 20px; border-radius: 50%; flex: none; }
+  .countries-name small { font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
+  .countries-methods { display: flex; flex-wrap: wrap; gap: var(--space-1-5); }
+  .countries-unnamed { font-size: var(--text-sm); color: var(--ink-2); }
+  .countries-notes { margin-top: var(--space-3); font-size: var(--text-xs); }
+  .countries-notes summary { cursor: pointer; color: var(--lagune); font-weight: 600; }
+
+  @media (max-width: 640px) {
+    .countries li { grid-template-columns: 1fr; gap: var(--space-2); padding: var(--space-2-5); }
+  }
+</style>

@@ -1,0 +1,154 @@
+---
+import { countryName } from '../../i18n/country-names';
+import type { Locale } from '../../i18n/locales';
+import { providerStrings } from '../../i18n/translate';
+import type { PriceTable } from '../../lib/price-table-types';
+import { flagUrl, initial } from '../../lib/site-format';
+import type { Lookups } from '../../lib/site-types';
+import MethodChip from '../MethodChip.astro';
+import NoteText from '../NoteText.astro';
+import QuestionIcon from '../QuestionIcon.astro';
+
+/**
+ * Many countries at once, one rate per way of paying. A country opens on its methods and on
+ * the rate of whoever processes the payment. Past the first countries the list unfolds on
+ * demand; without script every country shows.
+ */
+interface Props {
+  locale: Locale;
+  table: PriceTable;
+  lookups: Lookups;
+}
+
+const SHOWN = 8;
+
+const { locale, table, lookups } = Astro.props;
+const strings = providerStrings(locale);
+const labels = strings.prices;
+const hidden = table.rows.length - SHOWN > 1 ? table.rows.length - SHOWN : 0;
+const columns = `--price-columns: ${table.columns.length}`;
+---
+
+<div class="prices" data-prices style={columns}>
+  <p class="muted section-sub">{labels.intro(table.fixed)}</p>
+  <div class="price-line price-head" aria-hidden="true">
+    <span>{strings.coverage.country}</span>
+    {table.columns.map((column) => <span class="price-cell">{column.label}</span>)}
+    <span></span>
+  </div>
+  <div class="price-rows">
+    {
+      table.rows.map((row, index) => (
+        <details class="price-row" data-price-extra={hidden > 0 && index >= SHOWN ? '' : undefined}>
+          <summary class="price-line">
+            <span class="price-country"><img src={flagUrl(row.country)} alt="" />{countryName(locale, row.country)}</span>
+            {row.cells.map((cell, i) => (
+              <span class:list={['price-cell', `is-${cell.state}`]} data-label={table.columns[i]?.short}>
+                <span class="visually-hidden">{`${table.columns[i]?.label}: `}</span>
+                {cell.state === 'priced' ? (
+                  <b>{cell.rate}</b>
+                ) : cell.state === 'unstated' ? (
+                  <span class="price-unstated" title={labels.unstated}><QuestionIcon size={14} /><span class="visually-hidden">{labels.unstated}</span></span>
+                ) : (
+                  <span class="price-absent" title={labels.notOffered}><span aria-hidden="true">–</span><span class="visually-hidden">{labels.notOffered}</span></span>
+                )}
+              </span>
+            ))}
+            <span class="price-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="price-detail">
+            <div class="price-methods">{row.methods.filter((method) => method.brand !== undefined).map((method) => <MethodChip method={method} lookups={lookups} strings={strings} />)}</div>
+            {row.processors.length > 1 && <p>{labels.byProvider}</p>}
+            <ul>
+              {row.processors.map((processor) => (
+                <li>
+                  <span class="price-processor">
+                    {processor.logo === undefined ? <i aria-hidden="true">{initial(processor.name)}</i> : <img src={processor.logo} alt="" />}
+                    {processor.name}
+                  </span>
+                  <span class="price-rates">{processor.rates.map((rate) => <span>{rate.label} <b>{rate.rate}</b></span>)}</span>
+                </li>
+              ))}
+            </ul>
+            {row.notes.map((note) => <p class="price-note"><NoteText locale={locale} note={note} /></p>)}
+          </div>
+        </details>
+      ))
+    }
+  </div>
+  {
+    hidden > 0 && (
+      <button type="button" class="price-more" aria-expanded="false" data-more={labels.showAll(hidden)} data-less={labels.showLess} hidden>{labels.showAll(hidden)}</button>
+    )
+  }
+  <p class="price-foot">{labels.legend}</p>
+  {table.note !== '' && <p class="price-foot"><NoteText locale={locale} note={table.note} /></p>}
+</div>
+
+<script>
+  /** Fold the countries past the first ones; the button shows them again. */
+  for (const table of document.querySelectorAll<HTMLElement>('[data-prices]')) {
+    const button = table.querySelector<HTMLButtonElement>('.price-more');
+    const extras = [...table.querySelectorAll<HTMLElement>('[data-price-extra]')];
+
+    if (button === null) continue;
+
+    const show = (open: boolean): void => {
+      extras.forEach((row) => (row.hidden = !open));
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = (open ? button.dataset.less : button.dataset.more) ?? '';
+    };
+
+    button.hidden = false;
+    show(false);
+    button.addEventListener('click', () => show(button.getAttribute('aria-expanded') !== 'true'));
+  }
+</script>
+
+<style>
+  .prices [hidden] { display: none; }
+  .price-line { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(var(--price-columns), minmax(0, 1fr)) var(--space-6); gap: var(--space-2-5); align-items: center; padding: 0 var(--space-3-5); }
+  .price-head { margin: var(--space-3-5) 0 var(--space-1-5); font: 500 var(--text-3xs) var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); }
+  .price-cell { text-align: center; }
+  .price-rows { display: flex; flex-direction: column; gap: var(--space-1-5); }
+  .price-row { border-radius: var(--radius-lg); background: var(--sable); }
+  .price-row[open] { background: var(--lagune-50); }
+  summary.price-line { min-height: 50px; list-style: none; cursor: pointer; border-radius: var(--radius-lg); }
+  summary.price-line::-webkit-details-marker { display: none; }
+  summary.price-line:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .price-country { display: flex; align-items: center; gap: var(--space-2-5); font-weight: 600; font-size: var(--text-md); }
+  .price-country img { width: 20px; height: 20px; border-radius: 50%; flex: none; }
+  .price-cell b { font: 500 var(--text-xl) var(--display); white-space: nowrap; }
+  .price-unstated { display: inline-flex; color: var(--ink-2); }
+  .price-absent { color: var(--ink-3); }
+  .price-toggle { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--surface); color: var(--lagune); font-weight: 700; }
+  .price-toggle::after { content: '+'; }
+  .price-row[open] .price-toggle::after { content: '−'; }
+  .price-detail { padding: var(--space-1) var(--space-3-5) var(--space-3-5); font-size: var(--text-sm); }
+  .price-detail p { margin: var(--space-3) 0 var(--space-2); color: var(--ink-2); }
+  .price-methods { display: flex; flex-wrap: wrap; gap: var(--space-1-5); }
+  .price-detail ul { display: flex; flex-direction: column; gap: var(--space-1-5); margin: var(--space-2-5) 0 0; padding: 0; list-style: none; }
+  .price-detail li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); background: var(--surface); }
+  .price-processor { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 600; }
+  .price-processor :is(img, i) { width: 20px; height: 20px; border-radius: 50%; object-fit: contain; flex: none; }
+  .price-processor i { display: grid; place-items: center; background: var(--sable-creux); font-style: normal; font-size: var(--text-3xs); }
+  .price-rates { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3-5); }
+  .price-note { font-size: var(--text-xs); }
+  .price-more { width: 100%; min-height: 46px; margin-top: var(--space-2); border: 0; border-radius: var(--radius-lg); background: var(--lagune-50); color: var(--lagune); font: 700 var(--text-md) var(--ui); cursor: pointer; }
+  .price-more:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .price-foot { margin: var(--space-3) 0 0; font-size: var(--text-xs); color: var(--ink-2); }
+
+  /* On phones the columns would collide: each rate goes under the country, named. */
+  @media (max-width: 640px) {
+    .price-head { display: none; }
+    .price-rows { margin-top: var(--space-3); }
+    summary.price-line { position: relative; display: flex; flex-wrap: wrap; gap: var(--space-1-5); min-height: 0; padding: var(--space-2-5) var(--space-10) var(--space-2-5) var(--space-2-5); }
+    .price-country { width: 100%; gap: var(--space-2); }
+    .price-cell { display: inline-flex; align-items: center; gap: var(--space-1-5); min-height: 28px; padding: 0 var(--space-2-5); border-radius: var(--radius-pill); background: var(--surface); }
+    .price-cell.is-absent { display: none; }
+    .price-cell::before { content: attr(data-label); font: 500 var(--text-3xs) var(--mono); color: var(--ink-3); }
+    .price-cell b { font-size: var(--text-md); }
+    .price-toggle { position: absolute; top: var(--space-2-5); right: var(--space-2-5); }
+    .price-detail { padding: var(--space-0-5) var(--space-2-5) var(--space-2-5); }
+  }
+</style>

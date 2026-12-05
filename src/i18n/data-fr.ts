@@ -587,8 +587,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Mobile money : tableau de bord, 04/12/2026, frais ajoutés au montant. Page d’accueil : dès 1,8 %.",
   "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.":
     "Tableau de bord, 04/12/2026. Frais affichés comme ajoutés au montant envoyé.",
-  "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms say it is not a payment institution, a payment aggregator or a payment service provider.":
-    "Une seule API au-dessus de passerelles tierces, dont Wave, pawaPay, Paystack, CinetPay et Stripe, pour les paiements par mobile money et par carte. Les tarifs sont publiés. Ses conditions indiquent qu’il n’est ni un établissement de paiement, ni un agrégateur de paiement, ni un prestataire de services de paiement.",
+  "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms present it as a technical integration only, not as a payment institution.":
+    "Une seule API au-dessus de passerelles tierces, dont Wave, pawaPay, Paystack, CinetPay et Stripe, pour les paiements par mobile money et par carte. Les tarifs sont publiés. Ses conditions le présentent comme une simple intégration technique, pas comme un établissement de paiement.",
   "Gateways listed: Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.":
     "Passerelles indiquées : Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.",
   "Gateways listed: pawaPay, PAL, PaiementPro, CinetPay. The page calls Mixx by Yas by its former name, Free.":
@@ -625,8 +625,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "PaiementPro",
   "CinetPay":
     "CinetPay",
-  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page.":
-    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs.",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé ; un guide Stripe du même site donne 5 % (https://geniuspay.ci/academy/stripe-guide).",
   "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.":
     "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif.",
   "Adults running a lawful commercial activity.":
@@ -657,4 +657,6 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Activités illégales, frauduleuses ou contraires à l’ordre public",
   "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.":
     "Taux de la passerelle plus les 1 % + 100 F de GeniusPay. La page des tarifs liste ce pays pour Paystack, mais son tableau détaillé rattache ces lignes à la Côte d’Ivoire.",
+  'Withdrawals are made on request. The pages read do not say who holds the money.':
+    'Les retraits se font sur demande. Les pages lues ne disent pas qui garde l’argent.',
 };

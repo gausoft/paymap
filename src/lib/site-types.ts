@@ -57,7 +57,16 @@ export interface SourceLink {
 }
 
 /** One line of a provider page: a value with its source, or `null` when no source publishes it. */
-export type Pill = 'good' | 'plain' | 'bad';
+export type Pill = 'good' | 'plain' | 'bad' | 'fast';
+
+/** The points of the operations section, in the order of the sheet. */
+export type OperationId = 'balance' | 'limits' | 'recurring' | 'plugins' | 'payout' | 'prohibited';
+
+/** One point of the operations section. `items` is a list long enough to take a whole row. */
+export interface OperationFact extends Fact {
+  id: OperationId;
+  items?: string[];
+}
 
 export interface Fact {
   label: string;

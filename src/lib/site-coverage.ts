@@ -50,3 +50,8 @@ function singleCurrency(rows: CoverageRow[]): string | null {
 
   return codes.size === 1 && only !== undefined ? only : null;
 }
+
+/** Whether every country states collection and none says anything about sending. */
+export function collectionOnly(view: CoverageView): boolean {
+  return view.rows.length > 0 && view.rows.every((row) => row.collection === true && row.payout === undefined);
+}

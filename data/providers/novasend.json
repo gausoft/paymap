@@ -777,6 +777,7 @@
       "destination": "mobile_money",
       "min": 0,
       "max": 0,
+      "conditional": true,
       "unit": "minutes",
       "source": "pricing-ci",
       "note": "Described as instant."
@@ -804,6 +805,7 @@
       "destination": "mobile_money",
       "min": 0,
       "max": 0,
+      "conditional": true,
       "unit": "minutes",
       "source": "pricing-cm",
       "note": "Described as instant."
@@ -849,6 +851,7 @@
       "destination": "mobile_money",
       "min": 0,
       "max": 0,
+      "conditional": true,
       "unit": "minutes",
       "source": "home-rdc",
       "note": "Country home page: described as instant."

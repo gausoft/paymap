@@ -1,0 +1,102 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, localePath, providerStrings } from '../../i18n/translate';
+import type { GlossaryTerm } from '../../schema/glossary';
+import type { Family } from '../../lib/catalogue-types';
+import type { Provider } from '../../schema/provider';
+import FamilyBadge from '../FamilyBadge.astro';
+
+/**
+ * The family badge of a sheet, opening the glossary definition of that family: on hover where
+ * there is a pointer, on press everywhere, as a bottom panel on phones.
+ */
+interface Props {
+  locale: Locale;
+  provider: Provider;
+  family: Family;
+  term: GlossaryTerm;
+}
+
+const { locale, provider, family, term } = Astro.props;
+const strings = providerStrings(locale);
+const text = term[locale];
+const label = catalogueStrings(locale).families[family].one;
+const panel = `family-hint-${family}`;
+// Said only when a source states that the money lands on a balance the merchant withdraws from.
+const held = family === 'aggregator' && provider.operations.merchant_balance?.value === true;
+---
+
+<div class="family-hint" data-family-hint>
+  <button type="button" aria-expanded="false" aria-controls={panel}>
+    <FamilyBadge family={family} label={label} size="sheet" />
+  </button>
+  <div class="hint-layer" id={panel} hidden>
+    <div class="hint-card" role="dialog" aria-label={text.name}>
+      <button type="button" class="hint-close" data-hint-close aria-label={strings.hint.close}><span aria-hidden="true">×</span></button>
+      <p class="hint-name">{text.name}</p>
+      <p class="hint-text">{text.definition}</p>
+      {held && <p class="hint-why"><strong>{strings.hint.atProvider(provider.name)}</strong>{strings.hint.balance}</p>}
+      <a href={`${localePath(locale, '/glossary')}#${term.id}`}>{strings.hint.glossary} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { Disclosure } from '../../lib/disclosure';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-family-hint]')) {
+    const hint = new Disclosure(root);
+
+    root.dataset.ready = '';
+    root.querySelector('[data-hint-close]')?.addEventListener('click', () => {
+      hint.close();
+      root.querySelector<HTMLButtonElement>('button[aria-controls]')?.focus();
+    });
+
+    // Escape also puts away a panel shown by hover alone, until the pointer leaves.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && root.matches(':hover')) root.dataset.dismissed = '';
+    });
+    root.addEventListener('mouseleave', () => delete root.dataset.dismissed);
+
+    // On phones the layer is the veil around the card: pressing it closes the panel.
+    root.querySelector('.hint-layer')?.addEventListener('click', (event) => {
+      if (event.target === event.currentTarget) hint.close();
+    });
+  }
+</script>
+
+<style>
+  .family-hint { position: relative; display: inline-flex; }
+  .family-hint > button { display: inline-flex; padding: 0; border: 0; border-radius: var(--radius-pill); background: none; cursor: help; }
+  .family-hint button:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .family-hint > button :global(.family-badge) { text-decoration: underline dotted 1.5px; text-underline-offset: 4px; }
+  .hint-layer { position: absolute; z-index: 60; top: 100%; left: 0; padding-top: var(--space-3); }
+  .hint-layer[hidden] { display: none; }
+  .hint-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); width: 320px; padding: var(--space-4-5) var(--space-5) var(--space-4); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-float); color: var(--ink); text-align: left; }
+  .hint-card::before { content: ''; position: absolute; top: -7px; left: 40px; width: 14px; height: 14px; border-radius: 3px 0 0 0; background: var(--surface); transform: rotate(45deg); }
+  .hint-card p { margin: 0; }
+  .hint-close { display: none; position: absolute; top: var(--space-3); right: var(--space-3); width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--sable); color: var(--ink); font-size: var(--text-2xl); line-height: 1; cursor: pointer; }
+  /* Without script the panel opens on focus, so its glossary link stays reachable. */
+  .family-hint:not([data-ready]):focus-within .hint-layer[hidden] { display: block; }
+  .hint-name { font: 500 var(--text-2xl)/1.2 var(--display); }
+  .hint-text { font-size: var(--text-md); line-height: 1.45; color: var(--ink-2); }
+  .hint-why { align-self: stretch; padding: var(--space-2-5) var(--space-3); border-radius: var(--radius-md); background: var(--lagune-50); font-size: var(--text-sm); line-height: 1.4; }
+  .hint-why strong { display: block; margin-bottom: var(--space-0-5); }
+  .hint-card a { font-size: var(--text-md); font-weight: 600; color: var(--lagune); }
+
+  @media (hover: hover) and (min-width: 641px) {
+    .family-hint:not([data-dismissed]):hover .hint-layer[hidden] { display: block; }
+    .family-hint[data-dismissed] .hint-layer { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .hint-close { display: grid; place-items: center; }
+    .hint-layer { position: fixed; inset: 0; display: flex; align-items: flex-end; padding: 0; background: rgba(7, 40, 38, 0.5); }
+    .hint-card { width: 100%; gap: var(--space-2-5); padding: var(--space-7, 28px) var(--space-5) var(--space-6); border-radius: 24px 24px 0 0; }
+    .hint-card::before { top: 10px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: var(--radius-pill); background: var(--line); transform: none; }
+    .hint-name { font-size: var(--text-3xl, 23px); }
+    .hint-why { background: var(--sable); }
+    .hint-card a { display: flex; align-self: stretch; justify-content: center; align-items: center; gap: var(--space-2); min-height: 48px; border-radius: 14px; background: var(--lagune-50); text-decoration: none; }
+  }
+</style>
