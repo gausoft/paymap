@@ -1,6 +1,7 @@
 ---
+import LanguageEntry from '../components/LanguageEntry.astro';
 import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
-import { homeStrings, localePath, ui } from '../i18n/translate';
+import { homeStrings, localePath } from '../i18n/translate';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 
 /** Language of the preview shown when the bare address is shared: the launch audience reads French first. */
@@ -10,12 +11,13 @@ const PREVIEW_LOCALE: Locale = 'fr';
  * The bare address has no language: it sends the visitor to the home page in the first
  * language of their browser that the site speaks, English otherwise. Static hosting
  * cannot read the request headers, so the choice is made in the page; without script,
- * the refresh lands on the default language and both links stay on screen.
- * Link previews do not run the script, so the page carries the share tags of one home page.
+ * the refresh lands on the default language. Link previews and many assistants do not run
+ * the script, so the page carries the share tags of one home page and, in each language,
+ * what the site is and where its pages are. It is the fallback (x-default) of both homes.
  */
 const absolute = (path: string): string => new URL(path, Astro.site).href;
 const fallback = localePath(DEFAULT_LOCALE, '/');
-const homes = LOCALES.map((locale) => ({ locale, href: localePath(locale, '/'), name: ui(locale).languageName }));
+const homes = LOCALES.map((locale) => ({ locale, href: localePath(locale, '/') }));
 
 const preview = homeStrings(PREVIEW_LOCALE);
 const image = absolute(shareImagePath(`/${PREVIEW_LOCALE}`));
@@ -27,11 +29,12 @@ const url = absolute('/');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{preview.title}</title>
+    <title lang={PREVIEW_LOCALE}>{preview.title}</title>
     <meta name="description" content={preview.description} />
-    <meta name="robots" content="noindex" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href={url} />
     {homes.map((home) => <link rel="alternate" hreflang={home.locale} href={absolute(home.href)} />)}
-    <link rel="alternate" hreflang="x-default" href={absolute(fallback)} />
+    <link rel="alternate" hreflang="x-default" href={url} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -56,11 +59,13 @@ const url = absolute('/');
     <script is:inline define:vars={{ locales: LOCALES, fallback }}>
       const wanted = (navigator.languages ?? [navigator.language]).map((tag) => tag.slice(0, 2).toLowerCase());
       const found = wanted.find((code) => locales.includes(code));
+      document.documentElement.hidden = true;
       location.replace(found === undefined ? fallback : `/${found}${location.search}${location.hash}`);
     </script>
     <noscript><meta http-equiv="refresh" content={`0; url=${fallback}`} /></noscript>
   </head>
   <body>
-    <ul>{homes.map((home) => <li><a href={home.href} hreflang={home.locale} lang={home.locale}>{home.name}</a></li>)}</ul>
+    <h1>Paymap</h1>
+    {LOCALES.map((locale) => <LanguageEntry locale={locale} />)}
   </body>
 </html>
