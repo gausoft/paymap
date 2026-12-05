@@ -51,7 +51,7 @@ export function datasetData(locale: Locale, url: string, name: string, descripti
     inLanguage: locale,
     license: DATA_LICENCE_URL,
     isAccessibleForFree: true,
-    creator: { '@id': ORGANIZATION_ID },
+    creator: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL },
     distribution: [download('application/json', OPEN_DATA_JSON_PATH), download('text/csv', OPEN_DATA_CSV_PATH)],
   };
 }

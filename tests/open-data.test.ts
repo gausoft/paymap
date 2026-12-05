@@ -39,6 +39,14 @@ describe('coverageCsv', () => {
     expect(line).toContain(`"Acme, ""Pay""",${entry.country},,,`);
   });
 
+  it('keeps the limit a source states, and starts with a byte order mark', () => {
+    const entry = { ...provider.coverage[0]!, note: 'Collection only' };
+    const csv = coverageCsv(SITE, [{ ...provider, coverage: [entry] }]);
+
+    expect(csv.startsWith('\uFEFFprovider_slug')).toBe(true);
+    expect(csv).toContain(',Collection only,');
+  });
+
   it('never writes a cell a spreadsheet would run as a formula', () => {
     for (const name of ['=1+1', '+1', '-1', '@sum', '\tx']) {
       const line = coverageCsv(SITE, [{ ...provider, name }]).split('\r\n')[1]!;

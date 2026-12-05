@@ -1,4 +1,4 @@
-import { LOCALES } from '../i18n/locales';
+import { LOCALES, type Locale } from '../i18n/locales';
 import { localePath } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import type { OpenData } from './open-data-types';
@@ -11,7 +11,10 @@ export const DATA_LICENCE_URL = 'https://creativecommons.org/licenses/by-sa/4.0/
 export const OPEN_DATA_JSON_PATH = '/data/providers.json';
 export const OPEN_DATA_CSV_PATH = '/data/coverage.csv';
 
-const CSV_HEADER = ['provider_slug', 'provider_name', 'country', 'collection', 'payout', 'methods', 'currencies', 'source_url', 'observed_at', 'sheet_url'];
+const CSV_HEADER = ['provider_slug', 'provider_name', 'country', 'collection', 'payout', 'merchant_onboarding', 'methods', 'currencies', 'note', 'source_url', 'observed_at', 'sheet_url'];
+
+/** Byte order mark: without it a spreadsheet misreads accented names. */
+const CSV_BOM = '\uFEFF';
 
 /** The download built from published records only: the caller never passes drafts. */
 export function openData(site: URL, published: readonly Provider[]): OpenData {
@@ -23,7 +26,7 @@ export function openData(site: URL, published: readonly Provider[]): OpenData {
     updated: published.map(recordDate).reduce((latest, date) => (date > latest ? date : latest), ''),
     providers: published.map((provider) => ({
       ...provider,
-      sheets: Object.fromEntries(LOCALES.map((locale) => [locale, new URL(localePath(locale, `/providers/${provider.slug}`), site).href])),
+      sheets: Object.fromEntries(LOCALES.map((locale) => [locale, new URL(localePath(locale, `/providers/${provider.slug}`), site).href])) as Record<Locale, string>,
     })),
   };
 }
@@ -32,7 +35,7 @@ export function openData(site: URL, published: readonly Provider[]): OpenData {
 export function coverageCsv(site: URL, published: readonly Provider[]): string {
   const rows = published.flatMap((provider) => coverageRows(site, provider));
 
-  return [CSV_HEADER, ...rows].map((row) => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
+  return CSV_BOM + [CSV_HEADER, ...rows].map((row) => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
 }
 
 function coverageRows(site: URL, provider: Provider): string[][] {
@@ -40,6 +43,11 @@ function coverageRows(site: URL, provider: Provider): string[][] {
 
   return provider.coverage.map((entry) => {
     const source = provider.sources[entry.source];
+
+    if (source === undefined) {
+      throw new Error(`${provider.slug}: unknown source ${entry.source}`);
+    }
+
     const methods = entry.methods.map((method) => ('brand' in method && method.brand !== undefined ? `${method.kind}:${method.brand}` : method.kind));
 
     return [
@@ -48,10 +56,12 @@ function coverageRows(site: URL, provider: Provider): string[][] {
       entry.country,
       String(entry.collection ?? ''),
       String(entry.payout ?? ''),
+      String(entry.merchant_onboarding ?? ''),
       methods.join('|'),
       entry.currencies.join('|'),
-      source?.url ?? '',
-      source?.observed_at ?? '',
+      entry.note ?? '',
+      source.url,
+      source.observed_at,
       sheet,
     ];
   });
