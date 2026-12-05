@@ -130,7 +130,7 @@
       "note": "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/."
     },
     "individuals_allowed": {
-      "value": true,
+      "value": true, "countries": ["TZ"],
       "source": "tz-lipa",
       "note": "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal."
     },

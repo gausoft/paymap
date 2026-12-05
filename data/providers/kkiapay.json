@@ -1089,7 +1089,7 @@
   },
   "onboarding": {
     "individuals_allowed": {
-      "value": true,
+      "value": true, "countries": ["BJ"],
       "source": "docs-activation",
       "note": "The docs describe an individual consultant account in Benin with an IFU tax number. The FAQ says a registered business is required."
     },

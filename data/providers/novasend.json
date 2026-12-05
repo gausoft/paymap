@@ -903,7 +903,7 @@
       "note": "Production access follows a review of the company file."
     },
     "individuals_allowed": {
-      "value": true,
+      "value": true, "countries": ["CI"],
       "source": "terms-ci",
       "note": "Through the NovaSend Mobile app. Companies use the business offer."
     },
