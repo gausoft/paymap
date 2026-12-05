@@ -1,6 +1,8 @@
 import type { APIRoute } from 'astro';
+import { countryName } from '../i18n/country-names';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { homeStrings, localePath } from '../i18n/translate';
+import { countryPageCodes, countryPath } from '../lib/country-page';
 import { DATA_LICENCE_URL, OPEN_DATA_CSV_PATH, OPEN_DATA_JSON_PATH } from '../lib/open-data';
 import { currentSite } from '../lib/site-data';
 
@@ -26,6 +28,10 @@ export const GET: APIRoute = ({ site }) => {
     '',
     `- [All providers](${url('/providers')}): the verified providers, with countries covered and payment methods`,
     `- [Glossary](${url('/glossary')}): the words of online payment in Africa, in plain language`,
+    '',
+    '## Countries',
+    '',
+    ...countryPageCodes(data.published).map((code) => `- [Get paid online in ${countryName(DEFAULT_LOCALE, code)}](${url(countryPath(code))})`),
     '',
     '## Open data',
     '',

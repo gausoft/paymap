@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
+import { countryPageCodes, countryPath } from '../src/lib/country-page';
 import { renderShareCard } from '../src/lib/share-card-image';
 import { DETAIL_MAX, SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareCardPages, shareImagePath } from '../src/lib/share-cards';
 import { loadSite } from '../src/lib/site-data';
@@ -10,7 +11,7 @@ const site = loadSite(process.cwd());
 describe('shareCardPages', () => {
   it('draws one image per indexed page except the homes, in every language', () => {
     const paths = shareCardPages(site).map((page) => page.path);
-    const expected = ['en', 'fr'].flatMap((locale) => [`${locale}/providers`, `${locale}/countries`, `${locale}/glossary`, ...site.published.map((provider) => `${locale}/providers/${provider.slug}`)]);
+    const expected = ['en', 'fr'].flatMap((locale) => [`${locale}/providers`, `${locale}/countries`, `${locale}/glossary`, ...countryPageCodes(site.published).map((code) => `${locale}${countryPath(code)}`), ...site.published.map((provider) => `${locale}/providers/${provider.slug}`)]);
 
     expect(paths).toEqual(expected);
   });

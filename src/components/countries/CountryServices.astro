@@ -1,0 +1,147 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { countryPageStrings } from '../../i18n/translate';
+import type { CountryView } from '../../lib/country-page-types';
+import { formatAmount } from '../../lib/hero-format';
+import { methodBadgeHtml } from '../../lib/method-badge';
+import { currentSite } from '../../lib/site-data';
+import { formatDate } from '../../lib/site-format';
+import LicenceSeal from '../LicenceSeal.astro';
+
+/** A method picker over one list of services per method. Works without scripts: the checked radio shows its list. */
+interface Props {
+  locale: Locale;
+  view: CountryView;
+}
+
+const { locale, view } = Astro.props;
+const t = countryPageStrings(locale);
+const regulators = currentSite().lookups.regulators;
+const money = (amount: number): string => formatAmount(amount, t.currency(view.currency), t.numbers);
+const label = (key: string, name: string): string => (key === 'card' ? t.card : name);
+const vat = (included: boolean | undefined): string => (included === undefined ? t.vat.unknown : included ? t.vat.included : t.vat.excluded);
+const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:checked) [data-panel="${index}"]{display:block}`).join('');
+---
+
+<section class="picker">
+  <style is:inline set:html={rules}></style>
+  <h2>{t.pickHeading}</h2>
+  <div class="methods" role="radiogroup" aria-label={t.pickLabel}>
+    {view.methods.map((method, index) => (
+      <label>
+        <input type="radio" name="method" id={`method-${index}`} checked={index === 0} />
+        <span class="badge-round" set:html={methodBadgeHtml(method, 28)} />
+        <span class="long">{label(method.key, method.name)}</span>
+        <span class="short">{label(method.key, method.short)}</span>
+      </label>
+    ))}
+  </div>
+
+  {view.methods.map((method, index) => (
+    <div class="panel" data-panel={index}>
+      <div class="list">
+        <div class="row head">
+          <span>{t.count(method.named.length)}{method.rows.length > method.named.length && ` + ${method.rows.length - method.named.length} *`}</span>
+          <span>{t.fees(money(view.amount))}</span>
+          <span><span class="long">{t.individuals}</span><span class="short">{t.individualsShort}</span></span>
+          <span></span>
+        </div>
+        {method.rows.map(({ service, unnamed, quote }) => (
+          <a class="row" href={service.href}>
+            <span class="who">
+              {service.mark === undefined ? <i aria-hidden="true">{service.initial}</i> : <img src={service.mark} alt="" width="28" height="28" loading="lazy" decoding="async" />}
+              <span class="long">{service.name}</span>
+              <span class="short">{service.short}</span>
+              {service.licence !== undefined && (
+                <span class={service.licence.country === view.code ? 'licence' : 'licence abroad'}>
+                  <LicenceSeal locale={locale} regulator={service.licence.regulator.toLowerCase()} name={regulators.get(service.licence.regulator.toLowerCase())} size={16} />
+                  {service.licence.country !== view.code && <small>· {service.licence.countryName}</small>}
+                </span>
+              )}
+            </span>
+            <span class="fee">
+              {quote === null ? <span class="unknown" title={t.unpublished}>?</span> : <strong>{money(quote.fee)}</strong>}
+              {(quote !== null || unnamed) && <small>{quote !== null && vat(quote.vatIncluded)}{unnamed && ' *'}</small>}
+            </span>
+            <span>
+              {service.individuals === undefined ? <span class="unknown" title={t.unpublished}>?</span> : <span class={service.individuals ? 'answer yes' : 'answer no'}>{service.individuals ? t.yes : t.no}</span>}
+            </span>
+            <span class="go" aria-hidden="true">→</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  ))}
+
+  <details class="help">
+    <summary>{t.help.title}</summary>
+    <p>{t.help.text(formatDate(view.observed, locale))}</p>
+  </details>
+</section>
+
+<style>
+  .picker { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; max-width: 880px; margin: 0 auto; }
+  .picker h2 { font-size: var(--text-3xl); }
+  .short { display: none; }
+
+  .methods { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .methods label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 48px; padding: 0 var(--space-4) 0 var(--space-2); border-radius: var(--radius-pill); background: var(--surface); box-shadow: var(--shadow-pill); font-weight: 600; font-size: var(--text-md); cursor: pointer; }
+  .methods label:has(:checked) { background: var(--lagune-100); box-shadow: none; color: var(--lagune-ink); }
+  .methods label:has(:focus-visible) { box-shadow: var(--shadow-focus); }
+  .methods input { position: absolute; opacity: 0; pointer-events: none; }
+  .badge-round { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 32px; height: 32px; overflow: hidden; border-radius: var(--radius-pill); background: var(--white); color: var(--lagune); }
+  .badge-round :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .badge-round :global(img.is-wide) { width: 80%; object-fit: contain; }
+
+  .panel { display: none; }
+  @supports not selector(:has(*)) { .panel { display: block; } }
+
+  .list { overflow: hidden; border-radius: var(--radius-2xl); background: var(--surface); box-shadow: var(--shadow); }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) 160px 100px 32px; align-items: center; gap: var(--space-3); min-height: 64px; padding: var(--space-2) var(--space-5); color: var(--ink); text-decoration: none; }
+  .row:nth-child(odd) { background: var(--sable); }
+  a.row:hover { background: var(--lagune-50); }
+  .row.head { min-height: 44px; background: var(--sable-creux); font-size: var(--text-xs); font-weight: 600; }
+
+  .who { display: flex; align-items: center; gap: var(--space-2); min-width: 0; font-weight: 600; white-space: nowrap; }
+  .who > .long, .who > .short { overflow: hidden; text-overflow: ellipsis; }
+  .who img, .who i { flex: none; width: 28px; height: 28px; border-radius: var(--radius-sm); object-fit: contain; font-style: normal; text-align: center; }
+
+  .licence { display: inline-flex; align-items: center; gap: var(--space-1); }
+  .licence small { color: var(--ink-3); font-size: var(--text-3xs); font-weight: 400; }
+
+  .fee { display: flex; align-items: baseline; gap: var(--space-2); white-space: nowrap; }
+  .fee strong { font-family: var(--mono); font-weight: 500; }
+  .fee small { color: var(--ink-3); font-size: var(--text-3xs); }
+
+  .unknown { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: var(--radius-pill); background: var(--safran-50); color: var(--safran-text); font-size: var(--text-xs); font-weight: 700; }
+  .answer { display: inline-block; padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; }
+  .answer.yes { background: var(--ok-bg); color: var(--ok); }
+  .answer.no { background: var(--bad-bg); color: var(--bad); }
+  .go { justify-self: end; color: var(--lagune); font-weight: 600; }
+
+  .help summary { color: var(--lagune); font-size: var(--text-sm); font-weight: 600; cursor: pointer; }
+  .help p { margin: var(--space-2) 0 0; color: var(--ink-2); font-size: var(--text-xs); line-height: 1.6; }
+
+  @media (max-width: 899px) {
+    .picker h2 { font-size: var(--text-2xl); }
+    .long { display: none; }
+    .short { display: inline; }
+
+    .methods { gap: var(--space-1-5); }
+    .methods label { min-height: 44px; padding: 0 var(--space-3) 0 var(--space-1-5); font-size: var(--text-sm); }
+
+    .row { grid-template-columns: minmax(0, 1fr) 68px 40px 16px; gap: var(--space-1-5); min-height: 56px; padding: var(--space-2) var(--space-3); }
+    .row.head { font-size: var(--text-3xs); }
+
+    /* The seal sits on the corner of the logo, so a name keeps its line. */
+    .who { position: relative; gap: var(--space-2-5); font-size: var(--text-sm); }
+    .who img, .who i { width: 24px; height: 24px; }
+    /* On a phone only the icon shows, so a licence from another country would read as a local one. */
+    .who .abroad { display: none; }
+    .who :global(.seal) { position: absolute; left: 14px; top: 50%; padding: 1px; border-radius: var(--radius-pill); background: var(--white); line-height: 0; }
+    .who :global(.seal > span) { display: none; }
+    .who :global(.seal svg) { width: 13px; height: 13px; }
+
+    .fee { flex-direction: column; align-items: flex-start; gap: 0; font-size: var(--text-sm); }
+  }
+</style>

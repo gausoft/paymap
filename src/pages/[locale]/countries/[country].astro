@@ -1,0 +1,17 @@
+---
+import CountryPage from '../../../components/countries/CountryPage.astro';
+import { LOCALES, type Locale } from '../../../i18n/locales';
+import { countryPageCodes, countryPath } from '../../../lib/country-page';
+import { currentSite } from '../../../lib/site-data';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((locale) =>
+    countryPageCodes(currentSite().published).map((code) => ({ params: { locale, country: countryPath(code).split('/').at(-1) }, props: { code } })),
+  );
+}
+
+const locale = Astro.params.locale as Locale;
+const { code } = Astro.props as { code: string };
+---
+
+<CountryPage locale={locale} code={code} />

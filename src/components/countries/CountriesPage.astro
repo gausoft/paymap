@@ -2,6 +2,7 @@
 import { countryName } from '../../i18n/country-names';
 import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, homeStrings, localePath } from '../../i18n/translate';
+import { countryHref } from '../../lib/country-page';
 import { activeCountries } from '../../lib/site-countries';
 import { currentSite } from '../../lib/site-data';
 import { breadcrumbData, itemListData } from '../../lib/structured-data';
@@ -17,12 +18,13 @@ interface Props {
 const { locale } = Astro.props;
 const t = homeStrings(locale).countries.page;
 const trail = catalogueStrings(locale);
-const countries = activeCountries(currentSite().published);
+const published = currentSite().published;
+const countries = activeCountries(published);
 
 const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
 const structuredData = [
   breadcrumbData([{ name: trail.home, url: absolute('/') }, { name: t.heading, url: absolute('/countries') }]),
-  itemListData(countries.map(({ code }) => ({ name: countryName(locale, code), url: `${absolute('/providers')}?offer=${code}` }))),
+  itemListData(countries.map(({ code }) => ({ name: countryName(locale, code), url: new URL(countryHref(locale, code, published), Astro.site).href }))),
 ];
 ---
 

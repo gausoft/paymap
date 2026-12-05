@@ -78,6 +78,15 @@ export function breadcrumbData(steps: readonly TrailStep[]): StructuredData {
   };
 }
 
+/** Questions a page answers on screen, in the same words. */
+export function faqData(questions: ReadonlyArray<{ question: string; answer: string }>): StructuredData {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: questions.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })),
+  };
+}
+
 /** The items a list page shows, in the order it shows them. */
 export function itemListData(entries: readonly ListEntry[]): StructuredData {
   return {
