@@ -89,6 +89,8 @@ export const feeSchema = z
     fixed: moneySchema.optional(),
     /** The source gives this only as the lowest rate ("from 1.8%"), not as what every merchant pays. */
     starting_rate: z.literal(true).optional(),
+    /** The source gives this rate as approximate ("about 4.5%"). */
+    approximate: z.literal(true).optional(),
     cap: moneySchema.optional(),
     minimum: moneySchema.optional(),
     /** Transaction amount band the fee applies to, for tiered pricing. */
@@ -96,6 +98,8 @@ export const feeSchema = z
     vat_included: z.boolean().optional(),
     payer: z.enum(FEE_PAYERS).optional(),
     plan: z.string().min(1).optional(),
+    /** Set when `plan` names the company that processes the payment, not a tier the merchant picks. */
+    plan_is_processor: z.literal(true).optional(),
     /** Set when a standard online payment does not pay this rate: left out of the home fee card. */
     restricted_to: z.enum(FEE_RESTRICTIONS).optional(),
     note: z.string().min(1).optional(),
@@ -109,6 +113,8 @@ export const feeSchema = z
  */
 export const settlementSchema = z
   .strictObject({
+    /** Set when the delay holds only under a condition, or another page contradicts it. */
+    conditional: z.literal(true).optional(),
     /** Omitted when the source names no country. */
     country: countryCode.optional(),
     destination: z.enum(SETTLEMENT_DESTINATIONS),
@@ -156,6 +162,8 @@ export const transactionLimitSchema = z
 
 /** How an account works once open: limits, payout requirements, what it may sell. */
 export const operationsSchema = z.strictObject({
+  /** Whether collected money lands on a balance held at the provider, withdrawn on request. */
+  merchant_balance: sourcedFact(z.boolean()).optional(),
   transaction_limits: sourcedFact(
     z
       .array(transactionLimitSchema)

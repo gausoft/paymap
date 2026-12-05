@@ -7,11 +7,11 @@ export function getStaticPaths() {
   const site = loadSite(dataRoot());
 
   return LOCALES.flatMap((locale) =>
-    site.published.map((provider) => ({ params: { locale, slug: provider.slug }, props: { locale, provider, lookups: site.lookups } })),
+    site.published.map((provider) => ({ params: { locale, slug: provider.slug }, props: { locale, provider, lookups: site.lookups, glossary: site.glossary } })),
   );
 }
 
-const { locale, provider, lookups } = Astro.props;
+const { locale, provider, lookups, glossary } = Astro.props;
 ---
 
-<ProviderPage locale={locale} provider={provider} lookups={lookups} />
+<ProviderPage locale={locale} provider={provider} lookups={lookups} glossary={glossary} />

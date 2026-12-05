@@ -48,6 +48,11 @@ export function methodName(method: Method, lookups: Lookups, strings: ProviderSt
   return brand ?? strings.methods[method.kind];
 }
 
+/** `4.5`, or `4,5` in French, without the sign. */
+export function formatPercent(percent: number, locale: Locale): string {
+  return PERCENT_FORMATS[locale].format(percent);
+}
+
 export function formatMoney(money: Money, locale: Locale): string {
   return `${NUMBER_FORMATS[locale].format(money.amount)} ${money.currency}`;
 }
@@ -62,7 +67,7 @@ export function feeText(fee: Fee, strings: ProviderStrings): string {
 /** The rate alone, `1.8 % + 100 XOF`, or the word for free. */
 export function rateText(fee: Fee, strings: ProviderStrings): string {
   const { locale } = strings;
-  const parts = [fee.percent === undefined ? undefined : `${PERCENT_FORMATS[locale].format(fee.percent)} %`];
+  const parts = [fee.percent === undefined ? undefined : `${formatPercent(fee.percent, locale)} %`];
   parts.push(fee.fixed === undefined ? undefined : formatMoney(fee.fixed, locale));
 
   const free = (fee.percent ?? 0) === 0 && (fee.fixed?.amount ?? 0) === 0;

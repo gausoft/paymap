@@ -24,7 +24,7 @@ export function displayedTexts(provider: Provider): string[] {
     integration.public_docs, integration.sandbox, integration.webhook_signature, integration.official_sdks,
     integration.public_pricing, integration.pricing_route, integration.status_page,
     onboarding.signup, onboarding.individuals_allowed, onboarding.documents, onboarding.days, onboarding.security_deposit,
-    operations.transaction_limits, operations.recurring_payments, operations.ecommerce_plugins,
+    operations.merchant_balance, operations.transaction_limits, operations.recurring_payments, operations.ecommerce_plugins,
     operations.payout_requirements, operations.prohibited_activities,
   ];
 

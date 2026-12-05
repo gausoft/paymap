@@ -5,12 +5,11 @@ import { currencyName } from '../i18n/currency-names';
 import type { Locale } from '../i18n/locales';
 import { dataText, providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { CAPABILITY_KINDS } from '../schema/constants';
 import { coverageView } from '../lib/site-coverage';
 import { isOtherOperator, methodGroups } from '../lib/method-groups';
 import { flagUrl } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
-import CheckIcon from './CheckIcon.astro';
+import CoverageServices from './CoverageServices.astro';
 import CoverageMark from './CoverageMark.astro';
 import MethodChip from './MethodChip.astro';
 
@@ -26,9 +25,6 @@ const strings = providerStrings(locale);
 const labels = strings.coverage;
 const view = coverageView(provider);
 const groups = view.rows.map((row) => methodGroups(row.methods));
-const capabilities = [...provider.capabilities]
-  .sort((a, b) => CAPABILITY_KINDS.indexOf(a.kind) - CAPABILITY_KINDS.indexOf(b.kind))
-  .map((capability) => labels.capabilities[capability.kind](capability.within_days));
 ---
 
 {view.singleCurrency !== null && <p class="muted coverage-currency">{labels.singleCurrency(view.singleCurrency, currencyName(locale, view.singleCurrency))}</p>}
@@ -76,21 +72,7 @@ const capabilities = [...provider.capabilities]
 )}
 
 {view.notes.map((note) => <p class="muted coverage-note"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
-{
-  capabilities.length > 0 && (
-    <div class="services">
-      <span class="services-label">{labels.services}</span>
-      <ul>
-        {capabilities.map((capability) => (
-          <li>
-            <CheckIcon size={14} />
-            {capability}
-          </li>
-        ))}
-      </ul>
-    </div>
-  )
-}
+<CoverageServices locale={locale} provider={provider} />
 
 <style>
   .coverage-currency { margin: 0 0 var(--space-2); }
@@ -105,10 +87,6 @@ const capabilities = [...provider.capabilities]
   .coverage-family { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
   .coverage-family > i { flex: none; width: 92px; font: 500 var(--text-4xs) var(--mono); font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
   .coverage-note { margin: var(--space-3) 0 0; font-size: var(--text-xs); }
-  .services { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: var(--space-4) 0 0; }
-  .services-label { font: 500 var(--text-2xs)/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
-  .services ul { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
-  .services li { display: inline-flex; align-items: center; gap: var(--space-1-5); padding: var(--space-1) var(--space-3) var(--space-1) var(--space-2); border-radius: var(--radius-pill); background: var(--ok-bg); color: var(--ok); font-size: var(--text-sm); font-weight: 500; }
 
   @media (max-width: 640px) {
     .coverage thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

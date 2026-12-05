@@ -81,16 +81,21 @@ A provider belongs to one or more families:
   `merchant_app`, `segment`) and left out of the home fee card. So is a rate
   the source gives only as a floor ("from X%"), marked `starting_rate`. A rate read from a merchant account cites an
   `integrator_evidence` source; its note then heads the country card, apart
-  from the published rates. When a provider publishes no fee table but says
+  from the published rates. A rate the source calls approximate is marked
+  `approximate`; `plan_is_processor` says that `plan` names the company that
+  processes the payment, which lets the sheet compare them country by country.
+  When a provider publishes no fee table but says
   where its fees are found, `integration.pricing_route` records it.
 - **settlements**: how long collected money takes to reach the merchant, per
   destination (mobile money, bank account) and country when the source names
-  one, automatic or on request. One entry per statement: a provider whose
+  one, automatic or on request. An instant delay that holds only under a
+  condition, or that another page contradicts, is marked `conditional`. One entry per statement: a provider whose
   pages disagree keeps both.
 - **integration**: public docs, test mode, webhook signature, official SDKs,
   public pricing, status page.
 - **onboarding**: individuals allowed, documents, delay, deposit.
-- **operations**: amount limits per payment, recurring payments, e-commerce plugins, what a payout needs, activities
+- **operations**: whether collected money lands on a balance the merchant
+  withdraws from, amount limits per payment, recurring payments, e-commerce plugins, what a payout needs, activities
   the terms refuse.
 - **incidents**: dated and sourced outages, breaches, sanctions.
 
