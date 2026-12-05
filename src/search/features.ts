@@ -68,7 +68,10 @@ export const FEATURES: readonly FeatureDeclaration[] = [
   {
     id: 'individuals',
     label: { en: 'Open to individuals, no company', fr: 'Ouvert aux particuliers, sans société' },
-    words: ['particulier', 'sans société', 'sans entreprise', 'sans rccm', 'individual', 'without company', 'no company', 'freelance', 'indépendant'],
+    words: [
+      'particulier', 'personne physique', 'sans société', 'sans entreprise', 'sans rccm', 'pas d’entreprise', 'pas de société', 'pas de rccm', 'pas enregistré', 'sans être une société', 'sans être une entreprise', 'pas une société', 'auto-entrepreneur', 'indépendant', 'freelance',
+      'individual', 'sole trader', 'without company', 'without a company', 'no company', 'no registered company', 'not registered', 'don’t have a company', 'without being a company', 'not a company', 'unregistered', 'no business registration',
+    ],
     section: 'onboarding',
     test: ({ onboarding }) => onboarding.individuals_allowed?.value === true,
   },
