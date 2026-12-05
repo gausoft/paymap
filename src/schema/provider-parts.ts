@@ -89,6 +89,8 @@ export const feeSchema = z
     fixed: moneySchema.optional(),
     /** The source gives this only as the lowest rate ("from 1.8%"), not as what every merchant pays. */
     starting_rate: z.literal(true).optional(),
+    /** The source gives this rate as approximate ("about 4.5%"). */
+    approximate: z.literal(true).optional(),
     cap: moneySchema.optional(),
     minimum: moneySchema.optional(),
     /** Transaction amount band the fee applies to, for tiered pricing. */
@@ -156,6 +158,8 @@ export const transactionLimitSchema = z
 
 /** How an account works once open: limits, payout requirements, what it may sell. */
 export const operationsSchema = z.strictObject({
+  /** Whether collected money lands on a balance held at the provider, withdrawn on request. */
+  merchant_balance: sourcedFact(z.boolean()).optional(),
   transaction_limits: sourcedFact(
     z
       .array(transactionLimitSchema)

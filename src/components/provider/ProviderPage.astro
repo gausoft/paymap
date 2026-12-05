@@ -1,5 +1,6 @@
 ---
 import { countryName } from '../../i18n/country-names';
+import CoverageCountries from './CoverageCountries.astro';
 import CoverageList from '../CoverageList.astro';
 import EmptySection from './EmptySection.astro';
 import FactList from '../FactList.astro';
@@ -9,6 +10,7 @@ import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
 import OperationsGrid from './OperationsGrid.astro';
+import PriceTable from './PriceTable.astro';
 import PrivateFees from './PrivateFees.astro';
 import SourceRecap from '../SourceRecap.astro';
 import SourceRef from '../SourceRef.astro';
@@ -19,11 +21,14 @@ import { integrationFacts, onboardingFacts, operationsFacts } from '../../lib/si
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { disputedCountries, settlementFacts } from '../../lib/site-settlements';
 import { sectionSourceKeys } from '../../lib/site-sources';
+import { priceTable } from '../../lib/price-table';
+import { collectionOnly, coverageView } from '../../lib/site-coverage';
 import { reportPath } from '../../contribute/links';
 import { experienceUrl } from '../../lib/form-links';
 import { ownRegulators } from '../../lib/own-licences';
 import { providerDescription } from '../../lib/provider-description';
 import { breadcrumbData, providerData } from '../../lib/structured-data';
+import type { GlossaryGroup } from '../../schema/glossary';
 import type { Lookups } from '../../lib/site-types';
 
 /** A provider sheet, in the language of `locale`. */
@@ -31,9 +36,10 @@ interface Props {
   locale: Locale;
   provider: Provider;
   lookups: Lookups;
+  glossary: readonly GlossaryGroup[];
 }
 
-const { locale, provider, lookups } = Astro.props;
+const { locale, provider, lookups, glossary } = Astro.props;
 const strings = providerStrings(locale);
 const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
 const logoPath = lookups.marks.get(provider.slug);
@@ -57,6 +63,8 @@ const mark = lookups.marks.get(provider.slug);
 const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
 const transparency = integrationFacts(provider, strings);
+const prices = priceTable(provider, lookups, strings);
+const compact = collectionOnly(coverageView(provider));
 const onboarding = onboardingFacts(provider, strings);
 const operations = operationsFacts(provider, strings);
 const settlements = settlementFacts(provider, strings);
@@ -90,7 +98,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
           <h1>{provider.name}</h1>
           {regulators.map((regulator) => <LicenceSeal locale={locale} regulator={regulator} name={lookups.regulators.get(regulator)} size={22} />)}
         </div>
-        <IdentityBadges locale={locale} provider={provider} />
+        <IdentityBadges locale={locale} provider={provider} glossary={glossary} />
         <p class="identity-meta">
           <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
           {
@@ -114,13 +122,23 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
 
     <section id="coverage" class="card">
       <h2>{strings.sections.coverage}</h2>
-      {empty.coverage ? <EmptySection locale={locale} slug={provider.slug} topic="coverage" section="coverage" /> : <CoverageList locale={locale} provider={provider} lookups={lookups} />}
+      {
+        empty.coverage ? (
+          <EmptySection locale={locale} slug={provider.slug} topic="coverage" section="coverage" />
+        ) : compact ? (
+          <CoverageCountries locale={locale} provider={provider} lookups={lookups} />
+        ) : (
+          <CoverageList locale={locale} provider={provider} lookups={lookups} />
+        )
+      }
       <SourceRecap locale={locale} provider={provider} keys={sourceKeys.coverage} />
     </section>
     <section id="fees" class="card">
       <h2>{strings.sections.fees}</h2>
       {
-        !empty.fees ? (
+        prices !== null ? (
+          <PriceTable locale={locale} table={prices} lookups={lookups} />
+        ) : !empty.fees ? (
           <FeeTable locale={locale} provider={provider} lookups={lookups} />
         ) : provider.integration.public_pricing?.value === false ? (
           <PrivateFees locale={locale} provider={provider} statement={provider.integration.public_pricing} />

@@ -625,8 +625,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "PaiementPro",
   "CinetPay":
     "CinetPay",
-  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page.":
-    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs.",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé.",
   "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.":
     "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif.",
   "Adults running a lawful commercial activity.":
@@ -657,4 +657,6 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Activités illégales, frauduleuses ou contraires à l’ordre public",
   "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.":
     "Taux de la passerelle plus les 1 % + 100 F de GeniusPay. La page des tarifs liste ce pays pour Paystack, mais son tableau détaillé rattache ces lignes à la Côte d’Ivoire.",
+  'Withdrawals are made on request. The pages read do not say who holds the money.':
+    'Les retraits se font sur demande. Les pages lues ne disent pas qui garde l’argent.',
 };

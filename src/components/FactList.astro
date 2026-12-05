@@ -2,6 +2,7 @@
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
 import type { Fact } from '../lib/site-types';
+import BoltIcon from './BoltIcon.astro';
 import CheckIcon from './CheckIcon.astro';
 import CrossIcon from './CrossIcon.astro';
 import ExternalIcon from './ExternalIcon.astro';
@@ -43,6 +44,7 @@ const strings = providerStrings(locale);
                 <span class:list={['fact-pill', `is-${fact.pill}`]}>
                   {fact.pill === 'good' && <CheckIcon size={14} />}
                   {fact.pill === 'bad' && <CrossIcon size={14} />}
+                  {fact.pill === 'fast' && <BoltIcon />}
                   {fact.value}
                 </span>
               )}
@@ -65,6 +67,7 @@ const strings = providerStrings(locale);
   .fact-pill { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-1-5); padding: var(--space-0-5) var(--space-3); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; }
   .fact-pill.is-good { padding-left: var(--space-2); background: var(--ok-bg); color: var(--ok); }
   .fact-pill.is-bad { padding-left: var(--space-2); background: var(--bad-bg); color: var(--bad); }
+  .fact-pill.is-fast { padding-left: var(--space-2); background: var(--ok-bg); color: var(--ok); font-weight: 700; }
   .fact-pill.is-plain { background: var(--sable-creux); color: var(--ink-2); }
   .fact-pill.is-unknown { padding-left: var(--space-2); background: transparent; color: var(--ink-3); box-shadow: inset 0 0 0 1px var(--sable-creux); }
   .fact-link { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-1); font: 500 var(--text-sm)/1.4 var(--mono); overflow-wrap: anywhere; }

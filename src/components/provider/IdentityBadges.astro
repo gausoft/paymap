@@ -4,15 +4,19 @@ import { catalogueStrings, providerStrings } from '../../i18n/translate';
 import { overallAbility } from '../../lib/ability';
 import { coverageView } from '../../lib/site-coverage';
 import type { Provider } from '../../schema/provider';
+import type { GlossaryGroup } from '../../schema/glossary';
 import FamilyBadge from '../FamilyBadge.astro';
+import FamilyHint from './FamilyHint.astro';
 
 /** Under a sheet's name: its families, then whether it collects and sends, from its sourced coverage. */
 interface Props {
   locale: Locale;
   provider: Provider;
+  glossary: readonly GlossaryGroup[];
 }
 
-const { locale, provider } = Astro.props;
+const { locale, provider, glossary } = Astro.props;
+const terms = glossary.flatMap((group) => group.terms);
 const families = catalogueStrings(locale).families;
 const strings = providerStrings(locale);
 const words = { yes: strings.yes, no: strings.no, unknown: strings.coverage.unknown };
@@ -25,7 +29,13 @@ const abilities = [
 ---
 
 <div class="identity-badges">
-  {provider.families.map((family) => <FamilyBadge family={family} label={families[family].one} size="sheet" />)}
+  {
+    provider.families.map((family) => {
+      const term = terms.find((entry) => entry.family === family);
+
+      return term === undefined ? <FamilyBadge family={family} label={families[family].one} size="sheet" /> : <FamilyHint locale={locale} provider={provider} family={family} term={term} />;
+    })
+  }
   {
     abilities.map(({ label, answer }) => (
       <span class={`ability is-${answer}`}>
