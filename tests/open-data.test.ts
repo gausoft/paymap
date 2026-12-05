@@ -38,4 +38,12 @@ describe('coverageCsv', () => {
 
     expect(line).toContain(`"Acme, ""Pay""",${entry.country},,,`);
   });
+
+  it('never writes a cell a spreadsheet would run as a formula', () => {
+    for (const name of ['=1+1', '+1', '-1', '@sum', '\tx']) {
+      const line = coverageCsv(SITE, [{ ...provider, name }]).split('\r\n')[1]!;
+
+      expect(line.split(',')[1]).toBe(`'${name}`);
+    }
+  });
 });

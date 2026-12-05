@@ -57,6 +57,9 @@ function coverageRows(site: URL, provider: Provider): string[][] {
   });
 }
 
+/** Spreadsheets run a cell that starts like a formula: such a value is kept as text with a leading quote. */
 function csvCell(value: string): string {
-  return /[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value;
+  const text = /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 }
