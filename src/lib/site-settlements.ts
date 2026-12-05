@@ -103,7 +103,7 @@ function settlementFact(provider: Provider, delay: Settlement, strings: Provider
     disputed && page !== undefined ? settlements.per(sourceLabel(page)) : undefined,
   ].filter((part): part is string => part !== undefined);
 
-  const fact: Fact = { label, value: settlements.delay(delay.min, delay.max, delay.unit), pill: delay.max === 0 ? 'fast' : 'plain', source: delay.source };
+  const fact: Fact = { label, value: settlements.delay(delay.min, delay.max, delay.unit), pill: delay.max === 0 && delay.conditional !== true ? 'fast' : 'plain', source: delay.source };
 
   return notes.length === 0 ? fact : { ...fact, note: notes.join(' · ') };
 }

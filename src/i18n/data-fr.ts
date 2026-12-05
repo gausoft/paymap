@@ -587,8 +587,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Mobile money : tableau de bord, 04/12/2026, frais ajoutés au montant. Page d’accueil : dès 1,8 %.",
   "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.":
     "Tableau de bord, 04/12/2026. Frais affichés comme ajoutés au montant envoyé.",
-  "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms say it is not a payment institution, a payment aggregator or a payment service provider.":
-    "Une seule API au-dessus de passerelles tierces, dont Wave, pawaPay, Paystack, CinetPay et Stripe, pour les paiements par mobile money et par carte. Les tarifs sont publiés. Ses conditions indiquent qu’il n’est ni un établissement de paiement, ni un agrégateur de paiement, ni un prestataire de services de paiement.",
+  "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms present it as a technical integration only, not as a payment institution.":
+    "Une seule API au-dessus de passerelles tierces, dont Wave, pawaPay, Paystack, CinetPay et Stripe, pour les paiements par mobile money et par carte. Les tarifs sont publiés. Ses conditions le présentent comme une simple intégration technique, pas comme un établissement de paiement.",
   "Gateways listed: Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.":
     "Passerelles indiquées : Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.",
   "Gateways listed: pawaPay, PAL, PaiementPro, CinetPay. The page calls Mixx by Yas by its former name, Free.":

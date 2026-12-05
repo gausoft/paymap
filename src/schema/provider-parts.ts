@@ -113,6 +113,8 @@ export const feeSchema = z
  */
 export const settlementSchema = z
   .strictObject({
+    /** Set when the delay holds only under a condition, or another page contradicts it. */
+    conditional: z.literal(true).optional(),
     /** Omitted when the source names no country. */
     country: countryCode.optional(),
     destination: z.enum(SETTLEMENT_DESTINATIONS),

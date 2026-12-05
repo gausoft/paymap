@@ -88,7 +88,8 @@ A provider belongs to one or more families:
   where its fees are found, `integration.pricing_route` records it.
 - **settlements**: how long collected money takes to reach the merchant, per
   destination (mobile money, bank account) and country when the source names
-  one, automatic or on request. One entry per statement: a provider whose
+  one, automatic or on request. An instant delay that holds only under a
+  condition, or that another page contradicts, is marked `conditional`. One entry per statement: a provider whose
   pages disagree keeps both.
 - **integration**: public docs, test mode, webhook signature, official SDKs,
   public pricing, status page.

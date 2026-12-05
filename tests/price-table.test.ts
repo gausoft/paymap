@@ -4,6 +4,7 @@ import { providerStrings } from '../src/i18n/translate';
 import { priceTable } from '../src/lib/price-table';
 import { collectionOnly, coverageView } from '../src/lib/site-coverage';
 import { operationsFacts } from '../src/lib/site-facts';
+import { settlementFacts } from '../src/lib/site-settlements';
 import { loadSite, dataRoot } from '../src/lib/site-data';
 import { providerSchema } from '../src/schema/provider';
 import { provider } from './fixtures/build';
@@ -50,6 +51,13 @@ describe('priceTable', () => {
 });
 
 describe('merchant view of a sheet', () => {
+  it('keeps the instant pill for delays without condition', () => {
+    const settlement = { destination: 'any', min: 0, max: 0, unit: 'minutes', source: 'pricing' };
+    const pills = settlementFacts(providerSchema.parse(provider({ sources: { pricing: SOURCE }, settlements: [settlement, { ...settlement, conditional: true }] })), strings).map((fact) => fact.pill);
+
+    expect(pills).toEqual(['fast', 'plain']);
+  });
+
   it('lists countries simply only when nothing is said about sending', () => {
     expect(collectionOnly(coverageView(record([])))).toBe(true);
   });
