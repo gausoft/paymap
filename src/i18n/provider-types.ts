@@ -149,6 +149,7 @@ export interface HintStrings {
   readonly atProvider: (name: string) => string;
   readonly balance: string;
   readonly glossary: string;
+  readonly close: string;
 }
 
 export interface FeeStrings {

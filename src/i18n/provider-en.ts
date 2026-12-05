@@ -96,15 +96,16 @@ export const PROVIDER_EN: ProviderStrings = {
     byProvider: 'The price depends on the provider that processes the payment.',
     showAll: (count) => (count > 1 ? `Show the other ${count} countries` : 'Show the other country'),
     showLess: 'Show fewer',
-    legend: '≈ approximate · ? price not stated · – not offered',
+    legend: '≈ approximate · ? price not stated · – not listed',
     unstated: 'Price not stated',
-    notOffered: 'Not offered',
+    notOffered: 'Not listed',
   },
   balance: { held: (name) => `On a ${name} balance`, direct: 'Straight to your own account' },
   hint: {
     atProvider: (name) => `At ${name}`,
     balance: 'Your money lands on a balance there, then you ask for the withdrawal.',
     glossary: 'See the glossary',
+    close: 'Close',
   },
   fees: {
     countries: (count) => (count === 1 ? '1 country' : `${count} countries`),

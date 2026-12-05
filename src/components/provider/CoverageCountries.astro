@@ -22,6 +22,9 @@ interface Props {
   lookups: Lookups;
 }
 
+/** Notes up to this many stay in view; a note per country would bury the list and folds. */
+const OPEN_NOTES = 3;
+
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const labels = strings.coverage;
@@ -51,11 +54,13 @@ const view = coverageView(provider);
   }
 </ul>
 {
-  view.notes.length > 0 && (
+  view.notes.length > OPEN_NOTES ? (
     <details class="countries-notes">
       <summary>{labels.notes(view.notes.length)}</summary>
       {view.notes.map((note) => <p class="muted"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
     </details>
+  ) : (
+    view.notes.map((note) => <p class="muted countries-notes"><NoteText locale={locale} note={dataText(locale, note)} /></p>)
   )
 }
 

@@ -625,8 +625,8 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "PaiementPro",
   "CinetPay":
     "CinetPay",
-  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.":
-    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé.",
+  "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).":
+    "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé ; un guide Stripe du même site donne 5 % (https://geniuspay.ci/academy/stripe-guide).",
   "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.":
     "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif.",
   "Adults running a lawful commercial activity.":

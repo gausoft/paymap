@@ -12,7 +12,7 @@ import { SOURCE } from './fixtures/records';
 const WAVE = { kind: 'wallet', brand: 'wave' } as const;
 const CARD = { kind: 'card' } as const;
 const FIXED = { amount: 100, currency: 'XOF' } as const;
-const fee = (plan: string, percent: number, extra: object = {}) => ({ country: 'CI', method: WAVE, direction: 'collection', percent, fixed: FIXED, plan, source: 'pricing', ...extra });
+const fee = (plan: string, percent: number, extra: object = {}) => ({ country: 'CI', method: WAVE, direction: 'collection', percent, fixed: FIXED, plan, plan_is_processor: true, source: 'pricing', ...extra });
 
 function record(fees: object[]) {
   return providerSchema.parse(
@@ -41,6 +41,11 @@ describe('priceTable', () => {
     expect(priceTable(record([fee('Alpha', 4.5), fee('Alpha', 6, { method: CARD })]), lookups, strings)).toBeNull();
     expect(priceTable(record([fee('Alpha', 4.5), fee('Beta', 6, { fixed: undefined })]), lookups, strings)).toBeNull();
     expect(priceTable(record([fee('Alpha', 4.5), fee('Beta', 2, { direction: 'payout' })]), lookups, strings)).toBeNull();
+    expect(priceTable(record([fee('Starter', 4.5, { plan_is_processor: undefined }), fee('Pro', 3, { plan_is_processor: undefined })]), lookups, strings)).toBeNull();
+  });
+
+  it('does not lend a shared note to a fee without one', () => {
+    expect(priceTable(record([fee('Alpha', 4.5, { note: 'Total.' }), fee('Beta', 6)]), lookups, strings)?.note).toBe('');
   });
 });
 

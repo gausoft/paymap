@@ -30,7 +30,7 @@ interface TableContext {
 export function priceTable(provider: Provider, lookups: Lookups, strings: ProviderStrings): PriceTable | null {
   if (!fitsTable(provider.fees)) return null;
 
-  const context: TableContext = { provider, lookups, strings, columns: columns(provider, lookups, strings), note: mostFrequent(provider.fees.flatMap((fee) => fee.note ?? [])) };
+  const context: TableContext = { provider, lookups, strings, columns: columns(provider, lookups, strings), note: sharedNote(provider.fees) };
   const fixed = provider.fees[0]?.fixed;
 
   return {
@@ -42,10 +42,12 @@ export function priceTable(provider: Provider, lookups: Lookups, strings: Provid
 }
 
 function fitsTable(fees: Fee[]): boolean {
-  const plain = fees.every((fee) => fee.direction === 'collection' && fee.percent !== undefined && fee.plan !== undefined && DETAILS.every((key) => fee[key] === undefined));
+  const plain = fees.every((fee) => fee.direction === 'collection' && fee.percent !== undefined && fee.plan_is_processor === true && fee.plan !== undefined && DETAILS.every((key) => fee[key] === undefined));
   const oneFixed = new Set(fees.map((fee) => JSON.stringify(fee.fixed ?? null))).size === 1;
 
-  return plain && oneFixed && new Set(fees.map((fee) => fee.plan)).size > 1;
+  const oneRate = new Set(fees.map((fee) => `${fee.country} ${fee.plan} ${fee.method.kind}`)).size === fees.length;
+
+  return plain && oneFixed && oneRate && new Set(fees.map((fee) => fee.plan)).size > 1;
 }
 
 function columns(provider: Provider, lookups: Lookups, strings: ProviderStrings): PriceColumn[] {
@@ -122,10 +124,13 @@ function processors(fees: Fee[], context: TableContext): Processor[] {
   }));
 }
 
-function mostFrequent(values: string[]): string | undefined {
+/** The most frequent note, only when every fee carries one: a fee without a note must not inherit it. */
+function sharedNote(fees: Fee[]): string | undefined {
+  if (fees.some((fee) => fee.note === undefined)) return undefined;
+
   const counts = new Map<string, number>();
 
-  for (const value of values) counts.set(value, (counts.get(value) ?? 0) + 1);
+  for (const fee of fees) counts.set(fee.note as string, (counts.get(fee.note as string) ?? 0) + 1);
 
   return [...counts].sort((a, b) => b[1] - a[1])[0]?.[0];
 }

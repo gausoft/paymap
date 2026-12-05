@@ -96,15 +96,16 @@ export const PROVIDER_FR: ProviderStrings = {
     byProvider: 'Le prix dépend du prestataire qui traite le paiement.',
     showAll: (count) => (count > 1 ? `Voir les ${count} autres pays` : 'Voir l’autre pays'),
     showLess: 'Réduire la liste',
-    legend: '≈ approximatif · ? prix non précisé · – non proposé',
+    legend: '≈ approximatif · ? prix non précisé · – non annoncé',
     unstated: 'Prix non précisé',
-    notOffered: 'Non proposé',
+    notOffered: 'Non annoncé',
   },
   balance: { held: (name) => `Sur un solde ${name}`, direct: 'Directement sur votre compte' },
   hint: {
     atProvider: (name) => `Chez ${name}`,
     balance: 'Votre argent arrive sur un solde chez lui, puis vous demandez le retrait.',
     glossary: 'Voir dans le glossaire',
+    close: 'Fermer',
   },
   fees: {
     countries: (count) => (count === 1 ? '1 pays' : `${count} pays`),

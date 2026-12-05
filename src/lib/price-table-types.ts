@@ -29,7 +29,7 @@ export interface PriceRow {
   notes: string[];
 }
 
-/** `unstated`: the country offers it but no price is published for it. */
+/** `unstated`: the country lists it but no price is published for it. `absent`: the country does not list it. */
 export type PriceCell = { state: 'priced'; rate: string } | { state: 'unstated' } | { state: 'absent' };
 
 /** One of the plans the fees name: whoever processes the payment, with its rates. */

@@ -98,6 +98,8 @@ export const feeSchema = z
     vat_included: z.boolean().optional(),
     payer: z.enum(FEE_PAYERS).optional(),
     plan: z.string().min(1).optional(),
+    /** Set when `plan` names the company that processes the payment, not a tier the merchant picks. */
+    plan_is_processor: z.literal(true).optional(),
     /** Set when a standard online payment does not pay this rate: left out of the home fee card. */
     restricted_to: z.enum(FEE_RESTRICTIONS).optional(),
     note: z.string().min(1).optional(),

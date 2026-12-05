@@ -549,7 +549,8 @@
         "currency": "XOF"
       },
       "plan": "Wave",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -564,6 +565,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -580,7 +582,8 @@
         "currency": "XOF"
       },
       "plan": "Paystack",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -595,7 +598,8 @@
         "currency": "XOF"
       },
       "plan": "Paystack",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -610,7 +614,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -625,7 +630,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -640,7 +646,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -655,7 +662,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -670,7 +678,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -685,6 +694,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -701,7 +711,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -716,7 +727,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -731,7 +743,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -746,6 +759,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -762,7 +776,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -777,7 +792,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -792,6 +808,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -808,7 +825,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -823,7 +841,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -838,7 +857,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -853,7 +873,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -868,7 +889,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -883,7 +905,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -898,7 +921,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -913,7 +937,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -928,7 +953,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -943,7 +969,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -958,7 +985,8 @@
         "currency": "XOF"
       },
       "plan": "PAL",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -973,7 +1001,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -988,7 +1017,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1003,6 +1033,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1019,6 +1050,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1035,6 +1067,7 @@
         "currency": "XOF"
       },
       "plan": "Paystack",
+      "plan_is_processor": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.",
       "source": "pricing"
     },
@@ -1050,6 +1083,7 @@
         "currency": "XOF"
       },
       "plan": "Paystack",
+      "plan_is_processor": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.",
       "source": "pricing"
     },
@@ -1065,6 +1099,7 @@
         "currency": "XOF"
       },
       "plan": "Paystack",
+      "plan_is_processor": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.",
       "source": "pricing"
     },
@@ -1080,6 +1115,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1096,6 +1132,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1112,7 +1149,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1127,6 +1165,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1143,6 +1182,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1159,6 +1199,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1175,7 +1216,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1190,7 +1232,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1205,7 +1248,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1220,7 +1264,8 @@
         "currency": "XOF"
       },
       "plan": "PaiementPro",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1235,7 +1280,8 @@
         "currency": "XOF"
       },
       "plan": "CinetPay",
-      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country.",
+      "plan_is_processor": true,
+      "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
       "source": "pricing"
     },
     {
@@ -1250,6 +1296,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1266,6 +1313,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1282,6 +1330,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
@@ -1298,6 +1347,7 @@
         "currency": "XOF"
       },
       "plan": "pawaPay",
+      "plan_is_processor": true,
       "approximate": true,
       "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
       "source": "pricing"
