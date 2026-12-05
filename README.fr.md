@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 95 services, 0 classement payant.">
+  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 99 services suivis, 19 vérifiés, 0 classement payant.">
 </p>
 
 ## Pourquoi Paymap ?
