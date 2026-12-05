@@ -29,9 +29,10 @@ const url = absolute('/');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{preview.title}</title>
+    <title lang={PREVIEW_LOCALE}>{preview.title}</title>
     <meta name="description" content={preview.description} />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href={url} />
     {homes.map((home) => <link rel="alternate" hreflang={home.locale} href={absolute(home.href)} />)}
     <link rel="alternate" hreflang="x-default" href={url} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -58,11 +59,13 @@ const url = absolute('/');
     <script is:inline define:vars={{ locales: LOCALES, fallback }}>
       const wanted = (navigator.languages ?? [navigator.language]).map((tag) => tag.slice(0, 2).toLowerCase());
       const found = wanted.find((code) => locales.includes(code));
+      document.documentElement.hidden = true;
       location.replace(found === undefined ? fallback : `/${found}${location.search}${location.hash}`);
     </script>
     <noscript><meta http-equiv="refresh" content={`0; url=${fallback}`} /></noscript>
   </head>
   <body>
+    <h1>Paymap</h1>
     {LOCALES.map((locale) => <LanguageEntry locale={locale} />)}
   </body>
 </html>
