@@ -1,0 +1,33 @@
+import type { AssistantStrings } from '../../i18n/assistant-types';
+import type { Locale } from '../../i18n/locales';
+import type { AssistantPayload } from '../payload-types';
+import type { QuestionId } from '../types';
+
+/** What every piece of the chat is drawn with. */
+export interface RenderContext {
+  readonly t: AssistantStrings;
+  readonly payload: AssistantPayload;
+  readonly locale: Locale;
+}
+
+/** One choice of a question: a country, a payment method, an amount, a yes or a no. */
+export interface ChoiceOption {
+  /** Read back when the question is answered: `CI`, `mobile_money.orange-money`, `10000`, `yes`. */
+  readonly value: string;
+  readonly label: string;
+  /** Markup of the round icon, empty for none. */
+  readonly icon: string;
+}
+
+/** A question as drawn in a bubble. */
+export interface AskView {
+  readonly question: QuestionId;
+  readonly options: readonly ChoiceOption[];
+  /** Several choices (payment methods), or one. */
+  readonly multiple: boolean;
+  readonly index: number;
+  readonly total: number;
+  readonly confirm: string;
+  /** Empty when the question cannot be skipped: the country decides who is listed. */
+  readonly skip: string;
+}

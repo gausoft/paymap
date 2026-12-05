@@ -11,5 +11,13 @@
   "preview_urls": false,
   "routes": [{ "pattern": "paymap.africa", "custom_domain": true }],
   // Branch builds upload a Preview. It gets no public URL, so search engines never see a copy of the site.
-  "previews": {}
+  "previews": {},
+  "env": {
+    // The assistant beta, deployed with `wrangler deploy --env ai`. Routes are inherited when left
+    // out, so this one must stay: without it the beta would claim the main domain.
+    "ai": {
+      "name": "paymap-ai",
+      "routes": [{ "pattern": "ai.paymap.africa", "custom_domain": true }]
+    }
+  }
 }

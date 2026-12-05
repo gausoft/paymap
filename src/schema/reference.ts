@@ -32,6 +32,8 @@ export const brandSchema = z.strictObject({
   countries: z.array(countryCodeSchema).min(1),
   /** Earlier names of the brand, so old fee grids still resolve. */
   former_names: z.array(z.string().min(1)).optional(),
+  /** Short names people type, such as "OM" for Orange Money. Read by the search only. */
+  nicknames: z.array(z.string().min(1)).optional(),
 });
 
 export type Brand = z.infer<typeof brandSchema>;
