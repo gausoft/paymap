@@ -94,7 +94,7 @@ describe('words that must not mislead', () => {
     expect(slugs('sans société')).toEqual(slugs('particulier'));
   });
 
-  it.each(['pas', 'elle', 'com', 'dev', 'pays', 'afrique', 'ligne', 'entre', 'paiement en ligne', 'online payments', 'mode de paiement'])('%s finds nothing on its own', (text) => {
+  it.each(['elle', 'com', 'dev', 'afrique', 'ligne', 'entre', 'paiement en ligne', 'online payments', 'mode de paiement'])('%s finds nothing on its own', (text) => {
     expect(hits(text)).toEqual([]);
   });
 
@@ -106,6 +106,37 @@ describe('words that must not mislead', () => {
   it('reads a country code alone or in capitals', () => {
     expect(slugs('ne')).toEqual(slugs('Niger'));
     expect(slugs('BJ carte')).toEqual(slugs('bénin carte'));
+  });
+});
+
+describe('a name being typed', () => {
+  it('finds a provider from the third letter of its name, whatever the letters also mean', () => {
+    const missing = published.flatMap(({ slug, name }) => {
+      const first = name.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').split(/[^a-z0-9]+/)[0] ?? '';
+
+      return Array.from({ length: Math.max(first.length - 2, 0) }, (_, i) => first.slice(0, i + 3)).filter((typed) => !slugs(typed).includes(slug)).map((typed) => `${typed} (${slug})`);
+    });
+
+    expect(missing).toEqual([]);
+  });
+
+  it.each([
+    ['mon', 'monniz'],
+    ['fee', 'feexpay'],
+    ['flutter', 'flutterwave'],
+    ['not', 'notchpay'],
+    ['pas', 'passerelle'],
+    ['pays', 'paystack'],
+  ])('%s, a small word, a negation or a keyword, still finds %s', (typed, slug) => expect(slugs(typed)).toContain(slug));
+
+  it('keeps a whole name ahead of a longer one it starts', () => {
+    expect(slugs('Niger')).toEqual(providersWhere(({ coverage }) => coverage.some((entry) => entry.country === 'NE')));
+  });
+
+  it('keeps a sentence a sentence', () => {
+    expect(slugs('paydunya fees')).toEqual(['paydunya']);
+    expect(search(index, 'pas de sandbox').query.negated).toHaveLength(1);
+    expect(slugs('sdk flutter')).toEqual(providersWhere(({ integration }) => integration.official_sdks?.value.includes('Flutter') === true));
   });
 });
 
