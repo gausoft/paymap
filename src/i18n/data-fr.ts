@@ -684,8 +684,6 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Les bibliothèques PHP, Node et Python sont annoncées « bientôt ».",
   "The home page says an ID document and a selfie are enough for a self-employed seller. The terms and the help centre require a business verification (KYB) including the trade register for transfers, withdrawals and cards, with no exception for individuals. Whether a seller with no registration can withdraw is not stated.":
     "L’accueil dit qu’une pièce d’identité et un selfie suffisent à un vendeur indépendant. Les conditions et le centre d’aide exigent une vérification d’entreprise (KYB), registre du commerce compris, pour les transferts, retraits et cartes, sans exception pour les particuliers. Qu’un vendeur sans aucun enregistrement puisse retirer n’est pas écrit.",
-  "The business verification is described in eight steps and announced as taking 24 to 48 working hours.":
-    "La vérification d’entreprise est décrite en huit étapes et annoncée en 24 à 48 heures ouvrées.",
   "Collected money lands on a Monniz balance, from which transfers are made. The terms say Monniz holds no funds and name no partner that does.":
     "L’argent encaissé arrive sur un solde Monniz, d’où partent les transferts. Les conditions disent que Monniz ne détient aucun fonds et ne nomment aucun partenaire qui le fait.",
   "Range of an API payment. Limits per verification level are said to be shown in the application, not published.":

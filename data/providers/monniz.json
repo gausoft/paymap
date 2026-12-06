@@ -41,7 +41,7 @@
       "url": "https://monniz.shop/aide/wallet/kyb-et-fonctionnalites",
       "kind": "official_page",
       "observed_at": "2026-12-06",
-      "note": "Help article: collecting and invoicing work at once; transfers, withdrawals and virtual cards are blocked until the business verification (KYB) is approved."
+      "note": "Help article: collecting and invoicing work at once; transfers, withdrawals and virtual cards are blocked until the business verification (KYB) is approved. The verification is described in eight steps and announced as taking 24 to 48 working hours."
     },
     "help-documents": {
       "url": "https://monniz.shop/aide/compte/documents-kyc",
@@ -346,11 +346,6 @@
       "value": "online",
       "source": "home"
     },
-    "individuals_allowed": {
-      "value": true,
-      "source": "home",
-      "note": "The home page says an ID document and a selfie are enough for a self-employed seller. The terms and the help centre require a business verification (KYB) including the trade register for transfers, withdrawals and cards, with no exception for individuals. Whether a seller with no registration can withdraw is not stated."
-    },
     "documents": {
       "value": [
         "Valid ID card, passport or driving licence",
@@ -360,7 +355,7 @@
         "Municipal authorisation, depending on the activity"
       ],
       "source": "help-documents",
-      "note": "The business verification is described in eight steps and announced as taking 24 to 48 working hours."
+      "note": "The home page says an ID document and a selfie are enough for a self-employed seller. The terms and the help centre require a business verification (KYB) including the trade register for transfers, withdrawals and cards, with no exception for individuals. Whether a seller with no registration can withdraw is not stated."
     }
   },
   "operations": {
