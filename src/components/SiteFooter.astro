@@ -1,7 +1,7 @@
 ---
 import FooterMap from '../assets/footer-map.svg';
 import type { Locale } from '../i18n/locales';
-import { ui } from '../i18n/translate';
+import { localePath, ui } from '../i18n/translate';
 import type { FooterColumn } from '../i18n/ui-types';
 import { REPOSITORY_URL } from '../lib/site-links';
 import LanguageSwitch from './LanguageSwitch.astro';
@@ -73,7 +73,7 @@ const columns: readonly FooterColumn[] = [t.explore, t.method, t.contribute];
     </div>
 
     <div class="bottom">
-      <span class="licence">{t.licence}</span>
+      <span class="licence">{t.licence} · <a class="privacy" href={localePath(locale, '/privacy')}>{t.privacy}</a></span>
       <span class="narrow-only"><LanguageSwitch locale={locale} tone="dark" /></span>
       <a class="github" href={REPOSITORY_URL}>
         <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -115,6 +115,8 @@ const columns: readonly FooterColumn[] = [t.explore, t.method, t.contribute];
     margin-top: var(--space-14); padding-top: var(--space-6); box-shadow: inset 0 1px 0 var(--on-dark-line);
     font: 400 var(--text-2xs)/1.5 var(--mono); color: var(--on-dark-muted);
   }
+  .privacy { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .privacy:hover { color: var(--on-dark); }
   .github { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--on-dark); text-decoration: none; font-size: var(--text-xs); }
 
   .site-footer :global(.soon-link) svg { display: none; }

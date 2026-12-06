@@ -1,6 +1,6 @@
 import { countryName } from '../i18n/country-names';
 import { LOCALES, type Locale } from '../i18n/locales';
-import { catalogueStrings, countryPageStrings, dataText, glossaryStrings, homeStrings, providerStrings, ui } from '../i18n/translate';
+import { catalogueStrings, countryPageStrings, dataText, glossaryStrings, homeStrings, privacyStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { countryPageCodes, countryPath, countryView } from './country-page';
 import type { ShareCardPage } from './share-card-types';
@@ -26,6 +26,7 @@ export function shareCardPages(site: SiteData): ShareCardPage[] {
     catalogueCard(locale, site.published.length),
     countriesCard(locale, countryCount),
     glossaryCard(locale),
+    privacyCard(locale),
     ...countryPageCodes(site.published).map((code) => countryCard(locale, code, site)),
     ...site.published.map((provider) => providerCard(locale, provider, site)),
   ]);
@@ -58,6 +59,12 @@ function glossaryCard(locale: Locale): ShareCardPage {
   const t = glossaryStrings(locale);
 
   return { path: `${locale}/glossary`, card: { locale, eyebrow: t.eyebrow, title: t.heading, detail: shorten(t.intro, DETAIL_MAX) } };
+}
+
+function privacyCard(locale: Locale): ShareCardPage {
+  const t = privacyStrings(locale);
+
+  return { path: `${locale}/privacy`, card: { locale, eyebrow: t.eyebrow, title: t.heading, detail: shorten(t.intro, DETAIL_MAX) } };
 }
 
 function countryCard(locale: Locale, code: string, site: SiteData): ShareCardPage {

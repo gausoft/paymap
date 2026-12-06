@@ -32,6 +32,7 @@ export interface UiStrings {
     readonly method: FooterColumn;
     readonly contribute: FooterColumn;
     readonly licence: string;
+    readonly privacy: string;
   };
   readonly notFound: {
     readonly title: string;

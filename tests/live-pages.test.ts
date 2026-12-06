@@ -9,6 +9,7 @@ describe('isLive', () => {
     expect(isLive('/fr/providers/')).toBe(true);
     expect(isLive('/fr/countries')).toBe(true);
     expect(isLive('/en/glossary#webhook')).toBe(true);
+    expect(isLive('/fr/privacy')).toBe(true);
     expect(isLive('/contribute')).toBe(true);
     expect(isLive('/fr/contribute/report?provider=some-provider')).toBe(true);
     expect(isLive('/en/providers/some-provider')).toBe(true);
