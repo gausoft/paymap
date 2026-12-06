@@ -346,6 +346,11 @@
       "value": "online",
       "source": "home"
     },
+    "individuals_allowed": {
+      "value": false,
+      "source": "help-kyb",
+      "note": "Sign-up is open and collecting works at once, but transfers, withdrawals and virtual cards stay blocked until a business verification (KYB) is approved, and it includes the trade register. The home page says an ID document and a selfie are enough for a self-employed seller."
+    },
     "documents": {
       "value": [
         "Valid ID card, passport or driving licence",

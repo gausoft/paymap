@@ -702,4 +702,6 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Autorisation municipale, selon l’activité",
   "Business verification (KYB) approved before any transfer, withdrawal or virtual card":
     "Vérification d’entreprise (KYB) approuvée avant tout transfert, retrait ou carte virtuelle",
+  "Sign-up is open and collecting works at once, but transfers, withdrawals and virtual cards stay blocked until a business verification (KYB) is approved, and it includes the trade register. The home page says an ID document and a selfie are enough for a self-employed seller.":
+    "L’inscription est ouverte et l’encaissement fonctionne tout de suite, mais les transferts, retraits et cartes virtuelles restent bloqués tant qu’une vérification d’entreprise (KYB) n’est pas approuvée, registre du commerce compris. L’accueil dit qu’une pièce d’identité et un selfie suffisent à un vendeur indépendant.",
 };
