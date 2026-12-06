@@ -1,3 +1,4 @@
+import { reportSearch } from '../lib/analytics';
 import { OVERLAY_EVENT } from '../lib/disclosure';
 import { badge, noteLine } from './elements';
 import type { SearchPayload } from './payload-types';
@@ -107,6 +108,8 @@ export class SearchWindow {
   private render(): void {
     const query = this.input.value.trim();
     const view = this.viewOf(query);
+
+    if (this.payload !== null && view !== null) reportSearch(query, view.total + view.terms.length, 'window');
 
     this.list.replaceChildren(...(view === null ? [] : renderResults(view, this.labels(view))));
     this.options = [...this.list.querySelectorAll<HTMLElement>('[role="option"]')];
