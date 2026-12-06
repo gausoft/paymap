@@ -1,8 +1,8 @@
 import { MAX_TERM_LENGTH, MAX_TERM_WORDS, MAX_WORD_LENGTH, MIN_TERM_LENGTH, SEARCH_PAUSE_MS } from './analytics-config';
 import type { EventData, SearchPlace } from './analytics-types';
 
-/** A run of digits long enough to be a phone or account number, in any script. */
-const MANY_DIGITS = /\p{Nd}{6,}|\p{Nd}(?:[\s.-]?\p{Nd}){7,}/u;
+/** Digits in a typed query, from six up it could be a phone or account number, whatever separates them. */
+const MAX_DIGITS = 5;
 
 /** One long word mixing letters and digits: a reference, a key, a token. */
 const LETTERS_AND_DIGITS = /(?=\S*\p{L})(?=\S*\p{Nd})\S{8,}/u;
@@ -20,6 +20,8 @@ export function track(name: string, data?: EventData): void {
  * Anything that looks personal (an address, a link, a long number, a key) is dropped, never sent.
  */
 export function cleanTerm(text: string): string | null {
+  if (countDigits(text) > MAX_DIGITS) return null;
+
   const words = text.toLowerCase().split(/\s+/).filter((word) => word !== '').slice(0, MAX_TERM_WORDS);
   const term = words.join(' ').slice(0, MAX_TERM_LENGTH);
 
@@ -28,8 +30,12 @@ export function cleanTerm(text: string): string | null {
   return term;
 }
 
+function countDigits(text: string): number {
+  return text.replace(/[^\p{Nd}]/gu, '').length;
+}
+
 function looksPersonal(term: string): boolean {
-  return term.includes('@') || term.includes('://') || MANY_DIGITS.test(term) || LETTERS_AND_DIGITS.test(term);
+  return term.includes('@') || term.includes('://') || LETTERS_AND_DIGITS.test(term);
 }
 
 /**

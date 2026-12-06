@@ -44,6 +44,9 @@ describe('cleanTerm', () => {
     ['a link', 'https://example.com/reset'],
     ['one very long word', 'abcdefghijklmnopqrstuvwxyzabcdefghij'],
     ['a reference mixing letters and digits', 'fr76a1b2c3d4'],
+    ['a number split by slashes', '90/12/34/56'],
+    ['a number split in short groups', '90 12 34'],
+    ['a number hidden after many words', 'a b c d e f g 123456'],
     ['digits of another script', '٠١٢٣٤٥٦٧'],
     ['a single character', 'a'],
   ])('drops %s', async (_label, text) => {
