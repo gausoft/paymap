@@ -4,6 +4,7 @@ import '../styles/site.css';
 import '../styles/tooltip.css';
 import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
 import { localeOf, localePath, switchLocale, ui } from '../i18n/translate';
+import { ANALYTICS_DOMAINS, ANALYTICS_SCRIPT, ANALYTICS_WEBSITE_ID } from '../lib/analytics-config';
 import { inlineJson } from '../lib/inline-json';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 import type { StructuredData } from '../lib/structured-data-types';
@@ -84,6 +85,12 @@ const imageAlt = noindex ? 'Paymap' : title;
     <Font cssVariable="--display" preload />
     <Font cssVariable="--ui" preload />
     <Font cssVariable="--mono" />
+    <script>
+      import { keepPageview } from '../lib/analytics-pageviews';
+
+      window.umamiConfig = { beforeSend: keepPageview };
+    </script>
+    <script defer src={ANALYTICS_SCRIPT} data-website-id={ANALYTICS_WEBSITE_ID} data-domains={ANALYTICS_DOMAINS} data-do-not-track="true"></script>
   </head>
   <body>
     <a class="skip-link" href="#content">{ui(locale).header.skipLabel}</a>
@@ -93,9 +100,11 @@ const imageAlt = noindex ? 'Paymap' : title;
     </main>
     <SiteFooter locale={locale} />
     <script>
+      import { listenToLinks } from '../lib/analytics-links';
       import { bindTooltipDismiss } from '../lib/tooltips';
 
       bindTooltipDismiss();
+      listenToLinks();
     </script>
   </body>
 </html>

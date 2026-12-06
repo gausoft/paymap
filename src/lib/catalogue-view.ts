@@ -1,3 +1,4 @@
+import { reportCatalogueChange } from './analytics-filters';
 import { CatalogueAdd } from './catalogue-add';
 import { addressSearch, EMPTY_QUERY, readAddress } from './catalogue-address';
 import { catalogueChips, withoutChip } from './catalogue-chips';
@@ -186,11 +187,15 @@ export class CatalogueView {
   }
 
   private change(next: Partial<CatalogueQuery>): void {
+    const before = this.query;
+
     this.query = { ...this.query, ...next };
     this.limit = PAGE;
 
     this.writeAddress();
     this.render();
+
+    reportCatalogueChange(before, this.query, this.matches.length);
   }
 
   private writeAddress(): void {
