@@ -13,3 +13,5 @@ export const SEARCH_PAUSE_MS = 900;
 
 export const MIN_TERM_LENGTH = 2;
 export const MAX_TERM_LENGTH = 60;
+export const MAX_TERM_WORDS = 6;
+export const MAX_WORD_LENGTH = 24;

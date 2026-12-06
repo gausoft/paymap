@@ -32,6 +32,9 @@ function parseUrl(href: string, origin: string): URL | null {
 /** Counts outbound clicks and open data downloads from any link on the page, with one listener. */
 export function listenToLinks(): void {
   const onClick = (event: MouseEvent): void => {
+    // A right click opens a menu, it does not follow the link.
+    if (event.button === 2) return;
+
     const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
     if (link === null) return;
 

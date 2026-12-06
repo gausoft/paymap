@@ -13,8 +13,10 @@ export function reportCatalogueChange(before: CatalogueQuery, after: CatalogueQu
   if (before.sort !== after.sort) track('filter', { kind: 'sort', value: after.sort });
   if (before.profile !== after.profile) track('filter', { kind: 'profile', value: after.profile });
 
+  const knownCountries = new Set(before.wishes.map((wish) => wish.country));
+
   for (const wish of addedWishes(before.wishes, after.wishes)) {
-    track('filter', { kind: 'country', value: wish.country });
+    if (!knownCountries.has(wish.country)) track('filter', { kind: 'country', value: wish.country });
     if (wish.method !== null) track('filter', { kind: 'method', value: wish.method.brand ?? wish.method.kind });
   }
 }

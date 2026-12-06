@@ -109,7 +109,7 @@ export class SearchWindow {
     const query = this.input.value.trim();
     const view = this.viewOf(query);
 
-    if (this.payload !== null && view !== null) reportSearch(query, view.total + view.terms.length, 'window');
+    if (this.payload !== null) reportSearch(query, view === null ? 0 : view.total + view.terms.length, 'window');
 
     this.list.replaceChildren(...(view === null ? [] : renderResults(view, this.labels(view))));
     this.options = [...this.list.querySelectorAll<HTMLElement>('[role="option"]')];

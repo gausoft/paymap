@@ -1,8 +1,11 @@
-import { MAX_TERM_LENGTH, MIN_TERM_LENGTH, SEARCH_PAUSE_MS } from './analytics-config';
+import { MAX_TERM_LENGTH, MAX_TERM_WORDS, MAX_WORD_LENGTH, MIN_TERM_LENGTH, SEARCH_PAUSE_MS } from './analytics-config';
 import type { EventData, SearchPlace } from './analytics-types';
 
-/** A run of digits long enough to be a phone or account number. */
-const MANY_DIGITS = /\d{6,}|\d(?:[\s.-]?\d){7,}/;
+/** A run of digits long enough to be a phone or account number, in any script. */
+const MANY_DIGITS = /\p{Nd}{6,}|\p{Nd}(?:[\s.-]?\p{Nd}){7,}/u;
+
+/** One long word mixing letters and digits: a reference, a key, a token. */
+const LETTERS_AND_DIGITS = /(?=\S*\p{L})(?=\S*\p{Nd})\S{8,}/u;
 
 let pause: ReturnType<typeof setTimeout> | undefined;
 let lastTerm = '';
@@ -13,15 +16,20 @@ export function track(name: string, data?: EventData): void {
 }
 
 /**
- * What a typed query is kept as: lower case, one space between words, cut short.
- * Anything that looks personal (an address, a long number) is dropped, never sent.
+ * What a typed query is kept as: lower case, a few words, one space between them.
+ * Anything that looks personal (an address, a link, a long number, a key) is dropped, never sent.
  */
 export function cleanTerm(text: string): string | null {
-  const term = text.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, MAX_TERM_LENGTH);
+  const words = text.toLowerCase().split(/\s+/).filter((word) => word !== '').slice(0, MAX_TERM_WORDS);
+  const term = words.join(' ').slice(0, MAX_TERM_LENGTH);
 
-  if (term.length < MIN_TERM_LENGTH || term.includes('@') || MANY_DIGITS.test(term)) return null;
+  if (term.length < MIN_TERM_LENGTH || looksPersonal(term) || words.some((word) => word.length > MAX_WORD_LENGTH)) return null;
 
   return term;
+}
+
+function looksPersonal(term: string): boolean {
+  return term.includes('@') || term.includes('://') || MANY_DIGITS.test(term) || LETTERS_AND_DIGITS.test(term);
 }
 
 /**
