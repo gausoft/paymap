@@ -25,7 +25,7 @@
   {"provider": "fedapay", "variant": "mark", "file": "logos/fedapay-mark.svg", "url": "https://docs.fedapay.com/favicon.svg", "observed_at": "2026-11-19"},
   {"provider": "fedapay", "variant": "wordmark", "file": "logos/fedapay-wordmark.svg", "url": "https://www.fedapay.com/_next/static/media/logo_fedapay.f31cf8ed.svg", "observed_at": "2026-11-19"},
   {"provider": "feexpay", "variant": "mark", "file": "logos/feexpay-mark.png", "url": "https://feexpay.me/_next/static/media/logo.65cc21ed.svg", "observed_at": "2026-11-19"},
-  {"provider": "feexpay", "variant": "wordmark", "file": "logos/feexpay-wordmark.png", "url": "https://feexpay.me/_next/static/media/logo.65cc21ed.svg", "observed_at": "2026-11-19"},
+  {"provider": "feexpay", "variant": "wordmark", "file": "logos/feexpay-wordmark.png", "url": "https://feexpay.me/images/brands/feexpay-logo.png", "observed_at": "2026-12-06"},
   {"provider": "fincra", "variant": "mark", "file": "logos/fincra-mark.png", "url": "https://fincra.com/wp-content/uploads/2022/10/cropped-Favicon-192x192.png", "observed_at": "2026-11-19"},
   {"provider": "flexpay", "variant": "mark", "file": "logos/flexpay-mark.png", "url": "https://flexpaie.com/wp-content/uploads/2023/08/cropped-Site-icon--192x192.png", "observed_at": "2026-11-19"},
   {"provider": "flouci", "variant": "mark", "file": "logos/flouci-mark.svg", "url": "https://assets.flouci.com/assets/682327b55c975255a85db346_webclipflouci.svg", "observed_at": "2026-11-19"},
