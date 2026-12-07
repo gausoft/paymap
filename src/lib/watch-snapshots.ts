@@ -1,11 +1,9 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-import { hashText } from './watch-extract';
 import type { Finding, SnapshotFile } from './watch-types';
 
 const SNAPSHOT_FILE = 'data/watch/snapshots.json';
-const TEXT_CACHE_DIR = '.cache/watch';
 export const REPORT_FILE = '.cache/watch/last-report.md';
 const CHANGED_FILE = '.cache/watch/changed-urls.json';
 
@@ -18,16 +16,7 @@ export function loadSnapshots(root: string): SnapshotFile {
   return JSON.parse(readFileSync(path, 'utf8')) as SnapshotFile;
 }
 
-/** Text behind a recorded hash, kept locally only (never committed). Missing when this machine never read it. */
-export function loadCachedText(root: string, url: string, hash: string | undefined): string | undefined {
-  if (hash === undefined) return undefined;
-
-  const path = cachePath(root, url, hash);
-
-  return existsSync(path) ? readFileSync(path, 'utf8') : undefined;
-}
-
-/** Records one reading: its text in the local cache, then its hash in the committed file. Returns the new snapshots. */
+/** Records one reading in the committed file: hash and facts, never the page text. Returns the new snapshots. */
 export function saveReading(root: string, previous: SnapshotFile, finding: Finding, today: string): SnapshotFile {
   const { page, verdict, reading } = finding;
 
@@ -38,12 +27,12 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
     ...previous,
     [page.url]: {
       hash: reading.hash,
+      facts: reading.facts,
       checked_at: today,
       changed_at: verdict === 'unchanged' && before !== undefined ? before.changed_at : today,
     },
   };
 
-  writeAtomically(cachePath(root, page.url, reading.hash), reading.text);
   writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
 
   return next;
@@ -77,10 +66,6 @@ export function loadChangedUrls(root: string): string[] {
   const path = join(root, CHANGED_FILE);
 
   return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as string[]) : [];
-}
-
-function cachePath(root: string, url: string, hash: string): string {
-  return join(root, TEXT_CACHE_DIR, `${hashText(url).slice(0, 16)}-${hash.slice(0, 16)}.txt`);
 }
 
 /** Write to a neighbour file then rename, so a crash never leaves a half-written file. */

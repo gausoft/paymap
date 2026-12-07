@@ -1,25 +1,35 @@
-import { diffText } from './watch-diff';
+import { diffFacts } from './watch-facts-diff';
 import { hashText } from './watch-extract';
+import type { FactExtractor } from './watch-facts';
 import type { Failure, Finding, PageReading, PageSnapshot, WatchedPage } from './watch-types';
 
-/** Compares one fresh reading with what was recorded last time. */
-export function compareReading(
-  page: WatchedPage,
-  reading: PageReading,
-  previous: PageSnapshot | undefined,
-  previousText: string | undefined,
-): Finding {
+/** Characters of a document fingerprint recorded as its fact. */
+const DOCUMENT_FACT_CHARS = 16;
+
+/**
+ * Compares one fresh reading with what was recorded last time, fact by fact.
+ * A page whose wording moved but whose facts did not is unchanged.
+ */
+export function compareReading(page: WatchedPage, reading: PageReading, previous: PageSnapshot | undefined, extract: FactExtractor): Finding {
   if (!reading.ok) return unreadable(page, reading, previous);
 
-  const hash = hashText(reading.text);
-  const fresh = { hash, text: reading.text };
+  const fresh = { hash: hashText(reading.text), facts: factsOf(reading, extract) };
 
-  if (previous === undefined) return { page, verdict: 'baseline', reading: fresh };
-  if (previous.hash === hash) return { page, verdict: 'unchanged', reading: fresh };
+  if (previous?.facts === undefined) return { page, verdict: 'baseline', reading: fresh };
 
-  if (previousText === undefined) return { page, verdict: 'changed', reading: fresh };
+  const diff = diffFacts(previous.facts, fresh.facts);
 
-  return { page, verdict: 'changed', diff: diffText(previousText, reading.text), reading: fresh };
+  if (diff.added.length + diff.removed.length === 0) {
+    return { page, verdict: 'unchanged', textOnly: previous.hash !== fresh.hash, reading: fresh };
+  }
+
+  return { page, verdict: 'changed', diff, reading: fresh };
+}
+
+function factsOf(reading: Extract<PageReading, { ok: true }>, extract: FactExtractor): string[] {
+  if (reading.document === undefined) return extract(reading.text);
+
+  return [`document ${reading.document.slice(0, DOCUMENT_FACT_CHARS)}`];
 }
 
 /** A page that could not be read. "Gone" counts consecutive sightings: one 404 can be a deploy in progress. */

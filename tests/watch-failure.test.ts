@@ -6,6 +6,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { compareReading } from '../src/lib/watch-compare';
 import { isChallengeBody, failureForStatus } from '../src/lib/watch-failure';
 import { loadSnapshots, saveReading } from '../src/lib/watch-snapshots';
+import { createFactExtractor } from '../src/lib/watch-facts';
 import { renderReport } from '../src/lib/watch-report';
 import type { Failure, PageSnapshot, WatchedPage } from '../src/lib/watch-types';
 
@@ -13,6 +14,7 @@ vi.mock('../src/lib/watch-dns', () => ({ resolvesToPublicAddress: async () => tr
 
 const { readPage } = await import('../src/lib/watch-fetch');
 
+const extract = createFactExtractor({ currencies: [], countries: [], methods: [] });
 const page: WatchedPage = { url: 'https://example.com/fees', cited_by: ['acme/fees'], observed_at: '2026-11-04' };
 const article = '<html><body><h1>Pricing</h1>' + '<p>Card payments cost 2.9 % per transaction for merchants.</p>'.repeat(8) + '</body></html>';
 const challengePage = '<html><head><title>Just a moment...</title></head><body><div id="challenge-form">Please wait</div></body></html>';
@@ -98,15 +100,15 @@ describe('gone needs two consecutive readings', () => {
 
   it('counts sightings in the snapshot and resets on any other reading', () => {
     const root = mkdtempSync(join(tmpdir(), 'watch-'));
-    const first = compareReading(page, gone, snapshot, undefined);
+    const first = compareReading(page, gone, snapshot, extract);
     const afterFirst = saveReading(root, { [page.url]: snapshot }, first, '2026-11-29');
-    const second = compareReading(page, gone, afterFirst[page.url], undefined);
+    const second = compareReading(page, gone, afterFirst[page.url], extract);
 
     expect(first.goneCount).toBe(1);
     expect(afterFirst[page.url]?.gone_count).toBe(1);
     expect(second.goneCount).toBe(2);
 
-    const blocked = compareReading(page, { ok: false, kind: 'blocked', reason: 'HTTP 403' }, afterFirst[page.url], undefined);
+    const blocked = compareReading(page, { ok: false, kind: 'blocked', reason: 'HTTP 403' }, afterFirst[page.url], extract);
     const reset = saveReading(root, afterFirst, blocked, '2026-12-03');
 
     expect(reset[page.url]?.gone_count).toBeUndefined();
@@ -114,8 +116,8 @@ describe('gone needs two consecutive readings', () => {
   });
 
   it('reports a gone page only from the second sighting, and counts both as unreadable', () => {
-    const once = compareReading(page, gone, snapshot, undefined);
-    const twice = compareReading(page, gone, { ...snapshot, gone_count: 1 }, undefined);
+    const once = compareReading(page, gone, snapshot, extract);
+    const twice = compareReading(page, gone, { ...snapshot, gone_count: 1 }, extract);
 
     expect(renderReport([once], '2026-12-07')).not.toContain(page.url);
     expect(renderReport([once], '2026-12-07')).toContain('gone 1 (1 first sighting)');

@@ -48,7 +48,7 @@ function toReading(body: Uint8Array, contentType: string): PageReading {
   if (type !== '' && type !== 'text/html' && type !== 'application/xhtml+xml') {
     const fingerprint = createHash('sha256').update(body).digest('hex');
 
-    return { ok: true, text: `binary document (${type}), ${body.length} bytes, sha256 ${fingerprint}` };
+    return { ok: true, text: `binary document (${type}), ${body.length} bytes`, document: fingerprint };
   }
 
   const html = new TextDecoder(charsetOf(contentType)).decode(body);

@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 
 import { compareReading } from '../src/lib/watch-compare';
-import { diffText } from '../src/lib/watch-diff';
+import { createFactExtractor } from '../src/lib/watch-facts';
 import { extractText, hashText } from '../src/lib/watch-extract';
 import { isAllowedByRobots } from '../src/lib/watch-robots';
 import { isPublicAddress } from '../src/lib/watch-dns';
 import { isPublicHttpsUrl } from '../src/lib/watch-url';
-import type { WatchedPage } from '../src/lib/watch-types';
+import type { PageSnapshot, WatchedPage } from '../src/lib/watch-types';
 
 const page: WatchedPage = { url: 'https://example.com/pricing', cited_by: ['acme/fees'], observed_at: '2026-11-04' };
 const body = 'Fees are 4 % per transaction. '.repeat(10);
@@ -17,12 +17,6 @@ describe('extractText', () => {
       <h1>Pricing</h1><p>Fees&nbsp;are 4&nbsp;%</p><footer>© 2026</footer></body></html>`;
 
     expect(extractText(html)).toBe('Pricing\nFees are 4 %');
-  });
-});
-
-describe('diffText', () => {
-  it('lists the lines that appeared and disappeared', () => {
-    expect(diffText('a\nb', 'b\nc')).toEqual({ added: ['c'], removed: ['a'] });
   });
 });
 
@@ -41,28 +35,43 @@ describe('isAllowedByRobots', () => {
 });
 
 describe('compareReading', () => {
-  const snapshot = { hash: hashText(body), checked_at: '2026-11-04', changed_at: '2026-11-04' };
+  const extract = createFactExtractor({ currencies: ['XOF'], countries: [], methods: [] });
+  const snapshot: PageSnapshot = { hash: hashText(body), facts: ['4 %'], checked_at: '2026-11-04', changed_at: '2026-11-04' };
 
   it('records a baseline on the first reading', () => {
-    expect(compareReading(page, { ok: true, text: body }, undefined, undefined).verdict).toBe('baseline');
+    expect(compareReading(page, { ok: true, text: body }, undefined, extract).verdict).toBe('baseline');
   });
 
   it('reports an unchanged page', () => {
-    expect(compareReading(page, { ok: true, text: body }, snapshot, body).verdict).toBe('unchanged');
+    expect(compareReading(page, { ok: true, text: body }, snapshot, extract)).toMatchObject({ verdict: 'unchanged', textOnly: false });
   });
 
-  it('reports a changed page with its diff', () => {
-    const next = body.replace('4 %', '5 %');
-    const finding = compareReading(page, { ok: true, text: next }, snapshot, body);
+  it('reports a changed page with the facts added and removed', () => {
+    const finding = compareReading(page, { ok: true, text: body.replaceAll('4 %', '5 %') }, snapshot, extract);
 
     expect(finding.verdict).toBe('changed');
-    expect(finding.diff?.added).toEqual([next]);
+    expect(finding.diff).toEqual({ added: ['5 %'], removed: ['4 %'] });
+  });
+
+  it('keeps a text change without a fact change unchanged, and says so', () => {
+    const finding = compareReading(page, { ok: true, text: `New banner. ${body}` }, snapshot, extract);
+
+    expect(finding).toMatchObject({ verdict: 'unchanged', textOnly: true });
   });
 
   it('keeps an unreadable page apart from a changed one', () => {
-    const finding = compareReading(page, { ok: false, kind: 'error', reason: 'HTTP 500' }, snapshot, body);
+    const finding = compareReading(page, { ok: false, kind: 'error', reason: 'HTTP 500' }, snapshot, extract);
 
     expect(finding).toMatchObject({ verdict: 'unreadable', failure: 'error', reason: 'HTTP 500' });
+  });
+
+  it('tracks a document by the fingerprint of its bytes', () => {
+    const reading = { ok: true as const, text: 'binary document (application/pdf), 10 bytes', document: 'a'.repeat(64) };
+    const baseline = compareReading(page, reading, undefined, extract);
+    const stored = { ...snapshot, facts: baseline.reading?.facts ?? [] };
+    const moved = compareReading(page, { ...reading, document: 'b'.repeat(64) }, stored, extract);
+
+    expect(moved.verdict).toBe('changed');
   });
 });
 

@@ -15,8 +15,7 @@ const MAX_WIDTH = 160;
  */
 export function renderReport(findings: Finding[], today: string): string {
   const counts = VERDICTS.map((verdict) => `${verdict}: ${findings.filter((f) => f.verdict === verdict).length}`);
-  const detail = unreadableDetail(findings);
-  const lines = [`# Source watch, ${today}`, '', counts.join(' · '), ...(detail === '' ? [] : [detail]), ''];
+  const lines = [`# Source watch, ${today}`, '', counts.join(' · '), ...details(findings), ''];
 
   lines.push(...section('changed', findings.filter((f) => f.verdict === 'changed')));
 
@@ -35,6 +34,14 @@ export function renderReport(findings: Finding[], today: string): string {
 /** A page seen gone once is not reported yet: it may be a deploy in progress. */
 function isReported(finding: Finding): boolean {
   return finding.failure !== 'gone' || (finding.goneCount ?? 0) >= GONE_CONFIRMATIONS;
+}
+
+/** Optional lines under the counts. They are for people: the workflow reads line 3 only. */
+function details(findings: Finding[]): string[] {
+  const unreadable = unreadableDetail(findings);
+  const textOnly = findings.filter((f) => f.textOnly === true).length;
+
+  return [...(unreadable === '' ? [] : [unreadable]), ...(textOnly === 0 ? [] : [`text-only changes, counted as unchanged: ${textOnly}`])];
 }
 
 function unreadableDetail(findings: Finding[]): string {

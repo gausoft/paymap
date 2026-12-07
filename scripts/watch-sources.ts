@@ -2,11 +2,13 @@ import { fileURLToPath } from 'node:url';
 
 import { collectWatchedPages } from '../src/lib/watch-collect';
 import { compareReading } from '../src/lib/watch-compare';
+import { createFactExtractor } from '../src/lib/watch-facts';
 import { loadDataset } from '../src/lib/load-dataset';
 import { readPage } from '../src/lib/watch-fetch';
 import { renderReport } from '../src/lib/watch-report';
-import { loadCachedText, loadSnapshots, REPORT_FILE, saveChangedUrls, saveReading, saveReport } from '../src/lib/watch-snapshots';
+import { loadSnapshots, REPORT_FILE, saveChangedUrls, saveReading, saveReport } from '../src/lib/watch-snapshots';
 import type { Finding } from '../src/lib/watch-types';
+import { buildVocabulary } from '../src/lib/watch-vocabulary';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const PAUSE_MS = 1_500;
@@ -29,6 +31,7 @@ if (pages.length === 0) {
   process.exit(1);
 }
 
+const extract = createFactExtractor(buildVocabulary(dataset));
 let snapshots = loadSnapshots(root);
 const findings: Finding[] = [];
 
@@ -39,7 +42,7 @@ for (const [index, page] of pages.entries()) {
 
   const previous = snapshots[page.url];
   const reading = await readPage(page.url);
-  const finding = compareReading(page, reading, previous, loadCachedText(root, page.url, previous?.hash));
+  const finding = compareReading(page, reading, previous, extract);
 
   findings.push(finding);
 

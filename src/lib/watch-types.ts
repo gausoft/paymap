@@ -1,3 +1,5 @@
+import type { FactsDiff } from './watch-facts-types';
+
 /** A page that backs at least one value in the dataset. */
 export interface WatchedPage {
   url: string;
@@ -10,6 +12,8 @@ export interface WatchedPage {
 /** What is committed about a page: enough to know it moved, not its content. */
 export interface PageSnapshot {
   hash: string;
+  /** Sorted facts of the last reading: rates, amounts, country and method names. Never page text. */
+  facts?: string[];
   checked_at: string;
   changed_at: string;
   /** Consecutive readings that said the page is gone (404 or 410). Absent when the last reading was not "gone". */
@@ -31,12 +35,6 @@ export interface Failure {
   reason: string;
 }
 
-/** Lines of readable text that appeared or disappeared since the previous reading. */
-export interface TextDiff {
-  added: string[];
-  removed: string[];
-}
-
 export interface Finding {
   page: WatchedPage;
   verdict: Verdict;
@@ -45,9 +43,13 @@ export interface Finding {
   failure?: FailureKind;
   /** For a "gone" page: how many consecutive readings said so, this one included. */
   goneCount?: number;
-  diff?: TextDiff;
-  /** Hash and text of this reading, kept for the next run. */
-  reading?: { hash: string; text: string };
+  /** Facts added and removed, for a page that changed. */
+  diff?: FactsDiff;
+  /** The page moved in wording only: same facts, different text. */
+  textOnly?: boolean;
+  /** Hash and facts of this reading, kept for the next run. */
+  reading?: { hash: string; facts: string[] };
 }
 
-export type PageReading = { ok: true; text: string } | Failure;
+/** `document` is the fingerprint of a page that is not HTML (a PDF), whose text says nothing. */
+export type PageReading = { ok: true; text: string; document?: string } | Failure;
