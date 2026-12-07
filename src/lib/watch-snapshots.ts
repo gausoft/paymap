@@ -30,6 +30,8 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
       hash: reading.hash,
       extractor: EXTRACTOR_VERSION,
       facts: reading.facts,
+      ...(reading.validators?.etag === undefined ? {} : { etag: reading.validators.etag }),
+      ...(reading.validators?.last_modified === undefined ? {} : { last_modified: reading.validators.last_modified }),
       checked_at: today,
       changed_at: verdict === 'unchanged' && before !== undefined ? before.changed_at : today,
     },

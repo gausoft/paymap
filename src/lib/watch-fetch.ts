@@ -5,40 +5,64 @@ import { fail, failureForStatus, isChallengeBody, isChallengeHeader, MAX_READABL
 import { resolvesToPublicAddress } from './watch-dns';
 import { isAllowedByRobots } from './watch-robots';
 import { isPublicHttpsUrl } from './watch-url';
-import type { Failure, PageReading } from './watch-types';
+import type { Failure, PageReading, Validators } from './watch-types';
 
 const USER_AGENT = 'PayMapSourceWatch/0.1 (read-only check of cited pages)';
 const TIMEOUT_MS = 20_000;
 const MAX_REDIRECTS = 5;
 const MAX_BYTES = 5_000_000;
+const MAX_VALIDATOR_CHARS = 200;
 
 /** Robots.txt verdicts per origin, so a site is asked once per run. `undefined` means "everything is off limits". */
 const robotsCache = new Map<string, string | undefined>();
 
-/** Reads a cited page: robots.txt, then the page, then its readable text. Never throws. */
-export async function readPage(url: string): Promise<PageReading> {
+/**
+ * Reads a cited page: robots.txt, then the page, then its readable text. Never throws.
+ * With validators from an earlier reading the request is conditional, and a 304 means "not modified".
+ */
+export async function readPage(url: string, validators: Validators = {}): Promise<PageReading> {
   try {
     const start = new URL(url);
 
     if (!isPublicHttpsUrl(start)) return fail('error', 'not a public https address');
 
-    const followed = await followRedirects(start);
+    const followed = await followRedirects(start, validators);
 
     if (!('response' in followed)) return followed;
 
     const { response } = followed;
 
     if (isChallengeHeader(response.headers)) return fail('blocked', 'bot-protection challenge (header)');
+    if (response.status === 304) return { ok: true, notModified: true };
     if (!response.ok) return failureForStatus(response.status);
 
     const body = await readCapped(response);
 
     if (body === undefined) return fail('error', 'page larger than the size limit');
 
-    return toReading(body, response.headers.get('content-type') ?? '');
+    return withValidators(toReading(body, response.headers.get('content-type') ?? ''), response.headers);
   } catch (error) {
     return fail('error', describeError(error));
   }
+}
+
+/** Asks the server to answer 304 when the page is the one recorded. */
+function conditionalHeaders(validators: Validators): Record<string, string> {
+  return {
+    ...(validators.etag === undefined ? {} : { 'if-none-match': validators.etag }),
+    ...(validators.last_modified === undefined ? {} : { 'if-modified-since': validators.last_modified }),
+  };
+}
+
+/** Remembers what the server said about this version, for the next conditional request. */
+function withValidators(reading: PageReading, headers: Headers): PageReading {
+  if (!reading.ok || !('text' in reading)) return reading;
+
+  const etag = headers.get('etag')?.slice(0, MAX_VALIDATOR_CHARS);
+  const lastModified = headers.get('last-modified')?.slice(0, MAX_VALIDATOR_CHARS);
+  const validators: Validators = { ...(etag ? { etag } : {}), ...(lastModified ? { last_modified: lastModified } : {}) };
+
+  return Object.keys(validators).length === 0 ? reading : { ...reading, validators };
 }
 
 /** HTML becomes readable text; any other document is tracked by the fingerprint of its bytes. */
@@ -78,7 +102,7 @@ function charsetOf(contentType: string): string {
 }
 
 /** Follows redirects by hand: every hop is public https and allowed by that site's robots.txt. */
-async function followRedirects(start: URL): Promise<{ response: Response } | Failure> {
+async function followRedirects(start: URL, validators: Validators): Promise<{ response: Response } | Failure> {
   let current = start;
 
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
@@ -86,7 +110,7 @@ async function followRedirects(start: URL): Promise<{ response: Response } | Fai
     if (!(await robotsAllows(current))) return fail('robots', `disallowed by robots.txt (${current.host})`);
 
     const response = await fetch(current, {
-      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf' },
+      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf', ...conditionalHeaders(validators) },
       redirect: 'manual',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });

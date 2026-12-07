@@ -18,6 +18,9 @@ export interface PageSnapshot {
   facts?: string[];
   checked_at: string;
   changed_at: string;
+  /** Cache validators the server sent with the last full answer, sent back to ask "has it moved?". */
+  etag?: string;
+  last_modified?: string;
   /** Consecutive readings that said the page is gone (404 or 410). Absent when the last reading was not "gone". */
   gone_count?: number;
 }
@@ -52,8 +55,20 @@ export interface Finding {
   /** The page moved in wording only: same facts, different text. */
   textOnly?: boolean;
   /** Hash and facts of this reading, kept for the next run. */
-  reading?: { hash: string; facts: string[] };
+  reading?: { hash: string; facts: string[]; validators?: Validators };
+}
+
+/** What a server said about the version of a page it served. */
+export interface Validators {
+  etag?: string;
+  last_modified?: string;
+}
+
+/** The server answered 304: the page is the one recorded. */
+export interface NotModified {
+  ok: true;
+  notModified: true;
 }
 
 /** `document` is the fingerprint of a page that is not HTML (a PDF), whose text says nothing. */
-export type PageReading = { ok: true; text: string; document?: string } | Failure;
+export type PageReading = { ok: true; text: string; document?: string; validators?: Validators } | NotModified | Failure;

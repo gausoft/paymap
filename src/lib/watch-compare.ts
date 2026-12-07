@@ -13,8 +13,13 @@ const DOCUMENT_FACT_CHARS = 16;
  */
 export function compareReading(page: WatchedPage, reading: PageReading, previous: PageSnapshot | undefined, extract: FactExtractor): Finding {
   if (!reading.ok) return unreadable(page, reading, previous);
+  if ('notModified' in reading) return notModified(page, previous);
 
-  const fresh = { hash: hashText(reading.text), facts: factsOf(reading, extract) };
+  const fresh = {
+    hash: hashText(reading.text),
+    facts: factsOf(reading, extract),
+    ...(reading.validators === undefined ? {} : { validators: reading.validators }),
+  };
 
   if (previous?.facts === undefined || (previous.extractor ?? 0) !== EXTRACTOR_VERSION) {
     return { page, verdict: 'baseline', reading: fresh };
@@ -29,7 +34,7 @@ export function compareReading(page: WatchedPage, reading: PageReading, previous
   return { page, verdict: 'changed', diff, reading: fresh };
 }
 
-function factsOf(reading: Extract<PageReading, { ok: true }>, extract: FactExtractor): string[] {
+function factsOf(reading: Extract<PageReading, { text: string }>, extract: FactExtractor): string[] {
   if (reading.document === undefined) return extract(reading.text);
 
   return [`document ${reading.document.slice(0, DOCUMENT_FACT_CHARS)}`];
@@ -42,4 +47,13 @@ function unreadable(page: WatchedPage, reading: Failure, previous: PageSnapshot 
   if (reading.kind !== 'gone') return finding;
 
   return { ...finding, goneCount: (previous?.gone_count ?? 0) + 1 };
+}
+
+/** A 304 is only asked for when the snapshot is current, so it means "same facts, same text". */
+function notModified(page: WatchedPage, previous: PageSnapshot | undefined): Finding {
+  if (previous?.facts === undefined) return { page, verdict: 'unreadable', failure: 'error', reason: 'HTTP 304 without a recorded reading' };
+
+  const validators = { ...(previous.etag === undefined ? {} : { etag: previous.etag }), ...(previous.last_modified === undefined ? {} : { last_modified: previous.last_modified }) };
+
+  return { page, verdict: 'unchanged', textOnly: false, reading: { hash: previous.hash, facts: previous.facts, validators } };
 }
