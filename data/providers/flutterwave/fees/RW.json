@@ -1,0 +1,45 @@
+[
+  {
+    "country": "RW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-rw"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "vat_included": false,
+    "note": "Wallets and mobile money.",
+    "source": "pricing-rw"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-rw"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "RWF"},
+    "vat_included": false,
+    "source": "pricing-rw"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 500, "currency": "RWF"},
+    "vat_included": false,
+    "source": "pricing-rw"
+  }
+]

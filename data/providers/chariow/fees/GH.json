@@ -1,0 +1,47 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated."
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated."
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "vodafone-cash"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated."
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated."
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated."
+  }
+]

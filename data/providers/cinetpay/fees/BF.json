@@ -1,0 +1,47 @@
+[
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "Published rate",
+    "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  }
+]

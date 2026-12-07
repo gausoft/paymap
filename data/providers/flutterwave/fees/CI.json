@@ -1,0 +1,61 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.5,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "payer": "configurable",
+    "note": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate. Settlement delay differs between pages (observed 2026-11-28): the pricing page FAQ says the next day for local payments; the help article https://flutterwave.com/ci/support/payments/settlement-in-different-currencies says 1 to 5 business days."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "note": "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.",
+    "source": "pricing-ci",
+    "payer": "configurable"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "payer": "configurable",
+    "note": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "XOF"},
+    "vat_included": false,
+    "note": "Transfers from XOF 1 to XOF 49.9 million. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 4000, "currency": "XOF"},
+    "vat_included": false,
+    "note": "Transfers from XOF 50 million and above. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "note": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant."
+  }
+]

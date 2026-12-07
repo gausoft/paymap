@@ -1,0 +1,45 @@
+[
+  {
+    "country": "CM",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "note": "Wallets and mobile money.",
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "XAF"},
+    "vat_included": false,
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "source": "pricing-cm"
+  }
+]

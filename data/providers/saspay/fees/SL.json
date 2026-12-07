@@ -1,0 +1,19 @@
+[
+  {
+    "country": "SL",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3.3,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  }
+]

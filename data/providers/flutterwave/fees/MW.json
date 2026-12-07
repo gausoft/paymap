@@ -1,0 +1,36 @@
+[
+  {
+    "country": "MW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-mw"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-mw"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "MWK"},
+    "vat_included": false,
+    "source": "pricing-mw"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 3,
+    "vat_included": false,
+    "source": "pricing-mw"
+  }
+]

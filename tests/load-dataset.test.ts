@@ -123,6 +123,25 @@ describe('loadDataset', () => {
       expect(issues).toEqual([{ file: 'data/providers/acme-pay/fr.json', path: 'Hello', message: 'The French text must be a non-empty string' }]);
     });
 
+    it('puts the fee files of the fees folder, one per country, back into the sheet', () => {
+      const row = (country: string): object => ({ country, method: { kind: 'card' }, direction: 'collection', percent: 1, payer: 'merchant', source: 'pricing' });
+      const { dataset } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fees/SN.json': [row('SN')], 'fees/CI.json': [row('CI')] }));
+
+      expect(dataset.providers[0]?.provider.fees.map((fee) => fee.country)).toEqual(['CI', 'SN']);
+    });
+
+    it('reports fees written both in fees.json and in the fees folder', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fees.json': [], 'fees/CI.json': [] }));
+
+      expect(issues.map((issue) => issue.message)).toContain('The fees are written twice: in "fees.json" and in the "fees" folder');
+    });
+
+    it('reports a file of the fees folder that is not named after a country', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fees/ivory-coast.json': [] }));
+
+      expect(issues.map((issue) => issue.file)).toEqual(['data/providers/acme-pay/fees/ivory-coast.json']);
+    });
+
     it('reports a missing sheet.json', () => {
       expect(loadDataset(folder({ 'sources.json': {} })).issues).toEqual([{ file: 'data/providers/acme-pay', path: '', message: 'Missing "sheet.json"' }]);
     });

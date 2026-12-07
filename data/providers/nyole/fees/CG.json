@@ -1,0 +1,26 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  }
+]

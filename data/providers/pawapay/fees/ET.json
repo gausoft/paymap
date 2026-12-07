@@ -1,0 +1,42 @@
+[
+  {
+    "country": "ET",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "ET",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "ET",
+    "method": {"kind": "mobile_money", "brand": "telebirr"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "ET",
+    "method": {"kind": "mobile_money", "brand": "telebirr"},
+    "direction": "payout",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  }
+]

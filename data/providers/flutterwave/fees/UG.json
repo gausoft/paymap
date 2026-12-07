@@ -1,0 +1,55 @@
+[
+  {
+    "country": "UG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-ug"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "vat_included": false,
+    "note": "Wallets and mobile money.",
+    "source": "pricing-ug"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-ug"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 5000, "currency": "UGX"},
+    "vat_included": false,
+    "source": "pricing-ug"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 1000, "currency": "UGX"},
+    "vat_included": false,
+    "note": "Transfers below UGX 125,000.",
+    "source": "pricing-ug"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.2,
+    "vat_included": false,
+    "note": "Transfers from UGX 125,000 and above.",
+    "source": "pricing-ug"
+  }
+]
