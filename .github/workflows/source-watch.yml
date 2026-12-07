@@ -1,0 +1,153 @@
+name: Source watch
+
+# Twice a week, off the top of the hour. Also runnable by hand from the Actions tab.
+# This repository is public: logs, summaries and artifacts are public, so no page name is ever printed.
+on:
+  schedule:
+    - cron: '17 6 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-watch
+  cancel-in-progress: false
+
+jobs:
+  # Runs repository code and reads third-party pages. It has no write access and no token on disk.
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.counts.outputs.changed }}
+      blind: ${{ steps.counts.outputs.blind }}
+      state_sha: ${{ steps.restore.outputs.state_sha }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      # Last hashes live on their own branch because `main` only accepts reviewed pull requests.
+      # Only "branch absent" (exit 2) means first run; any other failure stops the job.
+      - name: Restore previous hashes
+        id: restore
+        run: |
+          set +e
+          git ls-remote --exit-code --heads origin watch-state > /dev/null
+          code=$?
+          set -e
+          case "$code" in
+            0)
+              git fetch --depth 1 origin watch-state
+              git show FETCH_HEAD:snapshots.json > data/watch/snapshots.json
+              echo "state_sha=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+              ;;
+            2)
+              echo 'No watch-state branch yet: first run, starting from the hashes committed on main.'
+              echo 'state_sha=' >> "$GITHUB_OUTPUT"
+              ;;
+            *)
+              echo "git ls-remote failed with code $code"
+              exit 1
+              ;;
+          esac
+
+      # The script writes one URL per page on its streams, so they are discarded. Its exit code says enough.
+      - name: Read the cited pages
+        run: |
+          rm -rf .cache/watch
+          set +e
+          npm run watch:sources > /dev/null 2>&1
+          echo "watch exit code: $?"
+
+      - name: Count what moved
+        id: counts
+        env:
+          REPORT: .cache/watch/last-report.md
+        run: |
+          if [ ! -s "$REPORT" ]; then
+            echo 'The watch produced no report: it failed before reading the pages.'
+            exit 1
+          fi
+          line=$(sed -n '3p' "$REPORT")
+          count() { echo "$line" | sed -n "s/.*$1: \([0-9]*\).*/\1/p" | head -n 1; }
+          changed=$(echo "$line" | sed -n 's/^changed: \([0-9]*\).*/\1/p')
+          unreadable=$(count unreadable)
+          baseline=$(count baseline)
+          unchanged=$(count unchanged)
+          total=$((changed + unreadable + baseline + unchanged))
+          # A watch that cannot read most pages is blind, which is worse than "nothing changed".
+          blind=false
+          if [ "$total" -gt 0 ] && [ $((unreadable * 100)) -gt $((total * 40)) ]; then blind=true; fi
+          echo "changed: $changed, unreadable: $unreadable, baseline: $baseline, unchanged: $unchanged, blind: $blind"
+          {
+            echo "changed=$changed"
+            echo "blind=$blind"
+          } >> "$GITHUB_OUTPUT"
+
+      # Hashes only, never page text. They are already public in data/watch/snapshots.json.
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: hashes
+          path: data/watch/snapshots.json
+          retention-days: 1
+
+  # Only job with write access. It runs no repository code and no npm: it moves one JSON file.
+  keep:
+    needs: watch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: hashes
+
+      - name: Keep the new hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          STATE_SHA: ${{ needs.watch.outputs.state_sha }}
+        run: |
+          [ "$(jq 'length' snapshots.json)" -gt 0 ] || { echo 'Empty hashes file, refusing to keep it.'; exit 1; }
+          git init -q -b watch-state
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add snapshots.json
+          git commit -q -m "chore: source watch hashes $(date -u +%F)"
+          [ "$(git ls-tree -r --name-only HEAD | wc -l)" -eq 1 ] || { echo 'The commit must hold exactly one file.'; exit 1; }
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c "http.extraheader=AUTHORIZATION: basic $auth" push \
+            --force-with-lease="watch-state:$STATE_SHA" \
+            "https://github.com/$REPOSITORY.git" HEAD:watch-state
+
+  # A red run is the alert: GitHub emails the account that last edited the schedule, per its Actions notification settings.
+  alert:
+    needs: [watch, keep]
+    if: always() && (needs.watch.result != 'success' || needs.watch.outputs.changed != '0' || needs.watch.outputs.blind == 'true' || needs.keep.result != 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say what is wrong
+        env:
+          WATCH: ${{ needs.watch.result }}
+          KEEP: ${{ needs.keep.result }}
+          CHANGED: ${{ needs.watch.outputs.changed }}
+          BLIND: ${{ needs.watch.outputs.blind }}
+        run: |
+          [ "$WATCH" = success ] || echo "The watch itself failed (result: $WATCH)."
+          [ "$KEEP" = success ] || echo "Keeping the hashes failed (result: $KEEP)."
+          [ "$BLIND" != true ] || echo 'More than 40% of cited pages could not be read: the watch is blind, not quiet.'
+          if [ -n "$CHANGED" ] && [ "$CHANGED" != 0 ]; then
+            echo "$CHANGED cited page(s) changed."
+          fi
+          echo "To see which: git fetch origin watch-state, then git show FETCH_HEAD:snapshots.json > data/watch/snapshots.json, then npm run watch:sources."
+          exit 1
