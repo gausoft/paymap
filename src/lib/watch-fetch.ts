@@ -1,10 +1,11 @@
 import { createHash } from 'node:crypto';
 
-import { extractText, MIN_READABLE_CHARS } from './watch-extract';
+import { extractText } from './watch-extract';
+import { fail, failureForStatus, isChallengeBody, isChallengeHeader, MIN_READABLE_CHARS } from './watch-failure';
 import { resolvesToPublicAddress } from './watch-dns';
 import { isAllowedByRobots } from './watch-robots';
 import { isPublicHttpsUrl } from './watch-url';
-import type { PageReading } from './watch-types';
+import type { Failure, PageReading } from './watch-types';
 
 const USER_AGENT = 'PayMapSourceWatch/0.1 (read-only check of cited pages)';
 const TIMEOUT_MS = 20_000;
@@ -19,20 +20,24 @@ export async function readPage(url: string): Promise<PageReading> {
   try {
     const start = new URL(url);
 
-    if (!isPublicHttpsUrl(start)) return { ok: false, reason: 'not a public https address' };
+    if (!isPublicHttpsUrl(start)) return fail('error', 'not a public https address');
 
     const followed = await followRedirects(start);
 
-    if ('reason' in followed) return { ok: false, reason: followed.reason };
-    if (!followed.response.ok) return { ok: false, reason: `HTTP ${followed.response.status}` };
+    if (!('response' in followed)) return followed;
 
-    const body = await readCapped(followed.response);
+    const { response } = followed;
 
-    if (body === undefined) return { ok: false, reason: 'page larger than the size limit' };
+    if (isChallengeHeader(response.headers)) return fail('blocked', 'bot-protection challenge (header)');
+    if (!response.ok) return failureForStatus(response.status);
 
-    return toReading(body, followed.response.headers.get('content-type') ?? '');
+    const body = await readCapped(response);
+
+    if (body === undefined) return fail('error', 'page larger than the size limit');
+
+    return toReading(body, response.headers.get('content-type') ?? '');
   } catch (error) {
-    return { ok: false, reason: describeError(error) };
+    return fail('error', describeError(error));
   }
 }
 
@@ -46,10 +51,13 @@ function toReading(body: Uint8Array, contentType: string): PageReading {
     return { ok: true, text: `binary document (${type}), ${body.length} bytes, sha256 ${fingerprint}` };
   }
 
-  const text = extractText(new TextDecoder(charsetOf(contentType)).decode(body));
+  const html = new TextDecoder(charsetOf(contentType)).decode(body);
+  const text = extractText(html);
+
+  if (isChallengeBody(html, text)) return fail('blocked', 'bot-protection challenge page');
 
   if (text.length < MIN_READABLE_CHARS) {
-    return { ok: false, reason: 'almost no readable text: the page is probably rendered by script' };
+    return fail('needs-script', 'almost no readable text: the page is probably rendered by script');
   }
 
   return { ok: true, text };
@@ -68,12 +76,12 @@ function charsetOf(contentType: string): string {
 }
 
 /** Follows redirects by hand: every hop is public https and allowed by that site's robots.txt. */
-async function followRedirects(start: URL): Promise<{ response: Response } | { reason: string }> {
+async function followRedirects(start: URL): Promise<{ response: Response } | Failure> {
   let current = start;
 
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
-    if (!(await resolvesToPublicAddress(current.hostname))) return { reason: 'host resolves to a non-public address' };
-    if (!(await robotsAllows(current))) return { reason: `blocked by robots.txt (${current.host})` };
+    if (!(await resolvesToPublicAddress(current.hostname))) return fail('error', 'host resolves to a non-public address');
+    if (!(await robotsAllows(current))) return fail('robots', `disallowed by robots.txt (${current.host})`);
 
     const response = await fetch(current, {
       headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf' },
@@ -86,10 +94,10 @@ async function followRedirects(start: URL): Promise<{ response: Response } | { r
 
     current = new URL(location, current);
 
-    if (!isPublicHttpsUrl(current)) return { reason: 'redirected to a non-public address' };
+    if (!isPublicHttpsUrl(current)) return fail('error', 'redirected to a non-public address');
   }
 
-  return { reason: 'too many redirects' };
+  return fail('error', 'too many redirects');
 }
 
 /** Body bytes, or undefined when larger than the limit. */

@@ -60,9 +60,9 @@ describe('compareReading', () => {
   });
 
   it('keeps an unreadable page apart from a changed one', () => {
-    const finding = compareReading(page, { ok: false, reason: 'HTTP 404' }, snapshot, body);
+    const finding = compareReading(page, { ok: false, kind: 'error', reason: 'HTTP 500' }, snapshot, body);
 
-    expect(finding).toMatchObject({ verdict: 'unreadable', reason: 'HTTP 404' });
+    expect(finding).toMatchObject({ verdict: 'unreadable', failure: 'error', reason: 'HTTP 500' });
   });
 });
 

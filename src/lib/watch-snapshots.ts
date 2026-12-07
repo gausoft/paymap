@@ -31,7 +31,7 @@ export function loadCachedText(root: string, url: string, hash: string | undefin
 export function saveReading(root: string, previous: SnapshotFile, finding: Finding, today: string): SnapshotFile {
   const { page, verdict, reading } = finding;
 
-  if (reading === undefined) return previous;
+  if (reading === undefined) return recordFailure(root, previous, finding);
 
   const before = previous[page.url];
   const next: SnapshotFile = {
@@ -44,6 +44,20 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
   };
 
   writeAtomically(cachePath(root, page.url, reading.hash), reading.text);
+  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
+
+  return next;
+}
+
+/** A failed reading never touches the hash; it only keeps count of consecutive "gone" readings. */
+function recordFailure(root: string, previous: SnapshotFile, { page, goneCount }: Finding): SnapshotFile {
+  const before = previous[page.url];
+
+  if (before === undefined || before.gone_count === goneCount) return previous;
+
+  const { gone_count: _dropped, ...kept } = before;
+  const next: SnapshotFile = { ...previous, [page.url]: goneCount === undefined ? kept : { ...kept, gone_count: goneCount } };
+
   writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
 
   return next;

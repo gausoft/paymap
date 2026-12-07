@@ -1,38 +1,68 @@
-import type { Finding, Verdict } from './watch-types';
+import type { FailureKind, Finding, Verdict } from './watch-types';
 
-const ORDER: Verdict[] = ['changed', 'unreadable', 'baseline', 'unchanged'];
+/** Minimum consecutive "gone" readings before a page is reported as gone. */
+export const GONE_CONFIRMATIONS = 2;
+
+const VERDICTS: Verdict[] = ['changed', 'unreadable', 'baseline', 'unchanged'];
+const FAILURES: FailureKind[] = ['blocked', 'gone', 'robots', 'needs-script', 'error'];
 const MAX_LINES = 5;
 const MAX_WIDTH = 160;
 
-/** Markdown report: what moved first, then what could not be read, then the rest. */
+/**
+ * Markdown report. Line 3 is a contract with the source-watch workflow, which parses it with sed:
+ * `changed: N · unreadable: N · baseline: N · unchanged: N`. Unreadable is the sum of every state in which
+ * the page was not read, so the "blind" alert keeps working; the detail goes on line 4.
+ */
 export function renderReport(findings: Finding[], today: string): string {
-  const counts = ORDER.map((verdict) => `${verdict}: ${findings.filter((f) => f.verdict === verdict).length}`);
-  const lines = [`# Source watch, ${today}`, '', counts.join(' · '), ''];
+  const counts = VERDICTS.map((verdict) => `${verdict}: ${findings.filter((f) => f.verdict === verdict).length}`);
+  const detail = unreadableDetail(findings);
+  const lines = [`# Source watch, ${today}`, '', counts.join(' · '), ...(detail === '' ? [] : [detail]), ''];
 
-  for (const verdict of ORDER) {
-    const group = findings.filter((finding) => finding.verdict === verdict);
+  lines.push(...section('changed', findings.filter((f) => f.verdict === 'changed')));
 
-    if (group.length === 0) continue;
+  for (const kind of FAILURES) {
+    const group = findings.filter((f) => f.verdict === 'unreadable' && f.failure === kind && isReported(f));
 
-    lines.push(`## ${verdict}`, '');
-
-    for (const finding of group) lines.push(...renderFinding(finding));
+    lines.push(...section(`unreadable: ${kind}`, group));
   }
+
+  lines.push(...section('baseline', findings.filter((f) => f.verdict === 'baseline')));
+  lines.push(...section('unchanged', findings.filter((f) => f.verdict === 'unchanged')));
 
   return `${lines.join('\n')}\n`;
 }
 
-function renderFinding({ page, verdict, reason, diff }: Finding): string[] {
+/** A page seen gone once is not reported yet: it may be a deploy in progress. */
+function isReported(finding: Finding): boolean {
+  return finding.failure !== 'gone' || (finding.goneCount ?? 0) >= GONE_CONFIRMATIONS;
+}
+
+function unreadableDetail(findings: Finding[]): string {
+  const failed = findings.filter((f) => f.verdict === 'unreadable');
+  const parts = FAILURES.flatMap((kind) => {
+    const group = failed.filter((f) => f.failure === kind);
+    const waiting = group.filter((f) => !isReported(f)).length;
+
+    if (group.length === 0) return [];
+
+    return [waiting > 0 ? `${kind} ${group.length} (${waiting} first sighting)` : `${kind} ${group.length}`];
+  });
+
+  return parts.length === 0 ? '' : `unreadable by cause: ${parts.join(' · ')}`;
+}
+
+function section(title: string, group: Finding[]): string[] {
+  if (group.length === 0) return [];
+
+  return [`## ${title}`, '', ...group.flatMap(renderFinding)];
+}
+
+function renderFinding({ page, reason, diff }: Finding): string[] {
   const out = [`- ${page.url}`, `  cited by ${page.cited_by.join(', ')}; last read by a maintainer ${page.observed_at}`];
 
   if (reason !== undefined) out.push(`  reason: ${reason}`);
-  if (verdict === 'changed' && diff === undefined) out.push('  no earlier text on this machine, so no line-by-line diff');
 
-  if (diff !== undefined && diff.added.length + diff.removed.length === 0) {
-    out.push('  the text moved (order or repeated lines) but no line was added or removed');
-  }
-
-  out.push(...preview('+', diff?.added ?? []), ...preview('-', diff?.removed ?? []));
+  if (diff !== undefined) out.push(...preview('+', diff.added), ...preview('-', diff.removed));
 
   return out;
 }

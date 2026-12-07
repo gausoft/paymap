@@ -26,7 +26,7 @@ describe('saveReading', () => {
     const root = mkdtempSync(join(tmpdir(), 'watch-'));
     const first = compareReading(page, { ok: true, text }, undefined, undefined);
     const saved = saveReading(root, {}, first, '2026-11-22');
-    const failed = compareReading(page, { ok: false, reason: 'HTTP 500' }, saved[page.url], text);
+    const failed = compareReading(page, { ok: false, kind: 'error', reason: 'HTTP 500' }, saved[page.url], text);
 
     expect(saveReading(root, saved, failed, '2026-11-29')).toBe(saved);
   });
