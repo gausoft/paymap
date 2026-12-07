@@ -33,6 +33,11 @@ export function readProviderFolder(ctx: LoadContext, dir: string): Record<string
       continue;
     }
 
+    if (layout.kind === 'translations') {
+      complete = isTranslationTable(ctx, `${dir}/${name}`, value.value) && complete;
+      continue;
+    }
+
     const entries = layout.kind === 'value' ? { [layout.key]: value.value } : keysOf(ctx, `${dir}/${name}`, value.value, layout.keys);
 
     if (entries === undefined) {
@@ -72,4 +77,20 @@ function keysOf(ctx: LoadContext, file: string, value: unknown, allowed: readonl
   }
 
   return stray.length === 0 ? (value as Record<string, unknown>) : undefined;
+}
+
+/** A translation file is an object of English text to non-empty French text. */
+function isTranslationTable(ctx: LoadContext, file: string, value: unknown): boolean {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+    ctx.issues.push({ file, path: '', message: 'Must be an object of English text to French text' });
+    return false;
+  }
+
+  const empty = Object.entries(value).filter(([, french]) => typeof french !== 'string' || french.trim() === '');
+
+  for (const [english] of empty) {
+    ctx.issues.push({ file, path: english, message: 'The French text must be a non-empty string' });
+  }
+
+  return empty.length === 0;
 }

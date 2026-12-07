@@ -1,0 +1,12 @@
+[
+  {
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "note": "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.",
+    "source": "merchant-terms-settlement"
+  }
+]
