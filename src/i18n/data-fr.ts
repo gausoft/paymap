@@ -992,4 +992,50 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Aucune extension e-commerce n’est publiée.",
   "Funds loaded in the PawaPay wallet before sending payouts":
     "Fonds chargés dans le portefeuille PawaPay avant d’envoyer des versements",
+  "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon.":
+    "L’API n’accepte que les paiements entre comptes Djamo ; le Mobile Money est annoncé comme « bientôt ».",
+  "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.":
+    "La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre.",
+  "The collection page says \"0 F Free QR code\" while this page prices collection by QR code at 1%. The page does not say which fee the 0 F refers to. The page does not say who pays the fee or whether tax is included.":
+    "La page encaissement affiche « 0 F, QR code gratuit » alors que cette page facture l’encaissement par QR code à 1 %. La page ne précise pas à quel frais le 0 F se rapporte. La page ne dit pas qui paie les frais ni si la taxe est incluse.",
+  "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.":
+    "L’API n’accepte que les paiements entre comptes Djamo ; le Mobile Money est annoncé comme « bientôt ». La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre.",
+  "Networks named for the payment link: Wave, Orange Money, Free Money and Djamo, read from an archived copy of 2026-06-09. Free Money has no entry in the directory yet, so it is shown as mobile money without brand. The API accepts Djamo accounts only.":
+    "Réseaux cités pour le lien de paiement : Wave, Orange Money, Free Money et Djamo, lus sur une copie archivée du 09/06/2026. Free Money n’a pas encore de fiche dans l’annuaire, il est donc affiché comme mobile money sans marque. L’API n’accepte que les comptes Djamo.",
+  "Networks named for the payment link: Wave, Orange Money, MTN, Moov and Djamo. The QR code is described as payable from the Djamo app; the page does not list networks for it. The API accepts Djamo accounts only.":
+    "Réseaux cités pour le lien de paiement : Wave, Orange Money, MTN, Moov et Djamo. Le QR code est décrit comme payable depuis l’application Djamo ; la page ne liste pas de réseaux pour lui. L’API n’accepte que les comptes Djamo.",
+  "QR code":
+    "Code QR",
+  "Payment link":
+    "Lien de paiement",
+  "API":
+    "API",
+  "API transfer, single or mass":
+    "Virement par API, unique ou de masse",
+  "The page says every payment received is credited instantly. The money stays in the business account at Djamo; no page lists a delay or a minimum to withdraw it to a bank.":
+    "La page indique que chaque paiement reçu est crédité instantanément. L’argent reste sur le compte business chez Djamo ; aucune page ne donne de délai ni de minimum pour le retirer vers une banque.",
+  "Mobile wallet company with a business account that collects payments by QR code, payment link and a REST API, credited to a Djamo balance. The API takes payments between Djamo accounts only, and is open to selected partners.":
+    "Société de portefeuille mobile avec un compte business qui encaisse par QR code, lien de paiement et une API REST, avec crédit sur un solde Djamo. L’API n’accepte que les paiements entre comptes Djamo et est ouverte à des partenaires sélectionnés.",
+  "Access is given to selected partners: staging credentials are sent after the company documents are reviewed and a contract is signed (onboarding guide). Staging and production exist for each country.":
+    "L’accès est accordé à des partenaires sélectionnés : les identifiants de test sont envoyés après examen des documents de l’entreprise et signature d’un contrat (guide d’accès). Un environnement de test et un de production existent pour chaque pays.",
+  "The documentation gives REST calls and a demo repository; no SDK is listed.":
+    "La documentation donne des appels REST et un dépôt de démonstration ; aucun SDK n’est listé.",
+  "A business account is opened online, after creating a personal Djamo account. API access is separate: a request by e-mail, documents and a signed contract; the documentation says it is given to selected partners.":
+    "Un compte business s’ouvre en ligne, après la création d’un compte Djamo personnel. L’accès à l’API est distinct : demande par e-mail, documents et contrat signé ; la documentation indique qu’il est accordé à des partenaires sélectionnés.",
+  "Sole proprietors are accepted next to registered companies, NGOs and associations. The legal representative must be present at sign-up.":
+    "Les entrepreneurs individuels sont acceptés avec les sociétés immatriculées, les ONG et les associations. Le représentant légal doit être présent à l’inscription.",
+  "Company registration certificate (RCCM)":
+    "Certificat d’immatriculation de l’entreprise (RCCM)",
+  "Tax registration certificate (DFE)":
+    "Attestation d’immatriculation fiscale (DFE)",
+  "Proof of address dated within the last 6 months":
+    "Justificatif de domicile de moins de 6 mois",
+  "\"Verified within 24h\" for the account; the API onboarding guide says the team replies within one business day.":
+    "« Vérifié sous 24 h » pour le compte ; le guide d’accès à l’API indique une réponse de l’équipe sous un jour ouvré.",
+  "Collected money is credited to the business account at Djamo.":
+    "L’argent encaissé est crédité sur le compte business chez Djamo.",
+  "Receiving limit of 200,000,000 FCFA for the API. The FAQ gives the same figure as the maximum transfer, while the API page says 5,000 to 500,000 F per transfer with a cumulative cap of 200,000,000 F.":
+    "Limite de réception de 200 000 000 FCFA pour l’API. La FAQ donne le même chiffre comme maximum de virement, alors que la page de l’API indique de 5 000 à 500 000 F par virement avec un plafond cumulé de 200 000 000 F.",
+  "No e-commerce plugin is listed on the site or in the documentation.":
+    "Aucun plugin e-commerce n’est listé sur le site ni dans la documentation.",
 };
