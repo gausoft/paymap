@@ -1,0 +1,82 @@
+name: Source watch
+
+# Twice a week, off the top of the hour. Also runnable by hand from the Actions tab.
+on:
+  schedule:
+    - cron: '17 6 * * 1,4'
+  workflow_dispatch:
+
+# Only this job writes, and only to the `watch-state` branch (hashes, never page text).
+permissions:
+  contents: write
+
+concurrency:
+  group: source-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Last hashes, kept on their own branch because `main` only accepts reviewed pull requests.
+      - name: Restore previous hashes
+        run: |
+          if git ls-remote --exit-code --heads origin watch-state >/dev/null 2>&1; then
+            git fetch --depth 1 origin watch-state
+            git show FETCH_HEAD:snapshots.json > data/watch/snapshots.json
+          fi
+
+      # Page text stays in the runner cache, never committed: it belongs to the sites we read.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/watch
+          key: watch-text-${{ github.run_id }}
+          restore-keys: watch-text-
+
+      # The report names pages, so it is never printed: this repository, its logs and its artifacts are public.
+      - name: Read the cited pages
+        run: |
+          rm -f .cache/watch/last-report.md
+          find .cache/watch -type f -mtime +30 -delete 2> /dev/null || true
+          npm run watch:sources > /dev/null 2> /dev/null || true
+
+      - name: Count what moved
+        id: counts
+        run: |
+          if [ ! -s .cache/watch/last-report.md ]; then
+            echo 'The watch produced no report: it failed before reading the pages.'
+            exit 1
+          fi
+          line=$(sed -n '3p' .cache/watch/last-report.md)
+          echo "$line"
+          echo "changed=$(echo "$line" | sed -n 's/^changed: \([0-9]*\).*/\1/p')" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the new hashes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          dir=$(mktemp -d)
+          cp data/watch/snapshots.json "$dir/snapshots.json"
+          git checkout --orphan watch-state-next
+          git rm -rf -q --cached . > /dev/null 2>&1 || true
+          cp "$dir/snapshots.json" snapshots.json
+          git add snapshots.json
+          git commit -q -m "chore: source watch hashes $(date -u +%F)"
+          git push --force origin HEAD:watch-state
+
+      # A red run is the alert: GitHub emails the account owner. Details come from running the command locally.
+      - name: Alert when a cited page changed
+        if: steps.counts.outputs.changed != '0'
+        run: |
+          echo "${{ steps.counts.outputs.changed }} cited page(s) changed. Run 'npm run watch:sources' locally for the list."
+          exit 1
