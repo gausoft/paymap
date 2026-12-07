@@ -1,0 +1,24 @@
+[
+  {
+    "country": "GN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 6,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "plan": "PaiementPro",
+    "plan_is_processor": true,
+    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
+    "source": "pricing"
+  },
+  {
+    "country": "GN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 6,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "plan": "CinetPay",
+    "plan_is_processor": true,
+    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
+    "source": "pricing"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "starting_rate": true,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 501 KSH; 10 KSH + 1% below 1,001 KSH; 15 KSH + 1% below 1,501 KSH; 20 KSH + 1% below 2,501 KSH; 25 KSH + 1% below 3,501 KSH; 34 KSH + 1% below 5,001 KSH; 42 KSH + 1% below 7,501 KSH; 48 KSH + 1% below 10,001 KSH; 57 KSH + 1% below 15,001 KSH; 62 KSH + 1% below 20,001 KSH; 67 KSH + 1% below 25,001 KSH; 72 KSH + 1% below 30,001 KSH; 83 KSH + 1% below 35,001 KSH; 99 KSH + 1% below 40,001 KSH; 103 KSH + 1% below 45,001 KSH; 108 KSH + 1% below 150,001 KSH."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1,
+    "starting_rate": true,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 1,501 KSH; 9 KSH + 1% below 5,001 KSH; 11 KSH + 1% below 20,001 KSH; 13 KSH + 1% below 150,000 KSH."
+  }
+]

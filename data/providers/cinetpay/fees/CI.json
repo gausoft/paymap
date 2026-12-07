@@ -1,0 +1,83 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Published rate",
+    "note": "Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "Published rate",
+    "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "plan": "Published rate",
+    "note": "Mass Payout table.",
+    "source": "pricing"
+  }
+]

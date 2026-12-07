@@ -1,0 +1,42 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 4,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 4,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+  }
+]

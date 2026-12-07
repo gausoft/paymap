@@ -1,0 +1,74 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.9,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1.5,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": "Mastercard, Visa and American Express cards.",
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.8,
+    "note": "USD transactions, via Mastercard, Visa and American Express cards.",
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "percent": 3.8,
+    "note": "USD transactions.",
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 20, "currency": "KES"},
+    "note": "Per successful transfer, band KES 10 to KES 1,500.",
+    "source": "transfers"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 40, "currency": "KES"},
+    "note": "Per successful transfer, band KES 1,501 to KES 20,000.",
+    "source": "transfers"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 60, "currency": "KES"},
+    "note": "Per successful transfer, band above KES 20,001.",
+    "source": "transfers"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": "TPE",
+    "restricted_to": "in_person",
+    "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 1.8,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": "TPE",
+    "restricted_to": "in_person",
+    "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.3,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": "TPE",
+    "restricted_to": "in_person",
+    "note": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.3,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": "Appli mobile",
+    "restricted_to": "merchant_app",
+    "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 2.1,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": "Appli mobile",
+    "restricted_to": "merchant_app",
+    "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": "Appli mobile",
+    "restricted_to": "merchant_app",
+    "note": "Plan with a monthly subscription of 1,000 FCFA a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.3,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": "Integration",
+    "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 2.1,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": "Integration",
+    "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": "Integration",
+    "note": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.3,
+    "payer": "customer",
+    "note": "Default payer per the docs fee page; the merchant can ask to bear the fees.",
+    "source": "docs-fees"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 0, "currency": "XOF"},
+    "note": "Settlement to the merchant's mobile money account.",
+    "source": "faq"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 7000, "currency": "XOF"},
+    "note": "Settlement to the merchant's bank account. The docs fee page states the same amount.",
+    "source": "faq"
+  }
+]

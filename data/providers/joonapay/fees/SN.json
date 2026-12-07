@@ -1,0 +1,62 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call. Free Money, a network without its own brand entry in the directory."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly. Free Money, a network without its own brand entry in the directory."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 2.3,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
+  }
+]

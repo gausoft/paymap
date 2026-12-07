@@ -1,0 +1,39 @@
+[
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.7,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "source": "fees"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.7,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "source": "fees"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "note": "Meeza cards.",
+    "source": "fees"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "source": "fees"
+  }
+]

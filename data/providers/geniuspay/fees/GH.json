@@ -1,0 +1,13 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 4.5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "plan": "Paystack",
+    "plan_is_processor": true,
+    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.",
+    "source": "pricing"
+  }
+]

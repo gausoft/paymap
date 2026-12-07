@@ -1,0 +1,48 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.95,
+    "source": "fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.95,
+    "source": "fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.95,
+    "source": "fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 1.95,
+    "source": "fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 1, "currency": "GHS"},
+    "note": "Per successful transfer.",
+    "source": "transfers"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 8, "currency": "GHS"},
+    "note": "Per successful transfer.",
+    "source": "transfers"
+  }
+]

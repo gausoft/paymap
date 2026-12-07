@@ -1,0 +1,39 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.9,
+    "fixed": {"amount": 1, "currency": "ZAR"},
+    "vat_included": false,
+    "note": "The page states this rate for local transactions without naming the channel; EFT has its own rate.",
+    "source": "fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "EFT.",
+    "source": "fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.1,
+    "fixed": {"amount": 1, "currency": "ZAR"},
+    "vat_included": false,
+    "source": "fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 3, "currency": "ZAR"},
+    "note": "Charged per transfer, failed or successful.",
+    "source": "transfers"
+  }
+]

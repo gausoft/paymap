@@ -1,0 +1,162 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "card_origin": "local",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 4.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "card_origin": "international",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.75,
+    "plan": "Business",
+    "source": "pricing-ci",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci",
+    "restricted_to": "merchant_app"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci",
+    "restricted_to": "merchant_app"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci",
+    "restricted_to": "merchant_app"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci",
+    "restricted_to": "merchant_app"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": "NovaSend Mobile app",
+    "source": "pricing-ci"
+  }
+]

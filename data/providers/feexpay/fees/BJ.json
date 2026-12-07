@@ -1,0 +1,34 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.7,
+    "source": "pricing",
+    "note": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "pricing",
+    "note": "A separate line named SEND at 0.5% is listed without explanation."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "source": "pricing",
+    "note": "Fee for sending the balance to a mobile money account."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "source": "pricing",
+    "note": "Announced as free in every country."
+  }
+]

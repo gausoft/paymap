@@ -1,8 +1,8 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 import type { LoadContext } from './load-types';
-import { PROVIDER_PARTS, SHEET_PART } from './provider-parts';
+import { FEES_DIR, FEES_PART_FILE, PROVIDER_PARTS, SHEET_PART } from './provider-parts';
 
 /**
  * A provider sheet written as a folder, put back together as the one object the schema describes.
@@ -50,7 +50,51 @@ export function readProviderFolder(ctx: LoadContext, dir: string): Record<string
     }
   }
 
+  if (existsSync(join(ctx.root, dir, FEES_DIR))) {
+    complete = readFeesByCountry(ctx, dir, sheet) && complete;
+  }
+
   return complete ? sheet : undefined;
+}
+
+/** The fees of a sheet written as `fees/<COUNTRY>.json` files, one array of rows each, put back in country order. */
+function readFeesByCountry(ctx: LoadContext, dir: string, sheet: Record<string, unknown>): boolean {
+  const feesDir = `${dir}/${FEES_DIR}`;
+  let complete = true;
+
+  if (sheet['fees'] !== undefined) {
+    ctx.issues.push({ file: feesDir, path: '', message: `The fees are written twice: in "fees.json" and in the "${FEES_DIR}" folder` });
+    complete = false;
+  }
+
+  if (!statSync(join(ctx.root, feesDir)).isDirectory()) {
+    ctx.issues.push({ file: feesDir, path: '', message: 'Must be a folder of <COUNTRY>.json files' });
+    return false;
+  }
+
+  const rows: unknown[] = [];
+
+  for (const name of readdirSync(join(ctx.root, feesDir)).sort()) {
+    if (!FEES_PART_FILE.test(name)) {
+      ctx.issues.push({ file: `${feesDir}/${name}`, path: '', message: 'Unknown file: the fees folder holds only <COUNTRY>.json files (two capital letters)' });
+      complete = false;
+      continue;
+    }
+
+    const value = readPart(ctx, `${feesDir}/${name}`);
+
+    if (value === undefined || !Array.isArray(value.value)) {
+      if (value !== undefined) ctx.issues.push({ file: `${feesDir}/${name}`, path: '', message: 'Must be a list of fee rows' });
+      complete = false;
+      continue;
+    }
+
+    rows.push(...value.value);
+  }
+
+  sheet['fees'] = rows;
+
+  return complete;
 }
 
 /** The parsed JSON wrapped in an object, so a file holding `null` is not mistaken for a failure. */

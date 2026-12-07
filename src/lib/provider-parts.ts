@@ -23,3 +23,9 @@ export const PROVIDER_PARTS: Readonly<Record<string, PartLayout>> = {
 };
 
 export const SHEET_PART = 'sheet.json';
+
+/** A sheet with many fee rows may write them as one file per country in this folder, instead of `fees.json`. */
+export const FEES_DIR = 'fees';
+
+/** A file of the fees folder: the two capital letters of the country. */
+export const FEES_PART_FILE = /^[A-Z]{2}\.json$/;
