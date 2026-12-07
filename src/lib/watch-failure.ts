@@ -3,6 +3,9 @@ import type { Failure, FailureKind } from './watch-types';
 /** Below this many characters a page is taken as rendered by script, not readable. */
 export const MIN_READABLE_CHARS = 200;
 
+/** Readable text beyond this is not a pricing page; it is refused before any pattern runs on it. */
+export const MAX_READABLE_CHARS = 400_000;
+
 /** A challenge page is short. Longer pages are real content that may merely load a challenge script. */
 const MAX_CHALLENGE_CHARS = 1_500;
 

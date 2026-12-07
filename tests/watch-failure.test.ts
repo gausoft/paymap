@@ -85,6 +85,12 @@ describe('failure classification', () => {
     expect(await readPage('https://f.example.com/a')).toMatchObject({ ok: false, kind: 'robots' });
   });
 
+  it('refuses an oversized page as an error, not as content', async () => {
+    serve(200, `<html><body>${'<p>Fee 3 % per payment, really.</p>'.repeat(20_000)}</body></html>`);
+
+    expect(await readPage('https://h.example.com/a')).toMatchObject({ ok: false, kind: 'error' });
+  });
+
   it('classifies a network error as error', async () => {
     vi.stubGlobal('fetch', async () => {
       throw new TypeError('fetch failed');

@@ -69,3 +69,20 @@ describe('diffFacts', () => {
     expect(diffFacts(['3.5 %', 'country: Togo'], ['2.9 %', 'country: Togo'])).toEqual({ added: ['2.9 %'], removed: ['3.5 %'] });
   });
 });
+
+describe('adversarial input', () => {
+  it('finishes fast on 200 KB of digits and separators', () => {
+    const inputs = [
+      '1 '.repeat(100_000),
+      `${'1.000'.repeat(40_000)}x`,
+      `${'9'.repeat(200_000)} XOF`,
+      `${'1 000 '.repeat(33_000)}%`,
+      `${'XOF '.repeat(50_000)}`,
+    ];
+    const start = performance.now();
+
+    for (const input of inputs) extract(input);
+
+    expect(performance.now() - start).toBeLessThan(1000);
+  });
+});

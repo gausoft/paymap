@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 
 import { extractText } from './watch-extract';
-import { fail, failureForStatus, isChallengeBody, isChallengeHeader, MIN_READABLE_CHARS } from './watch-failure';
+import { fail, failureForStatus, isChallengeBody, isChallengeHeader, MAX_READABLE_CHARS, MIN_READABLE_CHARS } from './watch-failure';
 import { resolvesToPublicAddress } from './watch-dns';
 import { isAllowedByRobots } from './watch-robots';
 import { isPublicHttpsUrl } from './watch-url';
@@ -55,6 +55,8 @@ function toReading(body: Uint8Array, contentType: string): PageReading {
   const text = extractText(html);
 
   if (isChallengeBody(html, text)) return fail('blocked', 'bot-protection challenge page');
+
+  if (text.length > MAX_READABLE_CHARS) return fail('error', 'readable text larger than the limit');
 
   if (text.length < MIN_READABLE_CHARS) {
     return fail('needs-script', 'almost no readable text: the page is probably rendered by script');

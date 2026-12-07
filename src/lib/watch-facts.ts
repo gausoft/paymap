@@ -33,9 +33,13 @@ export function createFactExtractor(vocabulary: Vocabulary): FactExtractor {
     const clean = text.normalize('NFC').replaceAll('’', "'");
     const facts = new Set<string>();
 
-    for (const match of clean.matchAll(percent)) facts.add(`${plain(match[1] ?? '')} %`);
-    for (const match of clean.matchAll(suffixed)) facts.add(`${plain(match[1] ?? '')} ${currency(match[2] ?? '')}`);
-    for (const match of clean.matchAll(prefixed)) facts.add(`${plain(match[2] ?? '')} ${currency(match[1] ?? '')}`);
+    // Line by line, with bounded repetitions: a hostile page cannot make a pattern backtrack over the whole text.
+    for (const line of clean.split('\n')) {
+      for (const match of line.matchAll(percent)) facts.add(`${plain(match[1] ?? '')} %`);
+      for (const match of line.matchAll(suffixed)) facts.add(`${plain(match[1] ?? '')} ${currency(match[2] ?? '')}`);
+      for (const match of line.matchAll(prefixed)) facts.add(`${plain(match[2] ?? '')} ${currency(match[1] ?? '')}`);
+    }
+
     for (const label of namesIn(clean, names)) facts.add(label);
 
     return [...facts].sort();
