@@ -1,10 +1,16 @@
 {
-  "slug": "intasend", "name": "IntaSend", "status": "draft", "families": ["aggregator"], "website": "https://intasend.com",
+  "slug": "intasend",
+  "name": "IntaSend",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://intasend.com",
   "headquarters": {"value": "KE", "source": "headquarters"},
   "summary": "Kenya-based payment gateway accepting mobile money, cards and other methods, with payouts to mobile wallets and bank accounts.",
   "sources": {
     "headquarters": {
-      "url": "https://intasend.com", "kind": "official_page", "observed_at": "2026-10-20",
+      "url": "https://intasend.com",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
       "note": "Describes itself as a Kenyan-based payment gateway."
     }
   }

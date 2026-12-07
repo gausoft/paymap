@@ -1,90 +1,167 @@
 {
-  "slug": "passerelle", "name": "passerelle.", "status": "verified", "verified_at": "2026-12-02", "families": ["aggregator"],
-  "website": "https://passerelle.abecedaire.tg", "headquarters": {"value": "TG", "source": "terms"},
+  "slug": "passerelle",
+  "name": "passerelle.",
+  "status": "verified",
+  "verified_at": "2026-12-02",
+  "families": ["aggregator"],
+  "website": "https://passerelle.abecedaire.tg",
+  "headquarters": {"value": "TG", "source": "terms"},
   "summary": "Lome-based service: one API routes XOF mobile money and card payments to a partner aggregator, with a backup one. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. Sandbox from sign-up, signed webhooks and an MCP server. No public fees found.",
   "sources": {
     "products": {
-      "url": "https://passerelle.abecedaire.tg/produits", "kind": "official_page", "observed_at": "2026-12-02",
+      "url": "https://passerelle.abecedaire.tg/produits",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
       "note": "REST API, MCP server, merchant QR code and payment links. The QR code guide marks the QR code as coming soon."
     },
     "terms": {
-      "url": "https://passerelle.abecedaire.tg/conditions-utilisation", "kind": "official_page", "observed_at": "2026-12-02",
+      "url": "https://passerelle.abecedaire.tg/conditions-utilisation",
+      "kind": "official_page",
+      "observed_at": "2026-12-02",
       "note": "Revised 2026-09-28. Operated by Abecedaire Ent, a single-member limited company registered in Lome, Togo. Says passerelle. never holds merchant or customer funds, which move on partner aggregators' rails under a contract held by the merchant or by passerelle., depending on the setup. Fees are those shown at sign-up or in the dashboard. No availability commitment (SLA) at this stage. Production needs further information, in proportion to the volume processed. The settlements guide (docs.passerelle.abecedaire.tg/guides/settlements, read again 2026-12-03) says fees are deducted from each successful payment and the balance due is paid periodically to the merchant's chosen account, and the API reference reports that balance (https://docs.passerelle.abecedaire.tg/api/merchants-controller-get-balance, read 2026-12-03). These pages do not say on whose account the money sits before that payment. The privacy policy (https://passerelle.abecedaire.tg/confidentialite, revised 2026-09-28, read 2026-12-03) says transaction data is shared with the aggregator a given transaction is routed to, and names PaygateGlobal, MoneyFusion or KKiaPay, as the case may be. It does not say which one serves which country or method."
     },
     "docs-payments": {
-      "url": "https://docs.passerelle.abecedaire.tg/guides/payments", "kind": "official_docs", "observed_at": "2026-12-02",
+      "url": "https://docs.passerelle.abecedaire.tg/guides/payments",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
       "note": "POST /payments routes to the most suitable partner and fails over to the next. Countries TG, BJ, CI, SN, BF, GW, ML, NE; methods MOBILE_MONEY, CARD or ALL; XOF is the only currency. This guide names no partner; the API reference does (PAYGATE_GLOBAL, MONEYFUSION, KKIAPAY at https://docs.passerelle.abecedaire.tg/api/health-controller-list, read 2026-12-03). The home page also lists Guinea, outside this list. The status guide (https://docs.passerelle.abecedaire.tg/quickstart/verifier-statut, read 2026-12-03) contradicts XOF as the only currency: its example payment is in GNF for country GN, and it says the requested amount is in XOF, or GNF for a customer in Guinea-Conakry."
     },
     "docs-account": {
       "url": "https://docs.passerelle.abecedaire.tg/quickstart/creer-un-compte",
-      "kind": "official_docs", "observed_at": "2026-12-02",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
       "note": "Sign-up from the merchant dashboard with an email and a one-time code; no document until real collection starts. The account is in sandbox mode from the start."
     },
     "docs-sandbox": {
       "url": "https://docs.passerelle.abecedaire.tg/quickstart/mode-sandbox",
-      "kind": "official_docs", "observed_at": "2026-12-02",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
       "note": "Separate sandbox key; no request reaches the partner. Each payment can be resolved as succeeded, failed or expired from its page or through a simulate endpoint."
     },
     "docs-webhooks": {
       "url": "https://docs.passerelle.abecedaire.tg/quickstart/configurer-webhooks",
-      "kind": "official_docs", "observed_at": "2026-12-02",
+      "kind": "official_docs",
+      "observed_at": "2026-12-02",
       "note": "HMAC-SHA256 of the timestamp and the raw body in X-Passerelle-Signature-V2; signing can be turned off per account. Up to 3 delivery attempts."
     },
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register", "observed_at": "2026-12-02",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-02",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
     }
   },
   "coverage": [
     {
-      "country": "TG", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "TG",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "BJ", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "BJ",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "BF", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "BF",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "CI", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "CI",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "GW", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "GW",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "ML", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "ML",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "NE", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "NE",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     },
     {
-      "country": "SN", "collection": true, "methods": [{"kind": "mobile_money"}, {"kind": "card"}], "currencies": ["XOF"],
+      "country": "SN",
+      "collection": true,
+      "methods": [
+        {"kind": "mobile_money"},
+        {"kind": "card"}
+      ],
+      "currencies": ["XOF"],
       "note": "Methods are offered through partner aggregators; the docs do not say which one serves this country.",
       "source": "docs-payments"
     }
   ],
-  "not_found_in": [{"regulator": "bceao", "checked_at": "2026-12-02", "source": "umoa-ep-register-2026-08"}],
+  "not_found_in": [
+    {"regulator": "bceao", "checked_at": "2026-12-02", "source": "umoa-ep-register-2026-08"}
+  ],
   "integration": {
-    "public_docs": {"value": true, "source": "docs-payments"}, "sandbox": {"value": "self_serve", "source": "docs-sandbox"},
-    "webhook_signature": {"value": "hmac", "source": "docs-webhooks", "note": "Signing can be turned off per account."},
-    "official_sdks": {"value": [], "source": "products", "note": "Lists a REST API and an MCP server; names no SDK."},
-    "public_pricing": {"value": false, "source": "terms"}, "pricing_route": {"value": "dashboard", "source": "terms"},
+    "public_docs": {"value": true, "source": "docs-payments"},
+    "sandbox": {"value": "self_serve", "source": "docs-sandbox"},
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Signing can be turned off per account."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "products",
+      "note": "Lists a REST API and an MCP server; names no SDK."
+    },
+    "public_pricing": {"value": false, "source": "terms"},
+    "pricing_route": {"value": "dashboard", "source": "terms"},
     "docs_url": "https://docs.passerelle.abecedaire.tg"
   },
-  "onboarding": {"signup": {"value": "online", "source": "docs-account"}}
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"}
+  }
 }

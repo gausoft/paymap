@@ -4,8 +4,8 @@ import { formatJson } from '../src/lib/format-json';
 import type { JsonValue } from '../src/lib/json-types';
 
 describe('canonical JSON layout', () => {
-  it('keeps a short object on one line', () => {
-    expect(formatJson({ a: 1, b: ['x', 'y'] })).toBe('{\n  "a": 1, "b": ["x", "y"]\n}\n');
+  it('keeps a list or object of plain values on one line', () => {
+    expect(formatJson({ a: 1, b: ['x', 'y'], c: { kind: 'card' } })).toBe('{\n  "a": 1,\n  "b": ["x", "y"],\n  "c": {"kind": "card"}\n}\n');
   });
 
   it('spreads a long entry over several lines', () => {

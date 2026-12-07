@@ -1,10 +1,16 @@
 {
-  "slug": "slick-pay", "name": "Slick-Pay", "status": "draft", "families": ["aggregator"], "website": "https://slick-pay.com",
+  "slug": "slick-pay",
+  "name": "Slick-Pay",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://slick-pay.com",
   "headquarters": {"value": "DZ", "source": "headquarters"},
   "summary": "Algerian online payment service letting businesses accept local card payments.",
   "sources": {
     "headquarters": {
-      "url": "https://slick-pay.com/", "kind": "official_page", "observed_at": "2026-10-20",
+      "url": "https://slick-pay.com/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
       "note": "Address in Dely Ibrahim; registered trademark in Algeria."
     }
   }

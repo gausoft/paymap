@@ -1,5 +1,9 @@
 {
-  "slug": "stripe", "name": "Stripe", "status": "draft", "families": ["aggregator", "acquirer"], "website": "https://stripe.com",
+  "slug": "stripe",
+  "name": "Stripe",
+  "status": "draft",
+  "families": ["aggregator", "acquirer"],
+  "website": "https://stripe.com",
   "summary": "Financial infrastructure platform helping businesses accept payments, manage billing and move money online.",
   "sources": {}
 }

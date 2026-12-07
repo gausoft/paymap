@@ -1,28 +1,49 @@
 {
-  "slug": "intouch", "name": "InTouch", "status": "draft", "families": ["aggregator"], "website": "https://www.intouchgroup.net",
+  "slug": "intouch",
+  "name": "InTouch",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://www.intouchgroup.net",
   "summary": "African fintech group offering online payment, collection and disbursement services that connect merchants to mobile money and card payment methods.",
   "sources": {
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register", "observed_at": "2026-10-20",
+      "kind": "regulator_register",
+      "observed_at": "2026-10-20",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
     }
   },
   "licences": [
     {
-      "country": "BF", "regulator": "bceao", "type": "payment_institution", "number": "EP.BF.001/2025", "holder": "INTOUCH Burkina",
+      "country": "BF",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.BF.001/2025",
+      "holder": "INTOUCH Burkina",
       "source": "umoa-ep-register-2026-08"
     },
     {
-      "country": "GW", "regulator": "bceao", "type": "payment_institution", "number": "EP.GB.001/2025", "holder": "INTOUCH Guinée-Bissau",
+      "country": "GW",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.GB.001/2025",
+      "holder": "INTOUCH Guinée-Bissau",
       "source": "umoa-ep-register-2026-08"
     },
     {
-      "country": "ML", "regulator": "bceao", "type": "payment_institution", "number": "EP.ML.001/2025", "holder": "INTOUCH Mali",
+      "country": "ML",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.ML.001/2025",
+      "holder": "INTOUCH Mali",
       "source": "umoa-ep-register-2026-08"
     },
     {
-      "country": "TG", "regulator": "bceao", "type": "payment_institution", "number": "EP.TG.001/2025", "holder": "INTOUCH Togo",
+      "country": "TG",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.TG.001/2025",
+      "holder": "INTOUCH Togo",
       "source": "umoa-ep-register-2026-08"
     }
   ]

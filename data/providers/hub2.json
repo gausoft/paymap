@@ -1,5 +1,9 @@
 {
-  "slug": "hub2", "name": "HUB2", "status": "draft", "families": ["aggregator"], "website": "https://www.hub2.io",
+  "slug": "hub2",
+  "name": "HUB2",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://www.hub2.io",
   "summary": "Payment infrastructure provider offering an API to collect and disburse funds through mobile money and other local methods.",
   "sources": {}
 }

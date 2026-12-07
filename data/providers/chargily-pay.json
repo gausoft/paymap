@@ -1,5 +1,9 @@
 {
-  "slug": "chargily-pay", "name": "Chargily Pay", "status": "draft", "families": ["aggregator"], "website": "https://chargily.com",
+  "slug": "chargily-pay",
+  "name": "Chargily Pay",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://chargily.com",
   "summary": "Payment gateway accepting local cards for online payments.",
   "sources": {}
 }

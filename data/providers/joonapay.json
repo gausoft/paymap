@@ -1,85 +1,143 @@
 {
-  "slug": "joonapay", "name": "JoonaPay", "status": "verified", "verified_at": "2026-12-07", "families": ["aggregator"],
-  "website": "https://joonapay.com", "headquarters": {"value": "CI", "source": "terms"},
+  "slug": "joonapay",
+  "name": "JoonaPay",
+  "status": "verified",
+  "verified_at": "2026-12-07",
+  "families": ["aggregator"],
+  "website": "https://joonapay.com",
+  "headquarters": {"value": "CI", "source": "terms"},
   "summary": "Abidjan business finance platform. One API collects mobile money in 11 countries and pays out in 12, with refunds on mobile money, bulk payouts and e-commerce plugins; cards and international transfers are on quote. It says its BCEAO licence application is in preparation.",
   "sources": {
     "pricing": {
-      "url": "https://joonapay.com/tarifs", "kind": "official_page", "observed_at": "2026-12-07",
+      "url": "https://joonapay.com/tarifs",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
       "note": "Pricing page and its grid (file tarifs-data.js): rate per country and network, excluding VAT, in basis points. Togo, Burkina Faso, Mali, Niger and Guinea show no rate. Cards and international transfers on quote. Opening and KYB free."
     },
     "coverage": {
-      "url": "https://joonapay.com/encaissements", "kind": "official_page", "observed_at": "2026-12-07",
+      "url": "https://joonapay.com/encaissements",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
       "note": "Collection page: coverage table dated 2026-11-17 (public API catalogue), settlement delays, documents and activation delay, recurring debits, FAQ on funds and licence."
     },
     "terms": {
-      "url": "https://joonapay.com/conditions", "kind": "official_page", "observed_at": "2026-12-07",
+      "url": "https://joonapay.com/conditions",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
       "note": "Terms of use, last updated 2026-01-01: company, access reserved to registered legal entities of the UEMOA, fees billed monthly."
     },
     "start-guide": {
-      "url": "https://joonapay.com/guide-demarrage", "kind": "official_page", "observed_at": "2026-12-07",
+      "url": "https://joonapay.com/guide-demarrage",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
       "note": "Getting started guide: documents asked, and the Collection then Disbursement balances where money arrives and is withdrawn from."
     },
     "plugins": {
-      "url": "https://joonapay.com/e-commerce", "kind": "official_page", "observed_at": "2026-12-07",
+      "url": "https://joonapay.com/e-commerce",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
       "note": "E-commerce page and plugin catalogue (api/plugins): eight downloadable plugins; Wix and BigCommerce marked pending approval."
     },
     "docs": {
-      "url": "https://docs.joonapay.com/fr/introduction", "kind": "official_docs", "observed_at": "2026-12-07",
+      "url": "https://docs.joonapay.com/fr/introduction",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
       "note": "Developer documentation: public OpenAPI contract, self-serve sandbox keys, no signature on API requests outside the sandbox."
     },
     "docs-payouts": {
-      "url": "https://docs.joonapay.com/fr/guides/payouts", "kind": "official_docs", "observed_at": "2026-12-07",
+      "url": "https://docs.joonapay.com/fr/guides/payouts",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
       "note": "Payouts guide: sufficient payout balance needed, groups of at most 100, amount limits."
     },
     "docs-refunds": {
-      "url": "https://docs.joonapay.com/fr/guides/refunds", "kind": "official_docs", "observed_at": "2026-12-07",
+      "url": "https://docs.joonapay.com/fr/guides/refunds",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
       "note": "Refunds guide: a refund is a payout carrying refund_of, mobile money payments only, within 90 days, partial refunds possible."
     },
     "docs-webhooks": {
-      "url": "https://docs.joonapay.com/fr/guides/webhooks", "kind": "official_docs", "observed_at": "2026-12-07",
+      "url": "https://docs.joonapay.com/fr/guides/webhooks",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
       "note": "Webhooks guide: HMAC-SHA256 signature header, delivery id, replay from the dashboard."
     },
     "docs-onboarding": {
-      "url": "https://docs.joonapay.com/fr/onboarding/introduction", "kind": "official_docs", "observed_at": "2026-12-07",
+      "url": "https://docs.joonapay.com/fr/onboarding/introduction",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
       "note": "Sign-up and company verification steps in the dashboard."
     },
-    "status": {"url": "https://status.joonapay.com/", "kind": "official_page", "observed_at": "2026-12-07", "note": "Status page."},
+    "status": {
+      "url": "https://status.joonapay.com/",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Status page."
+    },
     "cb-umoa-register": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
-      "kind": "regulator_register", "observed_at": "2026-12-07",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-07",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. No entry for JoonaPay. The compliance page (https://joonapay.com/conformite) says the BCEAO licence application is in preparation and that flows run through a licensed credit institution and authorised e-money issuers, none named."
     },
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register", "observed_at": "2026-12-07",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-07",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for JoonaPay. The compliance page (https://joonapay.com/conformite) says the BCEAO licence application is in preparation."
     }
   },
   "coverage": [
     {
-      "country": "BF", "collection": false, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "moov-money"}, {"kind": "mobile_money", "brand": "orange-money"}],
-      "currencies": ["XOF"], "note": "Payout only on the coverage table; no rate shown.", "source": "coverage"
+      "country": "BF",
+      "collection": false,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "moov-money"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
+      "currencies": ["XOF"],
+      "note": "Payout only on the coverage table; no rate shown.",
+      "source": "coverage"
     },
     {
-      "country": "BJ", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "mtn-momo"}, {"kind": "mobile_money", "brand": "moov-money"}],
-      "currencies": ["XOF"], "source": "coverage"
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "mtn-momo"},
+        {"kind": "mobile_money", "brand": "moov-money"}
+      ],
+      "currencies": ["XOF"],
+      "source": "coverage"
     },
     {
-      "country": "CD", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "orange-money"}],
+      "country": "CD",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
       "currencies": ["CDF", "USD"],
       "note": "The currency guide lists two entries for this country, one in Congolese francs and one in US dollars.",
       "source": "coverage"
     },
     {
-      "country": "CG", "collection": true, "payout": false,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["XAF"], "source": "coverage"
+      "country": "CG",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["XAF"],
+      "source": "coverage"
     },
     {
-      "country": "CI", "collection": true, "payout": true,
+      "country": "CI",
+      "collection": true,
+      "payout": true,
       "methods": [
         {"kind": "wallet", "brand": "wave"},
         {"kind": "wallet", "brand": "djamo"},
@@ -87,29 +145,58 @@
         {"kind": "mobile_money", "brand": "mtn-momo"},
         {"kind": "mobile_money", "brand": "moov-money"}
       ],
-      "currencies": ["XOF"], "source": "coverage"
+      "currencies": ["XOF"],
+      "source": "coverage"
     },
     {
-      "country": "CM", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "mtn-momo"}, {"kind": "mobile_money", "brand": "orange-money"}],
-      "currencies": ["XAF"], "source": "coverage"
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "mtn-momo"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "coverage"
     },
     {
-      "country": "GA", "collection": true, "payout": true, "methods": [{"kind": "mobile_money", "brand": "airtel-money"}],
-      "currencies": ["XAF"], "source": "coverage"
+      "country": "GA",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "coverage"
     },
     {
-      "country": "GN", "collection": false, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "mtn-momo"}, {"kind": "mobile_money", "brand": "orange-money"}],
-      "currencies": ["GNF"], "note": "Payout only on the coverage table; no rate shown.", "source": "coverage"
+      "country": "GN",
+      "collection": false,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "mtn-momo"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
+      "currencies": ["GNF"],
+      "note": "Payout only on the coverage table; no rate shown.",
+      "source": "coverage"
     },
     {
-      "country": "ML", "collection": false, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "moov-money"}, {"kind": "mobile_money", "brand": "orange-money"}],
-      "currencies": ["XOF"], "note": "Payout only on the coverage table; no rate shown.", "source": "coverage"
+      "country": "ML",
+      "collection": false,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "moov-money"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
+      "currencies": ["XOF"],
+      "note": "Payout only on the coverage table; no rate shown.",
+      "source": "coverage"
     },
     {
-      "country": "NE", "collection": false, "payout": true,
+      "country": "NE",
+      "collection": false,
+      "payout": true,
       "methods": [
         {"kind": "mobile_money", "brand": "airtel-money"},
         {"kind": "mobile_money", "brand": "moov-money"},
@@ -120,264 +207,507 @@
       "source": "coverage"
     },
     {
-      "country": "RW", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["RWF"], "source": "coverage"
+      "country": "RW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["RWF"],
+      "source": "coverage"
     },
     {
-      "country": "SL", "collection": true, "payout": false, "methods": [{"kind": "mobile_money", "brand": "orange-money"}],
+      "country": "SL",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
       "currencies": ["SLE"],
       "note": "The catalogue lists the old code SLL; amounts are in current leones (SLE).",
       "source": "coverage"
     },
     {
-      "country": "SN", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "orange-money"}, {"kind": "wallet", "brand": "wave"}, {"kind": "mobile_money"}],
+      "country": "SN",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"},
+        {"kind": "wallet", "brand": "wave"},
+        {"kind": "mobile_money"}
+      ],
       "currencies": ["XOF"],
       "note": "Free Money, a network without its own brand entry in the directory.",
       "source": "coverage"
     },
     {
-      "country": "TG", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "mixx-by-yas"}, {"kind": "mobile_money", "brand": "moov-money"}],
+      "country": "TG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "mixx-by-yas"},
+        {"kind": "mobile_money", "brand": "moov-money"}
+      ],
       "currencies": ["XOF"],
       "note": "Collection and payout are open, with the rate shown as on request. The network named T-Money on the site is shown here under its current brand, Mixx by Yas.",
       "source": "coverage"
     },
     {
-      "country": "UG", "collection": true, "payout": false,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["UGX"], "source": "coverage"
+      "country": "UG",
+      "collection": true,
+      "payout": false,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["UGX"],
+      "source": "coverage"
     }
   ],
-  "capabilities": [{"kind": "refund", "within_days": 90, "source": "docs-refunds"}, {"kind": "bulk_payout", "source": "docs-payouts"}],
+  "capabilities": [
+    {"kind": "refund", "within_days": 90, "source": "docs-refunds"},
+    {"kind": "bulk_payout", "source": "docs-payouts"}
+  ],
   "not_found_in": [
     {"regulator": "bceao", "checked_at": "2026-12-07", "source": "cb-umoa-register"},
     {"regulator": "bceao", "checked_at": "2026-12-07", "source": "umoa-ep-register-2026-08"}
   ],
   "fees": [
     {
-      "country": "BJ", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 2.75,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "BJ",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 2.75,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "BJ", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "payout", "percent": 2, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "BJ",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "payout",
+      "percent": 2,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "BJ", "method": {"kind": "mobile_money", "brand": "moov-money"}, "direction": "collection", "percent": 2.75,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "BJ",
+      "method": {"kind": "mobile_money", "brand": "moov-money"},
+      "direction": "collection",
+      "percent": 2.75,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "BJ", "method": {"kind": "mobile_money", "brand": "moov-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "BJ",
+      "method": {"kind": "mobile_money", "brand": "moov-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CM", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 2.25,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CM",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 2.25,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CM", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CM",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CM", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "collection", "percent": 2.25,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CM",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "collection",
+      "percent": 2.25,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CM", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CM",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CG", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "collection", "percent": 4.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CG",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "collection",
+      "percent": 4.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CG", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 4.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CG",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 4.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "wallet", "brand": "djamo"}, "direction": "collection", "percent": 2.5, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "wallet", "brand": "djamo"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "wallet", "brand": "djamo"}, "direction": "payout", "percent": 1.5, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "wallet", "brand": "djamo"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "moov-money"}, "direction": "collection", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "moov-money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "moov-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "moov-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "collection", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CI", "method": {"kind": "wallet", "brand": "wave"}, "direction": "collection", "percent": 2.5, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "wallet", "brand": "wave"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CI", "method": {"kind": "wallet", "brand": "wave"}, "direction": "payout", "percent": 2, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "CI",
+      "method": {"kind": "wallet", "brand": "wave"},
+      "direction": "payout",
+      "percent": 2,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "GA", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "collection", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "GA",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "GA", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "GA",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "UG", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "collection", "percent": 3,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "UG",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "collection",
+      "percent": 3,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "UG", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 3.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "UG",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 3.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CD", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "collection", "percent": 3.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CD",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "collection",
+      "percent": 3.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CD", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "payout", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CD",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "payout",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "CD", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "collection", "percent": 3.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CD",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "collection",
+      "percent": 3.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "CD", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "CD",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "RW", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "collection", "percent": 3,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "RW",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "collection",
+      "percent": 3,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "RW", "method": {"kind": "mobile_money", "brand": "airtel-money"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "RW",
+      "method": {"kind": "mobile_money", "brand": "airtel-money"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "RW", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "collection", "percent": 3.6,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "RW",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "collection",
+      "percent": 3.6,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "RW", "method": {"kind": "mobile_money", "brand": "mtn-momo"}, "direction": "payout", "percent": 1.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "RW",
+      "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "SN", "method": {"kind": "mobile_money"}, "direction": "collection", "percent": 2.5, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "mobile_money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call. Free Money, a network without its own brand entry in the directory."
     },
     {
-      "country": "SN", "method": {"kind": "mobile_money"}, "direction": "payout", "percent": 2, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "mobile_money"},
+      "direction": "payout",
+      "percent": 2,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly. Free Money, a network without its own brand entry in the directory."
     },
     {
-      "country": "SN", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "collection", "percent": 2.5,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "SN", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "payout", "percent": 2.3,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "payout",
+      "percent": 2.3,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "SN", "method": {"kind": "wallet", "brand": "wave"}, "direction": "collection", "percent": 2.5, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "wallet", "brand": "wave"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     },
     {
-      "country": "SN", "method": {"kind": "wallet", "brand": "wave"}, "direction": "payout", "percent": 2, "vat_included": false,
-      "payer": "configurable", "source": "pricing",
+      "country": "SN",
+      "method": {"kind": "wallet", "brand": "wave"},
+      "direction": "payout",
+      "percent": 2,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly."
     },
     {
-      "country": "SL", "method": {"kind": "mobile_money", "brand": "orange-money"}, "direction": "collection", "percent": 3.8,
-      "vat_included": false, "payer": "configurable", "source": "pricing",
+      "country": "SL",
+      "method": {"kind": "mobile_money", "brand": "orange-money"},
+      "direction": "collection",
+      "percent": 3.8,
+      "vat_included": false,
+      "payer": "configurable",
+      "source": "pricing",
       "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
     }
   ],
   "settlements": [
     {
-      "conditional": true, "destination": "bank_account", "min": 0, "max": 1, "unit": "days", "source": "coverage",
+      "conditional": true,
+      "destination": "bank_account",
+      "min": 0,
+      "max": 1,
+      "unit": "days",
+      "source": "coverage",
       "note": "\"Règlement dès J+0 sur votre compte bancaire local\", then \"J+0 à J+1\" for mobile money, incoming bank transfers and GIM-UEMOA in the FAQ of the same page."
     },
     {
-      "conditional": true, "destination": "bank_account", "min": 1, "max": 1, "unit": "days", "source": "coverage",
+      "conditional": true,
+      "destination": "bank_account",
+      "min": 1,
+      "max": 1,
+      "unit": "days",
+      "source": "coverage",
       "note": "The same page also shows a counter named \"J+1 Règlement bancaire\", which contradicts J+0."
     },
     {
-      "destination": "bank_account", "min": 1, "max": 2, "unit": "business_days", "source": "coverage",
+      "destination": "bank_account",
+      "min": 1,
+      "max": 2,
+      "unit": "business_days",
+      "source": "coverage",
       "note": "Cards, from the FAQ of the collection page."
     }
   ],
   "integration": {
     "public_docs": {"value": true, "source": "docs"},
     "sandbox": {
-      "value": "self_serve", "source": "docs",
+      "value": "self_serve",
+      "source": "docs",
       "note": "Test keys are generated from the sandbox dashboard. The site's own guide gives another address for the sandbox dashboard than the documentation."
     },
     "webhook_signature": {
-      "value": "hmac", "source": "docs-webhooks",
+      "value": "hmac",
+      "source": "docs-webhooks",
       "note": "Webhooks are signed with HMAC-SHA256. Requests to the API itself carry no signature outside the sandbox."
     },
     "official_sdks": {
-      "value": [], "source": "docs",
+      "value": [],
+      "source": "docs",
       "note": "No SDK found on npm, Packagist or GitHub on 2026-12-07. The documentation points to the OpenAPI contract."
     },
     "public_pricing": {"value": true, "source": "pricing"},
@@ -387,30 +717,54 @@
   "onboarding": {
     "signup": {"value": "online", "source": "docs-onboarding"},
     "individuals_allowed": {
-      "value": false, "source": "terms",
+      "value": false,
+      "source": "terms",
       "note": "The terms reserve access to legal entities registered in the UEMOA. The About page says the service is for companies and registered independents, and the documentation lists sole proprietor among the legal forms."
     },
     "documents": {
-      "value": ["Trade register (RCCM)", "Tax identifier", "Proof of address", "Identity document of the representative"],
+      "value": [
+        "Trade register (RCCM)",
+        "Tax identifier",
+        "Proof of address",
+        "Identity document of the representative"
+      ],
       "source": "start-guide",
       "note": "The collection page lists the RCCM, the tax certificate, the articles of association and the bank details instead."
     },
-    "days": {"value": {"min": 2, "max": 2}, "source": "coverage", "note": "48 working hours after the documents are sent."}
+    "days": {
+      "value": {"min": 2, "max": 2},
+      "source": "coverage",
+      "note": "48 working hours after the documents are sent."
+    }
   },
   "operations": {
     "merchant_balance": {
-      "value": true, "source": "start-guide",
+      "value": true,
+      "source": "start-guide",
       "note": "The guide says money arrives in a Collection balance and is withdrawn from the Disbursement side. The collection page says JoonaPay does not take funds on deposit and credits the merchant's own bank account."
     },
     "ecommerce_plugins": {
-      "value": ["WooCommerce", "Adobe Commerce", "PrestaShop", "OpenCart", "Medusa", "Saleor", "Shopware", "Vendure"],
+      "value": [
+        "WooCommerce",
+        "Adobe Commerce",
+        "PrestaShop",
+        "OpenCart",
+        "Medusa",
+        "Saleor",
+        "Shopware",
+        "Vendure"
+      ],
       "source": "plugins",
       "note": "Downloaded from the JoonaPay site, with no dedicated page in the developer documentation. Wix and BigCommerce are marked pending approval."
     },
     "recurring_payments": {
-      "value": true, "source": "coverage",
+      "value": true,
+      "source": "coverage",
       "note": "Announced on the collection page for Wave, Orange Money and MTN; the API contract and the documentation describe no recurring debit."
     },
-    "payout_requirements": {"value": ["A sufficient payout balance for the country"], "source": "docs-payouts"}
+    "payout_requirements": {
+      "value": ["A sufficient payout balance for the country"],
+      "source": "docs-payouts"
+    }
   }
 }

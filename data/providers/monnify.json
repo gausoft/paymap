@@ -1,11 +1,16 @@
 {
-  "slug": "monnify", "name": "Monnify", "status": "draft", "families": ["aggregator"], "website": "https://monnify.com",
+  "slug": "monnify",
+  "name": "Monnify",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://monnify.com",
   "parent": {"value": "moniepoint", "source": "techeconomy-2026"},
   "summary": "Payment gateway by Moniepoint offering collections through bank transfers, cards and USSD, plus disbursements.",
   "sources": {
     "techeconomy-2026": {
       "url": "https://techeconomy.ng/monnify-processes-25-trillion-transactions-in-2025-in-steps-into-the-spotlight",
-      "kind": "press", "observed_at": "2026-10-20",
+      "kind": "press",
+      "observed_at": "2026-10-20",
       "note": "States that Monnify sits within TeamApt, the technology arm of Moniepoint Inc. Official pages refused automated access."
     }
   }

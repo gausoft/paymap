@@ -1,13 +1,22 @@
 {
-  "slug": "lemon-squeezy", "name": "Lemon Squeezy", "status": "draft",
-  "lifecycle": {"value": "acquired", "source": "stripe-announcement", "note": "Acquired by Stripe in July 2024."},
-  "families": ["merchant_of_record"], "website": "https://www.lemonsqueezy.com",
+  "slug": "lemon-squeezy",
+  "name": "Lemon Squeezy",
+  "status": "draft",
+  "lifecycle": {
+    "value": "acquired",
+    "source": "stripe-announcement",
+    "note": "Acquired by Stripe in July 2024."
+  },
+  "families": ["merchant_of_record"],
+  "website": "https://www.lemonsqueezy.com",
   "parent": {"value": "stripe", "source": "stripe-announcement"},
   "summary": "Merchant of record for software and digital products, handling payments, tax and subscriptions.",
   "sources": {
     "stripe-announcement": {
       "url": "https://www.lemonsqueezy.com/blog/stripe-acquires-lemon-squeezy",
-      "kind": "official_page", "observed_at": "2026-10-20", "note": "Announcement of the acquisition by Stripe, July 2024."
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Announcement of the acquisition by Stripe, July 2024."
     }
   }
 }

@@ -1,51 +1,95 @@
 {
-  "slug": "notchpay", "name": "Notch Pay", "status": "verified", "verified_at": "2026-12-01", "families": ["aggregator"],
-  "website": "https://notchpay.co", "headquarters": {"value": "CM", "source": "merchant-terms"},
+  "slug": "notchpay",
+  "name": "Notch Pay",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["aggregator"],
+  "website": "https://notchpay.co",
+  "headquarters": {"value": "CM", "source": "merchant-terms"},
   "summary": "Mobile money payment platform based in Cameroon. Its merchant terms cover MTN Mobile Money and Orange Money collection in XAF and transfers to both wallets, for businesses established in Cameroon.",
   "sources": {
     "pricing": {
-      "url": "https://notchpay.co/pricing", "kind": "official_page", "observed_at": "2026-12-01",
+      "url": "https://notchpay.co/pricing",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
       "note": "Rates for Cameroon (XAF), MTN MoMo and Orange Money. Rates exclude taxes. No setup or monthly fee, no fee on failed payments. Fees are rounded up to the next franc."
     },
     "merchant-terms": {
-      "url": "https://notchpay.co/policies/merchant-agreement", "kind": "official_page", "observed_at": "2026-12-01",
+      "url": "https://notchpay.co/policies/merchant-agreement",
+      "kind": "official_page",
+      "observed_at": "2026-12-01",
       "note": "Merchant terms last updated on 1 November 2026. Contracting entity NOTCH PAY SARL, registered office in Yaounde, Cameroon."
     },
     "home": {"url": "https://notchpay.co", "kind": "official_page", "observed_at": "2026-12-01"},
     "docs-webhooks-verify": {
       "url": "https://developer.notchpay.co/get-started/webhooks/verify",
-      "kind": "official_docs", "observed_at": "2026-12-01"
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
     },
-    "docs-sdks": {"url": "https://developer.notchpay.co/sdks/index", "kind": "official_docs", "observed_at": "2026-12-01"},
-    "docs-testing": {"url": "https://developer.notchpay.co/get-started/testing", "kind": "official_docs", "observed_at": "2026-12-01"},
-    "docs-compliance": {"url": "https://developer.notchpay.co/security/compliance", "kind": "official_docs", "observed_at": "2026-12-01"},
+    "docs-sdks": {
+      "url": "https://developer.notchpay.co/sdks/index",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "docs-testing": {
+      "url": "https://developer.notchpay.co/get-started/testing",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
+    "docs-compliance": {
+      "url": "https://developer.notchpay.co/security/compliance",
+      "kind": "official_docs",
+      "observed_at": "2026-12-01"
+    },
     "merchant-terms-settlement": {
-      "url": "https://notchpay.co/policies/merchant-agreement", "kind": "official_page", "observed_at": "2026-12-02"
+      "url": "https://notchpay.co/policies/merchant-agreement",
+      "kind": "official_page",
+      "observed_at": "2026-12-02"
     }
   },
   "coverage": [
     {
-      "country": "CM", "merchant_onboarding": true, "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "mtn-momo"}, {"kind": "mobile_money", "brand": "orange-money"}],
-      "currencies": ["XAF"], "source": "merchant-terms"
+      "country": "CM",
+      "merchant_onboarding": true,
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "mtn-momo"},
+        {"kind": "mobile_money", "brand": "orange-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "merchant-terms"
     }
   ],
   "fees": [
     {
-      "country": "CM", "method": {"kind": "mobile_money"}, "direction": "collection", "percent": 2.5, "vat_included": false,
+      "country": "CM",
+      "method": {"kind": "mobile_money"},
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
       "payer": "configurable",
       "note": "MTN MoMo and Orange Money, per successful payment. The merchant can pass the fee on to the customer from the dashboard.",
       "source": "pricing"
     },
     {
-      "country": "CM", "method": {"kind": "mobile_money"}, "direction": "payout", "percent": 1, "vat_included": false,
+      "country": "CM",
+      "method": {"kind": "mobile_money"},
+      "direction": "payout",
+      "percent": 1,
+      "vat_included": false,
       "note": "Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.",
       "source": "pricing"
     }
   ],
   "settlements": [
     {
-      "destination": "balance", "trigger": "automatic", "min": 0, "max": 0, "conditional": true, "unit": "minutes",
+      "destination": "balance",
+      "trigger": "automatic",
+      "min": 0,
+      "max": 0,
+      "conditional": true,
+      "unit": "minutes",
       "note": "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.",
       "source": "merchant-terms-settlement"
     }
@@ -53,18 +97,31 @@
   "integration": {
     "public_docs": {"value": true, "source": "docs-sdks"},
     "sandbox": {
-      "value": "self_serve", "source": "docs-testing",
+      "value": "self_serve",
+      "source": "docs-testing",
       "note": "Test keys from the dashboard in test mode, with test mobile money numbers for each outcome."
     },
-    "webhook_signature": {"value": "hmac", "source": "docs-webhooks-verify", "note": "HMAC SHA-256 in the x-notch-signature header."},
-    "official_sdks": {"value": ["JavaScript", "PHP", "Python", "iOS", "Android", "React Native", "Flutter"], "source": "docs-sdks"},
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks-verify",
+      "note": "HMAC SHA-256 in the x-notch-signature header."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "PHP", "Python", "iOS", "Android", "React Native", "Flutter"],
+      "source": "docs-sdks"
+    },
     "public_pricing": {"value": true, "source": "pricing"},
-    "status_page": {"value": "https://status.notchpay.co", "source": "home", "note": "Linked as System status from the site footer."},
+    "status_page": {
+      "value": "https://status.notchpay.co",
+      "source": "home",
+      "note": "Linked as System status from the site footer."
+    },
     "docs_url": "https://developer.notchpay.co"
   },
   "onboarding": {
     "signup": {
-      "value": "online", "source": "merchant-terms",
+      "value": "online",
+      "source": "merchant-terms",
       "note": "Account opened online, for businesses, associations and sole traders established in Cameroon. Live payments start once the business is verified."
     },
     "documents": {

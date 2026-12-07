@@ -1,5 +1,9 @@
 {
-  "slug": "selar", "name": "Selar", "status": "draft", "families": ["merchant_of_record"], "website": "https://selar.com",
+  "slug": "selar",
+  "name": "Selar",
+  "status": "draft",
+  "families": ["merchant_of_record"],
+  "website": "https://selar.com",
   "summary": "Platform for creators to sell digital products online, collecting payments in several African and international currencies on their behalf.",
   "sources": {}
 }

@@ -1,10 +1,17 @@
 {
-  "slug": "opay", "name": "OPay", "status": "draft", "families": ["wallet"], "website": "https://www.opayweb.com",
+  "slug": "opay",
+  "name": "OPay",
+  "status": "draft",
+  "families": ["wallet"],
+  "website": "https://www.opayweb.com",
   "headquarters": {"value": "NG", "source": "headquarters"},
   "summary": "Mobile money and digital financial services app in Nigeria, offering transfers, payments, savings and merchant services.",
   "sources": {
     "headquarters": {
-      "url": "https://www.opayweb.com/", "kind": "official_page", "observed_at": "2026-10-20", "note": "Footer: HQ in Alausa, Lagos."
+      "url": "https://www.opayweb.com/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
+      "note": "Footer: HQ in Alausa, Lagos."
     }
   }
 }

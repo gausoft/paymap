@@ -1,11 +1,17 @@
 {
-  "slug": "payfast", "name": "Payfast", "status": "draft", "lifecycle": {"value": "acquired", "source": "network-group"},
-  "families": ["aggregator"], "website": "https://payfast.io",
+  "slug": "payfast",
+  "name": "Payfast",
+  "status": "draft",
+  "lifecycle": {"value": "acquired", "source": "network-group"},
+  "families": ["aggregator"],
+  "website": "https://payfast.io",
   "parent": {"value": "network-international", "source": "network-group"},
   "summary": "Online payment gateway operating as Payfast by Network.",
   "sources": {
     "network-group": {
-      "url": "https://payfast.io/", "kind": "official_page", "observed_at": "2026-10-20",
+      "url": "https://payfast.io/",
+      "kind": "official_page",
+      "observed_at": "2026-10-20",
       "note": "States that Payfast is part of Network International."
     }
   }

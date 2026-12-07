@@ -1,5 +1,9 @@
 {
-  "slug": "campay", "name": "CamPay", "status": "draft", "families": ["aggregator"], "website": "https://campay.net",
+  "slug": "campay",
+  "name": "CamPay",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://campay.net",
   "summary": "Payment gateway that helps businesses accept mobile money payments.",
   "sources": {}
 }

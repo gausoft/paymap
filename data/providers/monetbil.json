@@ -1,5 +1,9 @@
 {
-  "slug": "monetbil", "name": "Monetbil", "status": "draft", "families": ["aggregator"], "website": "https://www.monetbil.com",
+  "slug": "monetbil",
+  "name": "Monetbil",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://www.monetbil.com",
   "summary": "Online payment service for digital goods and services using mobile money.",
   "sources": {}
 }

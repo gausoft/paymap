@@ -1,5 +1,8 @@
 {
-  "slug": "network-international", "name": "Network International", "status": "draft", "families": ["acquirer", "aggregator"],
+  "slug": "network-international",
+  "name": "Network International",
+  "status": "draft",
+  "families": ["acquirer", "aggregator"],
   "website": "https://network-international.com",
   "summary": "Payments company providing merchant acquiring and issuer processing.",
   "sources": {}

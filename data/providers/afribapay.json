@@ -1,49 +1,67 @@
 {
-  "slug": "afribapay", "name": "AfribaPay", "status": "verified", "verified_at": "2026-12-03", "families": ["aggregator"],
-  "website": "https://www.afribapay.com", "headquarters": {"value": "CI", "source": "legal"},
+  "slug": "afribapay",
+  "name": "AfribaPay",
+  "status": "verified",
+  "verified_at": "2026-12-03",
+  "families": ["aggregator"],
+  "website": "https://www.afribapay.com",
+  "headquarters": {"value": "CI", "source": "legal"},
   "summary": "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found.",
   "sources": {
     "home": {
-      "url": "https://www.afribapay.com/", "kind": "official_page", "observed_at": "2026-12-03",
+      "url": "https://www.afribapay.com/",
+      "kind": "official_page",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013329/https://www.afribapay.com/",
       "note": "Announces more than 20 African countries, naming none. The start button leads to the contact page."
     },
     "docs": {
-      "url": "https://docs.afribapay.com/", "kind": "official_docs", "observed_at": "2026-12-03",
+      "url": "https://docs.afribapay.com/",
+      "kind": "official_docs",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013354/https://docs.afribapay.com/",
       "note": "API docs. The methods table, which calls itself indicative, lists 14 countries; the site announces more than 20. The payin maximum is 2,500,000 XOF in one section and 5,000,000 in another, both indicative. Asks merchants to verify notifications without saying how."
     },
     "pricing": {
-      "url": "https://www.afribapay.com/fr/tarifs/", "kind": "official_page", "observed_at": "2026-12-03",
+      "url": "https://www.afribapay.com/fr/tarifs/",
+      "kind": "official_page",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013418/https://www.afribapay.com/fr/tarifs/",
       "note": "No rate table. No monthly or set-up fee; custom rates above 50,000,000 FCFA per month. Says merchants ask for settlement at their own pace."
     },
     "payin": {
       "url": "https://www.afribapay.com/fr/afribapay-payin-encaissement-mobile-money/",
-      "kind": "official_page", "observed_at": "2026-12-03",
+      "kind": "official_page",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013533/https://www.afribapay.com/fr/afribapay-payin-encaissement-mobile-money/",
       "note": "Gives rates from 1% on successful merchant payments, without country or operator: not recorded as a fee. Settlement in under 72 hours."
     },
     "payout": {
       "url": "https://www.afribapay.com/fr/afribapay-payout-decaissements/",
-      "kind": "official_page", "observed_at": "2026-12-03",
+      "kind": "official_page",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013558/https://www.afribapay.com/fr/afribapay-payout-decaissements/"
     },
     "legal": {
-      "url": "https://www.afribapay.com/fr/legal/", "kind": "official_page", "observed_at": "2026-12-03",
+      "url": "https://www.afribapay.com/fr/legal/",
+      "kind": "official_page",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261203013443/https://www.afribapay.com/fr/legal/",
       "note": "Published by AFRIBAPAY SARL, registered in Abidjan, Cote d'Ivoire."
     },
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register", "observed_at": "2026-12-03",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-03",
       "archived_url": "https://web.archive.org/web/20261202162114/https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Looked for AfribaPay and AFRIBAPAY SARL."
     }
   },
   "coverage": [
     {
-      "country": "CI", "collection": true, "payout": true,
+      "country": "CI",
+      "collection": true,
+      "payout": true,
       "methods": [
         {"kind": "mobile_money", "brand": "orange-money"},
         {"kind": "mobile_money", "brand": "moov-money"},
@@ -51,25 +69,37 @@
         {"kind": "wallet", "brand": "wave"},
         {"kind": "wallet", "brand": "djamo"}
       ],
-      "currencies": ["XOF"], "source": "docs",
+      "currencies": ["XOF"],
+      "source": "docs",
       "note": "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only."
     },
     {
-      "country": "BF", "collection": true, "payout": true,
+      "country": "BF",
+      "collection": true,
+      "payout": true,
       "methods": [
         {"kind": "mobile_money", "brand": "orange-money"},
         {"kind": "mobile_money", "brand": "moov-money"},
         {"kind": "wallet", "brand": "wave"}
       ],
-      "currencies": ["XOF"], "source": "docs"
+      "currencies": ["XOF"],
+      "source": "docs"
     },
     {
-      "country": "ML", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "orange-money"}, {"kind": "mobile_money", "brand": "moov-money"}],
-      "currencies": ["XOF"], "source": "docs"
+      "country": "ML",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"},
+        {"kind": "mobile_money", "brand": "moov-money"}
+      ],
+      "currencies": ["XOF"],
+      "source": "docs"
     },
     {
-      "country": "SN", "collection": true, "payout": true,
+      "country": "SN",
+      "collection": true,
+      "payout": true,
       "methods": [
         {"kind": "mobile_money", "brand": "orange-money"},
         {"kind": "mobile_money", "brand": "mixx-by-yas"},
@@ -77,87 +107,164 @@
         {"kind": "wallet", "brand": "djamo"},
         {"kind": "mobile_money", "brand": "expresso"}
       ],
-      "currencies": ["XOF"], "source": "docs",
+      "currencies": ["XOF"],
+      "source": "docs",
       "note": "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only."
     },
     {
-      "country": "TG", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "moov-money"}, {"kind": "mobile_money", "brand": "mixx-by-yas"}],
-      "currencies": ["XOF"], "source": "docs",
+      "country": "TG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "moov-money"},
+        {"kind": "mobile_money", "brand": "mixx-by-yas"}
+      ],
+      "currencies": ["XOF"],
+      "source": "docs",
       "note": "Togo: the docs list Mixx by Yas under its former name, T-Money."
     },
     {
-      "country": "GN", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "orange-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["GNF"], "source": "docs"
+      "country": "GN",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["GNF"],
+      "source": "docs"
     },
     {
-      "country": "CM", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "orange-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["XAF"], "source": "docs"
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["XAF"],
+      "source": "docs"
     },
     {
-      "country": "BJ", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "moov-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["XOF"], "source": "docs"
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "moov-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["XOF"],
+      "source": "docs"
     },
     {
-      "country": "CD", "collection": true, "payout": true,
+      "country": "CD",
+      "collection": true,
+      "payout": true,
       "methods": [
         {"kind": "mobile_money", "brand": "orange-money"},
         {"kind": "mobile_money", "brand": "airtel-money"},
         {"kind": "mobile_money", "brand": "mpesa"},
         {"kind": "mobile_money", "brand": "afrimoney"}
       ],
-      "currencies": ["CDF"], "source": "docs",
+      "currencies": ["CDF"],
+      "source": "docs",
       "note": "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD."
     },
     {
-      "country": "NE", "collection": true, "payout": true, "methods": [{"kind": "mobile_money", "brand": "airtel-money"}],
-      "currencies": ["XOF"], "source": "docs"
+      "country": "NE",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"}
+      ],
+      "currencies": ["XOF"],
+      "source": "docs"
     },
     {
-      "country": "TD", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "moov-money"}],
-      "currencies": ["XAF"], "source": "docs"
+      "country": "TD",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "moov-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "docs"
     },
     {
-      "country": "CG", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "mtn-momo"}],
-      "currencies": ["XAF"], "source": "docs"
+      "country": "CG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "mtn-momo"}
+      ],
+      "currencies": ["XAF"],
+      "source": "docs"
     },
     {
-      "country": "CF", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "orange-money"}, {"kind": "mobile_money", "brand": "telecel-money"}],
-      "currencies": ["XAF"], "source": "docs",
+      "country": "CF",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "orange-money"},
+        {"kind": "mobile_money", "brand": "telecel-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "docs",
       "note": "Central African Republic: the docs list Orange and Telecel, whose mobile money is called Telecel Money (https://telecel-rca.com/?p=177, observed 2026-12-03)."
     },
     {
-      "country": "GA", "collection": true, "payout": true,
-      "methods": [{"kind": "mobile_money", "brand": "airtel-money"}, {"kind": "mobile_money", "brand": "moov-money"}],
-      "currencies": ["XAF"], "source": "docs"
+      "country": "GA",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {"kind": "mobile_money", "brand": "airtel-money"},
+        {"kind": "mobile_money", "brand": "moov-money"}
+      ],
+      "currencies": ["XAF"],
+      "source": "docs"
     }
   ],
-  "capabilities": [{"kind": "bulk_payout", "source": "payout"}],
-  "not_found_in": [{"regulator": "bceao", "country": "CI", "checked_at": "2026-12-03", "source": "umoa-ep-register-2026-08"}],
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "payout"}
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-03",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ],
   "settlements": [
     {
-      "destination": "any", "min": 0, "max": 72, "unit": "hours", "source": "payin",
+      "destination": "any",
+      "min": 0,
+      "max": 72,
+      "unit": "hours",
+      "source": "payin",
       "note": "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace."
     }
   ],
   "integration": {
     "public_docs": {
-      "value": true, "source": "docs",
+      "value": true,
+      "source": "docs",
       "note": "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access."
     },
     "public_pricing": {
-      "value": false, "source": "pricing",
+      "value": false,
+      "source": "pricing",
       "note": "No rate table. Another page gives rates from 1%, without country or operator."
     },
     "docs_url": "https://docs.afribapay.com/"
   },
   "onboarding": {
-    "signup": {"value": "on_request", "source": "home", "note": "The start button of the home page leads to the contact page."}
+    "signup": {
+      "value": "on_request",
+      "source": "home",
+      "note": "The start button of the home page leads to the contact page."
+    }
   }
 }
