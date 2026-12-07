@@ -1,0 +1,10 @@
+{
+  "slug": "passerelle",
+  "name": "passerelle.",
+  "status": "verified",
+  "verified_at": "2026-12-02",
+  "families": ["aggregator"],
+  "website": "https://passerelle.abecedaire.tg",
+  "headquarters": {"value": "TG", "source": "terms"},
+  "summary": "Lome-based service: one API routes XOF mobile money and card payments to a partner aggregator, with a backup one. Partners named: PaygateGlobal, MoneyFusion, KKiaPay. Sandbox from sign-up, signed webhooks and an MCP server. No public fees found."
+}

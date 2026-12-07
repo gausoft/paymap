@@ -1,0 +1,19 @@
+{
+  "overview": {
+    "url": "https://developer.orange.com/apis/om-webpay",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "faq": {
+    "url": "https://developer.orange.com/apis/om-webpay/faq",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "The FAQ sends merchants to their local Orange operator for costs."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-10-20",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+  }
+}

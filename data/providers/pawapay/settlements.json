@@ -1,0 +1,181 @@
+[
+  {
+    "country": "BF",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 6,
+    "max": 6,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+6 working days from the request; cross-border: T+8."
+  },
+  {
+    "country": "BJ",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+2 working days from the request; cross-border: T+4."
+  },
+  {
+    "country": "CD",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 8,
+    "max": 8,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+8 working days from the request; cross-border: T+10."
+  },
+  {
+    "country": "CG",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 4,
+    "max": 4,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+4 working days from the request; cross-border: T+6."
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+  },
+  {
+    "country": "GA",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 4,
+    "max": 4,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+4 working days from the request; cross-border: T+6."
+  },
+  {
+    "country": "GH",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+1 working days from the request; cross-border: T+3."
+  },
+  {
+    "country": "KE",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+2 working days from the request; cross-border: T+4."
+  },
+  {
+    "country": "MW",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 6,
+    "max": 6,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+6 working days from the request; cross-border: T+8."
+  },
+  {
+    "country": "MZ",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+3 working days from the request; cross-border: T+6."
+  },
+  {
+    "country": "RW",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+1 working days from the request; cross-border: T+3."
+  },
+  {
+    "country": "SL",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 5,
+    "max": 5,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+5 working days from the request; cross-border: T+7."
+  },
+  {
+    "country": "SN",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 5,
+    "max": 5,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+5 working days from the request; cross-border: T+7."
+  },
+  {
+    "country": "TZ",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+  },
+  {
+    "country": "UG",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+1 working days from the request; cross-border: T+2."
+  },
+  {
+    "country": "ZM",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "source": "settlement-timelines",
+    "note": "Local settlement: T+1 working days from the request; cross-border: T+2."
+  },
+  {
+    "conditional": true,
+    "destination": "bank_account",
+    "min": 2,
+    "max": 11,
+    "unit": "business_days",
+    "source": "plans",
+    "note": "The FAQ of the plans page says local settlements take between T+2 and T+11 days. These bounds come from an older table that stays on the settlement timelines page."
+  }
+]

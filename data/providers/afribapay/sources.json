@@ -1,0 +1,50 @@
+{
+  "home": {
+    "url": "https://www.afribapay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013329/https://www.afribapay.com/",
+    "note": "Announces more than 20 African countries, naming none. The start button leads to the contact page."
+  },
+  "docs": {
+    "url": "https://docs.afribapay.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013354/https://docs.afribapay.com/",
+    "note": "API docs. The methods table, which calls itself indicative, lists 14 countries; the site announces more than 20. The payin maximum is 2,500,000 XOF in one section and 5,000,000 in another, both indicative. Asks merchants to verify notifications without saying how."
+  },
+  "pricing": {
+    "url": "https://www.afribapay.com/fr/tarifs/",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013418/https://www.afribapay.com/fr/tarifs/",
+    "note": "No rate table. No monthly or set-up fee; custom rates above 50,000,000 FCFA per month. Says merchants ask for settlement at their own pace."
+  },
+  "payin": {
+    "url": "https://www.afribapay.com/fr/afribapay-payin-encaissement-mobile-money/",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013533/https://www.afribapay.com/fr/afribapay-payin-encaissement-mobile-money/",
+    "note": "Gives rates from 1% on successful merchant payments, without country or operator: not recorded as a fee. Settlement in under 72 hours."
+  },
+  "payout": {
+    "url": "https://www.afribapay.com/fr/afribapay-payout-decaissements/",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013558/https://www.afribapay.com/fr/afribapay-payout-decaissements/"
+  },
+  "legal": {
+    "url": "https://www.afribapay.com/fr/legal/",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261203013443/https://www.afribapay.com/fr/legal/",
+    "note": "Published by AFRIBAPAY SARL, registered in Abidjan, Cote d'Ivoire."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/20261202162114/https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Looked for AfribaPay and AFRIBAPAY SARL."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "paydunya",
+  "name": "PayDunya",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["aggregator"],
+  "website": "https://paydunya.com",
+  "headquarters": {"value": "SN", "source": "terms"},
+  "summary": "Senegal-based payment gateway for online collection and bulk disbursement in six UEMOA countries, by mobile money and, for merchants in Senegal, Cote d'Ivoire and Benin, by card. On 2026-12-01 its sign-up page stated that new registrations were temporarily closed."
+}

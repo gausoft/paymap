@@ -1,0 +1,130 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Wave payout is listed, its rate is unclear.",
+    "source": "pricing"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "payout": false,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Payout and card listed as coming soon on 2026-12-01.",
+    "source": "pricing"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Express Union is not listed for payout.",
+    "source": "pricing"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["GNF"],
+    "note": "Currency per the service terms, which accept only the local legal currency.",
+    "source": "pricing"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["CDF"],
+    "note": "Currency per the service terms, which accept only the local legal currency.",
+    "source": "pricing"
+  }
+]

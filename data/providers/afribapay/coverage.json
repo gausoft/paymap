@@ -1,0 +1,169 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs",
+    "note": "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only."
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "expresso"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs",
+    "note": "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only."
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs",
+    "note": "Togo: the docs list Mixx by Yas under its former name, T-Money."
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "source": "docs"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "afrimoney"}
+    ],
+    "currencies": ["CDF"],
+    "source": "docs",
+    "note": "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD."
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs"
+  },
+  {
+    "country": "TD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs"
+  },
+  {
+    "country": "CF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "telecel-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs",
+    "note": "Central African Republic: the docs list Orange and Telecel, whose mobile money is called Telecel Money (https://telecel-rca.com/?p=177, observed 2026-12-03)."
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs"
+  }
+]

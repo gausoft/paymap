@@ -1,0 +1,10 @@
+{
+  "slug": "mixx-by-yas",
+  "name": "Mixx by Yas",
+  "short_name": "Mixx",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["operator_api"],
+  "website": "https://yas.tg/mixx-by-yas/",
+  "summary": "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01."
+}

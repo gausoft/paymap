@@ -21,11 +21,17 @@ if (check && unformatted.length > 0) {
 
 console.log(unformatted.length === 0 ? 'All data files are in the canonical layout.' : `Reformatted ${unformatted.length} file(s).`);
 
-/** The files of a directory that were not in the canonical layout; they are rewritten unless checking. */
+/** The files of a directory, and of the folders in it, that were not in the canonical layout; they are rewritten unless checking. */
 function formatDirectory(dir: string): string[] {
-  const files = readdirSync(join(root, dir)).filter((name) => name.endsWith('.json')).sort();
+  const entries = readdirSync(join(root, dir), { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name));
 
-  return files.flatMap((name) => formatFile(`${dir}/${name}`));
+  return entries.flatMap((entry) => {
+    if (entry.isDirectory()) {
+      return formatDirectory(`${dir}/${entry.name}`);
+    }
+
+    return entry.name.endsWith('.json') ? formatFile(`${dir}/${entry.name}`) : [];
+  });
 }
 
 function formatFile(path: string): string[] {

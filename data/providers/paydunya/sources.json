@@ -1,0 +1,35 @@
+{
+  "terms": {
+    "url": "https://paydunya.com/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-01"
+  },
+  "docs-operators": {
+    "url": "https://developers.paydunya.com/doc/FR/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "Operator code list. Payout channels are listed at https://developers.paydunya.com/doc/FR/api_deboursement, and the six countries of operation at https://paydunya.com/faq, both read the same day. The docs also list MTN in Cameroon, outside those six countries; it is left out."
+  },
+  "docs-ipn": {
+    "url": "https://developers.paydunya.com/doc/FR/http_json",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "pricing": {
+    "url": "https://paydunya.com/service-fees",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "No rate published: the page states there is no subscription or setup fee and points to the sales team."
+  },
+  "signup": {
+    "url": "https://paydunya.com/signup",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Redirects to the login page, which states that registrations are temporarily closed."
+  },
+  "terms-settlement": {
+    "url": "https://paydunya.com/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

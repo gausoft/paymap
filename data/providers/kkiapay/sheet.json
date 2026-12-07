@@ -1,0 +1,10 @@
+{
+  "slug": "kkiapay",
+  "name": "Kkiapay",
+  "status": "verified",
+  "verified_at": "2026-11-19",
+  "families": ["aggregator"],
+  "website": "https://kkiapay.me",
+  "headquarters": {"value": "BJ", "source": "headquarters"},
+  "summary": "Payment aggregator operated by Open SI, registered in Benin. Accepts mobile money and cards in XOF; its pricing page lists Benin, Togo, Cote d'Ivoire, Senegal, Niger and Burkina Faso, with rates that depend on the plan."
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "paystack",
+  "name": "Paystack",
+  "status": "verified",
+  "verified_at": "2026-11-27",
+  "families": ["aggregator"],
+  "website": "https://paystack.com",
+  "summary": "Payment gateway for businesses in Nigeria, Ghana, Kenya, South Africa, Cote d'Ivoire and Egypt. Accepts cards, bank transfers, USSD, mobile money and M-PESA depending on the country, with transfers to bank and mobile money accounts."
+}

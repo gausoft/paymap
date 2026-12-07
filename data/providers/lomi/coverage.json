@@ -1,0 +1,109 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "source": "payment-methods"
+  }
+]

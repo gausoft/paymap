@@ -1,0 +1,66 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "fixed": {"amount": 200, "currency": "XOF"},
+    "vat_included": false,
+    "plan": "Fixed",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 4.5,
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "vat_included": false,
+    "plan": "Fixed",
+    "note": "Same rate for Apple Pay and Google Pay, in every country listed. International cards add 2%.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "subscription",
+    "percent": 0.5,
+    "vat_included": false,
+    "plan": "Fixed",
+    "note": "Added to the card rate on subscription payments.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "note": "Payments to third-party beneficiaries, by mobile money or bank.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "note": "Withdrawal to the merchant's own mobile money wallet. Wave keeps its own 1%.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "refund",
+    "percent": 2,
+    "note": "Partial refunds only, on the refunded amount. Full refunds are free.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "chargeback",
+    "fixed": {"amount": 10000, "currency": "XOF"},
+    "note": "Per dispute, whatever the outcome.",
+    "source": "pricing"
+  }
+]

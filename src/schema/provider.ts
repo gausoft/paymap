@@ -18,7 +18,7 @@ import { sourceKeySchema, sourceSchema } from './source';
 import { sourcedFact } from './sourced-fact';
 
 /**
- * One provider, one file: `data/providers/<slug>.json`.
+ * One provider: `data/providers/<slug>.json`, or the themed files of `data/providers/<slug>/`.
  *
  * Editorial fields (name, website, families, summary, integration.docs_url)
  * need no source. Every other claim, including lifecycle, headquarters and

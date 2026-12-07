@@ -1,0 +1,86 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Five networks for collection and payout, on the pricing page and in the documentation.",
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "wallet", "brand": "coris-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Collection networks as listed on the pricing page; Celtiis payout appears only in the documentation, and a B-MO network is listed without a matching brand.",
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": "Togocom and Moov Togo, as listed on the pricing page and in the documentation.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Orange, Wave and Free Money, as listed on the pricing page and in the documentation.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": "MTN, as listed on the pricing page and in the documentation. The sandbox mentions the XAF currency for this country.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The pricing page lists Orange, Wave and Moby Cash; the documentation lists Moov, Orange and Wave.",
+    "source": "pricing"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Documentation only: bank transfer collection and payout in naira. The home page, the pricing page and the footer do not list this country.",
+    "source": "docs"
+  }
+]

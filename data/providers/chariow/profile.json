@@ -1,0 +1,63 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "none",
+      "source": "docs-intro",
+      "note": "No test mode. The dashboard can send a test Pulse, a fake event with identifiers prefixed test_, and the docs advise using a test store."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-pulses",
+      "note": "HMAC-SHA256 of the raw body, per-Pulse secret."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs-intro",
+      "note": "SDK support is announced as coming soon. The only official package is a node for the n8n automation tool."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": "https://chariow.hyperping.app",
+      "source": "status",
+      "note": "The status page lists no component for payments, collection or withdrawal."
+    },
+    "docs_url": "https://chariow.dev"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "signup"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "help-verification",
+      "note": "The sign-up form asks for a name and an e-mail address, with no company field. A seller can list products before verification but cannot withdraw until it is done."
+    },
+    "documents": {
+      "value": [
+        "Selfie",
+        "Photo of the front of an ID document",
+        "Photo of the back of an ID document"
+      ],
+      "source": "help-verification"
+    },
+    "days": {
+      "value": {"min": 0, "max": 1},
+      "source": "help-verification",
+      "note": "Verification is processed within 24 hours at most."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "terms",
+      "note": "Earnings go to an Axa Zara Wallet, then are withdrawn to mobile money. The terms say Chariow is neither a payment service provider nor a Merchant of Record, and that payments run through licensed third-party providers, in partnership with MiMo Global Inc."
+    },
+    "payout_requirements": {
+      "value": [
+        "A local phone number linked to a partner mobile money operator in the seller's country",
+        "Identity verification with a selfie and an ID document"
+      ],
+      "source": "help-withdrawal",
+      "note": "The help centre says Mobile Money is the only withdrawal method and that the countries are limited; the site FAQ says the opposite, with local and international bank accounts in more than 30 African countries."
+    }
+  }
+}

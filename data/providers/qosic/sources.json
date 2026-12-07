@@ -1,0 +1,86 @@
+{
+  "home": {
+    "url": "https://qosic.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Home page: self-description as a payment aggregator and gateway, products and footer addresses."
+  },
+  "pricing": {
+    "url": "https://qosic.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Rates per country, read through the country selector of the page (also in the script file the page loads). The FAQ of the same page gives 1.7% on collection with no country, and two settlement delays. Integration and maintenance are announced as free. Tax treatment not stated."
+  },
+  "merchant-agreement": {
+    "url": "https://qosic.com/merchant-service-agreement",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Merchant service agreement, last updated 2024-04-01: reserve (clauses 7.1.26 and 14), fees (clause 10), settlement and the company address."
+  },
+  "privacy": {
+    "url": "https://qosic.com/privacy-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Privacy policy, last updated 2024-04-01: names QOS Integrated Center Sarl, a Beninese company based in Cotonou."
+  },
+  "docs": {
+    "url": "https://docs.qosic.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Public developer documentation in French: payment, status, refund, callback, security and responses."
+  },
+  "docs-payment": {
+    "url": "https://docs.qosic.com/api-documentation/paiement",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Payment request by network: MTN, Moov and Celtiis for Benin, Togocel and Moov Togo for Togo."
+  },
+  "docs-test": {
+    "url": "https://docs.qosic.com/api-documentation/api-teste-informations",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Sandbox credentials and endpoints."
+  },
+  "docs-callback": {
+    "url": "https://docs.qosic.com/api-documentation/callback",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Callback sent to the merchant: fields listed, no signature or secret described."
+  },
+  "docs-libraries": {
+    "url": "https://docs.qosic.com/plugins-et-bibliotheques/librairie",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Samples and libraries: a PHP library on the company GitHub, and a community Python SDK."
+  },
+  "docs-wordpress": {
+    "url": "https://wordpress.org/plugins/qos-payment-gateway/",
+    "kind": "third_party",
+    "observed_at": "2026-12-07",
+    "note": "WordPress.org page of the plugin the documentation presents: closed on 2025-12-03, reason Guideline Violation, not available for download."
+  },
+  "docs-refund": {
+    "url": "https://docs.qosic.com/api-documentation/remboursement",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Refund endpoint. No country, delay or fee stated."
+  },
+  "docs-account": {
+    "url": "https://docs.qosic.com/apercu/creation-compte",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Online account creation at dashboard.qosic.com."
+  },
+  "docs-withdrawal": {
+    "url": "https://docs.qosic.com/apercu/retrait-depuis-le-tableau-de-bord-qospay",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Withdrawal from the dashboard: two-factor authentication, and a withdrawal authorisation to ask the support for."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Lists QOS INTEGRATED CENTER Bénin under EP.BN.003/2026, dated 2026-07-24."
+  }
+}

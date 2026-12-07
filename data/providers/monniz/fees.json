@@ -1,0 +1,79 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 5.5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 6.5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "vat_included": true,
+    "payer": "configurable",
+    "plan": "Free",
+    "source": "pricing",
+    "note": "Visa and Mastercard, announced for every country."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "minimum": {"amount": 200, "currency": "XOF"},
+    "vat_included": true,
+    "source": "pricing",
+    "note": "Transfer to a mobile money account, free, minimum 200 XOF. The terms of sale mention fees on withdrawals to mobile money or a bank account; the pricing page and the terms of use say transfers are free."
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: Wave, pawaPay, Paystack, PAL, PaiementPro, CinetPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: pawaPay, PAL, PaiementPro, CinetPay. The page calls Mixx by Yas by its former name, Free.",
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: pawaPay, PAL, PaiementPro.",
+    "source": "pricing"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Gateways listed: pawaPay, PAL, PaiementPro.",
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: PAL, PaiementPro, CinetPay. The page names the second network Togocel.",
+    "source": "pricing"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: PAL, PaiementPro, CinetPay. The page names the second network Mobicash.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: PAL, PaiementPro, CinetPay. The page also lists Mobicash.",
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["RWF"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Gateways listed: Paystack. The page calls Telecel Cash by its former name, Vodafone Cash.",
+    "source": "pricing"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Gateways listed: Paystack. The page names no network.",
+    "source": "pricing"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Gateways listed: pawaPay, CinetPay. The page also lists Orange and M-Pesa for this country.",
+    "source": "pricing"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["UGX"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["GNF"],
+    "note": "Gateways listed: PaiementPro, CinetPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: PaiementPro.",
+    "source": "pricing"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Gateways listed: PaiementPro, CinetPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": "Gateways listed: pawaPay.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["TZS"],
+    "note": "Gateways listed: pawaPay. The page calls Mixx by Yas by its former name, Tigo Pesa. The API reference does not list this country in its pawaPay table as of 2026-12-05.",
+    "source": "pricing"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["MWK"],
+    "note": "Gateways listed: pawaPay. The API reference does not list this country in its pawaPay table as of 2026-12-05.",
+    "source": "pricing"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["MZN"],
+    "note": "Gateways listed: pawaPay. The API reference does not list this country in its pawaPay table as of 2026-12-05.",
+    "source": "pricing"
+  }
+]

@@ -94,4 +94,44 @@ describe('loadDataset', () => {
 
     expect(loadDataset(root).issues.map((issue) => issue.file)).toEqual(['data/registers/bad.json']);
   });
+  describe('a provider sheet written as a folder', () => {
+    const SHEET = { slug: 'acme-pay', name: 'Acme Pay', status: 'draft', families: ['aggregator'], website: 'https://acme.example' };
+    const folder = (files: Record<string, unknown>): string =>
+      repository({
+        ...REFERENCE_FILES,
+        ...Object.fromEntries(Object.entries(files).map(([name, content]) => [`data/providers/acme-pay/${name}`, JSON.stringify(content)])),
+      });
+
+    it('puts the parts back together as one sheet', () => {
+      const root = folder({ 'sheet.json': SHEET, 'sources.json': {} });
+      const { dataset, issues } = loadDataset(root);
+
+      expect(issues).toEqual([]);
+      expect(dataset.providers.map(({ file, provider }) => [file, provider.slug])).toEqual([['data/providers/acme-pay', 'acme-pay']]);
+    });
+
+    it('reports a missing sheet.json', () => {
+      expect(loadDataset(folder({ 'sources.json': {} })).issues).toEqual([{ file: 'data/providers/acme-pay', path: '', message: 'Missing "sheet.json"' }]);
+    });
+
+    it('reports a file the folder may not hold', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'notes.json': {} }));
+
+      expect(issues).toHaveLength(1);
+      expect(issues[0]).toMatchObject({ file: 'data/providers/acme-pay/notes.json', path: '' });
+    });
+
+    it('reports a key written in the wrong file', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': { ...SHEET, fees: [] } }));
+
+      expect(issues).toHaveLength(1);
+      expect(issues[0]).toMatchObject({ file: 'data/providers/acme-pay/sheet.json', path: 'fees' });
+    });
+
+    it('reports a schema error against the folder, with the path of the key', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': { ...SHEET, status: 'wrong' } }));
+
+      expect(issues[0]).toMatchObject({ file: 'data/providers/acme-pay', path: 'status' });
+    });
+  });
 });

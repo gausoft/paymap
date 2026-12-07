@@ -1,0 +1,10 @@
+{
+  "slug": "orange-money-api",
+  "name": "Orange Money Web Payment API",
+  "short_name": "OM",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["operator_api"],
+  "website": "https://developer.orange.com/apis/om-webpay",
+  "summary": "Orange's web payment API for Orange Money: the customer pays a merchant website from their wallet with a one-time code received by USSD. Open only to registered Orange Money merchants, who sign up in an Orange store in their country; rates come from the local Orange operator."
+}

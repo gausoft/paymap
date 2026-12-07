@@ -1,0 +1,62 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  }
+]

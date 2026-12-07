@@ -1,0 +1,80 @@
+{
+  "pricing": {
+    "url": "https://chariow.com/en/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Starter 15% for 0 to 5,000 USD in sales, Growth 10% above 5,000 USD, Scale on request (from 15,000 USD per the help centre). No monthly or setup fee. Earnings transferred within 72 hours after each sale. Withdrawal fees are not mentioned. The page does not say whether the Growth rate applies to all sales or only to those above the threshold."
+  },
+  "terms": {
+    "url": "https://chariow.com/en/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Terms of service, last updated 2026-03-15: article 2.2 says Chariow is a service of Axa Zara LLC, a Delaware company, and neither a payment service provider nor a Merchant of Record; payments are handled by licensed third-party providers, in partnership with MiMo Global Inc."
+  },
+  "coverage": {
+    "url": "https://chariow.com/en/coverage",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Coverage page: card and four cryptocurrencies in every listed country, plus local methods in 26 African countries. The list is loaded by the page from the public API (api.chariow.com/utils/payment/countries), read on 2026-12-07."
+  },
+  "faq": {
+    "url": "https://chariow.com/en/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "FAQ: payments arrive within 2 to 7 business days; withdrawal to a local bank account in more than 30 African countries and to international bank accounts."
+  },
+  "help-withdrawal": {
+    "url": "https://help.chariow.com/en/articles/73-what-withdrawal-methods-are-available-on-chariow",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Help centre, 2026-11-08: Mobile Money is the only withdrawal method, in certain African countries, with a local phone number linked to a partner operator. The list of payout operators is behind the account login."
+  },
+  "help-payout": {
+    "url": "https://help.chariow.com/en/articles/70-how-do-you-withdraw-your-earnings-on-chariow",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Help centre, 2026-11-13: sales of a day are grouped, sent to the Axa Zara Wallet within 72 hours, then withdrawn on request."
+  },
+  "help-verification": {
+    "url": "https://help.chariow.com/en/articles/72-how-do-you-verify-your-chariow-account",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Help centre, 2026-11-12: identity verification with a selfie and both sides of an ID document, processed within 24 hours; needed to withdraw earnings, not to sell."
+  },
+  "signup": {
+    "url": "https://app.chariow.com/auth/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Sign-up form, displayed only: first name, last name and e-mail address, no company field."
+  },
+  "docs-intro": {
+    "url": "https://chariow.dev/en/introduction/overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Public developer docs: REST API at api.chariow.com/v1 with store API keys and scopes, checkout endpoint, webhook notifications called Pulses. No test or sandbox mode; SDK support is announced as coming soon."
+  },
+  "docs-pulses": {
+    "url": "https://chariow.dev/en/guides/pulse-security.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Each Pulse delivery is signed with HMAC-SHA256 of the raw body in the x-chariow-signature header, using a per-Pulse secret."
+  },
+  "status": {
+    "url": "https://chariow.hyperping.app",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Status page linked from the site: website, dashboards, help centre and API components; none for payments, collection or withdrawal."
+  },
+  "cb-umoa-register": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. No entry for Chariow, Axa Zara or MiMo Global."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for Chariow, Axa Zara or MiMo Global."
+  }
+}

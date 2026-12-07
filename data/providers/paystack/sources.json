@@ -1,0 +1,63 @@
+{
+  "fees": {
+    "url": "https://support.paystack.com/en/articles/2130306",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "transfers": {
+    "url": "https://support.paystack.com/en/articles/2130370",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "channels": {
+    "url": "https://support.paystack.com/en/categories/510338-payment-channels",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Index of payment channel articles; country availability taken from each channel summary. Provider brands from article 2128386."
+  },
+  "mobile-money": {
+    "url": "https://support.paystack.com/en/articles/2128386",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "confidence": "medium",
+    "note": "Says the channel is available in Ghana and Kenya, then lists providers for Cote d'Ivoire too."
+  },
+  "create-business": {
+    "url": "https://support.paystack.com/en/articles/2125634",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "compliance-ng": {
+    "url": "https://support.paystack.com/en/articles/2123970",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "status": {
+    "url": "https://status.paystack.com",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "payout-ci": {
+    "url": "https://support.paystack.com/fr/articles/3039874",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "archived_url": "https://web.archive.org/web/20261104225803/https://support.paystack.com/fr/articles/3039874",
+    "note": "French help-centre page, last modified 2025-07-08. Payouts are processed automatically 'sans frais supplementaires'. For Cote d'Ivoire the eligible payout account is a bank account: a personal one matching the ID given at activation for a starter business, a business one matching the registration document for a registered business."
+  },
+  "payout-schedule-en": {
+    "url": "https://support.paystack.com/en/articles/2125314",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  },
+  "payout-schedule-fr": {
+    "url": "https://support.paystack.com/fr/articles/3049346",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  },
+  "pricing-ci": {
+    "url": "https://paystack.com/ci/pricing",
+    "kind": "official_page",
+    "observed_at": "2025-10-31",
+    "archived_url": "https://web.archive.org/web/20251031215801/https://paystack.com/ci/pricing"
+  }
+}

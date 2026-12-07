@@ -1,0 +1,80 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs",
+      "note": "Test keys are generated from the sandbox dashboard. The site's own guide gives another address for the sandbox dashboard than the documentation."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Webhooks are signed with HMAC-SHA256. Requests to the API itself carry no signature outside the sandbox."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs",
+      "note": "No SDK found on npm, Packagist or GitHub on 2026-12-07. The documentation points to the OpenAPI contract."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {"value": "https://status.joonapay.com/", "source": "status"},
+    "docs_url": "https://docs.joonapay.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-onboarding"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "The terms reserve access to legal entities registered in the UEMOA. The About page says the service is for companies and registered independents, and the documentation lists sole proprietor among the legal forms."
+    },
+    "documents": {
+      "value": [
+        "Trade register (RCCM)",
+        "Tax identifier",
+        "Proof of address",
+        "Identity document of the representative"
+      ],
+      "source": "start-guide",
+      "note": "The collection page lists the RCCM, the tax certificate, the articles of association and the bank details instead."
+    },
+    "days": {
+      "value": {"min": 2, "max": 2},
+      "source": "coverage",
+      "note": "48 working hours after the documents are sent."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "start-guide",
+      "note": "The guide says money arrives in a Collection balance and is withdrawn from the Disbursement side. The collection page says JoonaPay does not take funds on deposit and credits the merchant's own bank account."
+    },
+    "ecommerce_plugins": {
+      "value": [
+        "WooCommerce",
+        "Adobe Commerce",
+        "PrestaShop",
+        "OpenCart",
+        "Medusa",
+        "Saleor",
+        "Shopware",
+        "Vendure"
+      ],
+      "source": "plugins",
+      "note": "Downloaded from the JoonaPay site, with no dedicated page in the developer documentation. Wix and BigCommerce are marked pending approval."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "coverage",
+      "note": "Announced on the collection page for Wave, Orange Money and MTN; the API contract and the documentation describe no recurring debit."
+    },
+    "payout_requirements": {
+      "value": ["A sufficient payout balance for the country"],
+      "source": "docs-payouts"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "within_days": 90, "source": "docs-refunds"},
+    {"kind": "bulk_payout", "source": "docs-payouts"}
+  ]
+}

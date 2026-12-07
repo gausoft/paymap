@@ -1,0 +1,25 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "none",
+      "source": "docs-operation-api",
+      "note": "A single production environment. The docs suggest a dedicated test store with small real amounts."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 of the raw body, hex, in the Jeko-Signature header."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://developer.jeko.africa"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-compliance"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-compliance",
+      "note": "API access opens at the first level with no document, with a monthly collection cap of 200,000 XOF. Higher caps need an ID, then company documents."
+    }
+  }
+}

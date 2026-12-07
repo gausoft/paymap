@@ -1,0 +1,290 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "withdrawal",
+    "percent": 3,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 2.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 3,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 3.5,
+    "note": "Withdrawal to mobile money, deducted from the requested amount. Per the payouts documentation, written for accounts opened before 2026-10-17. The current pricing page says 2.5% in most countries and lists no country.",
+    "source": "docs-payouts"
+  }
+]

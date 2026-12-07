@@ -1,0 +1,55 @@
+{
+  "pricing": {
+    "url": "https://jeko.africa/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "Public pricing page. All fees tax included, per successful transaction. No monthly subscription and no activation fee. Same text as the capture of 2026-11-26."
+  },
+  "docs-pricing": {
+    "url": "https://developer.jeko.africa/docs/getting-started/pricing",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Developer docs pricing. Payouts to mobile money are 1.5% whichever collection product is used, bank payout is 1,000 XOF flat. Fees are added on top of the amount sent. Cap of 2,000,000 XOF per transaction set by operators."
+  },
+  "tos": {
+    "url": "https://jeko.africa/legal/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "Terms of service v2.0, last updated 2026-04-09. Names the legal entity (Jeko Cote d'Ivoire, SASU, Abidjan) and lists a fee annex for the Jeko Box. States that Jeko is a technical partner operating on behalf of Julaya, a payment institution approved by the BCEAO; the site footer says the same."
+  },
+  "docs-intro": {
+    "url": "https://developer.jeko.africa/docs/getting-started/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Developer docs introduction: payment platform for businesses in Cote d'Ivoire. Five collection methods listed: wave, orange, mtn, moov, djamo."
+  },
+  "docs-compliance": {
+    "url": "https://developer.jeko.africa/docs/getting-started/compliance",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Verification levels. Level 1 needs no document and opens API access, with a monthly collection cap of 200,000 XOF. Higher levels need an ID, then company documents."
+  },
+  "docs-operation-api": {
+    "url": "https://developer.jeko.africa/docs/getting-started/operation-api",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "States that there is no sandbox: a single production environment at api.jeko.africa."
+  },
+  "docs-webhooks": {
+    "url": "https://developer.jeko.africa/docs/webhooks/integration",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Webhooks signed with HMAC-SHA256 of the raw body, sent in the Jeko-Signature header."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-28",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. Lists three Julaya entities. No entry for Jeko."
+  },
+  "pricing-settlement": {
+    "url": "https://jeko.africa/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

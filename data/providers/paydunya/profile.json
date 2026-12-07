@@ -1,0 +1,43 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-operators"},
+    "sandbox": {
+      "value": "after_kyc",
+      "source": "docs-operators",
+      "note": "Test keys and test customer accounts come from an activated Business account."
+    },
+    "webhook_signature": {
+      "value": "shared_secret",
+      "source": "docs-ipn",
+      "note": "Each notification carries a SHA-512 hash of the merchant's master key, the same on every call. It does not sign the payload."
+    },
+    "official_sdks": {
+      "value": ["PHP", "Java", ".NET", "Ruby", "Python", "Node.js", "Android"],
+      "source": "docs-operators"
+    },
+    "public_pricing": {"value": false, "source": "pricing"},
+    "pricing_route": {"value": "sales", "source": "pricing"},
+    "docs_url": "https://developers.paydunya.com/doc/FR/introduction"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "signup",
+      "note": "Registrations were temporarily closed on 2026-12-01."
+    },
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "A single account type, the Business account."
+    },
+    "documents": {
+      "value": [
+        "Business establishment documents for the country of activity",
+        "Mobile phone number",
+        "Email address"
+      ],
+      "source": "terms",
+      "note": "PayDunya may grant a waiver for a missing document."
+    }
+  }
+}

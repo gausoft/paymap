@@ -1,0 +1,20 @@
+[
+  {
+    "destination": "mobile_money",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+    "source": "home"
+  },
+  {
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+    "source": "home"
+  }
+]

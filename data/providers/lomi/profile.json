@@ -1,0 +1,44 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-sdks"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": "Test keys and test payment methods, including Wave and MTN."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC of the raw body in the X-Lomi-Signature header."
+    },
+    "official_sdks": {
+      "value": ["TypeScript", "Python", "Go", "PHP", "React Native"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": "https://status.lomi.africa",
+      "source": "pricing",
+      "note": "Linked from the site footer."
+    },
+    "docs_url": "https://docs.lomi.africa"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "pricing"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "Businesses, registered professionals and organizations only, aged 18 or over."
+    },
+    "documents": {
+      "value": [
+        "Business registration number (RCCM)",
+        "Tax identification number",
+        "Address",
+        "Beneficial owners holding 25% or more",
+        "Directors and authorized signatories"
+      ],
+      "source": "terms"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "home": {
+    "url": "https://feexpay.me/",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Home page: licence number, services, coverage and applications."
+  },
+  "pricing": {
+    "url": "https://feexpay.me/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Rates per country, read through the country selector of the page. Tax treatment not stated. Header of the collection column: commission per network for the end customer."
+  },
+  "terms": {
+    "url": "https://feexpay.me/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Terms of use of FEEXPAY SA, Abidjan. Merchant accounts are for companies and organisations; prohibited activities in article 3.3; fees in article 4. No version or date shown."
+  },
+  "docs": {
+    "url": "https://docs.feexpay.me",
+    "kind": "official_docs",
+    "observed_at": "2026-12-06",
+    "note": "Developer documentation: countries and networks per country for collection and payout, SDKs, webhooks, idempotency, limits and the self-serve sandbox."
+  },
+  "signup": {
+    "url": "https://app-v2.feexpay.me/signup/identity",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Sign-up form, displayed only. First name, last name, e-mail and company name, all required."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-06",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Lists FEEXPAY Côte d’Ivoire under EP.CI.006/2025."
+  }
+}

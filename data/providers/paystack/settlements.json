@@ -1,0 +1,82 @@
+[
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule, English version: T+3.",
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 3,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule, French version.",
+    "source": "payout-schedule-fr"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": "Pricing page: free automatic settlement within 24 hours.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Pricing page FAQ: the next working day (T+1).",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "NG",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule, naira payouts: T+1.",
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "GH",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule: T+1.",
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "KE",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule, shilling payouts: T+2.",
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "ZA",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "note": "Help-centre payout schedule: T+2.",
+    "source": "payout-schedule-en"
+  }
+]

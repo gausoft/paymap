@@ -1,0 +1,10 @@
+[
+  {
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Payouts to mobile money. Bank transfers follow the destination bank’s timelines; the page gives no figure.",
+    "source": "pricing-settlement"
+  }
+]

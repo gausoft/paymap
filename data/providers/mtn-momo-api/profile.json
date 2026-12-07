@@ -1,0 +1,43 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "getting-started"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "getting-started",
+      "note": "Sign up, subscribe to a product and generate sandbox credentials. Sandbox amounts are in EUR."
+    },
+    "webhook_signature": {
+      "value": "ip_allowlist",
+      "source": "best-practices",
+      "note": "Callbacks are not signed: MTN advises checking that they come from its IP ranges. Each callback is sent once, with no retry."
+    },
+    "official_sdks": {
+      "value": ["Java", "PHP", "Android", "JavaScript", "Node.js"],
+      "source": "sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "fees-gh-collection",
+      "note": "Per-country terms pages; not every country publishes a rate."
+    },
+    "docs_url": "https://momodeveloper.mtn.com/api-documentation"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "faqs",
+      "note": "The go-live request is filed on the portal; the local MTN entity then vets the signed contract and KYC documents before granting production access."
+    },
+    "documents": {
+      "value": [
+        "Signed application form and contract",
+        "Certificate of incorporation",
+        "Tax identification number or exemption certificate",
+        "ID of directors or signatories",
+        "Proof of address"
+      ],
+      "source": "golive",
+      "note": "The list varies by country and business type."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-business"},
+    "sandbox": {
+      "value": "none",
+      "source": "docs-business",
+      "note": "The docs describe no test environment and show production API keys only."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhook",
+      "note": "The docs offer a shared secret as a simpler option and an HMAC-SHA256 signing secret as the recommended one."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs-business",
+      "note": "The docs give code samples in cURL, PHP, JavaScript and Java, not SDKs."
+    },
+    "public_pricing": {"value": true, "source": "business-page"},
+    "status_page": {
+      "value": "https://status.wave.com/",
+      "source": "status-page",
+      "note": "Not linked from the business page or the API docs."
+    },
+    "docs_url": "https://docs.wave.com/business"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "business-page",
+      "note": "The business page offers a contact-sales link and no online sign-up. The API docs add that API access is enabled through API support. No conditions or documents are stated."
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs-payout"},
+    {"kind": "refund", "source": "docs-checkout"},
+    {"kind": "payout_reversal", "within_days": 3, "source": "docs-payout"}
+  ]
+}

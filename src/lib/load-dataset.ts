@@ -5,7 +5,7 @@ import type { z } from 'zod';
 
 import { glossaryGroupSchema } from '../schema/glossary';
 import { brandLogosFileSchema, logosFileSchema, methodLogosFileSchema } from '../schema/logo';
-import { providerSchema } from '../schema/provider';
+import { providerSchema, type Provider } from '../schema/provider';
 import { brandsFileSchema, countriesFileSchema, currenciesFileSchema, placesFileSchema, regulatorsFileSchema } from '../schema/reference';
 import { registerSchema } from '../schema/register';
 import {
@@ -26,6 +26,7 @@ import {
   REGULATORS_FILE,
 } from './data-paths';
 import type { GlossaryFile, LoadResult, ProviderFile, RegisterFile } from './dataset-types';
+import { readProviderFolder } from './load-provider-folder';
 import type { LoadContext, LogoList } from './load-types';
 
 /** Reads and parses every data file. Unreadable files and schema errors are returned, never thrown. */
@@ -57,7 +58,11 @@ function parseFile<T extends z.ZodType>(ctx: LoadContext, file: string, schema: 
     return undefined;
   }
 
-  const result = schema.safeParse(json.value);
+  return parseValue(ctx, file, json.value, schema);
+}
+
+function parseValue<T extends z.ZodType>(ctx: LoadContext, file: string, value: unknown, schema: T): z.infer<T> | undefined {
+  const result = schema.safeParse(value);
 
   if (!result.success) {
     for (const error of result.error.issues) {
@@ -83,18 +88,40 @@ function describe(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
 }
 
+/** Sheets of the providers directory: a `<slug>.json` file, or a `<slug>` folder of parts for a large sheet. */
 function loadProviders(ctx: LoadContext): ProviderFile[] {
   const providers: ProviderFile[] = [];
 
-  for (const file of listJson(ctx, PROVIDERS_DIR, true)) {
-    const provider = parseFile(ctx, file, providerSchema);
+  for (const entry of listProviderEntries(ctx)) {
+    const provider = entry.folder ? parseFolder(ctx, entry.path) : parseFile(ctx, entry.path, providerSchema);
 
     if (provider !== undefined) {
-      providers.push({ file, provider });
+      providers.push({ file: entry.path, provider });
     }
   }
 
   return providers;
+}
+
+function parseFolder(ctx: LoadContext, dir: string): Provider | undefined {
+  const sheet = readProviderFolder(ctx, dir);
+
+  return sheet === undefined ? undefined : parseValue(ctx, dir, sheet, providerSchema);
+}
+
+/** The sheets of the providers directory, relative to the root, sorted by name. */
+function listProviderEntries(ctx: LoadContext): { path: string; folder: boolean }[] {
+  const dir = join(ctx.root, PROVIDERS_DIR);
+
+  if (!existsSync(dir)) {
+    ctx.issues.push({ file: PROVIDERS_DIR, path: '', message: 'Directory is missing' });
+    return [];
+  }
+
+  return readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() || entry.name.endsWith('.json'))
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((entry) => ({ path: relative(ctx.root, join(dir, entry.name)), folder: entry.isDirectory() }));
 }
 
 function loadRegisters(ctx: LoadContext): RegisterFile[] {
