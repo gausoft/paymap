@@ -1,0 +1,10 @@
+{
+  "slug": "monniz",
+  "name": "Monniz",
+  "status": "verified",
+  "verified_at": "2026-12-06",
+  "families": ["aggregator"],
+  "website": "https://monniz.shop",
+  "headquarters": {"value": "BJ", "source": "legal-notice"},
+  "summary": "Payment links, QR code, online shop and invoices for self-employed sellers and companies"
+}

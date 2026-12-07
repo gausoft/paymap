@@ -1,0 +1,62 @@
+{
+  "pricing": {
+    "url": "https://monniz.shop/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Public pricing page. Prices shown tax included. Free plan without subscription; Pro plan at 4,900 XOF per month or 49,000 XOF per year."
+  },
+  "home": {
+    "url": "https://monniz.shop/",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Home page and FAQ: coverage, who can open an account, documents asked."
+  },
+  "terms": {
+    "url": "https://monniz.shop/legal/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Terms of use, version 2.1 in force since 2026-10-24. Publisher: MONNIZ GROUP SA, Cotonou. States that Monniz is not a payment institution and holds no funds."
+  },
+  "legal-notice": {
+    "url": "https://monniz.shop/legal/mentions",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Legal notice updated 2026-05-20. MONNIZ GROUP SA, share capital 30,000,000 XOF, trade register RB/COT/25 B 41103, registered office in Cotonou."
+  },
+  "help-kyb": {
+    "url": "https://monniz.shop/aide/wallet/kyb-et-fonctionnalites",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Help article: collecting and invoicing work at once; transfers, withdrawals and virtual cards are blocked until the business verification (KYB) is approved. The verification is described in eight steps and announced as taking 24 to 48 working hours."
+  },
+  "help-documents": {
+    "url": "https://monniz.shop/aide/compte/documents-kyc",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Help article on identity documents: ID card, passport or driving licence, selfie, proof of address sometimes asked."
+  },
+  "developers": {
+    "url": "https://monniz.shop/developers",
+    "kind": "official_page",
+    "observed_at": "2026-12-06",
+    "note": "Developer pages: test mode without condition; live keys need a verified (KYB) account and an access request approved by Monniz."
+  },
+  "docs-api": {
+    "url": "https://api.monniz.shop/docs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-06",
+    "note": "API reference and OpenAPI specification (https://api.monniz.shop/docs.openapi), identical on 2026-12-05 and 2026-12-06."
+  },
+  "cb-umoa-register": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-05",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. No entry for Monniz, MONNIZ GROUP or ITOS."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-05",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for Monniz, MONNIZ GROUP or ITOS."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "licences": [
+    {
+      "country": "BJ",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.BJ.010/2016",
+      "holder": "MTN MOBILE MONEY BENIN",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.CI.009/2016",
+      "holder": "MTN MOBILE FINANCIAL SERVICES COTE D’IVOIRE",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}

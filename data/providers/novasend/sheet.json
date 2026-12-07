@@ -1,0 +1,10 @@
+{
+  "slug": "novasend",
+  "name": "NovaSend",
+  "status": "verified",
+  "verified_at": "2026-12-02",
+  "families": ["aggregator"],
+  "website": "https://novasend.app",
+  "headquarters": {"value": "CI", "source": "legal-ci"},
+  "summary": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume."
+}

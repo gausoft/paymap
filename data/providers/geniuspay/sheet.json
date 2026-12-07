@@ -1,0 +1,14 @@
+{
+  "slug": "geniuspay",
+  "name": "GeniusPay",
+  "status": "verified",
+  "verified_at": "2026-12-05",
+  "families": ["aggregator"],
+  "website": "https://geniuspay.ci",
+  "headquarters": {
+    "value": "CI",
+    "source": "terms",
+    "note": "The publisher, GeniusPay, Inc., is registered in Delaware (United States); the terms describe it as a subsidiary of GENIUS GROUPS SAS, Abidjan."
+  },
+  "summary": "One API over third-party gateways, among them Wave, pawaPay, Paystack, CinetPay and Stripe, for mobile money and card payments. Fees are published. Its terms present it as a technical integration only, not as a payment institution."
+}

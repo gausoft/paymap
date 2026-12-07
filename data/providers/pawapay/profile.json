@@ -1,0 +1,52 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {"value": "self_serve", "source": "docs-start"},
+    "webhook_signature": {
+      "value": "asymmetric",
+      "source": "docs-signatures",
+      "note": "Signing of callbacks is optional, based on RFC 9421."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs",
+      "note": "No official SDK is cited by the documentation or published by the company on GitHub. The npm, PyPI and Packagist packages named pawapay belong to third parties."
+    },
+    "public_pricing": {"value": true, "source": "fees"},
+    "status_page": {"value": "https://status.pawapay.io/", "source": "status"},
+    "docs_url": "https://docs.pawapay.io/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-start"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "Only legal persons can apply, including sole proprietors, partnerships and non-profit organisations."
+    },
+    "days": {
+      "value": {"min": 1, "max": 1},
+      "source": "contact-sales",
+      "note": "Review of the business verification (KYB) within one business day. The documents asked are not published."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "terms",
+      "note": "The terms say funds are held in the PawaPay wallet, then settled to the merchant, with one wallet per country. In the five orchestration countries funds settle directly to the merchant."
+    },
+    "ecommerce_plugins": {
+      "value": [],
+      "source": "docs",
+      "note": "No e-commerce plugin is published."
+    },
+    "payout_requirements": {
+      "value": ["Funds loaded in the PawaPay wallet before sending payouts"],
+      "source": "docs-payouts"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refunds"},
+    {"kind": "bulk_payout", "source": "docs-payouts"}
+  ]
+}

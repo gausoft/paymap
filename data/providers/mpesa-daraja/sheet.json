@@ -1,0 +1,11 @@
+{
+  "slug": "mpesa-daraja",
+  "name": "M-Pesa Daraja",
+  "short_name": "M-Pesa",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["operator_api"],
+  "website": "https://developer.safaricom.co.ke",
+  "headquarters": {"value": "KE", "source": "portal-terms"},
+  "summary": "Safaricom's developer APIs for M-Pesa in Kenya: payment requests sent to the customer's phone, PayBill and Till payments, QR codes and payouts to customers and businesses. Going live requires an M-Pesa business account."
+}

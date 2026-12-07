@@ -1,0 +1,276 @@
+[
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Orange is collection only: the disbursement column shows N/A.",
+    "source": "markets"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "The documentation lists two entries for this country, one in Congolese francs and one in US dollars.",
+    "source": "markets"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "markets"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "markets"
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "telebirr"}
+    ],
+    "currencies": ["ETB"],
+    "note": "Cross-border settlements are currently unavailable for Ethiopia. The documentation also lists CBE Birr, which the site does not.",
+    "source": "markets"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Moov is priced and documented but absent from the markets table.",
+    "source": "markets"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": "A locally registered entity is required to go live in Ghana.",
+    "source": "markets"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "source": "markets"
+  },
+  {
+    "country": "LR",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["LRD"],
+    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+    "source": "markets"
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["LSL"],
+    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise, with a contact sales mention.",
+    "source": "markets"
+  },
+  {
+    "country": "ML",
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales.",
+    "source": "markets"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm"}
+    ],
+    "currencies": ["MWK"],
+    "note": "Cross-border settlements are currently unavailable for Malawi.",
+    "source": "markets"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "movitel"}
+    ],
+    "currencies": ["MZN"],
+    "note": "Cross-border settlements are currently unavailable for Mozambique.",
+    "source": "markets"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise.",
+    "source": "markets"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "source": "markets"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "source": "markets"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "SS",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["SSP"],
+    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+    "source": "markets"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "source": "markets"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "source": "markets"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": "The collection rate of MTN is marked tiered, with no values shown.",
+    "source": "markets"
+  },
+  {
+    "country": "ZW",
+    "methods": [
+      {"kind": "mobile_money", "brand": "ecocash"}
+    ],
+    "currencies": ["USD"],
+    "note": "Listed in the markets table, with no rate and no orchestration status published.",
+    "source": "markets"
+  }
+]

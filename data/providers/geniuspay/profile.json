@@ -1,0 +1,61 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-api"},
+    "webhook_signature": {"value": "hmac", "source": "docs-api"},
+    "official_sdks": {
+      "value": ["Laravel", "React", "Flutter", "Django", "Spring Boot"],
+      "source": "docs-sdk",
+      "note": "As listed by GeniusPay. Nothing found for Spring Boot on Maven Central on 2026-12-05; its page says to install it locally."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {"value": "https://geniuspay.ci/status", "source": "status"},
+    "docs_url": "https://geniuspay.ci/docs/api"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "signup",
+      "note": "Application form, with supervised access to production. The documentation describes account creation as free with immediate activation."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "terms",
+      "note": "Adults running a lawful commercial activity."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-api",
+      "note": "Withdrawals are made on request. The pages read do not say who holds the money."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "minimum": {"amount": 200, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-api"
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-subscriptions",
+      "note": "Cards only, through Stripe."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-sdk"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Activities that are illegal, fraudulent or contrary to public order",
+        "Unauthorised gambling",
+        "Counterfeit or stolen goods",
+        "Pornography, weapons or drugs",
+        "Money laundering or terrorist financing",
+        "Ponzi schemes and similar fraud"
+      ],
+      "source": "terms"
+    }
+  }
+}

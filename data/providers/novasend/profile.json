@@ -1,0 +1,51 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-intro",
+      "note": "The API docs list operator codes for Cote d'Ivoire and Cameroon only."
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "developers",
+      "note": "Free test account. API keys are reserved to portal administrators."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["Node.js", "Go", "React"],
+      "source": "docs-sdk-node",
+      "note": "The docs mark the PHP SDK as not yet published."
+    },
+    "public_pricing": {"value": true, "source": "pricing-ci"},
+    "docs_url": "https://docs.novasend.app/fr/docs/introduction"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "developers",
+      "note": "Production access follows a review of the company file."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["CI"],
+      "source": "terms-ci",
+      "note": "Through the NovaSend Mobile app. Companies use the business offer."
+    },
+    "documents": {
+      "value": [
+        "Trade register extract (RCCM)",
+        "National identification number (Id. Nat.)",
+        "Tax identification number (NIF)",
+        "Articles of association",
+        "Identity document of the legal representative",
+        "Beneficial owners identification"
+      ],
+      "source": "terms-rdc",
+      "note": "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents."
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "pricing-ci"},
+    {"kind": "refund", "source": "docs-intro"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "pawapay",
+  "name": "PawaPay",
+  "status": "verified",
+  "verified_at": "2026-12-07",
+  "families": ["aggregator", "orchestrator"],
+  "website": "https://www.pawapay.io",
+  "summary": "Mobile money payments API connected to the operators of 24 African countries: collections, payouts, refunds and cross-border settlement. UK-run, contract under English law. Aggregator, with orchestration in five countries where the merchant holds its own accounts."
+}

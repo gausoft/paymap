@@ -1,0 +1,22 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-payments"},
+    "sandbox": {"value": "self_serve", "source": "docs-sandbox"},
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Signing can be turned off per account."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "products",
+      "note": "Lists a REST API and an MCP server; names no SDK."
+    },
+    "public_pricing": {"value": false, "source": "terms"},
+    "pricing_route": {"value": "dashboard", "source": "terms"},
+    "docs_url": "https://docs.passerelle.abecedaire.tg"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"}
+  }
+}

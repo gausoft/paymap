@@ -1,0 +1,162 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "source": "pricing-ng"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["GHS"],
+    "source": "pricing-gh"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["KES"],
+    "source": "pricing-ke"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"}
+    ],
+    "currencies": ["MWK"],
+    "source": "pricing-mw"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["RWF"],
+    "source": "pricing-rw"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "bank_transfer"},
+      {"kind": "wallet"}
+    ],
+    "currencies": ["ZAR"],
+    "source": "pricing-za"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["TZS"],
+    "source": "pricing-tz"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["UGX"],
+    "source": "pricing-ug"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["ZMW"],
+    "source": "pricing-zm"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing-ci"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing-sn"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "source": "help-momo-ci",
+    "note": "From the mobile money help article only: it covers mobile money networks and says nothing about cards."
+  },
+  {
+    "country": "CI",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "transfer-time-ci",
+    "note": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section."
+  }
+]

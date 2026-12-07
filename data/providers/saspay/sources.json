@@ -1,0 +1,79 @@
+{
+  "home": {
+    "url": "https://saspay.me",
+    "kind": "official_page",
+    "observed_at": "2026-12-03",
+    "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Operator names left without a brand: YAS (SN, TZ), AirtelTigo and Telecel (GH), Vodacom and HaloTel (TZ), Vodacom (CD), Movitel (MZ), TNM (MW), Ethio Telecom (ET). Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
+  },
+  "legal-notice": {
+    "url": "https://saspay.me/mentions-legales",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Last updated 2026-08-14. Operated by Payix LLC, registered in New Mexico (USA), also registered in Benin (RCCM RB/ABY/25 A 33151), head office in Bohicon, Benin. States that collection, processing and holding of funds are done by licensed payment providers, not by SasPay."
+  },
+  "terms": {
+    "url": "https://saspay.me/conditions-utilisation",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Last updated 2026-10-16. Merchants are SaaS publishers. KYC depends on the account type, individual or business (ID, selfie, company documents where relevant). Section 5 bans sports betting; games of chance or money, casinos, lotteries and stakes; sale or resale of VPN services; sale or resale of IPTV services. It states the bans apply to every SasPay payment method, even where the activity is allowed in a country."
+  },
+  "docs-intro": {
+    "url": "https://docs.saspay.me/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "Docs index: REST API, hosted checkout, direct payment, OTP confirmation, payouts to mobile money (server IP allowlist required), payment links, per-country wallet balances, webhooks, WooCommerce plugin. Read 2026-12-03 at https://docs.saspay.me/api-reference/transactions and the wallet pages: Each transaction lists gateway routing attempts by priority; the provider used is never returned to the merchant. The wallet pages describe a SasPay balance per country, credited by collections and used for payouts. The terms of 2026-10-16 say SasPay does not hold or manage funds, which licensed providers do."
+  },
+  "docs-account": {
+    "url": "https://docs.saspay.me/account-setup",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "Online signup from the dashboard. A new merchant starts inactive until a SasPay administrator reviews the KYC file. Business KYC example asks for RCCM and IFU numbers. No review time stated."
+  },
+  "docs-sandbox": {
+    "url": "https://docs.saspay.me/sandbox",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "Separate sandbox accounts on sandbox-api.saspay.me, no KYC document needed, immediate approval, test phone numbers by last digit."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.saspay.me/api-reference/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "X-Webhook-Signature: HMAC-SHA256 of the timestamp and the raw body. Webhooks are created from the dashboard only."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-01",
+    "note": "UMOA list of e-money and payment institutions as of 2026-06-29. No entry for SasPay or Payix."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-01",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. No entry for SasPay or Payix."
+  },
+  "docs-payouts": {
+    "url": "https://docs.saspay.me/api-reference/payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "Payouts to mobile money from the merchant balance. Called with an API key, the payout route answers 403 unless the server IP is allowlisted for the merchant."
+  },
+  "docs-woocommerce": {
+    "url": "https://docs.saspay.me/plugins/woocommerce",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "docs-networks": {
+    "url": "https://docs.saspay.me/api-reference/reference/formats",
+    "kind": "official_docs",
+    "observed_at": "2026-12-03",
+    "note": "Network catalogue: 18 countries with their currency and network codes; networks marked inactive are left out (CM EU Mobile Money, SN E-Money, GN Orange Money). Cards come from the home page, which shows them for the 15 countries on both lists. Operator names left without a brand: Vodacom (CD), Airtel/Tigo and Vodafone (GH), Mobi Cash (ML), TNM (MW), Free Money (SN), Togocel Money (TG), Vodacom and Tigo (TZ). The home page differs: it also lists Gabon, Congo, Mozambique, Lesotho, Sierra Leone and Ethiopia, not Niger, Guinea or Zambia, and names other operators in some countries."
+  },
+  "dashboard": {
+    "url": "https://app.saspay.me",
+    "kind": "integrator_evidence",
+    "observed_at": "2026-12-04",
+    "note": "Pricing table for Côte d'Ivoire in the SasPay merchant dashboard, behind sign-in and not public, read from a screenshot."
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "help-payout",
+    "note": "The sales of a day are grouped and sent to the Axa Zara Wallet within 72 hours, counting from the date of the sale."
+  },
+  {
+    "destination": "mobile_money",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "help-payout",
+    "note": "Withdrawal to mobile money on request, usually approved within a few hours and at most 72 hours. Minimum withdrawal 1 USD. Needs identity verification."
+  },
+  {
+    "conditional": true,
+    "destination": "any",
+    "min": 2,
+    "max": 7,
+    "unit": "business_days",
+    "source": "faq",
+    "note": "The FAQ says payments typically arrive within 2 to 7 business days, depending on location and payment method. This contradicts the 72 hours stated on the pricing page, in the terms and in the help centre."
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-api"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "developers",
+      "note": "Test mode without condition."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-api"},
+    "official_sdks": {
+      "value": [],
+      "source": "docs-api",
+      "note": "PHP, Node and Python libraries are marked as coming soon."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://api.monniz.shop/docs"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "home"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "help-kyb",
+      "note": "Sign-up is open and collecting works at once, but transfers, withdrawals and virtual cards stay blocked until a business verification (KYB) is approved, and it includes the trade register. The home page says an ID document and a selfie are enough for a self-employed seller."
+    },
+    "documents": {
+      "value": [
+        "Valid ID card, passport or driving licence",
+        "Selfie holding the document",
+        "Proof of address, sometimes asked",
+        "Trade register extract (RCCM) and tax identification number, for companies",
+        "Municipal authorisation, depending on the activity"
+      ],
+      "source": "help-documents",
+      "note": "The home page says an ID document and a selfie are enough for a self-employed seller. The terms and the help centre require a business verification (KYB) including the trade register for transfers, withdrawals and cards, with no exception for individuals. Whether a seller with no registration can withdraw is not stated."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "pricing",
+      "note": "Collected money lands on a Monniz balance, from which transfers are made. The terms say Monniz holds no funds and name no partner that does."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "minimum": {"amount": 10, "currency": "XOF"},
+          "maximum": {"amount": 99999999, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-api",
+      "note": "Range of an API payment. Limits per verification level are said to be shown in the application, not published."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "developers"
+    },
+    "payout_requirements": {
+      "value": [
+        "Business verification (KYB) approved before any transfer, withdrawal or virtual card"
+      ],
+      "source": "help-kyb",
+      "note": "Collecting, invoicing and quotes work before approval. The business verification includes the trade register; the home page says an ID and a selfie are enough for a self-employed seller."
+    }
+  }
+}

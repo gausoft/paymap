@@ -1,0 +1,178 @@
+[
+  {
+    "country": "BF",
+    "collection": false,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Payout only on the coverage table; no rate shown.",
+    "source": "coverage"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "coverage"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "The currency guide lists two entries for this country, one in Congolese francs and one in US dollars.",
+    "source": "coverage"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": false,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "coverage"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "coverage"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "coverage"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "coverage"
+  },
+  {
+    "country": "GN",
+    "collection": false,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["GNF"],
+    "note": "Payout only on the coverage table; no rate shown.",
+    "source": "coverage"
+  },
+  {
+    "country": "ML",
+    "collection": false,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Payout only on the coverage table; no rate shown.",
+    "source": "coverage"
+  },
+  {
+    "country": "NE",
+    "collection": false,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Also Amana, Nita and Zamani, networks without their own brand entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["RWF"],
+    "source": "coverage"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": false,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The catalogue lists the old code SLL; amounts are in current leones (SLE).",
+    "source": "coverage"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Free Money, a network without its own brand entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Collection and payout are open, with the rate shown as on request. The network named T-Money on the site is shown here under its current brand, Mixx by Yas.",
+    "source": "coverage"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": false,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["UGX"],
+    "source": "coverage"
+  }
+]

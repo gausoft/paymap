@@ -1,0 +1,82 @@
+[
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Also E-money (Expresso).",
+    "source": "docs-operators"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-operators"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-operators"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "source": "docs-operators"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "source": "docs-operators"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "source": "docs-operators"
+  }
+]

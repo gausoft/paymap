@@ -1,0 +1,85 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "wallet"}
+    ],
+    "currencies": ["NGN"],
+    "source": "channels"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"}
+    ],
+    "currencies": ["GHS"],
+    "source": "channels"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "source": "mobile-money"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "bank_transfer"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["ZAR"],
+    "source": "channels"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["XOF"],
+    "source": "fees"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card"}
+    ],
+    "currencies": ["EGP"],
+    "source": "fees"
+  }
+]

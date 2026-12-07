@@ -1,0 +1,59 @@
+{
+  "pricing": {
+    "url": "https://kkiapay.me/tarifs/",
+    "kind": "official_page",
+    "observed_at": "2026-11-19",
+    "confidence": "low",
+    "note": "https://kkiapay.me/pricing redirects here. Contradicts the FAQ on who bears fees and on the country list. The page repeats each country table in a second layout that shows only the TPE column. The first month free is stated for Benin only."
+  },
+  "faq": {
+    "url": "https://kkiapay.me/faq/",
+    "kind": "official_page",
+    "observed_at": "2026-11-19",
+    "confidence": "low",
+    "note": "Says only the customer bears transaction fees and that Kkiapay operates in 4 countries (Benin, Togo, Cote d'Ivoire, Senegal); the pricing page shows merchant-borne rates and 6 countries. Also says a registered business is required, while the docs describe an individual consultant account."
+  },
+  "docs-fees": {
+    "url": "https://docs.kkiapay.me/v1/paiements/frais",
+    "kind": "official_docs",
+    "observed_at": "2026-11-19",
+    "note": "Per-country mobile money rates (customer-borne by default) and card rates, same as the Integration plan of the pricing page. Bank settlement costs 7,000 FCFA whatever the amount. No fee for settlement to mobile money is stated on this page."
+  },
+  "docs-intro": {
+    "url": "https://docs.kkiapay.me/v1",
+    "kind": "official_docs",
+    "observed_at": "2026-11-19"
+  },
+  "docs-activation": {
+    "url": "https://docs.kkiapay.me/v1/compte/activation-de-compte",
+    "kind": "official_docs",
+    "observed_at": "2026-11-19"
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-19",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+  },
+  "headquarters": {
+    "url": "https://kkiapay.me/conditions-generales-dutilisation/?lang=en",
+    "kind": "official_page",
+    "observed_at": "2026-11-19",
+    "note": "Terms of use: OPEN SI, registered office in Cotonou, Benin."
+  },
+  "push": {
+    "url": "https://kkiapay.me/kkiapay-push/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "docs-transactions": {
+    "url": "https://docs.kkiapay.me/v1/paiements/transactions",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "faq-settlement": {
+    "url": "https://kkiapay.me/faq/",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

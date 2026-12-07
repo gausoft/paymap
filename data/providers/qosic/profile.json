@@ -1,0 +1,56 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test",
+      "note": "The docs publish test credentials for MTN and Moov in Benin only, none for Togo, and no payout test. The API key is taken from the dashboard after subscribing."
+    },
+    "webhook_signature": {
+      "value": "none",
+      "source": "docs-callback",
+      "note": "The documentation lists the fields of the callback and describes no signature, secret or control header."
+    },
+    "official_sdks": {
+      "value": ["PHP"],
+      "source": "docs-libraries",
+      "note": "The PHP library is on the company GitHub, last updated in April 2023. A Python SDK is linked as a community project."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": null,
+      "source": "home",
+      "note": "The footer link named status points to the transaction status page of the documentation, not to a service status page."
+    },
+    "docs_url": "https://docs.qosic.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"},
+    "security_deposit": {
+      "value": true,
+      "source": "merchant-agreement",
+      "note": "Clause 14 says a 10% rolling reserve is held for 180 days \"where applicable\"; clause 7.1.26 states the same reserve without that condition."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "pricing",
+      "note": "\"Settlement to your QOS account\", then withdrawal to the registered account on request."
+    },
+    "ecommerce_plugins": {
+      "value": [],
+      "source": "docs-wordpress",
+      "note": "The documentation still presents a WordPress and WooCommerce plugin, but WordPress.org closed it on 2025-12-03."
+    },
+    "payout_requirements": {
+      "value": [
+        "Two-factor authentication and a withdrawal authorisation activated by the support before withdrawing from the dashboard"
+      ],
+      "source": "docs-withdrawal"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refund"}
+  ]
+}

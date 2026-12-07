@@ -1,0 +1,43 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-create-account",
+      "note": "Test mode is available right after sign-up."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Signature in the X-FEDAPAY-SIGNATURE header, checked with a per-endpoint secret key. The algorithm is not named in the docs."
+    },
+    "official_sdks": {
+      "value": ["PHP", "Node.js", "Ruby", "React", "Angular"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": "https://status.fedapay.com",
+      "source": "pricing",
+      "note": "Linked from the pricing page footer."
+    },
+    "docs_url": "https://docs.fedapay.com"
+  },
+  "onboarding": {
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-account-types",
+      "note": "Freelancer account, limited to 10 transactions a week of 100 to 300,000 XOF, and requires an IFU tax number."
+    },
+    "documents": {
+      "value": [
+        "Company registration number (RCCM) and its official document",
+        "Manager name",
+        "Identity document of the founder, manager or director",
+        "IFU tax number and its supporting document"
+      ],
+      "source": "docs-account-types",
+      "note": "Business account requirements."
+    }
+  }
+}

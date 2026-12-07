@@ -1,0 +1,10 @@
+[
+  {
+    "destination": "any",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "payin",
+    "note": "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace."
+  }
+]

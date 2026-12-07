@@ -1,0 +1,109 @@
+{
+  "pricing-ng": {
+    "url": "https://flutterwave.com/ng/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-gh": {
+    "url": "https://flutterwave.com/gh/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-ke": {
+    "url": "https://flutterwave.com/ke/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-mw": {
+    "url": "https://flutterwave.com/mw/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-rw": {
+    "url": "https://flutterwave.com/rw/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-za": {
+    "url": "https://flutterwave.com/za/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-tz": {
+    "url": "https://flutterwave.com/tz/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-ug": {
+    "url": "https://flutterwave.com/ug/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-zm": {
+    "url": "https://flutterwave.com/zm/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-cm": {
+    "url": "https://flutterwave.com/cm/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "pricing-ci": {
+    "url": "https://flutterwave.com/ci/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "archived_url": "https://web.archive.org/web/20261104205322/https://flutterwave.com/ci/pricing"
+  },
+  "pricing-sn": {
+    "url": "https://flutterwave.com/sn/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-27"
+  },
+  "docs-directory": {
+    "url": "https://developer.flutterwave.com/docs/directory",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27",
+    "note": "The Laravel and MCP entries link to repositories outside the Flutterwave GitHub organisation, and no-code plugins are not SDKs; all three are excluded from official_sdks."
+  },
+  "docs-authentication": {
+    "url": "https://developer.flutterwave.com/docs/authentication",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-27",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+  },
+  "help-momo-ci": {
+    "url": "https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "archived_url": "https://web.archive.org/web/20261104205415/https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+    "note": "Help-centre article listing the mobile money networks per country. Also states that local settlements are processed within 24 hours."
+  },
+  "transfer-time-ci": {
+    "url": "https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "archived_url": "https://web.archive.org/web/20261104230338/https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take",
+    "note": "Support article (US site section) listing payout types and transfer times per country, including Ivory Coast."
+  },
+  "pricing-ci-settlement": {
+    "url": "https://flutterwave.com/ci/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  },
+  "help-momo-ci-settlement": {
+    "url": "https://flutterwave.com/ci/support/payment-methods/pay-with-mobile-money",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  },
+  "help-settlement-ci": {
+    "url": "https://flutterwave.com/ci/support/payments/settlement-in-different-currencies",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-activation",
+      "note": "Creating an account gives immediate access to test mode."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "Android", "Flutter", "React Native", "Swift (iOS)"],
+      "source": "docs-intro",
+      "note": "The docs also list server-side admin SDKs for PHP, Python and Node.js at https://docs.kkiapay.me/v1/plugin-et-sdk/admin-sdks-server-side."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://docs.kkiapay.me/v1"
+  },
+  "onboarding": {
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["BJ"],
+      "source": "docs-activation",
+      "note": "The docs describe an individual consultant account in Benin with an IFU tax number. The FAQ says a registered business is required."
+    },
+    "documents": {
+      "value": [
+        "RCCM number and a copy",
+        "IFU tax number and a copy",
+        "Identity document of the manager"
+      ],
+      "source": "docs-activation",
+      "note": "Companies registered in Benin. Scanned documents only."
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "push"},
+    {"kind": "refund", "source": "docs-transactions"}
+  ]
+}

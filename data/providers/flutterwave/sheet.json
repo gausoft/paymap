@@ -1,0 +1,9 @@
+{
+  "slug": "flutterwave",
+  "name": "Flutterwave",
+  "status": "verified",
+  "verified_at": "2026-11-27",
+  "families": ["aggregator"],
+  "website": "https://flutterwave.com",
+  "summary": "Payment gateway with public pricing for 12 African countries, including Nigeria, Ghana, Kenya, South Africa, Cameroon, Cote d'Ivoire and Senegal. Accepts cards, bank transfers and mobile money, and sends transfers to bank and mobile money accounts."
+}

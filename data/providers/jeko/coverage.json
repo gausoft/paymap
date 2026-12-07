@@ -1,0 +1,18 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "merchant_onboarding": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-intro",
+    "note": "Card payments are advertised on the marketing pages and in the terms of service, but the developer docs list no card method. Cards are left out until the docs confirm them."
+  }
+]

@@ -6,7 +6,8 @@ Status: living document. Settled decisions are in `adr/`.
 
 ```
 data/
-  providers/<slug>.json   one file per provider, every claim sourced
+  providers/<slug>.json   a small sheet in one file, every claim sourced
+  providers/<slug>/        a large sheet, one file per theme (see ADR 0007)
   reference/              countries, places, currencies, regulators, payment brands
   glossary/               terms of the glossary page, one file per section
   registers/              official registers, extracted from the source PDF

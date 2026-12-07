@@ -1,0 +1,332 @@
+[
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "telecel-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "coris-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also LigdiCash, SankMoney, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "wallet", "brand": "coris-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["USD", "CDF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "CF",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also EU Mobile Money, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Tigo Cash, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "MG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mvola"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["MGA"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["MZN"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Amanata, Zamani Cash, MyNita, LigdiCash, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "qr"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Free Money, E-Money, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "TD",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["TZS"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Tigo Cash, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money"}
+    ],
+    "currencies": ["ZMW"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Zamtel Money, networks without their own entry in the directory.",
+    "source": "coverage"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "card"},
+      {"kind": "mobile_money", "brand": "ecocash"}
+    ],
+    "currencies": ["USD"],
+    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.",
+    "source": "coverage"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "conditional": true,
+    "country": "CI",
+    "destination": "balance",
+    "trigger": "on_request",
+    "min": 3,
+    "max": 3,
+    "unit": "days",
+    "source": "pricing",
+    "note": "A payment becomes available on the balance 3 days after collection. The help centre adds that the team can adjust the delay according to the merchant's history, and the API documentation says a paid payment link credits the available balance directly."
+  }
+]

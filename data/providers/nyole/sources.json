@@ -1,0 +1,44 @@
+{
+  "pricing": {
+    "url": "https://nyole.com/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "5% per successful payment, no subscription or setup fee, failed payments free. Withdrawal fee 2.5% in most countries, deducted from the amount paid out. No per-country or per-method collection rate."
+  },
+  "countries": {
+    "url": "https://nyole.com/pays",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "Lists methods per country for 22 countries. Names no currency per country."
+  },
+  "docs-intro": {
+    "url": "https://nyole.com/docs/demarrage/introduction/",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Documentation covers accounts opened before 2026-10-17. Base URL https://app.nyole.com/api, versioned under /v1. No aggregator account to open."
+  },
+  "docs-home": {
+    "url": "https://nyole.com/docs/",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Webhooks signed with HMAC-SHA256, retried up to ten times over 72 hours; test keys from the first day."
+  },
+  "docs-test-mode": {
+    "url": "https://nyole.com/docs/demarrage/mode-test/",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Separate test key set, same API, no money moves. Payment links and real card payments are not available in test mode."
+  },
+  "docs-payouts": {
+    "url": "https://nyole.com/docs/argent/reversements/",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Withdrawal fee table per country and receiving method, deducted from the requested amount; written for accounts opened before 2026-10-17. 2.5% in Cote d'Ivoire, Mali, Burkina Faso, Togo, Guinea, Guinea-Bissau, Cameroon, Congo, Gabon and DR Congo; Benin 2.5% with MTN MoMo or Moov Money and 3% with Celtiis Cash; Senegal 3%; Ghana 3.5%; Niger 5%; Chad 6.5%. No fee is listed for the other payout countries (such as Nigeria and Kenya); Chad is in the fee table but not in the list of 24 payout countries. Payouts to mobile money in 24 countries, processed within 1 to 7 days, after identity verification; at least 500 F CFA per payout."
+  },
+  "signup": {
+    "url": "https://app.nyole.com/auth/inscription",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "Online sign-up page linked from the home page."
+  }
+}

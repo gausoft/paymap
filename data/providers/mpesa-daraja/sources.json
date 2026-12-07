@@ -1,0 +1,47 @@
+{
+  "getting-started": {
+    "url": "https://developer.safaricom.co.ke/apis/GettingStarted",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01",
+    "note": "The API list is at https://developer.safaricom.co.ke/apis, read the same day."
+  },
+  "faq": {
+    "url": "https://developer.safaricom.co.ke/faqs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "portal-terms": {
+    "url": "https://developer.safaricom.co.ke/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-01"
+  },
+  "cbk-psp-directory-2026-08": {
+    "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-01",
+    "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10."
+  },
+  "business-till": {
+    "url": "https://www.safaricom.co.ke/main-mpesa/for-your-business/business-till",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Page last updated on 2025-07-22."
+  },
+  "paybill-tariff": {
+    "url": "https://www.safaricom.co.ke/images/Downloads/PAYBILL-STANDARD-TARIFF.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Linked as the M-PESA Paybill tariff guide from https://www.safaricom.co.ke/main-mpesa/for-your-business/business-paybill, a page last updated on 2026-08-19."
+  },
+  "b2c-tariff": {
+    "url": "https://www.safaricom.co.ke/images/Downloads/M-PESA-BULK-PAYMENT-TARIFF-FORM.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Linked from https://www.safaricom.co.ke/main-mpesa/m-pesa-for-you/tariffs-limits/bulk-payments-b2c-tariffs, a page last updated on 2026-08-14."
+  },
+  "business-hub-faq": {
+    "url": "https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-business-hub-faqs",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

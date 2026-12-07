@@ -1,0 +1,20 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-mode",
+      "note": "Docs say test keys are available from the first day; the test mode page says an integration can be built before identity verification."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-home",
+      "note": "HMAC-SHA256 with the secret key, with a timestamp against replay."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://nyole.com/docs/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "signup"}
+  }
+}

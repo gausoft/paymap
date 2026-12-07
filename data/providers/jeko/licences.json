@@ -1,0 +1,22 @@
+{
+  "licences": [
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.CI.004/2025",
+      "holder": "JULAYA Côte d’Ivoire",
+      "partner": true,
+      "source": "umoa-ep-register-2026-08",
+      "note": "Jeko states on its site and in its terms that it operates on behalf of Julaya. The nature of the arrangement is not described."
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-11-28",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}
