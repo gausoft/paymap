@@ -1,0 +1,10 @@
+{
+  "slug": "djamo",
+  "name": "Djamo",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["wallet"],
+  "website": "https://www.djamo.com",
+  "headquarters": {"value": "CI", "source": "legal-ci"},
+  "summary": "Payment wallet. DJAMO Côte d'Ivoire and DJAMO Sénégal are listed as payment institutions in the UMOA. Djamo Business collects by QR code, payment link and a REST API into a Djamo balance; the API takes payments between Djamo accounts only and is open to selected partners."
+}

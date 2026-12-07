@@ -1,0 +1,42 @@
+[
+  {
+    "country": "CI",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "collection-page"
+  },
+  {
+    "country": "CI",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "api-page"
+  },
+  {
+    "country": "SN",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing-sn",
+    "note": "Senegal is covered by the pricing page of the country, read from an archived copy of 2026-06-09 (not opened live)."
+  },
+  {
+    "country": "SN",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing-sn",
+    "note": "Senegal is covered by the pricing page of the country, read from an archived copy of 2026-06-09 (not opened live)."
+  }
+]

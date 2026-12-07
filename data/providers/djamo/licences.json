@@ -1,0 +1,20 @@
+{
+  "licences": [
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.CI.005/2025",
+      "holder": "DJAMO Côte d’Ivoire",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.SN.010/2025",
+      "holder": "DJAMO Sénégal",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

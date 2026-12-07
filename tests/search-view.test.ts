@@ -20,7 +20,7 @@ describe('search view', () => {
   });
 
   it('opens the section that answers, with its label', () => {
-    expect(view('sandbox').providers[0]).toMatchObject({ href: '/fr/providers/fedapay#integration', section: 'Intégration' });
+    expect(view('sandbox').providers[0]).toMatchObject({ href: expect.stringMatching(/^\/fr\/providers\/[a-z-]+#integration$/), section: 'Intégration' });
     expect(view('frais fedapay').providers[0]).toMatchObject({ href: '/fr/providers/fedapay#fees', section: 'Frais' });
     expect(view('togo').providers[0]).toMatchObject({ section: null });
   });

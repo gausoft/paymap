@@ -12,6 +12,11 @@ const TIMEOUT_MS = 20_000;
 const MAX_REDIRECTS = 5;
 const MAX_BYTES = 5_000_000;
 const MAX_VALIDATOR_CHARS = 200;
+/**
+ * One fixed preference on every run, so the same address is served the same way to GitHub and to a maintainer.
+ * The cited address usually pins the language anyway (`/fr/`, `?lang=en`); this only settles the rest.
+ */
+const ACCEPT_LANGUAGE = 'en;q=0.9, fr;q=0.8';
 
 /** Robots.txt verdicts per origin, so a site is asked once per run. `undefined` means "everything is off limits". */
 const robotsCache = new Map<string, string | undefined>();
@@ -110,7 +115,7 @@ async function followRedirects(start: URL, validators: Validators): Promise<{ re
     if (!(await robotsAllows(current))) return fail('robots', `disallowed by robots.txt (${current.host})`);
 
     const response = await fetch(current, {
-      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf', ...(current.origin === start.origin ? conditionalHeaders(validators) : {}) },
+      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf', 'accept-language': ACCEPT_LANGUAGE, ...(current.origin === start.origin ? conditionalHeaders(validators) : {}) },
       redirect: 'manual',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });

@@ -28,7 +28,7 @@ describe('createFactExtractor', () => {
   });
 
   it('reads an English rate without a space before the sign', () => {
-    expect(extract('Fees: 1.5% per card payment')).toEqual(['1.5 %']);
+    expect(extract('Fees: 1.5% per transaction')).toEqual(['1.5 %']);
   });
 
   it('reads grouped amounts in the CFA franc, however it is written', () => {
