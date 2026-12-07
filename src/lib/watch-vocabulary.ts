@@ -1,5 +1,7 @@
 import type { Dataset } from './dataset-types';
+import type { MethodKind } from './offer-types';
 import type { Vocabulary, VocabularyTerm } from './watch-facts-types';
+import { BRAND_ALIASES, COUNTRY_ALIASES, GENERIC_METHODS } from './watch-vocabulary-names';
 
 /** Always recognised, whether or not the data cites them yet. */
 const BASE_CURRENCIES = ['XOF', 'XAF', 'NGN', 'GHS', 'KES', 'ZAR', 'EUR', 'USD', 'MAD', 'EGP', 'TZS', 'UGX', 'RWF', 'GNF'];
@@ -13,9 +15,18 @@ export function buildVocabulary(dataset: Pick<Dataset, 'countries' | 'currencies
 
   return {
     currencies: [...codes].sort(),
-    countries: dataset.countries.map((country) => term(`country: ${country.name_en}`, [country.name_en, country.name_fr])),
-    methods: dataset.brands.map((brand) => term(`method: ${brand.name}`, [brand.name, shortName(brand.short_name), ...(brand.former_names ?? [])])),
+    countries: dataset.countries.map((country) => term(`country: ${country.name_en}`, [country.name_en, country.name_fr, ...(COUNTRY_ALIASES[country.code] ?? [])])),
+    methods: [...dataset.brands.map((brand) => brandTerm(brand)), ...genericMethods()],
   };
+}
+
+function brandTerm(brand: Dataset['brands'][number]): VocabularyTerm {
+  return term(`method: ${brand.name}`, [brand.name, shortName(brand.short_name), ...(brand.former_names ?? []), ...(BRAND_ALIASES[brand.id] ?? [])]);
+}
+
+/** A generic method is labelled with the identifier of its kind, such as `method: bank_transfer`. */
+function genericMethods(): VocabularyTerm[] {
+  return (Object.entries(GENERIC_METHODS) as Array<[MethodKind, string[]]>).map(([kind, names]) => ({ ...term(`method: ${kind}`, names), anyCase: true }));
 }
 
 function term(label: string, names: Array<string | undefined>): VocabularyTerm {

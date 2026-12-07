@@ -1,7 +1,7 @@
 import type { FactExtractor, NameMatcher, Vocabulary } from './watch-facts-types';
 
 /** Version of the rules below. Any change to what is extracted raises it, so old snapshots re-baseline silently. */
-export const EXTRACTOR_VERSION = 1;
+export const EXTRACTOR_VERSION = 2;
 
 /** A page with more facts than this is not a pricing page; it is refused, not recorded. */
 export const MAX_FACTS = 500;
@@ -19,6 +19,8 @@ const RATE = String.raw`\d{1,6}(?:[.,]\d{1,9})?`;
 
 /** The ways the CFA franc is written, in any case ("fcfa", "francs CFA", "CFA francs"), and a bare `F` after an amount. */
 const CFA_FORMS = String.raw`[Ff]rancs?${SEPARATOR}?[Cc][Ff][Aa]|CFA${SEPARATOR}francs?|[Ff]\.?${SEPARATOR}?[Cc][Ff][Aa]|[Cc][Ff][Aa]|F(?![\p{L}\d])`;
+/** Before an amount: "CFA 25,000", "FCFA 25 000", "F CFA 25 000", "CFA francs 25,000". No bare `F`: it is no prefix. */
+const CFA_PREFIXES = String.raw`[Ff]rancs?${SEPARATOR}?[Cc][Ff][Aa]|CFA${SEPARATOR}francs?|[Ff]\.?${SEPARATOR}?[Cc][Ff][Aa]|[Cc][Ff][Aa]`;
 const SYMBOLS: Record<string, string> = { '€': 'EUR', $: 'USD', '₦': 'NGN', '₵': 'GHS', 'GH₵': 'GHS' };
 
 /**
@@ -30,7 +32,7 @@ export function createFactExtractor(vocabulary: Vocabulary): FactExtractor {
   const symbols = ['GH₵', '₵', '€', '\\$', '₦'].join('|');
   const percent = new RegExp(String.raw`(?<![\d.,])(${RATE})${SEPARATOR}?%`, 'gu');
   const suffixed = new RegExp(String.raw`(?<![\d.,])(${NUMBER})${SEPARATOR}?(${CFA_FORMS}|${symbols}|${codes})(?![\p{L}\d])`, 'gu');
-  const prefixed = new RegExp(String.raw`(?<![\p{L}\d])(${symbols}|${codes})${SEPARATOR}?(${NUMBER})(?!\d)`, 'gu');
+  const prefixed = new RegExp(String.raw`(?<![\p{L}\d])(${CFA_PREFIXES}|${symbols}|${codes})${SEPARATOR}?(${NUMBER})(?!\d)`, 'gu');
   const names = nameMatchers(vocabulary);
 
   return (text) => {
@@ -115,14 +117,16 @@ function currency(raw: string): string {
  * (a heading), never in lower case: "wave", "orange" or "free" in a sentence are not the wallets of that name.
  */
 function nameMatchers(vocabulary: Vocabulary): NameMatcher[] {
-  const entries = [...vocabulary.countries, ...vocabulary.methods].flatMap(({ label, names }) => names.map((name) => ({ label, name: name.replaceAll('’', "'") })));
+  const entries = [...vocabulary.countries, ...vocabulary.methods].flatMap(({ label, names, anyCase }) =>
+    names.map((name) => ({ label, name: name.replaceAll('’', "'"), anyCase: anyCase === true })),
+  );
 
   return entries
     .sort((a, b) => b.name.length - a.name.length)
-    .map(({ label, name }) => {
+    .map(({ label, name, anyCase }) => {
       const forms = [...new Set([name, name.toUpperCase()])].map(escape).join('|');
 
-      return { label, pattern: new RegExp(String.raw`(?<![\p{L}\p{N}])(?:${forms})(?![\p{L}\p{N}])`, 'gu') };
+      return { label, pattern: new RegExp(String.raw`(?<![\p{L}\p{N}])(?:${forms})(?![\p{L}\p{N}])`, anyCase ? 'giu' : 'gu') };
     });
 }
 
