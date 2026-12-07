@@ -858,4 +858,54 @@ export const DATA_FR: Readonly<Record<string, string>> = {
     "Annoncés sur la page d’encaissement pour Wave, Orange Money et MTN ; le contrat d’API et la documentation ne décrivent aucun prélèvement récurrent.",
   "A sufficient payout balance for the country":
     "Un solde de versement suffisant pour le pays concerné",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés.",
+  "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated.":
+    "Commission fixe prélevée sur chaque vente : 15 % jusqu’à 5 000 USD de ventes et 10 % au-delà, tarifs sur mesure dès 15 000 USD. Le même taux est publié pour tous les pays et tous les moyens. Traitement de la TVA non précisé.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also LigdiCash, SankMoney, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi LigdiCash, SankMoney, des réseaux sans fiche de marque dans l’annuaire.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also EU Mobile Money, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi EU Mobile Money, des réseaux sans fiche de marque dans l’annuaire.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Tigo Cash, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi Tigo Cash, des réseaux sans fiche de marque dans l’annuaire.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Amanata, Zamani Cash, MyNita, LigdiCash, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi Amanata, Zamani Cash, MyNita, LigdiCash, des réseaux sans fiche de marque dans l’annuaire.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Free Money, E-Money, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi Free Money, E-Money, des réseaux sans fiche de marque dans l’annuaire.",
+  "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Also Zamtel Money, networks without their own entry in the directory.":
+    "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Aussi Zamtel Money, des réseaux sans fiche de marque dans l’annuaire.",
+  "The sales of a day are grouped and sent to the Axa Zara Wallet within 72 hours, counting from the date of the sale.":
+    "Les ventes d’une journée sont regroupées et envoyées au portefeuille Axa Zara sous 72 heures, à compter de la date de la vente.",
+  "Withdrawal to mobile money on request, usually approved within a few hours and at most 72 hours. Minimum withdrawal 1 USD. Needs identity verification.":
+    "Retrait vers le mobile money sur demande, généralement approuvé en quelques heures et au plus en 72 heures. Retrait minimum : 1 USD. La vérification d’identité est nécessaire.",
+  "The FAQ says payments typically arrive within 2 to 7 business days, depending on location and payment method. This contradicts the 72 hours stated on the pricing page, in the terms and in the help centre.":
+    "La FAQ indique que les paiements arrivent généralement sous 2 à 7 jours ouvrés, selon le lieu et le moyen de paiement. Cela contredit les 72 heures indiquées sur la page de tarifs, dans les conditions et dans le centre d’aide.",
+  "Platform for selling digital products by Axa Zara LLC (Delaware), which says it is neither a payment service provider nor a Merchant of Record. Buyers pay in 26 African countries; sellers are paid to a wallet and withdraw to mobile money. Individuals can sign up.":
+    "Plateforme de vente de produits numériques d’Axa Zara LLC (Delaware), qui dit n’être ni un prestataire de paiement ni un Merchant of Record. Les acheteurs paient dans 26 pays africains ; les vendeurs sont payés sur un portefeuille et retirent vers le mobile money. Les particuliers peuvent s’inscrire.",
+  "No test mode. The dashboard can send a test Pulse, a fake event with identifiers prefixed test_, and the docs advise using a test store.":
+    "Aucun mode test. Le tableau de bord peut envoyer un Pulse de test, un événement factice dont les identifiants commencent par test_, et la documentation conseille d’utiliser une boutique de test.",
+  "HMAC-SHA256 of the raw body, per-Pulse secret.":
+    "HMAC-SHA256 du corps brut, secret propre à chaque Pulse.",
+  "SDK support is announced as coming soon. The only official package is a node for the n8n automation tool.":
+    "Le support de SDK est annoncé comme « bientôt disponible ». Le seul paquet officiel est un nœud pour l’outil d’automatisation n8n.",
+  "The status page lists no component for payments, collection or withdrawal.":
+    "La page d’état ne liste aucun composant pour les paiements, l’encaissement ou les retraits.",
+  "The sign-up form asks for a name and an e-mail address, with no company field. A seller can list products before verification but cannot withdraw until it is done.":
+    "Le formulaire d’inscription demande un nom et une adresse e-mail, sans champ société. Un vendeur peut mettre des produits en vente avant la vérification, mais ne peut pas retirer tant qu’elle n’est pas faite.",
+  "Selfie":
+    "Selfie",
+  "Photo of the front of an ID document":
+    "Photo du recto d’une pièce d’identité",
+  "Photo of the back of an ID document":
+    "Photo du verso d’une pièce d’identité",
+  "Verification is processed within 24 hours at most.":
+    "La vérification est traitée sous 24 heures au maximum.",
+  "Earnings go to an Axa Zara Wallet, then are withdrawn to mobile money. The terms say Chariow is neither a payment service provider nor a Merchant of Record, and that payments run through licensed third-party providers, in partnership with MiMo Global Inc.":
+    "Les gains vont sur un portefeuille Axa Zara, puis sont retirés vers le mobile money. Les conditions disent que Chariow n’est ni un prestataire de paiement ni un Merchant of Record, et que les paiements passent par des prestataires tiers agréés, en partenariat avec MiMo Global Inc.",
+  "A local phone number linked to a partner mobile money operator in the seller's country":
+    "Un numéro de téléphone local lié à un opérateur mobile money partenaire dans le pays du vendeur",
+  "Identity verification with a selfie and an ID document":
+    "Vérification d’identité avec un selfie et une pièce d’identité",
+  "The help centre says Mobile Money is the only withdrawal method and that the countries are limited; the site FAQ says the opposite, with local and international bank accounts in more than 30 African countries.":
+    "Le centre d’aide dit que le mobile money est le seul moyen de retrait et que les pays sont limités ; la FAQ du site dit l’inverse, avec des comptes bancaires locaux et internationaux dans plus de 30 pays africains.",
 };
