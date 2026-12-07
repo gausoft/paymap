@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { diffFacts } from '../src/lib/watch-facts-diff';
-import { createFactExtractor } from '../src/lib/watch-facts';
+import { createFactExtractor, MAX_FACTS } from '../src/lib/watch-facts';
 import { buildVocabulary } from '../src/lib/watch-vocabulary';
 
 const vocabulary = buildVocabulary({
@@ -24,7 +24,7 @@ const extract = createFactExtractor(vocabulary);
 
 describe('createFactExtractor', () => {
   it('reads a French price line', () => {
-    expect(extract('Tarif : 2,9 % + 100 XOF par transaction')).toEqual(['100 XOF', '2.9 %']);
+    expect(extract('Tarif : 2,9 % + 100 XOF par transaction')).toEqual(['100 CFA', '2.9 %']);
   });
 
   it('reads an English rate without a space before the sign', () => {
@@ -32,9 +32,19 @@ describe('createFactExtractor', () => {
   });
 
   it('reads grouped amounts in the CFA franc, however it is written', () => {
-    expect(extract('à partir de 25 000 F CFA')).toEqual(['25000 FCFA']);
-    expect(extract('jusqu’à 1 500 000 FCFA, ou 5 000 F')).toEqual(['1500000 FCFA', '5000 FCFA']);
-    expect(extract('Frais : 2 500 CFA')).toEqual(['2500 FCFA']);
+    expect(extract('à partir de 25 000 F CFA')).toEqual(['25000 CFA']);
+    expect(extract('jusqu’à 1 500 000 FCFA, ou 5 000 F')).toEqual(['1500000 CFA', '5000 CFA']);
+    expect(extract('Frais : 2 500 CFA')).toEqual(['2500 CFA']);
+  });
+
+  it('writes XOF, XAF and every CFA wording the same way, on purpose', () => {
+    const wordings = ['100 XOF', '100 XAF', '100 FCFA', '100 F CFA', '100 F.CFA', '100 fcfa', '100 francs CFA', '100 francs cfa', '100 CFA francs', '100 cfa'];
+
+    for (const wording of wordings) expect(extract(`Frais : ${wording}`), wording).toEqual(['100 CFA']);
+  });
+
+  it('reads a rate with a decimal part, never a thousands separator', () => {
+    expect(extract('Taux 1.250 % puis 0,5% et 2,90 %')).toEqual(['0.5 %', '1.25 %', '2.9 %']);
   });
 
   it('reads currency codes and symbols on either side of the number', () => {
@@ -48,6 +58,12 @@ describe('createFactExtractor', () => {
 
   it('ignores digits that are not money', () => {
     expect(extract('Call 70 12 34 56 in 2026, version 3.2 of the API')).toEqual([]);
+  });
+
+  it('drops only the leaked code of a line, not the sentence around it', () => {
+    expect(extract('Fees are 3 % per payment .mint { flex: 1 1 0% } and 100 XOF to start')).toEqual(['100 CFA', '3 %']);
+    expect(extract('Fees 3 % } stray { and 2,5 %')).toEqual(['2.5 %', '3 %']);
+    expect(extract('Togo {"a": "Niger"} and Nigeria')).toEqual(['country: Nigeria', 'country: Togo']);
   });
 
   it('names the countries and methods of the data, in French or English', () => {
@@ -69,6 +85,23 @@ describe('createFactExtractor', () => {
   });
 });
 
+describe('name matching', () => {
+  it('matches a name as written or in capitals, never in lower case', () => {
+    expect(extract('Pay with Orange Money or ORANGE MONEY')).toEqual(['method: Orange Money']);
+    expect(extract('orange money, a wave of free money, visa required')).toEqual([]);
+    expect(extract('Mixx by Yas')).toEqual(['method: Mixx by Yas']);
+  });
+});
+
+describe('fact cap', () => {
+  it('lists every fact it finds; the caller refuses a page over the cap', () => {
+    const many = Array.from({ length: 600 }, (_, i) => `${i + 1} %`).join('\n');
+
+    expect(extract(many)).toHaveLength(600);
+    expect(MAX_FACTS).toBe(500);
+  });
+});
+
 describe('diffFacts', () => {
   it('lists what was added and removed', () => {
     expect(diffFacts(['3.5 %', 'country: Togo'], ['2.9 %', 'country: Togo'])).toEqual({ added: ['2.9 %'], removed: ['3.5 %'] });
@@ -76,18 +109,32 @@ describe('diffFacts', () => {
 });
 
 describe('adversarial input', () => {
-  it('finishes fast on 200 KB of digits and separators', () => {
-    const inputs = [
-      '1 '.repeat(100_000),
-      `${'1.000'.repeat(40_000)}x`,
-      `${'9'.repeat(200_000)} XOF`,
-      `${'1 000 '.repeat(33_000)}%`,
-      `${'XOF '.repeat(50_000)}`,
-    ];
+  const limit = 1000;
+
+  it('finishes fast on a long run of thousands groups ending in a stray letter', () => {
+    const input = `1${' 000'.repeat(100_000)} x`;
+    const start = performance.now();
+
+    extract(input);
+
+    expect(performance.now() - start).toBeLessThan(limit);
+  });
+
+  it('finishes fast on the same run ending without a unit', () => {
+    const input = `1${' 000'.repeat(100_000)}`;
+    const start = performance.now();
+
+    extract(input);
+
+    expect(performance.now() - start).toBeLessThan(limit);
+  });
+
+  it('finishes fast on other hostile shapes', () => {
+    const inputs = ['1 '.repeat(100_000), `${'9'.repeat(200_000)} XOF`, `${'1,000'.repeat(40_000)}%`, '{'.repeat(100_000), `{${'a'.repeat(200_000)}`, `${'\\"x '.repeat(50_000)}`];
     const start = performance.now();
 
     for (const input of inputs) extract(input);
 
-    expect(performance.now() - start).toBeLessThan(1000);
+    expect(performance.now() - start).toBeLessThan(limit);
   });
 });

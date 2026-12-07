@@ -18,3 +18,12 @@ export interface FactsDiff {
   added: string[];
   removed: string[];
 }
+
+/** What a page states that a reader would act on: rates, amounts, the countries and methods it names. */
+export type FactExtractor = (text: string) => string[];
+
+/** One name to look for, with the label recorded when it is found. */
+export interface NameMatcher {
+  label: string;
+  pattern: RegExp;
+}
