@@ -1,0 +1,14 @@
+{
+  "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01.": "Mobile money des opérateurs Yas au Togo, au Sénégal et en Tanzanie, géré par une société différente dans chaque pays. Les entreprises encaissent et paient en masse après avoir contacté l’opérateur. Aucune documentation développeur publique trouvée au 01/12/2026.",
+  "Customers pay an eight-digit merchant code or a QR code. Bulk payouts reach any mobile network and bank account in Tanzania.": "Le client paie avec un code marchand à huit chiffres ou un QR code. Les paiements en masse atteignent tous les réseaux mobiles et comptes bancaires de Tanzanie.",
+  "Includes 0.5% money transfer tax (TTA). Free for the paying customer.": "Inclut 0,5 % de taxe sur les transferts d’argent (TTA). Gratuit pour le client qui paie.",
+  "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error.": "Aucune documentation développeur n’est liée depuis les sites Yas du Togo, du Sénégal ou de Tanzanie ; yas.tg/developers et yas.sn/developers renvoient une erreur 404.",
+  "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/.": "Formulaire de contact au Togo et au Sénégal. En Tanzanie, les comptes entreprise d’encaissement et de paiement se demandent par e-mail, comme l’indique https://mixx.co.tz/corporate/collection-services/.",
+  "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal.": "En Tanzanie seulement : un client Yas enregistré, muni de sa carte d’identité nationale, peut devenir marchand. Non précisé pour le Togo et le Sénégal.",
+  "Tanzania, for companies. Not published for Togo and Senegal.": "Tanzanie, pour les sociétés. Non publié pour le Togo et le Sénégal.",
+  "Registered Yas phone number": "Numéro Yas enregistré",
+  "Business licence": "Licence commerciale",
+  "Tax identification number (TIN) certificate": "Certificat d’identification fiscale (TIN)",
+  "Certificate of incorporation": "Certificat d’immatriculation",
+  "Letter of introduction for a representative": "Lettre d’introduction pour un représentant"
+}

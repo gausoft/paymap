@@ -1,0 +1,45 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-sdks"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-testing",
+      "note": "Test keys from the dashboard in test mode, with test mobile money numbers for each outcome."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks-verify",
+      "note": "HMAC SHA-256 in the x-notch-signature header."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "PHP", "Python", "iOS", "Android", "React Native", "Flutter"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": "https://status.notchpay.co",
+      "source": "home",
+      "note": "Linked as System status from the site footer."
+    },
+    "docs_url": "https://developer.notchpay.co"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "merchant-terms",
+      "note": "Account opened online, for businesses, associations and sole traders established in Cameroon. Live payments start once the business is verified."
+    },
+    "documents": {
+      "value": [
+        "Business name and registration number",
+        "Business registration documents",
+        "Tax identification number",
+        "Ownership structure and beneficial owners",
+        "Director or officer information",
+        "Bank account information"
+      ],
+      "source": "docs-compliance",
+      "note": "Business accounts; requirements depend on account type and volume."
+    }
+  }
+}

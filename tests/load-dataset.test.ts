@@ -110,6 +110,19 @@ describe('loadDataset', () => {
       expect(dataset.providers.map(({ file, provider }) => [file, provider.slug])).toEqual([['data/providers/acme-pay', 'acme-pay']]);
     });
 
+    it('accepts a translation file and does not read it as part of the sheet', () => {
+      const { dataset, issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fr.json': { Hello: 'Bonjour' } }));
+
+      expect(issues).toEqual([]);
+      expect(dataset.providers).toHaveLength(1);
+    });
+
+    it('reports a translation that is not a non-empty string', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fr.json': { Hello: '' } }));
+
+      expect(issues).toEqual([{ file: 'data/providers/acme-pay/fr.json', path: 'Hello', message: 'The French text must be a non-empty string' }]);
+    });
+
     it('reports a missing sheet.json', () => {
       expect(loadDataset(folder({ 'sources.json': {} })).issues).toEqual([{ file: 'data/providers/acme-pay', path: '', message: 'Missing "sheet.json"' }]);
     });
