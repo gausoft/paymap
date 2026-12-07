@@ -77,6 +77,8 @@ jobs:
             echo 'The watch produced no report: it failed before reading the pages.'
             exit 1
           fi
+          # Line 3 is a contract with src/lib/watch-report.ts (tested in tests/watch-report.test.ts):
+          # four counts, where "unreadable" is the sum of every state in which a page was not read.
           line=$(sed -n '3p' "$REPORT")
           count() { echo "$line" | sed -n "s/.*$1: \([0-9]*\).*/\1/p" | head -n 1; }
           changed=$(echo "$line" | sed -n 's/^changed: \([0-9]*\).*/\1/p')
