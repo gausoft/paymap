@@ -1,8 +1,5 @@
 import { createHash } from 'node:crypto';
 
-/** Below this many characters a page is taken as rendered by script, not readable. */
-export const MIN_READABLE_CHARS = 200;
-
 const DROPPED_BLOCKS = /<(script|style|noscript|svg|head|nav|footer)\b[\s\S]*?<\/\1>/gi;
 const COMMENTS = /<!--[\s\S]*?-->/g;
 const LINE_BREAKING_TAGS = /<\/?(p|div|section|article|li|ul|ol|tr|td|th|table|h[1-6]|br|dt|dd)\b[^>]*>/gi;
