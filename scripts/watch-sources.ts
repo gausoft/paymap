@@ -14,6 +14,8 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 const PAUSE_MS = 1_500;
 /** Longer than the pause between pages: a confirming reading must not look like a retry loop. */
 const CONFIRM_PAUSE_MS = 20_000;
+/** Confirmations per run, about 10 minutes of pauses: the job has 45 minutes. A change past the cap waits for the next run. */
+const MAX_CONFIRMATIONS = 30;
 
 const only = process.argv.find((arg) => arg.startsWith('--provider='))?.slice('--provider='.length);
 const dryRun = process.argv.includes('--no-save');
@@ -35,6 +37,7 @@ if (pages.length === 0) {
 
 const extract = createFactExtractor(buildVocabulary(dataset));
 let snapshots = loadSnapshots(root);
+const budget = { remaining: MAX_CONFIRMATIONS };
 const findings: Finding[] = [];
 
 for (const [index, page] of pages.entries()) {
@@ -47,6 +50,8 @@ for (const [index, page] of pages.entries()) {
     page,
     previous,
     extract,
+    today,
+    budget,
     read: readPage,
     pause: () => new Promise((resolve) => setTimeout(resolve, CONFIRM_PAUSE_MS)),
   });

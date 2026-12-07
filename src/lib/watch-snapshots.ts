@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from '
 import { dirname, join } from 'node:path';
 
 import { EXTRACTOR_VERSION } from './watch-facts';
-import type { Finding, SnapshotFile } from './watch-types';
+import type { Finding, PageSnapshot, SnapshotFile } from './watch-types';
 
 const SNAPSHOT_FILE = 'data/watch/snapshots.json';
 export const REPORT_FILE = '.cache/watch/last-report.md';
@@ -19,12 +19,14 @@ export function loadSnapshots(root: string): SnapshotFile {
 
 /** Records one reading in the committed file: hash and facts, never the page text. Returns the new snapshots. */
 export function saveReading(root: string, previous: SnapshotFile, finding: Finding, today: string): SnapshotFile {
-  const { page, verdict, reading } = finding;
+  const { page, verdict, reading, notModified } = finding;
 
-  if (reading === undefined) return recordFailure(root, previous, finding);
+  if (reading === undefined) return recordFailure(root, previous, finding, today);
 
   const before = previous[page.url];
-  const next: SnapshotFile = {
+  const fullReadAt = notModified === true ? before?.full_read_at : today;
+
+  return store(root, {
     ...previous,
     [page.url]: {
       hash: reading.hash,
@@ -32,28 +34,36 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
       facts: reading.facts,
       ...(reading.validators?.etag === undefined ? {} : { etag: reading.validators.etag }),
       ...(reading.validators?.last_modified === undefined ? {} : { last_modified: reading.validators.last_modified }),
+      ...(fullReadAt === undefined ? {} : { full_read_at: fullReadAt }),
       checked_at: today,
       changed_at: verdict === 'unchanged' && before !== undefined ? before.changed_at : today,
     },
-  };
-
-  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
-
-  return next;
+  });
 }
 
-/** A failed reading never touches the hash; it only keeps count of consecutive "gone" readings. */
-function recordFailure(root: string, previous: SnapshotFile, { page, goneCount }: Finding): SnapshotFile {
-  const before = previous[page.url];
+/**
+ * A failed reading never touches the hash or the facts; it only keeps count of consecutive "gone" readings.
+ * A URL never read has no entry yet: it gets a bare one, so a new citation that is already gone still reaches
+ * the two-readings rule. The bare entry has no facts, so the first real reading is a baseline.
+ */
+function recordFailure(root: string, previous: SnapshotFile, { page, goneCount }: Finding, today: string): SnapshotFile {
+  const before = previous[page.url] ?? (goneCount === undefined ? undefined : { hash: '', checked_at: today, changed_at: today });
 
-  if (before === undefined || before.gone_count === goneCount) return previous;
+  if (before === undefined || (previous[page.url] !== undefined && before.gone_count === goneCount)) return previous;
 
-  const { gone_count: _dropped, ...kept } = before;
-  const next: SnapshotFile = { ...previous, [page.url]: goneCount === undefined ? kept : { ...kept, gone_count: goneCount } };
+  const entry: PageSnapshot = { ...before };
 
-  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
+  delete entry.gone_count;
 
-  return next;
+  if (goneCount !== undefined) entry.gone_count = goneCount;
+
+  return store(root, { ...previous, [page.url]: entry });
+}
+
+function store(root: string, snapshots: SnapshotFile): SnapshotFile {
+  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(snapshots), null, 2)}\n`);
+
+  return snapshots;
 }
 
 /** Keeps the last report on disk: a change is recorded as seen, so the report must not depend on the terminal. */

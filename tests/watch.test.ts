@@ -84,6 +84,47 @@ describe('compareReading', () => {
   });
 });
 
+describe('compareReading, pages that turn into stubs', () => {
+  const rich = createFactExtractor({ currencies: ['XOF'], countries: [], methods: [] });
+  const priced = ['1 %', '2 %', '3 %', '4 %', '5 %'];
+  const before: PageSnapshot = { hash: 'old', extractor: EXTRACTOR_VERSION, facts: priced, checked_at: '2026-11-22', changed_at: '2026-11-22' };
+  const stub = { ok: true as const, text: `Please wait while we check your browser before you can continue. ${'We will be right with you. '.repeat(10)}` };
+
+  it('never takes a page whose facts vanished for a change, nor records it', () => {
+    const finding = compareReading(page, stub, before, rich);
+
+    expect(finding).toMatchObject({ verdict: 'unreadable', failure: 'needs-script' });
+    expect(finding.reading).toBeUndefined();
+  });
+
+  it('keeps a page that lost a few facts as a normal change', () => {
+    const text = 'Rates are 1 %, 2 % and 3 % and nothing else. '.repeat(5);
+
+    expect(compareReading(page, { ok: true, text }, before, rich).verdict).toBe('changed');
+  });
+
+  it('does not make every page without numbers unreadable', () => {
+    const empty: PageSnapshot = { ...before, facts: [] };
+
+    expect(compareReading(page, stub, undefined, rich).verdict).toBe('baseline');
+    expect(compareReading(page, stub, empty, rich).verdict).toBe('unchanged');
+  });
+
+  it('treats facts appearing on a page that had none as a baseline refresh, not a change', () => {
+    const empty: PageSnapshot = { ...before, facts: [] };
+    const finding = compareReading(page, { ok: true, text: body }, empty, rich);
+
+    expect(finding.verdict).toBe('baseline');
+    expect(finding.reading?.facts).toEqual(['4 %']);
+  });
+
+  it('refuses a page with more facts than a pricing page can have', () => {
+    const lines = Array.from({ length: 600 }, (_, i) => `${i + 1} %`).join('\n');
+
+    expect(compareReading(page, { ok: true, text: lines }, before, rich)).toMatchObject({ verdict: 'unreadable', failure: 'error' });
+  });
+});
+
 describe('isPublicHttpsUrl', () => {
   it('accepts a named https host', () => {
     expect(isPublicHttpsUrl(new URL('https://docs.example.com/a'))).toBe(true);

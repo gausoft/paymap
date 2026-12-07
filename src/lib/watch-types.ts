@@ -21,6 +21,8 @@ export interface PageSnapshot {
   /** Cache validators the server sent with the last full answer, sent back to ask "has it moved?". */
   etag?: string;
   last_modified?: string;
+  /** Day of the last full (unconditional) reading. A 304 is trusted only for a few days after it. */
+  full_read_at?: string;
   /** Consecutive readings that said the page is gone (404 or 410). Absent when the last reading was not "gone". */
   gone_count?: number;
 }
@@ -52,6 +54,10 @@ export interface Finding {
   diff?: FactsDiff;
   /** Facts differed once but the second reading did not agree: not reported, nothing recorded. */
   unconfirmed?: boolean;
+  /** The confirmation budget of the run was spent: the change is left for the next run, not reported. */
+  deferred?: boolean;
+  /** The server said 304: nothing was read, the recorded facts stand. */
+  notModified?: boolean;
   /** The page moved in wording only: same facts, different text. */
   textOnly?: boolean;
   /** Hash and facts of this reading, kept for the next run. */

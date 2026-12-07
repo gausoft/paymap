@@ -110,7 +110,7 @@ async function followRedirects(start: URL, validators: Validators): Promise<{ re
     if (!(await robotsAllows(current))) return fail('robots', `disallowed by robots.txt (${current.host})`);
 
     const response = await fetch(current, {
-      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf', ...conditionalHeaders(validators) },
+      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf', ...(current.origin === start.origin ? conditionalHeaders(validators) : {}) },
       redirect: 'manual',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });

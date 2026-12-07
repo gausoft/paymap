@@ -64,6 +64,14 @@ describe('report line 3, parsed by the workflow', () => {
     expect(report).toContain('  - 3.5 %');
   });
 
+  it('says apart the changes the second reading refused and those the budget deferred', () => {
+    const report = renderReport([finding(1, 'unchanged', { unconfirmed: true }), finding(2, 'unchanged', { unconfirmed: true, deferred: true })], '2026-12-07');
+
+    expect(report).toContain('did not confirm, counted as unchanged: 1');
+    expect(report).toContain('left for the next run, the confirmation limit of this run was spent: 1');
+    expect(report.split('\n')[2]).toBe('changed: 0 · unreadable: 0 · baseline: 0 · unchanged: 2');
+  });
+
   it('writes a report with nothing unusual as the same four counts', () => {
     expect(renderReport([finding(1, 'unchanged')], '2026-12-07').split('\n')[2]).toBe('changed: 0 · unreadable: 0 · baseline: 0 · unchanged: 1');
   });
