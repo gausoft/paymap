@@ -60,6 +60,10 @@ jobs:
               ;;
           esac
 
+      # The hashes as they were before this run, kept next to the new ones so that a maintainer can see what moved.
+      - name: Keep a copy of the previous hashes
+        run: cp data/watch/snapshots.json data/watch/previous.json
+
       # The script writes one URL per page on its streams, so they are discarded. Its exit code says enough.
       - name: Read the cited pages
         run: |
@@ -95,14 +99,16 @@ jobs:
             echo "blind=$blind"
           } >> "$GITHUB_OUTPUT"
 
-      # Hashes only, never page text. They are already public in data/watch/snapshots.json.
+      # Hashes and facts only, never page text: the previous file and the new one, both already public in nature.
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: hashes
-          path: data/watch/snapshots.json
+          path: |
+            data/watch/snapshots.json
+            data/watch/previous.json
           retention-days: 1
 
-  # Only job with write access. It runs no repository code and no npm: it moves one JSON file.
+  # Only job with write access. It runs no repository code and no npm: it moves two JSON files.
   keep:
     needs: watch
     runs-on: ubuntu-latest
@@ -121,12 +127,13 @@ jobs:
           STATE_SHA: ${{ needs.watch.outputs.state_sha }}
         run: |
           [ "$(jq 'length' snapshots.json)" -gt 0 ] || { echo 'Empty hashes file, refusing to keep it.'; exit 1; }
+          jq -e 'type == "object"' previous.json > /dev/null || { echo 'The previous hashes are not a JSON object, refusing to keep them.'; exit 1; }
           git init -q -b watch-state
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add snapshots.json
+          git add snapshots.json previous.json
           git commit -q -m "chore: source watch hashes $(date -u +%F)"
-          [ "$(git ls-tree -r --name-only HEAD | wc -l)" -eq 1 ] || { echo 'The commit must hold exactly one file.'; exit 1; }
+          [ "$(git ls-tree -r --name-only HEAD | wc -l)" -eq 2 ] || { echo 'The commit must hold exactly two files.'; exit 1; }
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           git -c "http.extraheader=AUTHORIZATION: basic $auth" push \
             --force-with-lease="watch-state:$STATE_SHA" \
@@ -151,5 +158,9 @@ jobs:
           if [ -n "$CHANGED" ] && [ "$CHANGED" != 0 ]; then
             echo "$CHANGED cited page(s) changed."
           fi
-          echo "To see which: git fetch origin watch-state, then git show FETCH_HEAD:snapshots.json > data/watch/snapshots.json, then npm run watch:sources."
+          echo 'To see which, compare the live pages with the hashes of the run before this one, without saving:'
+          echo '  git fetch origin watch-state'
+          echo '  git show FETCH_HEAD:previous.json > data/watch/snapshots.json'
+          echo '  npm run watch:sources -- --no-save'
+          echo 'Then run git checkout data/watch/snapshots.json to put the committed file back.'
           exit 1
