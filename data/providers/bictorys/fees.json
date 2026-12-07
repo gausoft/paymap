@@ -1,0 +1,137 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page is not country-specific and gives \"from 1.5%\" for receiving and transferring mobile money, with no grid by operator. It does not say whether tax is included. Special rates may apply to specific or local methods."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "Payout fees are not published. The pricing page gives \"from 1.5%\" for mobile money receiving and transferring; an example response of the documentation shows a 150 F fee on a 10,000 F payout, which is an example, not a price."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page gives \"from 2%\" for cards, with no grid by card type. An extra 2% may apply to international buyers in some countries, which the page does not name. It does not say whether tax is included."
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page gives \"from 2%\" for cards, with no grid by card type. An extra 2% may apply to international buyers in some countries, which the page does not name. It does not say whether tax is included."
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "source": "pricing",
+    "note": "The pricing page gives \"from 2%\" for cards, with no grid by card type. An extra 2% may apply to international buyers in some countries, which the page does not name. It does not say whether tax is included."
+  }
+]

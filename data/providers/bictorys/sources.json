@@ -1,0 +1,68 @@
+{
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31: one line for BICTORYS under Senegal. The site cites no licence number."
+  },
+  "pricing": {
+    "url": "https://bictorys.com/price",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page and FAQ, read in a browser: cards from 2%, mobile money from 1.5%, no set-up or monthly fee, settlement in real time or within 24 to 48 hours."
+  },
+  "docs-integration": {
+    "url": "https://docs.bictorys.com/docs/integration",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Integration guide, updated 2026-09-05, based on tests of March 2026: payment methods by country, what answered in the test environment, payouts, webhooks."
+  },
+  "docs-mobile-money": {
+    "url": "https://docs.bictorys.com/docs/mobile-money",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Mobile money page: operators, currencies, and the statement that settlements go to the balance only."
+  },
+  "signup": {
+    "url": "https://register.bictorys.com/signup",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Sign-up form, read without filling it: the country list offers Senegal, Côte d'Ivoire, Benin, Burkina Faso, Mali and Togo."
+  },
+  "docs-test-vs-live": {
+    "url": "https://docs.bictorys.com/docs/test-vs-live-environment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Test and live environments: separate keys and addresses, switched from the dashboard. Not tried."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.bictorys.com/docs/how-to-validate-webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhook validation: a secret key sent in a header; the integration guide adds an optional HMAC-SHA256 signature."
+  },
+  "docs-payout": {
+    "url": "https://docs.bictorys.com/docs/comment-effectuer-un-transfert",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "How to send a payout, single or by batch, from the dashboard or the API."
+  },
+  "docs-refund": {
+    "url": "https://docs.bictorys.com/docs/comment-effectuer-un-remboursement",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "How to refund a payment, in full or in part."
+  },
+  "docs-plugins": {
+    "url": "https://docs.bictorys.com/docs/shopify",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Shopify guide; the WooCommerce plugin is published on WordPress.org; the Drupal page says not yet available."
+  },
+  "docs-payment-link": {
+    "url": "https://docs.bictorys.com/docs/create-payment-link",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payment link page: ceiling of 1,000,000 XOF, raised through customer service."
+  }
+}
