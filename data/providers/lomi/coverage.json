@@ -6,7 +6,10 @@
     "methods": [
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -19,7 +22,10 @@
     "country": "BJ",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -32,7 +38,10 @@
     "country": "BF",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -45,7 +54,10 @@
     "country": "GW",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -58,7 +70,10 @@
     "country": "ML",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -71,7 +86,10 @@
     "country": "NE",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -84,7 +102,10 @@
     "country": "SN",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}
@@ -97,7 +118,10 @@
     "country": "TG",
     "collection": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
       {"kind": "apple_pay"},
       {"kind": "google_pay"},
       {"kind": "bank_transfer"}

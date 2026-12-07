@@ -3,7 +3,7 @@
     "url": "https://saspay.me",
     "kind": "official_page",
     "observed_at": "2026-12-03",
-    "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Operator names left without a brand: YAS (SN, TZ), AirtelTigo and Telecel (GH), Vodacom and HaloTel (TZ), Vodacom (CD), Movitel (MZ), TNM (MW), Ethio Telecom (ET). Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
+    "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Brands read from its operator names: YAS as Mixx by Yas, AirtelTigo as AT Money, Telecel as Telecel Cash, Vodacom as M-Pesa, Movitel as e-Mola, Ethio Telecom as telebirr. Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
   },
   "legal-notice": {
     "url": "https://saspay.me/mentions-legales",
@@ -68,7 +68,7 @@
     "url": "https://docs.saspay.me/api-reference/reference/formats",
     "kind": "official_docs",
     "observed_at": "2026-12-03",
-    "note": "Network catalogue: 18 countries with their currency and network codes; networks marked inactive are left out (CM EU Mobile Money, SN E-Money, GN Orange Money). Cards come from the home page, which shows them for the 15 countries on both lists. Operator names left without a brand: Vodacom (CD), Airtel/Tigo and Vodafone (GH), Mobi Cash (ML), TNM (MW), Free Money (SN), Togocel Money (TG), Vodacom and Tigo (TZ). The home page differs: it also lists Gabon, Congo, Mozambique, Lesotho, Sierra Leone and Ethiopia, not Niger, Guinea or Zambia, and names other operators in some countries."
+    "note": "Network catalogue: 18 countries with their currency and network codes; networks marked inactive are left out (CM EU Mobile Money, SN E-Money, GN Orange Money). Cards (Visa and Mastercard, via Stripe, US dollars only) are a network of their own, offered for any country; listed here for the countries where the home page shows a card rate. Brands read from its operator names: Free Money, Togocel Money and Tigo as Mixx by Yas, Airtel/Tigo as AT Money, Vodafone as Telecel Cash, Vodacom as M-Pesa. The home page differs: it also lists Gabon, Congo, Mozambique, Lesotho, Sierra Leone and Ethiopia, not Niger, Guinea or Zambia, and names other operators in some countries."
   },
   "dashboard": {
     "url": "https://app.saspay.me",

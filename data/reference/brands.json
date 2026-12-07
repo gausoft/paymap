@@ -12,8 +12,8 @@
   {"id": "telecel-money", "name": "Telecel Money", "kind": "mobile_money", "group": "Telecel Group", "countries": ["CF"]},
   {"id": "expresso", "name": "Expresso", "kind": "mobile_money", "group": "Expresso", "countries": ["SN"]},
   {"id": "at-money", "name": "AT Money", "kind": "mobile_money", "group": "AT Ghana", "countries": ["GH"], "former_names": ["AirtelTigo Money"]},
-  {"id": "visa", "name": "Visa", "kind": "card_scheme", "group": "Visa Inc.", "countries": ["AO", "BF", "BJ", "BW", "CI", "CM", "CV", "DZ", "EG", "ET", "GA", "GH", "KE", "LY", "MA", "ML", "MU", "MZ", "NA", "NG", "RW", "SC", "SN", "SO", "TG", "TN", "TZ", "UG", "ZA", "ZM", "ZW"]},
-  {"id": "mastercard", "name": "Mastercard", "kind": "card_scheme", "group": "Mastercard Inc.", "countries": ["EG", "GH", "KE", "MA", "MU", "NG", "UG", "ZA"]},
+  {"id": "visa", "name": "Visa", "kind": "card_scheme", "group": "Visa Inc.", "countries": ["AO", "BF", "BJ", "BW", "CD", "CG", "CI", "CM", "CV", "DZ", "EG", "ET", "GA", "GH", "GN", "GW", "KE", "LS", "LY", "MA", "ML", "MU", "MW", "MZ", "NA", "NE", "NG", "RW", "SC", "SL", "SN", "SO", "TG", "TN", "TZ", "UG", "ZA", "ZM", "ZW"]},
+  {"id": "mastercard", "name": "Mastercard", "kind": "card_scheme", "group": "Mastercard Inc.", "countries": ["BF", "BJ", "CD", "CG", "CI", "CM", "EG", "ET", "GA", "GH", "GN", "GW", "KE", "LS", "MA", "ML", "MU", "MW", "MZ", "NE", "NG", "RW", "SL", "SN", "TG", "TZ", "UG", "ZA"]},
   {"id": "verve", "name": "Verve", "kind": "card_scheme", "group": "Interswitch", "countries": ["NG"]},
   {"id": "gim-uemoa", "name": "GIM-UEMOA", "kind": "card_scheme", "group": "GIM-UEMOA", "countries": ["BF", "BJ", "CI", "GW", "ML", "NE", "SN", "TG"]},
   {"id": "telebirr", "name": "telebirr", "kind": "mobile_money", "group": "Ethio Telecom", "countries": ["ET"]},
@@ -33,5 +33,10 @@
   {"id": "moniepoint", "name": "Moniepoint", "kind": "wallet", "group": "Moniepoint Inc.", "countries": ["NG"]},
   {"id": "meeza", "name": "Meeza", "kind": "card_scheme", "group": "Egyptian Banks Company", "countries": ["EG"]},
   {"id": "tnm", "name": "TNM", "kind": "mobile_money", "countries": ["MW"]},
-  {"id": "movitel", "name": "Movitel", "kind": "mobile_money", "countries": ["MZ"]}
+  {"id": "movitel", "name": "Movitel", "kind": "mobile_money", "countries": ["MZ"]},
+  {"id": "american-express", "name": "American Express", "kind": "card_scheme", "group": "American Express", "countries": ["BF", "BJ", "CI", "GW", "ML", "NE", "SN", "TG"]},
+  {"id": "mobi-cash", "name": "Mobi Cash", "kind": "mobile_money", "group": "Mobi Cash", "countries": ["ML"]},
+  {"id": "tnm-mpamba", "name": "TNM Mpamba", "kind": "mobile_money", "group": "TNM Malawi", "countries": ["MW"]},
+  {"id": "e-mola", "name": "e-Mola", "kind": "mobile_money", "group": "Movitel", "countries": ["MZ"]},
+  {"id": "express-union", "name": "Express Union Mobile", "kind": "mobile_money", "group": "Express Union", "countries": ["CM"]}
 ]
