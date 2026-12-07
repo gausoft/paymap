@@ -8,7 +8,8 @@
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "source": "pricing"
@@ -21,7 +22,8 @@
       {"kind": "mobile_money", "brand": "mixx-by-yas"},
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": "Wave payout is listed, its rate is unclear.",
@@ -34,7 +36,8 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "source": "pricing"
@@ -46,7 +49,8 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "source": "pricing"
@@ -58,7 +62,8 @@
     "methods": [
       {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "source": "pricing"
@@ -70,7 +75,8 @@
     "methods": [
       {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "mobile_money", "brand": "mixx-by-yas"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "source": "pricing"
@@ -91,10 +97,11 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "mobile_money"},
+      {"kind": "mobile_money", "brand": "express-union"},
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
     "note": "Express Union is not listed for payout.",
@@ -107,7 +114,8 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["GNF"],
     "note": "Currency per the service terms, which accept only the local legal currency.",
@@ -121,7 +129,8 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "mpesa"},
       {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["CDF"],
     "note": "Currency per the service terms, which accept only the local legal currency.",

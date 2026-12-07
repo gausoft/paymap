@@ -1,6 +1,5 @@
 {
   "Payment API aimed at SaaS businesses, with hosted checkout, direct payment and payment links for mobile money and cards.": "API de paiement destinée aux éditeurs SaaS, avec page de paiement hébergée, paiement direct et liens de paiement pour le mobile money et les cartes.",
-  "Card taken from the home page.": "Carte reprise de la page d’accueil.",
   "Networks and payouts listed in the pricing table of the merchant dashboard.": "Réseaux et reversements listés dans la grille tarifaire du tableau de bord marchand.",
   "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API.",
   "Listed in the network catalogue of the docs, not on the home page.": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil.",
@@ -12,5 +11,6 @@
   "Sports betting": "Paris sportifs",
   "Gambling, casinos and lotteries": "Jeux d’argent, casinos et loteries",
   "Sale or resale of VPN services": "Vente ou revente de services VPN",
-  "Sale or resale of IPTV services": "Vente ou revente de services IPTV"
+  "Sale or resale of IPTV services": "Vente ou revente de services IPTV",
+  "Cards: Visa and Mastercard, charged in US dollars only (API docs).": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
 }

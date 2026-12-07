@@ -6,12 +6,21 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "wallet", "brand": "wave"},
-      {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "CI",
@@ -25,8 +34,8 @@
       {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
-    "source": "dashboard",
-    "note": "Networks and payouts listed in the pricing table of the merchant dashboard."
+    "note": "Networks and payouts listed in the pricing table of the merchant dashboard.",
+    "source": "dashboard"
   },
   {
     "country": "SN",
@@ -35,24 +44,42 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "wallet", "brand": "wave"},
       {"kind": "wallet", "brand": "wizall-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "TG",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "BJ",
@@ -60,36 +87,63 @@
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money", "brand": "celtiis-cash"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "CM",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "BF",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "ML",
@@ -97,47 +151,85 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mobi-cash"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "GA",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "GH",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "at-money"},
+      {"kind": "mobile_money", "brand": "telecel-cash"}
     ],
     "currencies": ["GHS"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "KE",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money", "brand": "mpesa"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "NG",
@@ -145,12 +237,21 @@
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "bank_transfer"},
-      {"kind": "card"}
+      {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "TZ",
@@ -158,36 +259,64 @@
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "halopesa"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["TZS"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "UG",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["UGX"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "RW",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["RWF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "CD",
@@ -195,82 +324,150 @@
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["CDF"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "CG",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "MZ",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mpesa"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "e-mola"}
     ],
     "currencies": ["MZN"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "MW",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "tnm-mpamba"}
     ],
     "currencies": ["MWK"],
-    "source": "docs-networks",
-    "note": "Card taken from the home page."
+    "source": "docs-networks"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "LS",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money", "brand": "mpesa"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["LSL"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "SL",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "ET",
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mpesa"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "telebirr"}
     ],
     "currencies": ["ETB"],
-    "source": "home",
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "source": "home"
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "source": "docs-networks"
   },
   {
     "country": "NE",
@@ -279,8 +476,8 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XOF"],
-    "source": "docs-networks",
-    "note": "Listed in the network catalogue of the docs, not on the home page."
+    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "source": "docs-networks"
   },
   {
     "country": "GN",
@@ -289,8 +486,8 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["GNF"],
-    "source": "docs-networks",
-    "note": "Listed in the network catalogue of the docs, not on the home page."
+    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "source": "docs-networks"
   },
   {
     "country": "ZM",
@@ -301,7 +498,7 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "source": "docs-networks",
-    "note": "Listed in the network catalogue of the docs, not on the home page."
+    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "source": "docs-networks"
   }
 ]

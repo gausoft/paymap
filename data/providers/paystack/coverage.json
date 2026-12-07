@@ -23,7 +23,8 @@
       {"kind": "card", "brand": "mastercard"},
       {"kind": "card", "brand": "verve"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money"},
+      {"kind": "mobile_money", "brand": "at-money"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
       {"kind": "bank_transfer"},
       {"kind": "ussd"}
     ],
@@ -77,7 +78,7 @@
     "methods": [
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "meeza"}
     ],
     "currencies": ["EGP"],
     "source": "fees"

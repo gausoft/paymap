@@ -8,8 +8,7 @@
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "mixx-by-yas"},
       {"kind": "wallet", "brand": "wizall-money"},
-      {"kind": "wallet", "brand": "djamo"},
-      {"kind": "card"}
+      {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
     "note": "Also E-money (Expresso).",
@@ -24,8 +23,7 @@
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "wallet", "brand": "wave"},
-      {"kind": "wallet", "brand": "djamo"},
-      {"kind": "card"}
+      {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
     "source": "docs-operators"
@@ -37,8 +35,7 @@
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money", "brand": "celtiis-cash"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
     ],
     "currencies": ["XOF"],
     "source": "docs-operators"
@@ -78,5 +75,35 @@
     "currencies": ["XOF"],
     "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
     "source": "docs-operators"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
   }
 ]
