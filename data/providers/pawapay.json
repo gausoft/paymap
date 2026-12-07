@@ -1,11 +1,2081 @@
 {
   "slug": "pawapay",
-  "name": "pawaPay",
-  "status": "draft",
+  "name": "PawaPay",
+  "status": "verified",
+  "verified_at": "2026-12-07",
   "families": [
-    "aggregator"
+    "aggregator",
+    "orchestrator"
   ],
   "website": "https://www.pawapay.io",
-  "summary": "Mobile money payments API to collect and send payments across African markets through direct connections to mobile network operators.",
-  "sources": {}
+  "summary": "Mobile money payments API connected to the operators of 24 African countries: collections, payouts, refunds and cross-border settlement. UK-run, contract under English law. Aggregator, with orchestration in five countries where the merchant holds its own accounts.",
+  "sources": {
+    "markets": {
+      "url": "https://www.pawapay.io/markets",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Markets table: 24 countries and the mobile money operators of each, the aggregator and orchestration models, and the five orchestration countries."
+    },
+    "fees": {
+      "url": "https://www.pawapay.io/fees",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Fees grid per country and operator, read in the browser: the operator's fee at cost plus 1% charged by PawaPay, excluding taxes; collection and disbursement columns; 45 country-operator pairs on 20 countries. Gaming and betting have a separate grid, not shown here."
+    },
+    "plans": {
+      "url": "https://www.pawapay.io/plans",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Standard and Enterprise offers and the FAQ: no setup or monthly fee for Standard, mobile money only, one wallet per country, settlement."
+    },
+    "settlement-timelines": {
+      "url": "https://www.pawapay.io/settlement-timelines",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Settlement timelines per country, local and cross-border, in working days. A second, older table stays on the same page."
+    },
+    "terms": {
+      "url": "https://www.pawapay.io/merchant-terms-of-service",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Merchant terms of service, no version date (legal entities listed on https://www.pawapay.io/payment-providers: PawaPay UK Limited, Payments Techco OÜ in Estonia and one African payment provider per country): contracting entities, funds held in the PawaPay wallet, fees, who may open an account, English law and arbitration in London."
+    },
+    "contact-sales": {
+      "url": "https://www.pawapay.io/contact-sales",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Onboarding steps: KYB reviewed within one business day, then the merchant agreement."
+    },
+    "cbk-psp-directory-2026-08": {
+      "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-07",
+      "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10. Lists Quidexplus Kenya Limited, first licensed on 2026-06-17, with no licence number. PawaPay announced the authorisation on 2026-09-16 (https://www.pawapay.io/blog/pawapay-authorised-as-a-payment-service-provider-by-the-central-bank-of-kenya)."
+    },
+    "docs": {
+      "url": "https://docs.pawapay.io/",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
+      "note": "Public developer documentation, API v2, OpenAPI contract and Postman collection. No official SDK, no rate limit stated, no recurring payment."
+    },
+    "docs-start": {
+      "url": "https://docs.pawapay.io/v2/docs/how_to_start",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
+      "note": "Getting started: the sandbox is available immediately after creating the account, with no onboarding needed."
+    },
+    "docs-signatures": {
+      "url": "https://docs.pawapay.io/v2/docs/signatures",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
+      "note": "Optional signature of callbacks, asymmetric, based on RFC 9421."
+    },
+    "docs-payouts": {
+      "url": "https://docs.pawapay.io/v2/docs/payouts",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
+      "note": "Payouts: funds reserved from the PawaPay wallet, bulk payouts of up to 20 per call."
+    },
+    "docs-refunds": {
+      "url": "https://docs.pawapay.io/v2/docs/refunds",
+      "kind": "official_docs",
+      "observed_at": "2026-12-07",
+      "note": "Refunds by API, full or partial."
+    },
+    "status": {
+      "url": "https://status.pawapay.io/",
+      "kind": "official_page",
+      "observed_at": "2026-12-07",
+      "note": "Public status page."
+    },
+    "cb-umoa-register": {
+      "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-07",
+      "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. Lists KERRY PAYMENTS BURKINA; no entry for the Kerry Payments companies of Benin, Côte d'Ivoire, Mali or Senegal."
+    },
+    "umoa-ep-register-2026-08": {
+      "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+      "kind": "regulator_register",
+      "observed_at": "2026-12-07",
+      "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Lists KERRY Payments Burkina under EP.BF.002/2025; no entry for the Kerry Payments companies of Benin, Côte d'Ivoire, Mali or Senegal."
+    }
+  },
+  "coverage": [
+    {
+      "country": "BF",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Orange is collection only: the disbursement column shows N/A.",
+      "source": "markets"
+    },
+    {
+      "country": "BJ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "CD",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        }
+      ],
+      "currencies": [
+        "CDF",
+        "USD"
+      ],
+      "note": "The documentation lists two entries for this country, one in Congolese francs and one in US dollars.",
+      "source": "markets"
+    },
+    {
+      "country": "CG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "CI",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "wallet",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "CM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "ET",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "telebirr"
+        }
+      ],
+      "currencies": [
+        "ETB"
+      ],
+      "note": "Cross-border settlements are currently unavailable for Ethiopia. The documentation also lists CBE Birr, which the site does not.",
+      "source": "markets"
+    },
+    {
+      "country": "GA",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        }
+      ],
+      "currencies": [
+        "XAF"
+      ],
+      "note": "Moov is priced and documented but absent from the markets table.",
+      "source": "markets"
+    },
+    {
+      "country": "GH",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "telecel-cash"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "at-money"
+        }
+      ],
+      "currencies": [
+        "GHS"
+      ],
+      "note": "A locally registered entity is required to go live in Ghana.",
+      "source": "markets"
+    },
+    {
+      "country": "KE",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        }
+      ],
+      "currencies": [
+        "KES"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "LR",
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "LRD"
+      ],
+      "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "source": "markets"
+    },
+    {
+      "country": "LS",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        }
+      ],
+      "currencies": [
+        "LSL"
+      ],
+      "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise, with a contact sales mention.",
+      "source": "markets"
+    },
+    {
+      "country": "ML",
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "moov-money"
+        },
+        {
+          "kind": "wallet",
+          "brand": "wave"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales.",
+      "source": "markets"
+    },
+    {
+      "country": "MW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "tnm"
+        }
+      ],
+      "currencies": [
+        "MWK"
+      ],
+      "note": "Cross-border settlements are currently unavailable for Malawi.",
+      "source": "markets"
+    },
+    {
+      "country": "MZ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "movitel"
+        }
+      ],
+      "currencies": [
+        "MZN"
+      ],
+      "note": "Cross-border settlements are currently unavailable for Mozambique.",
+      "source": "markets"
+    },
+    {
+      "country": "NG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "NGN"
+      ],
+      "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise.",
+      "source": "markets"
+    },
+    {
+      "country": "RW",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "RWF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "SL",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        }
+      ],
+      "currencies": [
+        "SLE"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "SN",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "orange-money"
+        },
+        {
+          "kind": "wallet",
+          "brand": "wave"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mixx-by-yas"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "SS",
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        }
+      ],
+      "currencies": [
+        "SSP"
+      ],
+      "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "source": "markets"
+    },
+    {
+      "country": "TZ",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mpesa"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "mixx-by-yas"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "halopesa"
+        }
+      ],
+      "currencies": [
+        "TZS"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "UG",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        }
+      ],
+      "currencies": [
+        "UGX"
+      ],
+      "source": "markets"
+    },
+    {
+      "country": "ZM",
+      "collection": true,
+      "payout": true,
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "mtn-momo"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "airtel-money"
+        },
+        {
+          "kind": "mobile_money",
+          "brand": "zamtel-kwacha"
+        }
+      ],
+      "currencies": [
+        "ZMW"
+      ],
+      "note": "The collection rate of MTN is marked tiered, with no values shown.",
+      "source": "markets"
+    },
+    {
+      "country": "ZW",
+      "methods": [
+        {
+          "kind": "mobile_money",
+          "brand": "ecocash"
+        }
+      ],
+      "currencies": [
+        "USD"
+      ],
+      "note": "Listed in the markets table, with no rate and no orchestration status published.",
+      "source": "markets"
+    }
+  ],
+  "capabilities": [
+    {
+      "kind": "refund",
+      "source": "docs-refunds"
+    },
+    {
+      "kind": "bulk_payout",
+      "source": "docs-payouts"
+    }
+  ],
+  "licences": [
+    {
+      "country": "KE",
+      "regulator": "cbk",
+      "type": "payment_service_provider",
+      "holder": "Quidexplus Kenya Limited",
+      "source": "cbk-psp-directory-2026-08",
+      "note": "A PawaPay group company, first licensed on 2026-06-17 according to the directory, which gives no licence number."
+    },
+    {
+      "country": "BF",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.BF.002/2025",
+      "holder": "KERRY Payments Burkina",
+      "source": "umoa-ep-register-2026-08",
+      "note": "A PawaPay group company named on the payment providers page."
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "ML",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "ML",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ],
+  "fees": [
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 2.2,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.2,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BJ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "BF",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 3.3,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 1.75,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.3,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 1.77,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 3.2,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 2.16,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CD",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ET",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ET",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ET",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "telebirr"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ET",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "telebirr"
+      },
+      "direction": "payout",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GA",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GA",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GA",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 2.2,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GA",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.6,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "at-money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "at-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "telecel-cash"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "GH",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "telecel-cash"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 1.8,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.3,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "collection",
+      "percent": 1.8,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "CI",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "moov-money"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 501 KSH; 10 KSH + 1% below 1,001 KSH; 15 KSH + 1% below 1,501 KSH; 20 KSH + 1% below 2,501 KSH; 25 KSH + 1% below 3,501 KSH; 34 KSH + 1% below 5,001 KSH; 42 KSH + 1% below 7,501 KSH; 48 KSH + 1% below 10,001 KSH; 57 KSH + 1% below 15,001 KSH; 62 KSH + 1% below 20,001 KSH; 67 KSH + 1% below 25,001 KSH; 72 KSH + 1% below 30,001 KSH; 83 KSH + 1% below 35,001 KSH; 99 KSH + 1% below 40,001 KSH; 103 KSH + 1% below 45,001 KSH; 108 KSH + 1% below 150,001 KSH."
+    },
+    {
+      "country": "KE",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 1,501 KSH; 9 KSH + 1% below 5,001 KSH; 11 KSH + 1% below 20,001 KSH; 13 KSH + 1% below 150,000 KSH."
+    },
+    {
+      "country": "LS",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "LS",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 3.33,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 2.7625,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "tnm"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "MW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "tnm"
+      },
+      "direction": "payout",
+      "percent": 2.7625,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "MZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 4.57,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "MZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 2.02,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "MZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "movitel"
+      },
+      "direction": "collection",
+      "percent": 4.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "MZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "movitel"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "NG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "fixed": {
+        "amount": 10,
+        "currency": "NGN"
+      },
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.1,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "fixed": {
+        "amount": 60,
+        "currency": "RWF"
+      },
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "RW",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "percent": 1.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 1.8,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "SN",
+      "method": {
+        "kind": "wallet",
+        "brand": "wave"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "SL",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "collection",
+      "percent": 3.3,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "SL",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "orange-money"
+      },
+      "direction": "payout",
+      "percent": 2.15,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "collection",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. For microfinance merchants, a 1% operator fee is added to collections."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mixx-by-yas"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 40 TZS + 1% below 2,000 TZS; 80 TZS + 1% below 4,000 TZS; 120 TZS + 1% below 5,000 TZS; 140 TZS + 1% below 10,000 TZS; 160 TZS + 1% below 20,000 TZS; 200 TZS + 1% above 20,000 TZS. For microfinance merchants, a 1% operator fee is added to collections."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 2.18,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "fixed": {
+        "amount": 200,
+        "currency": "TZS"
+      },
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "halopesa"
+      },
+      "direction": "collection",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "halopesa"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "fixed": {
+        "amount": 300,
+        "currency": "TZS"
+      },
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "collection",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "TZ",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mpesa"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 40 TZS + 1% below 2,000 TZS; 80 TZS + 1% below 4,000 TZS; 120 TZS + 1% below 5,000 TZS; 140 TZS + 1% below 10,000 TZS; 160 TZS + 1% below 20,000 TZS; 200 TZS + 1% above 20,000 TZS. Listed as available only in the Enterprise offer."
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "collection",
+      "percent": 3.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0 UGX + 1% below 500 UGX; 300 UGX + 1% below 60,000 UGX; 600 UGX + 1% below 500,000 UGX; 1,000 UGX + 1% below 1,000,000 UGX; 1,200 UGX + 1% above 1,000,000 UGX."
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 2.5,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "UG",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0 UGX + 1% below 499 UGX; 300 UGX + 1% below 60,000 UGX; 600 UGX + 1% below 500,000 UGX; 1,000 UGX + 1% above 500,001 UGX."
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "collection",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0.5 ZMW + 1% below 150.01 ZMW; 1.0 ZMW + 1% below 500.01 ZMW; 1.5 ZMW + 1% below 1,000.01 ZMW; 2.8 ZMW + 1% below 3,000.01 ZMW; 4 ZMW + 1% below 5,000.01 ZMW; 5.5 ZMW + 1% above 5,000.01 ZMW."
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "airtel-money"
+      },
+      "direction": "payout",
+      "percent": 1.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "mtn-momo"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "zamtel-kwacha"
+      },
+      "direction": "collection",
+      "percent": 1.0,
+      "starting_rate": true,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "Tiered by amount: a fixed part plus 1%: 0.42 ZMW + 1% below 150.01 ZMW; 0.60 ZMW + 1% below 300.01 ZMW; 0.85 ZMW + 1% below 500.01 ZMW; 1.00 ZMW + 1% below 1,000.01 ZMW; 2.00 ZMW + 1% below 3,000.01 ZMW; 3.00 ZMW + 1% below 5,000.01 ZMW; 5.00 ZMW + 1% above 5,000.01 ZMW."
+    },
+    {
+      "country": "ZM",
+      "method": {
+        "kind": "mobile_money",
+        "brand": "zamtel-kwacha"
+      },
+      "direction": "payout",
+      "percent": 2.0,
+      "vat_included": false,
+      "payer": "merchant",
+      "source": "fees",
+      "note": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays."
+    }
+  ],
+  "settlements": [
+    {
+      "country": "BF",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 6,
+      "max": 6,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+6 working days from the request; cross-border: T+8."
+    },
+    {
+      "country": "BJ",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 2,
+      "max": 2,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+2 working days from the request; cross-border: T+4."
+    },
+    {
+      "country": "CD",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 8,
+      "max": 8,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+8 working days from the request; cross-border: T+10."
+    },
+    {
+      "country": "CG",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 4,
+      "max": 4,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+4 working days from the request; cross-border: T+6."
+    },
+    {
+      "country": "CI",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 3,
+      "max": 3,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+    },
+    {
+      "country": "CM",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 3,
+      "max": 3,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+    },
+    {
+      "country": "GA",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 4,
+      "max": 4,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+4 working days from the request; cross-border: T+6."
+    },
+    {
+      "country": "GH",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+1 working days from the request; cross-border: T+3."
+    },
+    {
+      "country": "KE",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 2,
+      "max": 2,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+2 working days from the request; cross-border: T+4."
+    },
+    {
+      "country": "MW",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 6,
+      "max": 6,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+6 working days from the request; cross-border: T+8."
+    },
+    {
+      "country": "MZ",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 3,
+      "max": 3,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+3 working days from the request; cross-border: T+6."
+    },
+    {
+      "country": "RW",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+1 working days from the request; cross-border: T+3."
+    },
+    {
+      "country": "SL",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 5,
+      "max": 5,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+5 working days from the request; cross-border: T+7."
+    },
+    {
+      "country": "SN",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 5,
+      "max": 5,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+5 working days from the request; cross-border: T+7."
+    },
+    {
+      "country": "TZ",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 3,
+      "max": 3,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+3 working days from the request; cross-border: T+5."
+    },
+    {
+      "country": "UG",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+1 working days from the request; cross-border: T+2."
+    },
+    {
+      "country": "ZM",
+      "destination": "bank_account",
+      "trigger": "on_request",
+      "min": 1,
+      "max": 1,
+      "unit": "business_days",
+      "source": "settlement-timelines",
+      "note": "Local settlement: T+1 working days from the request; cross-border: T+2."
+    },
+    {
+      "conditional": true,
+      "destination": "bank_account",
+      "min": 2,
+      "max": 11,
+      "unit": "business_days",
+      "source": "plans",
+      "note": "The FAQ of the plans page says local settlements take between T+2 and T+11 days. These bounds come from an older table that stays on the settlement timelines page."
+    }
+  ],
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs"
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-start"
+    },
+    "webhook_signature": {
+      "value": "asymmetric",
+      "source": "docs-signatures",
+      "note": "Signing of callbacks is optional, based on RFC 9421."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs",
+      "note": "No official SDK is cited by the documentation or published by the company on GitHub. The npm, PyPI and Packagist packages named pawapay belong to third parties."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "fees"
+    },
+    "status_page": {
+      "value": "https://status.pawapay.io/",
+      "source": "status"
+    },
+    "docs_url": "https://docs.pawapay.io/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-start"
+    },
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": "Only legal persons can apply, including sole proprietors, partnerships and non-profit organisations."
+    },
+    "days": {
+      "value": {
+        "min": 1,
+        "max": 1
+      },
+      "source": "contact-sales",
+      "note": "Review of the business verification (KYB) within one business day. The documents asked are not published."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "terms",
+      "note": "The terms say funds are held in the PawaPay wallet, then settled to the merchant, with one wallet per country. In the five orchestration countries funds settle directly to the merchant."
+    },
+    "ecommerce_plugins": {
+      "value": [],
+      "source": "docs",
+      "note": "No e-commerce plugin is published."
+    },
+    "payout_requirements": {
+      "value": [
+        "Funds loaded in the PawaPay wallet before sending payouts"
+      ],
+      "source": "docs-payouts"
+    }
+  }
 }
