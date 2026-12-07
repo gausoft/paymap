@@ -1,0 +1,9 @@
+{
+  "slug": "bictorys",
+  "name": "Bictorys",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://bictorys.com",
+  "summary": "Payment aggregator, listed as a payment institution in Senegal. One integration collects by mobile money and card and pays out to mobile money, into a Bictorys balance. Sign-up offers six countries; the March 2026 test guide shows Senegal and Côte d'Ivoire working."
+}

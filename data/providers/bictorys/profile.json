@@ -1,0 +1,54 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-integration"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-vs-live",
+      "note": "The documentation says test keys come with the account and are switched from the dashboard; the keys were not requested. The guide of March 2026 says only Senegal and Côte d'Ivoire answered in test."
+    },
+    "webhook_signature": {
+      "value": "shared_secret",
+      "source": "docs-webhooks",
+      "note": "The official page checks a secret key sent in a header; the integration guide adds an optional HMAC-SHA256 signature."
+    },
+    "official_sdks": {
+      "value": [],
+      "source": "docs-integration",
+      "note": "The site mentions React, JavaScript, Android and React Native libraries and says an SDK is available on request; no public SDK or repository was found."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://docs.bictorys.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "signup",
+      "note": "A merchant account is created online. Company documents are asked in the dashboard after sign-up; the list is not published."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-mobile-money",
+      "note": "Collected money goes to a balance held at Bictorys; the documentation describes payouts to mobile money, while the home page promises transfers to bank accounts."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "maximum": {"amount": 1000000, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-payment-link",
+      "note": "Ceiling of a payment link, raised through customer service. No other limit is published."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Shopify"],
+      "source": "docs-plugins",
+      "note": "The WooCommerce plugin is published by an individual author on WordPress.org; Shopify is a custom-app guide. The site also names Magento and PrestaShop, with no documentation, and Drupal is not available yet."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refund"},
+    {"kind": "bulk_payout", "source": "docs-payout"}
+  ]
+}

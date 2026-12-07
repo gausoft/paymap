@@ -1,0 +1,84 @@
+[
+  {
+    "country": "SN",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Maxit (Sonatel) is also listed for Senegal in the integration guide; it is not in the brand list of this directory. The integration guide of March 2026 says the test environment answered for this country; other countries are activated on request.",
+    "source": "docs-integration"
+  },
+  {
+    "country": "CI",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The integration guide of March 2026 says the test environment answered for this country; other countries are activated on request.",
+    "source": "docs-integration"
+  },
+  {
+    "country": "BF",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Mobicash is also listed; it is not in the brand list of this directory. Card was seen working in a test; Listed in the integration guide but not shown to work in the test environment of March 2026; countries are activated on request.",
+    "source": "docs-integration"
+  },
+  {
+    "country": "ML",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Mobicash is also listed; it is not in the brand list of this directory. Listed in the integration guide but not shown to work in the test environment of March 2026; countries are activated on request.",
+    "source": "docs-integration"
+  },
+  {
+    "country": "BJ",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Listed in the integration guide but not shown to work in the test environment of March 2026; countries are activated on request.",
+    "source": "docs-integration"
+  },
+  {
+    "country": "TG",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Togocell is also listed; it is not in the brand list of this directory. Listed in the integration guide but not shown to work in the test environment of March 2026; countries are activated on request.",
+    "source": "docs-integration"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "destination": "balance",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "source": "pricing",
+    "note": "The FAQ says payments are processed in real time. Settlements go to the Bictorys balance only, according to the mobile money page; no page says how long a withdrawal to a bank takes."
+  },
+  {
+    "conditional": true,
+    "destination": "balance",
+    "min": 24,
+    "max": 48,
+    "unit": "hours",
+    "source": "pricing",
+    "note": "The same FAQ says funds are available on the merchant account within 24 to 48 hours depending on the payment method. The two statements are not reconciled."
+  }
+]
