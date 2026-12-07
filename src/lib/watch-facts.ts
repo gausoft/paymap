@@ -12,6 +12,9 @@ const GROUPED_NUMBER = /^(\d{1,3}(?:[   .,]\d{3})+)(?:[.,](\d{1,2}))?$/;
 const CFA_FORMS = String.raw`F\.?[   ]?CFA|CFA|F(?![\p{L}\d])`;
 const SYMBOLS: Record<string, string> = { '€': 'EUR', $: 'USD', '₦': 'NGN', '₵': 'GHS', 'GH₵': 'GHS' };
 
+/** Script and style text that leaked into the page (`flex: 1 1 0%`, escaped JSON) states nothing to a reader. */
+const CODE_LIKE = /[{}]|\\"/;
+
 /** What a page states that a reader would act on: rates, amounts, the countries and methods it names. */
 export type FactExtractor = (text: string) => string[];
 
@@ -35,6 +38,8 @@ export function createFactExtractor(vocabulary: Vocabulary): FactExtractor {
 
     // Line by line, with bounded repetitions: a hostile page cannot make a pattern backtrack over the whole text.
     for (const line of clean.split('\n')) {
+      if (CODE_LIKE.test(line)) continue;
+
       for (const match of line.matchAll(percent)) facts.add(`${plain(match[1] ?? '')} %`);
       for (const match of line.matchAll(suffixed)) facts.add(`${plain(match[1] ?? '')} ${currency(match[2] ?? '')}`);
       for (const match of line.matchAll(prefixed)) facts.add(`${plain(match[2] ?? '')} ${currency(match[1] ?? '')}`);

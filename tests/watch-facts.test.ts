@@ -41,6 +41,11 @@ describe('createFactExtractor', () => {
     expect(extract('USD 5 or 3 GHS or €2,50 or $10')).toEqual(['10 USD', '2.5 EUR', '3 GHS', '5 USD']);
   });
 
+  it('ignores script and style text that leaked into a page', () => {
+    expect(extract('.mint-list { flex: 1 1 0% }')).toEqual([]);
+    expect(extract('{\\"depth\\":3, \\"fee\\": \\"3 F\\"}')).toEqual([]);
+  });
+
   it('ignores digits that are not money', () => {
     expect(extract('Call 70 12 34 56 in 2026, version 3.2 of the API')).toEqual([]);
   });
