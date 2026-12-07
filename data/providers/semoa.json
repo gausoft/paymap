@@ -2,9 +2,7 @@
   "slug": "semoa",
   "name": "SEMOA Group",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://www.semoa-group.com",
   "summary": "Fintech providing payment infrastructure, APIs and WhatsApp banking services for financial institutions and businesses.",
   "sources": {

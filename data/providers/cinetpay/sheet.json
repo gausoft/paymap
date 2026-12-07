@@ -1,0 +1,9 @@
+{
+  "slug": "cinetpay",
+  "name": "CinetPay",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["aggregator"],
+  "website": "https://cinetpay.com",
+  "summary": "Payment aggregator licensed by the BCEAO as CINETPAY AFRICA (Cote d'Ivoire). On 2026-12-01 its pricing page listed mobile money and card collection in 10 West and Central African countries, with bulk payout in 9 of them."
+}

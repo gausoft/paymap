@@ -1,0 +1,307 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "dashboard",
+    "note": "Networks and payouts listed in the pricing table of the merchant dashboard."
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XAF"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["GHS"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "card"}
+    ],
+    "currencies": ["KES"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"},
+      {"kind": "card"}
+    ],
+    "currencies": ["NGN"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["TZS"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["UGX"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["RWF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["CDF"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XAF"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["MZN"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["MWK"],
+    "source": "docs-networks",
+    "note": "Card taken from the home page."
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "card"}
+    ],
+    "currencies": ["LSL"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["SLE"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["ETB"],
+    "source": "home",
+    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API."
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks",
+    "note": "Listed in the network catalogue of the docs, not on the home page."
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "source": "docs-networks",
+    "note": "Listed in the network catalogue of the docs, not on the home page."
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "source": "docs-networks",
+    "note": "Listed in the network catalogue of the docs, not on the home page."
+  }
+]

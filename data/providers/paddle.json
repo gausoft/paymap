@@ -2,9 +2,7 @@
   "slug": "paddle",
   "name": "Paddle",
   "status": "draft",
-  "families": [
-    "merchant_of_record"
-  ],
+  "families": ["merchant_of_record"],
   "website": "https://www.paddle.com",
   "summary": "Merchant of record for SaaS and app companies, handling payments, subscriptions, billing and sales tax compliance.",
   "sources": {}

@@ -1,0 +1,33 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": false,
+      "source": "tg-business",
+      "note": "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error."
+    }
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "tg-business",
+      "note": "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["TZ"],
+      "source": "tz-lipa",
+      "note": "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal."
+    },
+    "documents": {
+      "value": [
+        "Registered Yas phone number",
+        "Business licence",
+        "Tax identification number (TIN) certificate",
+        "Certificate of incorporation",
+        "Letter of introduction for a representative"
+      ],
+      "source": "tz-lipa-terms",
+      "note": "Tanzania, for companies. Not published for Togo and Senegal."
+    }
+  }
+}

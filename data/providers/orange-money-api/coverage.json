@@ -1,0 +1,92 @@
+[
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "MG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["MGA"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "BW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["BWP"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["GNF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "source": "overview"
+  }
+]

@@ -1,0 +1,424 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3.9,
+    "note": "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.9,
+    "note": "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 3.9,
+    "note": "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.9,
+    "note": "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "Mobile money: merchant dashboard, 2026-12-04, fees added to the amount. Home page: from 1.8%.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3.7,
+    "note": "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 3.7,
+    "note": "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 3.2,
+    "fixed": {"amount": 50, "currency": "XOF"},
+    "note": "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 3.2,
+    "fixed": {"amount": 50, "currency": "XOF"},
+    "note": "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "note": "Merchant dashboard, 2026-12-04. Fees shown as added to the amount sent.",
+    "source": "dashboard"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.25,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.25,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.2,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.75,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 4,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "MZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 4,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "MZ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3.33,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "LS",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "LS",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3.3,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "ET",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "starting_rate": true,
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+    "source": "home"
+  },
+  {
+    "country": "ET",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  }
+]

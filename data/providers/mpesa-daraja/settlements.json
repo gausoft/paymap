@@ -1,0 +1,12 @@
+[
+  {
+    "country": "KE",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.",
+    "source": "business-hub-faq"
+  }
+]

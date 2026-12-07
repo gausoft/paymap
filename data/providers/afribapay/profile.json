@@ -1,0 +1,25 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs",
+      "note": "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access."
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "pricing",
+      "note": "No rate table. Another page gives rates from 1%, without country or operator."
+    },
+    "docs_url": "https://docs.afribapay.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "home",
+      "note": "The start button of the home page leads to the contact page."
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "payout"}
+  ]
+}

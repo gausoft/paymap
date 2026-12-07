@@ -1,0 +1,10 @@
+{
+  "slug": "saspay",
+  "name": "SasPay",
+  "status": "verified",
+  "verified_at": "2026-12-03",
+  "families": ["aggregator"],
+  "website": "https://saspay.me",
+  "headquarters": {"value": "BJ", "source": "legal-notice"},
+  "summary": "Payment API aimed at SaaS businesses, with hosted checkout, direct payment and payment links for mobile money and cards."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "conditional": true,
+    "destination": "balance",
+    "min": 48,
+    "max": 48,
+    "unit": "hours",
+    "source": "pricing",
+    "note": "\"Free settlement within 48 hours\": the settlement reaches the QOS account, from which the merchant withdraws. Another answer of the same page says 24 hours."
+  },
+  {
+    "conditional": true,
+    "destination": "balance",
+    "min": 24,
+    "max": 24,
+    "unit": "hours",
+    "source": "pricing",
+    "note": "\"You will be settled within 24 hours after a successful payment\", with withdrawal to the registered account at any time after settlement. Contradicts the 48 hours stated elsewhere on the same page."
+  }
+]

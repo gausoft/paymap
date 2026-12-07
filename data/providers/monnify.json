@@ -2,14 +2,9 @@
   "slug": "monnify",
   "name": "Monnify",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://monnify.com",
-  "parent": {
-    "value": "moniepoint",
-    "source": "techeconomy-2026"
-  },
+  "parent": {"value": "moniepoint", "source": "techeconomy-2026"},
   "summary": "Payment gateway by Moniepoint offering collections through bank transfers, cards and USSD, plus disbursements.",
   "sources": {
     "techeconomy-2026": {

@@ -1,0 +1,68 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "after_kyc",
+      "source": "docs-auth",
+      "note": "Access is given to selected partners: staging credentials are sent after the company documents are reviewed and a contract is signed (onboarding guide). Staging and production exist for each country."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": [],
+      "source": "docs",
+      "note": "The documentation gives REST calls and a demo repository; no SDK is listed."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://docs.djamo.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "business-account",
+      "note": "A business account is opened online, after creating a personal Djamo account. API access is separate: a request by e-mail, documents and a signed contract; the documentation says it is given to selected partners."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "business-account",
+      "note": "Sole proprietors are accepted next to registered companies, NGOs and associations. The legal representative must be present at sign-up."
+    },
+    "documents": {
+      "value": [
+        "Company registration certificate (RCCM)",
+        "Tax registration certificate (DFE)",
+        "Proof of address dated within the last 6 months"
+      ],
+      "source": "docs-onboarding"
+    },
+    "days": {
+      "value": {"min": 1, "max": 1},
+      "source": "business-account",
+      "note": "\"Verified within 24h\" for the account; the API onboarding guide says the team replies within one business day."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "api-page",
+      "note": "Collected money is credited to the business account at Djamo."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "maximum": {"amount": 200000000, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-faq",
+      "note": "Receiving limit of 200,000,000 FCFA for the API. The FAQ gives the same figure as the maximum transfer, while the API page says 5,000 to 500,000 F per transfer with a cumulative cap of 200,000,000 F."
+    },
+    "ecommerce_plugins": {
+      "value": [],
+      "source": "docs",
+      "note": "No e-commerce plugin is listed on the site or in the documentation."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-collection"},
+    {"kind": "bulk_payout", "source": "api-page"}
+  ]
+}

@@ -43,7 +43,7 @@ function collectKnownIds(dataset: Dataset): KnownIds {
 }
 
 function checkSlug(file: string, provider: Provider, report: Report): void {
-  if (!file.endsWith(`/${provider.slug}.json`)) {
-    report('slug', `Slug "${provider.slug}" must match the file name`);
+  if (!file.endsWith(`/${provider.slug}.json`) && !file.endsWith(`/${provider.slug}`)) {
+    report('slug', `Slug "${provider.slug}" must match the file or folder name`);
   }
 }

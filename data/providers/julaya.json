@@ -2,9 +2,7 @@
   "slug": "julaya",
   "name": "Julaya",
   "status": "draft",
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://julaya.co",
   "summary": "Online business account for companies to make and receive payments across mobile money and bank transfers, including bulk payouts.",
   "sources": {

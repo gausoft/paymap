@@ -1,0 +1,34 @@
+[
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "tg-mixx"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "sn-mixx"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["TZS"],
+    "note": "Customers pay an eight-digit merchant code or a QR code. Bulk payouts reach any mobile network and bank account in Tanzania.",
+    "source": "tz-lipa"
+  }
+]

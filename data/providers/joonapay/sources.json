@@ -1,0 +1,80 @@
+{
+  "pricing": {
+    "url": "https://joonapay.com/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Pricing page and its grid (file tarifs-data.js): rate per country and network, excluding VAT, in basis points. Togo, Burkina Faso, Mali, Niger and Guinea show no rate. Cards and international transfers on quote. Opening and KYB free."
+  },
+  "coverage": {
+    "url": "https://joonapay.com/encaissements",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Collection page: coverage table dated 2026-11-17 (public API catalogue), settlement delays, documents and activation delay, recurring debits, FAQ on funds and licence."
+  },
+  "terms": {
+    "url": "https://joonapay.com/conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Terms of use, last updated 2026-01-01: company, access reserved to registered legal entities of the UEMOA, fees billed monthly."
+  },
+  "start-guide": {
+    "url": "https://joonapay.com/guide-demarrage",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Getting started guide: documents asked, and the Collection then Disbursement balances where money arrives and is withdrawn from."
+  },
+  "plugins": {
+    "url": "https://joonapay.com/e-commerce",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "E-commerce page and plugin catalogue (api/plugins): eight downloadable plugins; Wix and BigCommerce marked pending approval."
+  },
+  "docs": {
+    "url": "https://docs.joonapay.com/fr/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Developer documentation: public OpenAPI contract, self-serve sandbox keys, no signature on API requests outside the sandbox."
+  },
+  "docs-payouts": {
+    "url": "https://docs.joonapay.com/fr/guides/payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Payouts guide: sufficient payout balance needed, groups of at most 100, amount limits."
+  },
+  "docs-refunds": {
+    "url": "https://docs.joonapay.com/fr/guides/refunds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Refunds guide: a refund is a payout carrying refund_of, mobile money payments only, within 90 days, partial refunds possible."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.joonapay.com/fr/guides/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Webhooks guide: HMAC-SHA256 signature header, delivery id, replay from the dashboard."
+  },
+  "docs-onboarding": {
+    "url": "https://docs.joonapay.com/fr/onboarding/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Sign-up and company verification steps in the dashboard."
+  },
+  "status": {
+    "url": "https://status.joonapay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Status page."
+  },
+  "cb-umoa-register": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. No entry for JoonaPay. The compliance page (https://joonapay.com/conformite) says the BCEAO licence application is in preparation and that flows run through a licensed credit institution and authorised e-money issuers, none named."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for JoonaPay. The compliance page (https://joonapay.com/conformite) says the BCEAO licence application is in preparation."
+  }
+}

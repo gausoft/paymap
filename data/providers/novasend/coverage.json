@@ -1,0 +1,47 @@
+[
+  {
+    "country": "CI",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "source": "home-ci",
+    "note": "Card payments are collection only."
+  },
+  {
+    "country": "CM",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XAF"],
+    "source": "home-cm",
+    "note": "Card payments are collection only."
+  },
+  {
+    "country": "CD",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "source": "home-rdc",
+    "note": "Card payments are collection only."
+  }
+]

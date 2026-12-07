@@ -63,7 +63,7 @@ Paymap does three things, and only these:
 
 | Content | Details |
 |---|---|
-| **Provider records** | One file per provider in [`data/providers`](data/providers). Only verified records go live |
+| **Provider records** | One file, or one folder of themed files, per provider in [`data/providers`](data/providers). Only verified records go live |
 | **Official registers** | BCEAO / UMOA lists of licensed payment and e-money institutions, taken from the official PDFs |
 | **Reference lists** | Countries, currencies, regulators and payment brands |
 | **Strict checks** | A fact without a source, with its address and date, is rejected |
@@ -124,7 +124,7 @@ Requires Node.js 22 or later.
 git clone https://github.com/gausoft/paymap.git
 cd paymap
 npm install
-npm run verify   # type check, data validation, tests, build
+npm run verify   # type check, data validation, layout check, tests, build
 npm run dev      # local site on http://localhost:4321
 ```
 

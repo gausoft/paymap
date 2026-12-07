@@ -3,14 +3,9 @@
   "name": "Notch Pay",
   "status": "verified",
   "verified_at": "2026-12-01",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://notchpay.co",
-  "headquarters": {
-    "value": "CM",
-    "source": "merchant-terms"
-  },
+  "headquarters": {"value": "CM", "source": "merchant-terms"},
   "summary": "Mobile money payment platform based in Cameroon. Its merchant terms cover MTN Mobile Money and Orange Money collection in XAF and transfers to both wallets, for businesses established in Cameroon.",
   "sources": {
     "pricing": {
@@ -25,11 +20,7 @@
       "observed_at": "2026-12-01",
       "note": "Merchant terms last updated on 1 November 2026. Contracting entity NOTCH PAY SARL, registered office in Yaounde, Cameroon."
     },
-    "home": {
-      "url": "https://notchpay.co",
-      "kind": "official_page",
-      "observed_at": "2026-12-01"
-    },
+    "home": {"url": "https://notchpay.co", "kind": "official_page", "observed_at": "2026-12-01"},
     "docs-webhooks-verify": {
       "url": "https://developer.notchpay.co/get-started/webhooks/verify",
       "kind": "official_docs",
@@ -63,27 +54,17 @@
       "collection": true,
       "payout": true,
       "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mtn-momo"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "orange-money"
-        }
+        {"kind": "mobile_money", "brand": "mtn-momo"},
+        {"kind": "mobile_money", "brand": "orange-money"}
       ],
-      "currencies": [
-        "XAF"
-      ],
+      "currencies": ["XAF"],
       "source": "merchant-terms"
     }
   ],
   "fees": [
     {
       "country": "CM",
-      "method": {
-        "kind": "mobile_money"
-      },
+      "method": {"kind": "mobile_money"},
       "direction": "collection",
       "percent": 2.5,
       "vat_included": false,
@@ -93,11 +74,9 @@
     },
     {
       "country": "CM",
-      "method": {
-        "kind": "mobile_money"
-      },
+      "method": {"kind": "mobile_money"},
       "direction": "payout",
-      "percent": 1.0,
+      "percent": 1,
       "vat_included": false,
       "note": "Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.",
       "source": "pricing"
@@ -116,10 +95,7 @@
     }
   ],
   "integration": {
-    "public_docs": {
-      "value": true,
-      "source": "docs-sdks"
-    },
+    "public_docs": {"value": true, "source": "docs-sdks"},
     "sandbox": {
       "value": "self_serve",
       "source": "docs-testing",
@@ -131,21 +107,10 @@
       "note": "HMAC SHA-256 in the x-notch-signature header."
     },
     "official_sdks": {
-      "value": [
-        "JavaScript",
-        "PHP",
-        "Python",
-        "iOS",
-        "Android",
-        "React Native",
-        "Flutter"
-      ],
+      "value": ["JavaScript", "PHP", "Python", "iOS", "Android", "React Native", "Flutter"],
       "source": "docs-sdks"
     },
-    "public_pricing": {
-      "value": true,
-      "source": "pricing"
-    },
+    "public_pricing": {"value": true, "source": "pricing"},
     "status_page": {
       "value": "https://status.notchpay.co",
       "source": "home",

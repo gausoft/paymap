@@ -1,0 +1,95 @@
+[
+  {
+    "country": "CI",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "pricing-ci",
+    "note": "Described as instant."
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "pricing-ci",
+    "note": "Pricing page: within 72 hours."
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "source": "home-ci",
+    "note": "Country home page: within 24 hours."
+  },
+  {
+    "country": "CM",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "pricing-cm",
+    "note": "Described as instant."
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "pricing-cm",
+    "note": "Pricing page: within 72 hours."
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "source": "home-cm",
+    "note": "Country home page: within 24 hours."
+  },
+  {
+    "country": "CD",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 3,
+    "unit": "business_days",
+    "source": "pricing-rdc",
+    "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+  },
+  {
+    "country": "CD",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 3,
+    "unit": "business_days",
+    "source": "pricing-rdc",
+    "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+  },
+  {
+    "country": "CD",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "home-rdc",
+    "note": "Country home page: described as instant."
+  },
+  {
+    "country": "CD",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "home-rdc",
+    "note": "Country home page: within 72 hours."
+  }
+]

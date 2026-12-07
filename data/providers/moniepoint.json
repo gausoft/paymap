@@ -2,10 +2,7 @@
   "slug": "moniepoint",
   "name": "Moniepoint",
   "status": "draft",
-  "families": [
-    "wallet",
-    "acquirer"
-  ],
+  "families": ["wallet", "acquirer"],
   "website": "https://moniepoint.com",
   "summary": "Financial services group offering business banking, POS acquiring and payment services.",
   "sources": {}

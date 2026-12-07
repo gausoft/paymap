@@ -2,9 +2,7 @@
   "slug": "bictorys",
   "name": "Bictorys",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://bictorys.com",
   "summary": "Omnichannel payment platform for the Senegal market, accepting mobile money and cards online, with plugins for e-commerce platforms.",
   "sources": {

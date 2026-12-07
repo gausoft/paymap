@@ -1,0 +1,70 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "Default rate; the page says it can be negotiated.",
+    "source": "fees-gh-collection"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "fees-gh-disbursement"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "note": "Default rate; the page says it can be negotiated.",
+    "source": "fees-ng-collection"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "fees-ng-disbursement"
+  },
+  {
+    "country": "LR",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "Default rate; the page says it can be negotiated.",
+    "source": "fees-lr-collection"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "Published rate; the same page says the percentage is set after negotiation.",
+    "source": "fees-ci-collection"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 0,
+    "note": "Bulk payments.",
+    "source": "fees-ci-disbursement"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 0,
+    "source": "fees-cm-disbursement"
+  },
+  {
+    "country": "ZM",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 2, "currency": "ZMW"},
+    "source": "fees-zm-disbursement"
+  }
+]

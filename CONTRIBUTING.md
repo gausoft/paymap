@@ -41,7 +41,7 @@ cites and it has the provider's logo (see "Writing rules"). Filling in drafts is
 3. For each value, note the exact link and the date you checked it. "Not found
    on the pricing page on 2026-12-01" is a useful answer too.
 4. Comment on the issue with what you found. No code needed: a maintainer turns
-   it into a change. Developers can edit `data/providers/<slug>.json` and open
+   it into a change. Developers can edit `data/providers/<slug>.json`, or the files of the folder `data/providers/<slug>/` for a large sheet, and open
    a pull request instead.
 
 ## What counts as a source
@@ -89,7 +89,8 @@ Use the Node.js version in [`.node-version`](.node-version).
 
 ```bash
 npm install
-npm run verify   # must pass before you open a pull request
+npm run format:data   # rewrites provider sheets in the canonical layout (CI refuses any other)
+npm run verify        # must pass before you open a pull request
 ```
 
 - One change per pull request, on its own branch. Never commit to `main`.

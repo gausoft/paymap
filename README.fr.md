@@ -64,7 +64,7 @@ Paymap fait trois choses, et seulement celles-là :
 
 | Contenu | Détail |
 |---|---|
-| **Fiches de services** | Un fichier par service dans [`data/providers`](data/providers). Seules les fiches vérifiées sont mises en ligne |
+| **Fiches de services** | Un fichier, ou un dossier de fichiers par thème, par service dans [`data/providers`](data/providers). Seules les fiches vérifiées sont mises en ligne |
 | **Registres officiels** | Listes BCEAO / UMOA des établissements de paiement et de monnaie électronique agréés, tirées des PDF officiels |
 | **Listes de référence** | Pays, devises, régulateurs et marques de paiement |
 | **Contrôles stricts** | Une information sans source, avec son adresse et sa date, est refusée |

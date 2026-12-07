@@ -1,0 +1,12 @@
+[
+  {
+    "destination": "any",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "note": "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.",
+    "source": "faq-settlement"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "slug": "afribapay",
+  "name": "AfribaPay",
+  "status": "verified",
+  "verified_at": "2026-12-03",
+  "families": ["aggregator"],
+  "website": "https://www.afribapay.com",
+  "headquarters": {"value": "CI", "source": "legal"},
+  "summary": "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found."
+}

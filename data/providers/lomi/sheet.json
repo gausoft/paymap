@@ -1,0 +1,10 @@
+{
+  "slug": "lomi",
+  "name": "lomi.",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["aggregator"],
+  "website": "https://lomi.africa",
+  "headquarters": {"value": "CI", "source": "payment-methods"},
+  "summary": "Abidjan-based payment processor with hosted checkout and payouts. Wave and MTN mobile money in Cote d'Ivoire; cards, Apple Pay, Google Pay and the BCEAO instant payment system across the eight UEMOA countries."
+}

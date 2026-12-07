@@ -1,0 +1,107 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Wave Business app",
+    "restricted_to": "merchant_app",
+    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Bulk payments",
+    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Wave Business app",
+    "restricted_to": "merchant_app",
+    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Bulk payments",
+    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Wave Business app",
+    "restricted_to": "merchant_app",
+    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Bulk payments",
+    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Wave Business app",
+    "restricted_to": "merchant_app",
+    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Bulk payments",
+    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Wave Business app",
+    "restricted_to": "merchant_app",
+    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "Bulk payments",
+    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "source": "business-page"
+  }
+]

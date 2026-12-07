@@ -1,0 +1,41 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Networks as listed for payment requests in the documentation. MTN and Moov are priced on the pricing page; Celtiis has no rate there. Funds reach the QOS account within 48 hours according to one answer of the pricing page, 24 hours according to another.",
+    "source": "docs-payment"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Networks as named by Qosic: TOGOCOM (Togocel in the documentation) and MOOV (Moov Togo). Shown here under the operators' current brands. No sandbox credentials are published for Togo.",
+    "source": "docs-payment"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The pricing page lists a single mobile money line named HUBCI and names no operator; the documentation names none for this country.",
+    "source": "pricing"
+  }
+]

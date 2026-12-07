@@ -2,14 +2,9 @@
   "slug": "slick-pay",
   "name": "Slick-Pay",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://slick-pay.com",
-  "headquarters": {
-    "value": "DZ",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "DZ", "source": "headquarters"},
   "summary": "Algerian online payment service letting businesses accept local card payments.",
   "sources": {
     "headquarters": {

@@ -1,0 +1,64 @@
+{
+  "terms": {
+    "url": "https://geniuspay.ci/mentions/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-05",
+    "note": "Version 2.0, dated 2025-12-15. Publisher: GeniusPay, Inc., Dover, Delaware, a subsidiary of GENIUS GROUPS SAS, Abidjan (RCCM CI-ABJ-03-2025-B17-00081). Says GeniusPay is not a payment institution, a payment aggregator or a payment service provider, provides no merchant processing account, only connects third-party gateways, and is affiliated with none of the brands it shows. The API reference reports a merchant balance in XOF and the webhooks report withdrawals; these pages do not say on whose account that money sits. Withdrawal fees are charged by the operators and GeniusPay takes no commission on them; the pricing page calls withdrawals free. No availability commitment beyond best efforts."
+  },
+  "pricing": {
+    "url": "https://geniuspay.ci/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-05",
+    "confidence": "medium",
+    "note": "1% + 100 XOF per successful transaction, on top of the gateway's rate; no subscription fee. Stripe (cards and wallets 6% + 100 XOF, subscriptions 7% + 100 XOF) and PayPal through PaiementPro (11% + 100 XOF) are priced without a country and are not listed as country fees. A Stripe guide (https://geniuspay.ci/academy/stripe-guide, read 2026-12-05) gives 5% all included. Country counts differ across the site: 24 on the home page (https://geniuspay.ci/), 26+ and 30+ on this page, 23 in the API reference, 12 on the country request page (https://geniuspay.ci/country-waitlist), both read 2026-12-05."
+  },
+  "docs-api": {
+    "url": "https://geniuspay.ci/docs/api",
+    "kind": "official_docs",
+    "observed_at": "2026-12-05",
+    "note": "Hosted checkout or direct gateway redirect, amounts from 200 XOF, sandbox and live keys. Webhooks signed with HMAC-SHA256 of the timestamp and payload. The pawaPay table lists 12 countries as currently available through that gateway."
+  },
+  "docs-subscriptions": {
+    "url": "https://geniuspay.ci/docs/subscription-api",
+    "kind": "official_docs",
+    "observed_at": "2026-12-05",
+    "note": "Recurring card payments through Stripe."
+  },
+  "docs-sdk": {
+    "url": "https://geniuspay.ci/docs/sdk",
+    "kind": "official_docs",
+    "observed_at": "2026-12-05",
+    "confidence": "medium",
+    "note": "Lists Laravel, React, Flutter, Django and Spring Boot libraries and a WooCommerce plugin. Account creation is described here as free with immediate activation, while the sign-up link leads to an application form. Read 2026-12-05: https://packagist.org/packages/geniuspay/laravel-sdk (another name than the one shown), https://www.npmjs.com/package/geniuspay-react, https://pub.dev/packages/geniuspay_flutter, https://pypi.org/project/geniuspay/. Nothing found for Spring Boot on Maven Central; this page says to install it into a local Maven repository."
+  },
+  "home": {
+    "url": "https://geniuspay.ci/",
+    "kind": "official_page",
+    "observed_at": "2026-12-05",
+    "note": "Announces withdrawals to mobile money or bank accounts, instant and around the clock, as available. The API reference reports withdrawal events. Sending money to third parties is marked coming soon, with a waiting list, at https://geniuspay.ci/docs/payout-api (read 2026-12-05), while the public test tool at https://labpay.genius.ci shows a mobile money payout form."
+  },
+  "signup": {
+    "url": "https://onboarding.geniuspay.ci/",
+    "kind": "official_page",
+    "observed_at": "2026-12-05",
+    "note": "Reached from https://geniuspay.ci/waitlist. An application form to join production, described as supervised access."
+  },
+  "status": {
+    "url": "https://geniuspay.ci/status",
+    "kind": "official_page",
+    "observed_at": "2026-12-05",
+    "note": "Public status page."
+  },
+  "cb-umoa-register": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-10-20",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. No entry for GeniusPay or GENIUS GROUPS."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-10-20",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for GeniusPay or GENIUS GROUPS."
+  }
+}

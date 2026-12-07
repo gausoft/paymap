@@ -1,0 +1,28 @@
+[
+  {
+    "conditional": true,
+    "destination": "bank_account",
+    "min": 0,
+    "max": 1,
+    "unit": "days",
+    "source": "coverage",
+    "note": "\"Règlement dès J+0 sur votre compte bancaire local\", then \"J+0 à J+1\" for mobile money, incoming bank transfers and GIM-UEMOA in the FAQ of the same page."
+  },
+  {
+    "conditional": true,
+    "destination": "bank_account",
+    "min": 1,
+    "max": 1,
+    "unit": "days",
+    "source": "coverage",
+    "note": "The same page also shows a counter named \"J+1 Règlement bancaire\", which contradicts J+0."
+  },
+  {
+    "destination": "bank_account",
+    "min": 1,
+    "max": 2,
+    "unit": "business_days",
+    "source": "coverage",
+    "note": "Cards, from the FAQ of the collection page."
+  }
+]

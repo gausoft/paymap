@@ -1,0 +1,33 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {"value": "self_serve", "source": "docs-sandbox"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "public_pricing": {"value": true, "source": "home"},
+    "docs_url": "https://docs.saspay.me"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"},
+    "individuals_allowed": {"value": true, "source": "terms"}
+  },
+  "operations": {
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-woocommerce"
+    },
+    "payout_requirements": {
+      "value": ["Server IP address allowlisted before calling the payouts API"],
+      "source": "docs-payouts"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Sports betting",
+        "Gambling, casinos and lotteries",
+        "Sale or resale of VPN services",
+        "Sale or resale of IPTV services"
+      ],
+      "source": "terms",
+      "note": "Applies to every payment method, even where the activity is legal in the country."
+    }
+  }
+}

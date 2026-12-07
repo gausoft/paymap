@@ -2,10 +2,7 @@
   "slug": "yoco",
   "name": "Yoco",
   "status": "draft",
-  "families": [
-    "aggregator",
-    "acquirer"
-  ],
+  "families": ["aggregator", "acquirer"],
   "website": "https://www.yoco.com",
   "summary": "Provider of card machines, POS software and online payments for small businesses.",
   "sources": {}

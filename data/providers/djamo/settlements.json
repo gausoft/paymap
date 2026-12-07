@@ -1,0 +1,10 @@
+[
+  {
+    "destination": "balance",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "source": "collection-page",
+    "note": "The page says every payment received is credited instantly. The money stays in the business account at Djamo; no page lists a delay or a minimum to withdraw it to a bank."
+  }
+]

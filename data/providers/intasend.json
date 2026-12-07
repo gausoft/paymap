@@ -2,14 +2,9 @@
   "slug": "intasend",
   "name": "IntaSend",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://intasend.com",
-  "headquarters": {
-    "value": "KE",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "KE", "source": "headquarters"},
   "summary": "Kenya-based payment gateway accepting mobile money, cards and other methods, with payouts to mobile wallets and bank accounts.",
   "sources": {
     "headquarters": {

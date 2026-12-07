@@ -1,0 +1,20 @@
+[
+  {
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 72,
+    "max": 72,
+    "unit": "hours",
+    "note": "An approved transaction reaches the FedaPay balance after 72 hours. The merchant then requests a withdrawal from the dashboard.",
+    "source": "docs-funds"
+  },
+  {
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 72,
+    "unit": "business_hours",
+    "note": "Withdrawal of the balance: up to 72 working hours for bank accounts. For mobile money, the FAQ says a few minutes, with no figure. The FAQ names no country.",
+    "source": "faq"
+  }
+]

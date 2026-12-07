@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.CI.006/2025",
+      "holder": "FEEXPAY Côte d’Ivoire",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

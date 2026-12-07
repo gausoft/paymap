@@ -2,14 +2,9 @@
   "slug": "paygate-global",
   "name": "PayGate Global",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://paygateglobal.com",
-  "headquarters": {
-    "value": "TG",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "TG", "source": "headquarters"},
   "summary": "Togo-based online payment gateway that lets merchants accept payments from local mobile money wallets.",
   "sources": {
     "headquarters": {

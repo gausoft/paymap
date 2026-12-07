@@ -7,14 +7,9 @@
     "source": "network-acquisition",
     "note": "Acquired by Network International, completed in 2021."
   },
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://dpogroup.com",
-  "parent": {
-    "value": "network-international",
-    "source": "network-acquisition"
-  },
+  "parent": {"value": "network-international", "source": "network-acquisition"},
   "summary": "Online payment and POS provider accepting cards and mobile money, operating as DPO Pay by Network.",
   "sources": {
     "network-acquisition": {

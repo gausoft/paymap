@@ -1,0 +1,36 @@
+{
+  "licences": [
+    {
+      "country": "BF",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.BF.011/2016",
+      "holder": "ORANGE MONEY BURKINA FASO",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.CI.007/2015",
+      "holder": "ORANGE MONEY COTE D'IVOIRE",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "ML",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.ML.008/2015",
+      "holder": "ORANGE FINANCES MOBILES MALI",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.SN.006/2015",
+      "holder": "ORANGE FINANCES MOBILES SENEGAL",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}

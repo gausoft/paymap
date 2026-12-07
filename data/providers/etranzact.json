@@ -2,10 +2,7 @@
   "slug": "etranzact",
   "name": "eTranzact",
   "status": "draft",
-  "families": [
-    "switch",
-    "aggregator"
-  ],
+  "families": ["switch", "aggregator"],
   "website": "https://etranzact.com",
   "summary": "Electronic payments and switching company offering transaction switching, mobile and online payment services.",
   "sources": {}

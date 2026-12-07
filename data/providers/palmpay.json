@@ -2,9 +2,7 @@
   "slug": "palmpay",
   "name": "PalmPay",
   "status": "draft",
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://www.palmpay.com",
   "summary": "Mobile payments and financial services app offering transfers, bill payments and merchant services.",
   "sources": {}

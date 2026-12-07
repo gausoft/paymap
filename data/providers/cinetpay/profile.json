@@ -1,0 +1,36 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": false,
+      "source": "api-direct",
+      "note": "The documentation is in the merchant account. The older public docs site no longer resolved on 2026-11-19."
+    },
+    "official_sdks": {
+      "value": ["PHP", "Python", "JavaScript", "Android", "Flutter"],
+      "source": "api-direct"
+    },
+    "public_pricing": {"value": true, "source": "pricing"}
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "service-terms",
+      "note": "Sign-up form on the site, then KYC documents."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "service-terms",
+      "note": "An individual with an identity document only starts at 400,000 / 700,000 / 1,000,000 FCFA a day / week / month, funds available for payout 7 days after collection. For individuals, 45% of card collections is held as a rolling reserve for 180 days."
+    },
+    "documents": {
+      "value": [
+        "Identity card, passport or consular card (individual with identity document only)"
+      ],
+      "source": "service-terms",
+      "note": "Other documents are requested at account opening; the terms do not list them."
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "pricing"}
+  ]
+}

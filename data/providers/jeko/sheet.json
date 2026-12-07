@@ -1,0 +1,10 @@
+{
+  "slug": "jeko",
+  "name": "Jèko",
+  "status": "verified",
+  "verified_at": "2026-11-28",
+  "families": ["aggregator"],
+  "website": "https://jeko.africa",
+  "headquarters": {"value": "CI", "source": "tos"},
+  "summary": "Payment platform for businesses in Côte d'Ivoire, with an in-store terminal, online checkout, payment links and a public API for collections and payouts."
+}

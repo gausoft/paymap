@@ -7,14 +7,9 @@
     "source": "dpo-acquisition",
     "note": "DPO Group acquired a majority stake in 2016."
   },
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://payfast.io/solutions/gateway/",
-  "parent": {
-    "value": "network-international",
-    "source": "payfast-gateway"
-  },
+  "parent": {"value": "network-international", "source": "payfast-gateway"},
   "summary": "Payment gateway now offered as a gateway product of Payfast by Network.",
   "sources": {
     "dpo-acquisition": {

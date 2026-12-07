@@ -1,0 +1,42 @@
+{
+  "tg-mixx": {
+    "url": "https://yas.tg/mixx-by-yas/",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Lists collection, bulk payment, merchant payment and online payment for businesses, with no fee or technical detail."
+  },
+  "tg-business": {
+    "url": "https://yas.tg/business/pro-pme/solutions-financieres/",
+    "kind": "official_page",
+    "observed_at": "2026-12-01"
+  },
+  "sn-mixx": {
+    "url": "https://yas.sn/mixx-by-yas/",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Fee table and Mixx Business Suite for salary and supplier payments."
+  },
+  "tz-lipa": {
+    "url": "https://mixx.co.tz/merchant/lipa-kwa-simu/",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Merchant payments (Lipa Kwa Simu). Bulk disbursement is described at https://mixx.co.tz/corporate/disbursement-services/, read the same day."
+  },
+  "tz-lipa-terms": {
+    "url": "https://www.yas.co.tz/wp-content/uploads/2025/03/LIPA-KWA-SIMU-TERMS-AND-CONDITIONS.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-01"
+  },
+  "bot-nps-report-2025": {
+    "url": "https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2026060211494565.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-01",
+    "note": "Bank of Tanzania National Payment Systems Annual Report 2025, Annex P: Electronic Money Issuers."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-10-20",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
+  }
+}

@@ -2,9 +2,7 @@
   "slug": "gumroad",
   "name": "Gumroad",
   "status": "draft",
-  "families": [
-    "merchant_of_record"
-  ],
+  "families": ["merchant_of_record"],
   "website": "https://gumroad.com",
   "summary": "Platform for creators to sell digital products and subscriptions online.",
   "sources": {}

@@ -2,9 +2,7 @@
   "slug": "airtel-money-api",
   "name": "Airtel Money API",
   "status": "draft",
-  "families": [
-    "operator_api"
-  ],
+  "families": ["operator_api"],
   "website": "https://developers.airtel.africa",
   "summary": "Airtel Africa developer portal giving merchants API access to Airtel Money collections and disbursements in the countries where Airtel operates the service.",
   "sources": {

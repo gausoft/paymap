@@ -1,0 +1,8 @@
+{
+  "slug": "nyole",
+  "name": "nyole",
+  "status": "draft",
+  "families": ["aggregator"],
+  "website": "https://nyole.com",
+  "summary": "Collects mobile money and card payments, holds the balance and pays it out to mobile money. Lists 22 payment countries, 5% per successful payment and test keys for developers."
+}

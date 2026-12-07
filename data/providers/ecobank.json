@@ -2,9 +2,7 @@
   "slug": "ecobank",
   "name": "Ecobank",
   "status": "draft",
-  "families": [
-    "acquirer"
-  ],
+  "families": ["acquirer"],
   "website": "https://ecobank.com",
   "summary": "Banking group offering banking and merchant acquiring services.",
   "sources": {}

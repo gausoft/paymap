@@ -1,0 +1,10 @@
+{
+  "slug": "mtn-momo-api",
+  "name": "MTN MoMo Open API",
+  "short_name": "MTN",
+  "status": "verified",
+  "verified_at": "2026-12-01",
+  "families": ["operator_api"],
+  "website": "https://momodeveloper.mtn.com",
+  "summary": "MTN's developer API for MTN Mobile Money: collections, disbursements and remittances, with a self-serve sandbox. Production access is granted per country after a signed contract and KYC review by the local MTN entity. Rates are negotiated."
+}

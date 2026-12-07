@@ -2,9 +2,7 @@
   "slug": "sama-money",
   "name": "SAMA Money",
   "status": "draft",
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://sama.money",
   "summary": "Mobile payment and money transfer service available through a mobile app.",
   "sources": {
