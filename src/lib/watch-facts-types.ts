@@ -3,6 +3,8 @@ export interface VocabularyTerm {
   /** What is recorded when a name is found, such as `country: Togo`. */
   label: string;
   names: string[];
+  /** Matches in any case. Only for whole expressions such as "bank transfer": a single word keeps its case. */
+  anyCase?: boolean;
 }
 
 /** What the watch recognises, taken from the repository's own reference data. */
