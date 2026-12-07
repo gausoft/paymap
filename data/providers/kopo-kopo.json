@@ -1,11 +1,5 @@
 {
-  "slug": "kopo-kopo",
-  "name": "Kopo Kopo",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://kopokopo.co.ke",
+  "slug": "kopo-kopo", "name": "Kopo Kopo", "status": "draft", "families": ["aggregator"], "website": "https://kopokopo.co.ke",
   "summary": "Provider helping businesses accept digital payments, manage outgoing payments and access credit.",
   "sources": {}
 }

@@ -1,43 +1,24 @@
 {
-  "slug": "julaya",
-  "name": "Julaya",
-  "status": "draft",
-  "families": [
-    "wallet"
-  ],
-  "website": "https://julaya.co",
+  "slug": "julaya", "name": "Julaya", "status": "draft", "families": ["wallet"], "website": "https://julaya.co",
   "summary": "Online business account for companies to make and receive payments across mobile money and bank transfers, including bulk payouts.",
   "sources": {
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "kind": "regulator_register", "observed_at": "2026-10-20",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
     }
   },
   "licences": [
     {
-      "country": "BJ",
-      "regulator": "bceao",
-      "type": "payment_institution",
-      "number": "EP.BN.001/2025",
-      "holder": "JULAYA Bénin",
+      "country": "BJ", "regulator": "bceao", "type": "payment_institution", "number": "EP.BN.001/2025", "holder": "JULAYA Bénin",
       "source": "umoa-ep-register-2026-08"
     },
     {
-      "country": "CI",
-      "regulator": "bceao",
-      "type": "payment_institution",
-      "number": "EP.CI.004/2025",
-      "holder": "JULAYA Côte d’Ivoire",
+      "country": "CI", "regulator": "bceao", "type": "payment_institution", "number": "EP.CI.004/2025", "holder": "JULAYA Côte d’Ivoire",
       "source": "umoa-ep-register-2026-08"
     },
     {
-      "country": "SN",
-      "regulator": "bceao",
-      "type": "payment_institution",
-      "number": "EP.SN.009/2025",
-      "holder": "JULAYA Sénégal",
+      "country": "SN", "regulator": "bceao", "type": "payment_institution", "number": "EP.SN.009/2025", "holder": "JULAYA Sénégal",
       "source": "umoa-ep-register-2026-08"
     }
   ]

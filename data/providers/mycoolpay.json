@@ -1,12 +1,5 @@
 {
-  "slug": "mycoolpay",
-  "name": "My-CoolPay",
-  "status": "draft",
-  "families": [
-    "aggregator",
-    "wallet"
-  ],
-  "website": "https://my-coolpay.com",
+  "slug": "mycoolpay", "name": "My-CoolPay", "status": "draft", "families": ["aggregator", "wallet"], "website": "https://my-coolpay.com",
   "summary": "Payment platform offering a wallet and merchant payment collection, including mobile money.",
   "sources": {}
 }

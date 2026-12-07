@@ -124,7 +124,7 @@ Requires Node.js 22 or later.
 git clone https://github.com/gausoft/paymap.git
 cd paymap
 npm install
-npm run verify   # type check, data validation, tests, build
+npm run verify   # type check, data validation, layout check, tests, build
 npm run dev      # local site on http://localhost:4321
 ```
 

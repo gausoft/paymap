@@ -1,11 +1,4 @@
 {
-  "slug": "chipper-cash",
-  "name": "Chipper Cash",
-  "status": "draft",
-  "families": [
-    "wallet"
-  ],
-  "website": "https://chippercash.com",
-  "summary": "Mobile app for sending and receiving money.",
-  "sources": {}
+  "slug": "chipper-cash", "name": "Chipper Cash", "status": "draft", "families": ["wallet"], "website": "https://chippercash.com",
+  "summary": "Mobile app for sending and receiving money.", "sources": {}
 }

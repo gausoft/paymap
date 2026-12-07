@@ -1,0 +1,29 @@
+import { describe, expect, it } from 'vitest';
+
+import { formatJson } from '../src/lib/format-json';
+import type { JsonValue } from '../src/lib/json-types';
+
+describe('canonical JSON layout', () => {
+  it('keeps a short object on one line', () => {
+    expect(formatJson({ a: 1, b: ['x', 'y'] })).toBe('{\n  "a": 1, "b": ["x", "y"]\n}\n');
+  });
+
+  it('spreads a long entry over several lines', () => {
+    const long = 'x'.repeat(150);
+
+    expect(formatJson({ list: [{ note: long }] })).toBe(`{\n  "list": [\n    {\n      "note": "${long}"\n    }\n  ]\n}\n`);
+  });
+
+  it('never changes the content', () => {
+    const value: JsonValue = { s: 'a "quoted" é text', n: null, e: [], o: {}, deep: [[1, 2], { k: [true, false] }], long: 'y'.repeat(200) };
+
+    expect(JSON.parse(formatJson(value))).toEqual(value);
+  });
+
+  it('is stable when applied twice', () => {
+    const value: JsonValue = { a: [{ b: 'z'.repeat(90), c: 'w'.repeat(90) }, 1, 2] };
+    const once = formatJson(value);
+
+    expect(formatJson(JSON.parse(once) as JsonValue)).toBe(once);
+  });
+});

@@ -1,21 +1,10 @@
 {
-  "slug": "arifpay",
-  "name": "Arifpay",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://arifpay.net",
-  "headquarters": {
-    "value": "ET",
-    "source": "headquarters"
-  },
+  "slug": "arifpay", "name": "Arifpay", "status": "draft", "families": ["aggregator"], "website": "https://arifpay.net",
+  "headquarters": {"value": "ET", "source": "headquarters"},
   "summary": "Ethiopian fintech providing digital payment solutions and a payment gateway for merchants.",
   "sources": {
     "headquarters": {
-      "url": "https://www.cbinsights.com/company/arifpay-1",
-      "kind": "third_party",
-      "observed_at": "2026-10-20",
+      "url": "https://www.cbinsights.com/company/arifpay-1", "kind": "third_party", "observed_at": "2026-10-20",
       "note": "Lists the headquarters in Addis Ababa. The official site states no address."
     }
   }

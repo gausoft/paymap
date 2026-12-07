@@ -14,10 +14,12 @@
     "preview": "astro preview",
     "check": "astro check",
     "validate": "tsx scripts/validate-data.ts",
+    "format:data": "tsx scripts/format-data.ts",
+    "format:data:check": "tsx scripts/format-data.ts --check",
     "watch:sources": "tsx scripts/watch-sources.ts",
     "watch:archive": "tsx scripts/archive-sources.ts",
     "test": "vitest run",
-    "verify": "npm run check && npm run validate && npm test && npm run build"
+    "verify": "npm run check && npm run validate && npm run format:data:check && npm test && npm run build"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.4",

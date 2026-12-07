@@ -1,11 +1,5 @@
 {
-  "slug": "celtiis",
-  "name": "Celtiis",
-  "status": "draft",
-  "families": [
-    "operator_api"
-  ],
-  "website": "https://www.celtiis.bj",
+  "slug": "celtiis", "name": "Celtiis", "status": "draft", "families": ["operator_api"], "website": "https://www.celtiis.bj",
   "summary": "Mobile operator whose mobile money service, Celtiis Cash, offers transfers and merchant payments, including QR payments through the Waa app.",
   "sources": {}
 }

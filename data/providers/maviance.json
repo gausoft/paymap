@@ -1,11 +1,5 @@
 {
-  "slug": "maviance",
-  "name": "Maviance (Smobilpay)",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://maviance.com",
+  "slug": "maviance", "name": "Maviance (Smobilpay)", "status": "draft", "families": ["aggregator"], "website": "https://maviance.com",
   "summary": "Fintech operating Smobilpay, a platform for bill payments and merchant collections through mobile money and other channels.",
   "sources": {}
 }

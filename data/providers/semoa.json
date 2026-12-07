@@ -1,27 +1,16 @@
 {
-  "slug": "semoa",
-  "name": "SEMOA Group",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://www.semoa-group.com",
+  "slug": "semoa", "name": "SEMOA Group", "status": "draft", "families": ["aggregator"], "website": "https://www.semoa-group.com",
   "summary": "Fintech providing payment infrastructure, APIs and WhatsApp banking services for financial institutions and businesses.",
   "sources": {
     "umoa-ep-register-2026-08": {
       "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "kind": "regulator_register", "observed_at": "2026-10-20",
       "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
     }
   },
   "licences": [
     {
-      "country": "TG",
-      "regulator": "bceao",
-      "type": "payment_institution",
-      "number": "EP.TG.003/2026",
-      "holder": "SEMOA Togo",
+      "country": "TG", "regulator": "bceao", "type": "payment_institution", "number": "EP.TG.003/2026", "holder": "SEMOA Togo",
       "source": "umoa-ep-register-2026-08"
     }
   ]

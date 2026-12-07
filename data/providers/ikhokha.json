@@ -1,23 +1,12 @@
 {
-  "slug": "ikhokha",
-  "name": "iKhokha",
-  "status": "draft",
-  "lifecycle": {
-    "value": "acquired",
-    "source": "nedbank-update",
-    "note": "Acquired by Nedbank, completed effective 1 December 2025."
-  },
-  "families": [
-    "aggregator",
-    "acquirer"
-  ],
-  "website": "https://www.ikhokha.com",
+  "slug": "ikhokha", "name": "iKhokha", "status": "draft",
+  "lifecycle": {"value": "acquired", "source": "nedbank-update", "note": "Acquired by Nedbank, completed effective 1 December 2025."},
+  "families": ["aggregator", "acquirer"], "website": "https://www.ikhokha.com",
   "summary": "Provider of card machines, payments, business tools and funding for small businesses.",
   "sources": {
     "nedbank-update": {
       "url": "https://personal.nedbank.co.za/content/dam/group/pdf/20_financial-results/2025/nedbank-group-pre-close-calls/20251203-pre-close-call-update-nedbank.pdf",
-      "kind": "official_page",
-      "observed_at": "2026-10-20",
+      "kind": "official_page", "observed_at": "2026-10-20",
       "note": "Nedbank pre-close update: acquisition of iKhokha completed, effective 1 December 2025."
     }
   }

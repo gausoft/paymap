@@ -1,11 +1,5 @@
 {
-  "slug": "moneroo",
-  "name": "Moneroo",
-  "status": "draft",
-  "families": [
-    "orchestrator"
-  ],
-  "website": "https://moneroo.io",
+  "slug": "moneroo", "name": "Moneroo", "status": "draft", "families": ["orchestrator"], "website": "https://moneroo.io",
   "summary": "Payment orchestration platform giving businesses access to multiple African and international payment methods and providers through one integration.",
   "sources": {}
 }

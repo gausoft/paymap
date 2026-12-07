@@ -1,11 +1,5 @@
 {
-  "slug": "moneyhash",
-  "name": "MoneyHash",
-  "status": "draft",
-  "families": [
-    "orchestrator"
-  ],
-  "website": "https://moneyhash.io",
+  "slug": "moneyhash", "name": "MoneyHash", "status": "draft", "families": ["orchestrator"], "website": "https://moneyhash.io",
   "summary": "Payment orchestration and revenue operations platform.",
   "sources": {}
 }

@@ -1,11 +1,5 @@
 {
-  "slug": "fawry",
-  "name": "Fawry",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://www.fawry.com",
+  "slug": "fawry", "name": "Fawry", "status": "draft", "families": ["aggregator"], "website": "https://www.fawry.com",
   "summary": "Provider of e-payments and digital finance solutions, including bill payments and merchant collection.",
   "sources": {}
 }

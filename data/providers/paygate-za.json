@@ -1,32 +1,17 @@
 {
-  "slug": "paygate-za",
-  "name": "Paygate",
-  "status": "draft",
-  "lifecycle": {
-    "value": "acquired",
-    "source": "dpo-acquisition",
-    "note": "DPO Group acquired a majority stake in 2016."
-  },
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://payfast.io/solutions/gateway/",
-  "parent": {
-    "value": "network-international",
-    "source": "payfast-gateway"
-  },
+  "slug": "paygate-za", "name": "Paygate", "status": "draft",
+  "lifecycle": {"value": "acquired", "source": "dpo-acquisition", "note": "DPO Group acquired a majority stake in 2016."},
+  "families": ["aggregator"], "website": "https://payfast.io/solutions/gateway/",
+  "parent": {"value": "network-international", "source": "payfast-gateway"},
   "summary": "Payment gateway now offered as a gateway product of Payfast by Network.",
   "sources": {
     "dpo-acquisition": {
       "url": "https://itweb.co.za/article/paygate-acquired-by-east-african-payments-firm/nkLgB17eyXa759N4",
-      "kind": "press",
-      "observed_at": "2026-10-20",
+      "kind": "press", "observed_at": "2026-10-20",
       "note": "DPO Group acquired a majority stake in PayGate in 2016."
     },
     "payfast-gateway": {
-      "url": "https://payfast.io/?p=18785",
-      "kind": "official_page",
-      "observed_at": "2026-10-20",
+      "url": "https://payfast.io/?p=18785", "kind": "official_page", "observed_at": "2026-10-20",
       "note": "Payfast rebrand post: PayGate joined forces with Payfast under Network International."
     }
   }

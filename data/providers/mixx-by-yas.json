@@ -1,116 +1,56 @@
 {
-  "slug": "mixx-by-yas",
-  "name": "Mixx by Yas",
-  "short_name": "Mixx",
-  "status": "verified",
-  "verified_at": "2026-12-01",
-  "families": [
-    "operator_api"
-  ],
-  "website": "https://yas.tg/mixx-by-yas/",
+  "slug": "mixx-by-yas", "name": "Mixx by Yas", "short_name": "Mixx", "status": "verified", "verified_at": "2026-12-01",
+  "families": ["operator_api"], "website": "https://yas.tg/mixx-by-yas/",
   "summary": "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01.",
   "sources": {
     "tg-mixx": {
-      "url": "https://yas.tg/mixx-by-yas/",
-      "kind": "official_page",
-      "observed_at": "2026-12-01",
+      "url": "https://yas.tg/mixx-by-yas/", "kind": "official_page", "observed_at": "2026-12-01",
       "note": "Lists collection, bulk payment, merchant payment and online payment for businesses, with no fee or technical detail."
     },
-    "tg-business": {
-      "url": "https://yas.tg/business/pro-pme/solutions-financieres/",
-      "kind": "official_page",
-      "observed_at": "2026-12-01"
-    },
+    "tg-business": {"url": "https://yas.tg/business/pro-pme/solutions-financieres/", "kind": "official_page", "observed_at": "2026-12-01"},
     "sn-mixx": {
-      "url": "https://yas.sn/mixx-by-yas/",
-      "kind": "official_page",
-      "observed_at": "2026-12-01",
+      "url": "https://yas.sn/mixx-by-yas/", "kind": "official_page", "observed_at": "2026-12-01",
       "note": "Fee table and Mixx Business Suite for salary and supplier payments."
     },
     "tz-lipa": {
-      "url": "https://mixx.co.tz/merchant/lipa-kwa-simu/",
-      "kind": "official_page",
-      "observed_at": "2026-12-01",
+      "url": "https://mixx.co.tz/merchant/lipa-kwa-simu/", "kind": "official_page", "observed_at": "2026-12-01",
       "note": "Merchant payments (Lipa Kwa Simu). Bulk disbursement is described at https://mixx.co.tz/corporate/disbursement-services/, read the same day."
     },
     "tz-lipa-terms": {
       "url": "https://www.yas.co.tz/wp-content/uploads/2025/03/LIPA-KWA-SIMU-TERMS-AND-CONDITIONS.pdf",
-      "kind": "official_page",
-      "observed_at": "2026-12-01"
+      "kind": "official_page", "observed_at": "2026-12-01"
     },
     "bot-nps-report-2025": {
       "url": "https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2026060211494565.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-12-01",
+      "kind": "regulator_register", "observed_at": "2026-12-01",
       "note": "Bank of Tanzania National Payment Systems Annual Report 2025, Annex P: Electronic Money Issuers."
     },
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "kind": "regulator_register", "observed_at": "2026-10-20",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
     }
   },
   "coverage": [
     {
-      "country": "TG",
-      "collection": true,
-      "payout": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mixx-by-yas"
-        }
-      ],
-      "currencies": [
-        "XOF"
-      ],
-      "source": "tg-mixx"
+      "country": "TG", "collection": true, "payout": true, "methods": [{"kind": "mobile_money", "brand": "mixx-by-yas"}],
+      "currencies": ["XOF"], "source": "tg-mixx"
     },
     {
-      "country": "SN",
-      "collection": true,
-      "payout": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mixx-by-yas"
-        }
-      ],
-      "currencies": [
-        "XOF"
-      ],
-      "source": "sn-mixx"
+      "country": "SN", "collection": true, "payout": true, "methods": [{"kind": "mobile_money", "brand": "mixx-by-yas"}],
+      "currencies": ["XOF"], "source": "sn-mixx"
     },
     {
-      "country": "TZ",
-      "collection": true,
-      "payout": true,
-      "methods": [
-        {
-          "kind": "mobile_money",
-          "brand": "mixx-by-yas"
-        },
-        {
-          "kind": "qr"
-        }
-      ],
-      "currencies": [
-        "TZS"
-      ],
+      "country": "TZ", "collection": true, "payout": true,
+      "methods": [{"kind": "mobile_money", "brand": "mixx-by-yas"}, {"kind": "qr"}],
+      "currencies": ["TZS"],
       "note": "Customers pay an eight-digit merchant code or a QR code. Bulk payouts reach any mobile network and bank account in Tanzania.",
       "source": "tz-lipa"
     }
   ],
   "fees": [
     {
-      "country": "SN",
-      "method": {
-        "kind": "mobile_money",
-        "brand": "mixx-by-yas"
-      },
-      "direction": "collection",
-      "percent": 1,
+      "country": "SN", "method": {"kind": "mobile_money", "brand": "mixx-by-yas"}, "direction": "collection", "percent": 1,
       "payer": "merchant",
       "note": "Includes 0.5% money transfer tax (TTA). Free for the paying customer.",
       "source": "sn-mixx"
@@ -118,20 +58,17 @@
   ],
   "integration": {
     "public_docs": {
-      "value": false,
-      "source": "tg-business",
+      "value": false, "source": "tg-business",
       "note": "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error."
     }
   },
   "onboarding": {
     "signup": {
-      "value": "on_request",
-      "source": "tg-business",
+      "value": "on_request", "source": "tg-business",
       "note": "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/."
     },
     "individuals_allowed": {
-      "value": true, "countries": ["TZ"],
-      "source": "tz-lipa",
+      "value": true, "countries": ["TZ"], "source": "tz-lipa",
       "note": "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal."
     },
     "documents": {
@@ -148,27 +85,16 @@
   },
   "licences": [
     {
-      "country": "TG",
-      "regulator": "bceao",
-      "type": "e_money_institution",
-      "number": "EME.TG.026/2025",
-      "holder": "TMONEY",
-      "source": "umoa-register-2026-06",
-      "note": "Registered under the former brand name TMONEY."
+      "country": "TG", "regulator": "bceao", "type": "e_money_institution", "number": "EME.TG.026/2025", "holder": "TMONEY",
+      "source": "umoa-register-2026-06", "note": "Registered under the former brand name TMONEY."
     },
     {
-      "country": "SN",
-      "regulator": "bceao",
-      "type": "e_money_institution",
-      "number": "EME.SN.005/2014",
-      "holder": "MOBILE CASH",
+      "country": "SN", "regulator": "bceao", "type": "e_money_institution", "number": "EME.SN.005/2014", "holder": "MOBILE CASH",
       "source": "umoa-register-2026-06",
       "note": "Mobile Cash S.A. issues the e-money of Mixx in Senegal, according to the Mixx Senegal terms of use at https://yas.sn/wp-content/uploads/2026/03/CGU-Mobile-Cash-Mixx-SN-2026.pdf, read on 2026-12-01."
     },
     {
-      "country": "TZ",
-      "regulator": "bot",
-      "type": "e_money_institution",
+      "country": "TZ", "regulator": "bot", "type": "e_money_institution",
       "holder": "HONORA Tanzania Mobile Solutions Limited T/A Tigo Pesa",
       "source": "bot-nps-report-2025",
       "note": "Tigo Pesa is the former name of Mixx by Yas in Tanzania. The report gives no licence number."

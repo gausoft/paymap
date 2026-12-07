@@ -1,11 +1,5 @@
 {
-  "slug": "fincra",
-  "name": "Fincra",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://fincra.com",
+  "slug": "fincra", "name": "Fincra", "status": "draft", "families": ["aggregator"], "website": "https://fincra.com",
   "summary": "Payment infrastructure for collections, payouts and cross-border payments in African currencies.",
   "sources": {}
 }

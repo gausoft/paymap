@@ -1,11 +1,5 @@
 {
-  "slug": "flexpay",
-  "name": "FlexPay",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://flexpaie.com",
+  "slug": "flexpay", "name": "FlexPay", "status": "draft", "families": ["aggregator"], "website": "https://flexpaie.com",
   "summary": "Payment aggregator letting merchants collect mobile money and card payments.",
   "sources": {}
 }

@@ -1,11 +1,5 @@
 {
-  "slug": "ozow",
-  "name": "Ozow",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://ozow.com",
+  "slug": "ozow", "name": "Ozow", "status": "draft", "families": ["aggregator"], "website": "https://ozow.com",
   "summary": "Payment provider focused on pay-by-bank (instant EFT) payments and bank APIs.",
   "sources": {}
 }

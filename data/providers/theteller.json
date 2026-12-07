@@ -1,11 +1,5 @@
 {
-  "slug": "theteller",
-  "name": "theteller",
-  "status": "draft",
-  "families": [
-    "aggregator"
-  ],
-  "website": "https://theteller.net",
+  "slug": "theteller", "name": "theteller", "status": "draft", "families": ["aggregator"], "website": "https://theteller.net",
   "summary": "Payment gateway offering an API to accept card and mobile money payments.",
   "sources": {}
 }

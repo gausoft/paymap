@@ -1,27 +1,17 @@
 {
-  "slug": "airtel-money-api",
-  "name": "Airtel Money API",
-  "status": "draft",
-  "families": [
-    "operator_api"
-  ],
+  "slug": "airtel-money-api", "name": "Airtel Money API", "status": "draft", "families": ["operator_api"],
   "website": "https://developers.airtel.africa",
   "summary": "Airtel Africa developer portal giving merchants API access to Airtel Money collections and disbursements in the countries where Airtel operates the service.",
   "sources": {
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "kind": "regulator_register", "observed_at": "2026-10-20",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
     }
   },
   "licences": [
     {
-      "country": "NE",
-      "regulator": "bceao",
-      "type": "e_money_institution",
-      "number": "EME.NE.019/2022",
-      "holder": "AIRTEL MONEY NIGER",
+      "country": "NE", "regulator": "bceao", "type": "e_money_institution", "number": "EME.NE.019/2022", "holder": "AIRTEL MONEY NIGER",
       "source": "umoa-register-2026-06"
     }
   ]

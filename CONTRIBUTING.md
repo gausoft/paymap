@@ -89,7 +89,8 @@ Use the Node.js version in [`.node-version`](.node-version).
 
 ```bash
 npm install
-npm run verify   # must pass before you open a pull request
+npm run format:data   # rewrites provider sheets in the canonical layout (CI refuses any other)
+npm run verify        # must pass before you open a pull request
 ```
 
 - One change per pull request, on its own branch. Never commit to `main`.

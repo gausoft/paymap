@@ -1,27 +1,16 @@
 {
-  "slug": "sama-money",
-  "name": "SAMA Money",
-  "status": "draft",
-  "families": [
-    "wallet"
-  ],
-  "website": "https://sama.money",
+  "slug": "sama-money", "name": "SAMA Money", "status": "draft", "families": ["wallet"], "website": "https://sama.money",
   "summary": "Mobile payment and money transfer service available through a mobile app.",
   "sources": {
     "umoa-register-2026-06": {
       "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
-      "kind": "regulator_register",
-      "observed_at": "2026-10-20",
+      "kind": "regulator_register", "observed_at": "2026-10-20",
       "note": "UMOA list of e-money and payment institutions, as of 2026-06-29."
     }
   },
   "licences": [
     {
-      "country": "ML",
-      "regulator": "bceao",
-      "type": "e_money_institution",
-      "number": "EME.ML.020/2023",
-      "holder": "SAMA MONEY MALI",
+      "country": "ML", "regulator": "bceao", "type": "e_money_institution", "number": "EME.ML.020/2023", "holder": "SAMA MONEY MALI",
       "source": "umoa-register-2026-06"
     }
   ]

@@ -1,11 +1,5 @@
 {
-  "slug": "precium",
-  "name": "Precium",
-  "status": "draft",
-  "families": [
-    "orchestrator"
-  ],
-  "website": "https://www.precium.com",
+  "slug": "precium", "name": "Precium", "status": "draft", "families": ["orchestrator"], "website": "https://www.precium.com",
   "summary": "Payment orchestration and processing platform helping merchants process local payments.",
   "sources": {}
 }
