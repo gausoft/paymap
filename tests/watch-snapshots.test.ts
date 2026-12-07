@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 import { compareReading } from '../src/lib/watch-compare';
-import { createFactExtractor } from '../src/lib/watch-facts';
+import { createFactExtractor, EXTRACTOR_VERSION } from '../src/lib/watch-facts';
 import { loadSnapshots, saveReading } from '../src/lib/watch-snapshots';
 import type { WatchedPage } from '../src/lib/watch-types';
 
@@ -41,7 +41,7 @@ describe('saveReading', () => {
 
     const file = readFileSync(join(root, 'data/watch/snapshots.json'), 'utf8');
 
-    expect(JSON.parse(file)[page.url].facts).toEqual(['4 %']);
+    expect(JSON.parse(file)[page.url]).toMatchObject({ facts: ['4 %'], extractor: EXTRACTOR_VERSION });
     expect(file).not.toContain('per transaction');
     expect(file.endsWith('\n')).toBe(true);
   });

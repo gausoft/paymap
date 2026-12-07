@@ -1,8 +1,8 @@
 import { fileURLToPath } from 'node:url';
 
 import { collectWatchedPages } from '../src/lib/watch-collect';
-import { compareReading } from '../src/lib/watch-compare';
 import { createFactExtractor } from '../src/lib/watch-facts';
+import { inspectPage } from '../src/lib/watch-page';
 import { loadDataset } from '../src/lib/load-dataset';
 import { readPage } from '../src/lib/watch-fetch';
 import { renderReport } from '../src/lib/watch-report';
@@ -12,6 +12,8 @@ import { buildVocabulary } from '../src/lib/watch-vocabulary';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const PAUSE_MS = 1_500;
+/** Longer than the pause between pages: a confirming reading must not look like a retry loop. */
+const CONFIRM_PAUSE_MS = 20_000;
 
 const only = process.argv.find((arg) => arg.startsWith('--provider='))?.slice('--provider='.length);
 const dryRun = process.argv.includes('--no-save');
@@ -41,8 +43,13 @@ for (const [index, page] of pages.entries()) {
   console.error(`[${index + 1}/${pages.length}] ${page.url}`);
 
   const previous = snapshots[page.url];
-  const reading = await readPage(page.url);
-  const finding = compareReading(page, reading, previous, extract);
+  const finding = await inspectPage({
+    page,
+    previous,
+    extract,
+    read: readPage,
+    pause: () => new Promise((resolve) => setTimeout(resolve, CONFIRM_PAUSE_MS)),
+  });
 
   findings.push(finding);
 

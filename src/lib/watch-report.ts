@@ -41,7 +41,13 @@ function details(findings: Finding[]): string[] {
   const unreadable = unreadableDetail(findings);
   const textOnly = findings.filter((f) => f.textOnly === true).length;
 
-  return [...(unreadable === '' ? [] : [unreadable]), ...(textOnly === 0 ? [] : [`text-only changes, counted as unchanged: ${textOnly}`])];
+  const unconfirmed = findings.filter((f) => f.unconfirmed === true).length;
+
+  return [
+    ...(unreadable === '' ? [] : [unreadable]),
+    ...(textOnly === 0 ? [] : [`text-only changes, counted as unchanged: ${textOnly}`]),
+    ...(unconfirmed === 0 ? [] : [`changes the second reading did not confirm, counted as unchanged: ${unconfirmed}`]),
+  ];
 }
 
 function unreadableDetail(findings: Finding[]): string {

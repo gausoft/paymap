@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
+import { EXTRACTOR_VERSION } from './watch-facts';
 import type { Finding, SnapshotFile } from './watch-types';
 
 const SNAPSHOT_FILE = 'data/watch/snapshots.json';
@@ -27,6 +28,7 @@ export function saveReading(root: string, previous: SnapshotFile, finding: Findi
     ...previous,
     [page.url]: {
       hash: reading.hash,
+      extractor: EXTRACTOR_VERSION,
       facts: reading.facts,
       checked_at: today,
       changed_at: verdict === 'unchanged' && before !== undefined ? before.changed_at : today,

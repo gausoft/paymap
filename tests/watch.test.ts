@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { compareReading } from '../src/lib/watch-compare';
-import { createFactExtractor } from '../src/lib/watch-facts';
+import { createFactExtractor, EXTRACTOR_VERSION } from '../src/lib/watch-facts';
 import { extractText, hashText } from '../src/lib/watch-extract';
 import { isAllowedByRobots } from '../src/lib/watch-robots';
 import { isPublicAddress } from '../src/lib/watch-dns';
@@ -36,7 +36,7 @@ describe('isAllowedByRobots', () => {
 
 describe('compareReading', () => {
   const extract = createFactExtractor({ currencies: ['XOF'], countries: [], methods: [] });
-  const snapshot: PageSnapshot = { hash: hashText(body), facts: ['4 %'], checked_at: '2026-11-04', changed_at: '2026-11-04' };
+  const snapshot: PageSnapshot = { hash: hashText(body), extractor: EXTRACTOR_VERSION, facts: ['4 %'], checked_at: '2026-11-04', changed_at: '2026-11-04' };
 
   it('records a baseline on the first reading', () => {
     expect(compareReading(page, { ok: true, text: body }, undefined, extract).verdict).toBe('baseline');
@@ -57,6 +57,15 @@ describe('compareReading', () => {
     const finding = compareReading(page, { ok: true, text: `New banner. ${body}` }, snapshot, extract);
 
     expect(finding).toMatchObject({ verdict: 'unchanged', textOnly: true });
+  });
+
+  it('re-baselines silently when the extractor version differs, never reporting a change', () => {
+    const next = { ok: true as const, text: body.replaceAll('4 %', '5 %') };
+    const older = { ...snapshot, extractor: EXTRACTOR_VERSION - 1 };
+    const legacy: PageSnapshot = { hash: snapshot.hash, facts: ['4 %'], checked_at: '2026-11-22', changed_at: '2026-11-22' };
+
+    expect(compareReading(page, next, older, extract)).toMatchObject({ verdict: 'baseline' });
+    expect(compareReading(page, next, legacy, extract).verdict).toBe('baseline');
   });
 
   it('keeps an unreadable page apart from a changed one', () => {

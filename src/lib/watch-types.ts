@@ -12,6 +12,8 @@ export interface WatchedPage {
 /** What is committed about a page: enough to know it moved, not its content. */
 export interface PageSnapshot {
   hash: string;
+  /** Version of the fact extractor that wrote `facts`. Absent before versioning, which counts as 0. */
+  extractor?: number;
   /** Sorted facts of the last reading: rates, amounts, country and method names. Never page text. */
   facts?: string[];
   checked_at: string;
@@ -45,6 +47,8 @@ export interface Finding {
   goneCount?: number;
   /** Facts added and removed, for a page that changed. */
   diff?: FactsDiff;
+  /** Facts differed once but the second reading did not agree: not reported, nothing recorded. */
+  unconfirmed?: boolean;
   /** The page moved in wording only: same facts, different text. */
   textOnly?: boolean;
   /** Hash and facts of this reading, kept for the next run. */
