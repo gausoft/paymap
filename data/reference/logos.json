@@ -40,6 +40,8 @@
   {"provider": "intasend", "variant": "mark", "file": "logos/intasend-mark.png", "url": "https://intasend.com/images/1AICdHASa2TetBCzesDxXdDmqk.png", "observed_at": "2026-11-19"},
   {"provider": "intouch", "variant": "mark", "file": "logos/intouch-mark.png", "url": "https://cdn.prod.website-files.com/66d04fe65aaef00487a98d54/67041122b7842e34ed626dd6_Favicon-256.png", "observed_at": "2026-11-19"},
   {"provider": "jeko", "variant": "mark", "file": "logos/jeko-mark.png", "url": "https://jeko.africa/images/webclip.png", "observed_at": "2026-11-28"},
+  {"provider": "joonapay", "variant": "mark", "file": "logos/joonapay-mark.svg", "url": "https://joonapay.com/assets/brand/logos/joonapay-mark-primary.svg", "observed_at": "2026-12-07"},
+  {"provider": "joonapay", "variant": "wordmark", "file": "logos/joonapay-wordmark.svg", "url": "https://joonapay.com/assets/brand/logos/joonapay-logo-primary.svg", "observed_at": "2026-12-07"},
   {"provider": "kashier", "variant": "mark", "file": "logos/kashier-mark.png", "url": "https://www.kashier.io/icon.png?5d0703a1eda54f09", "observed_at": "2026-11-19"},
   {"provider": "kkiapay", "variant": "mark", "file": "logos/kkiapay-mark.png", "url": "https://kkiapay.me/wp-content/uploads/2024/04/cropped-favicon-kkiapay.png", "observed_at": "2026-11-19"},
   {"provider": "konnect", "variant": "mark", "file": "logos/konnect-mark.svg", "url": "https://konnect.network/icon.svg?3612b4d35ed226c8", "observed_at": "2026-11-19"},
