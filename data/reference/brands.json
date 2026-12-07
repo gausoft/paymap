@@ -31,5 +31,7 @@
   {"id": "chipper-cash", "name": "Chipper Cash", "kind": "wallet", "group": "Chipper Technologies", "countries": ["GH", "NG", "RW", "UG", "ZA"]},
   {"id": "kuda", "name": "Kuda", "kind": "wallet", "group": "Kuda Technologies", "countries": ["NG"]},
   {"id": "moniepoint", "name": "Moniepoint", "kind": "wallet", "group": "Moniepoint Inc.", "countries": ["NG"]},
-  {"id": "meeza", "name": "Meeza", "kind": "card_scheme", "group": "Egyptian Banks Company", "countries": ["EG"]}
+  {"id": "meeza", "name": "Meeza", "kind": "card_scheme", "group": "Egyptian Banks Company", "countries": ["EG"]},
+  {"id": "tnm", "name": "TNM", "kind": "mobile_money", "countries": ["MW"]},
+  {"id": "movitel", "name": "Movitel", "kind": "mobile_money", "countries": ["MZ"]}
 ]
