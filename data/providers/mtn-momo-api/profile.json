@@ -30,10 +30,8 @@
     },
     "documents": {
       "value": [
-        "Signed application form and contract",
-        "Certificate of incorporation",
-        "Tax identification number or exemption certificate",
-        "ID of directors or signatories",
+        "Signed application form and contract", "Certificate of incorporation",
+        "Tax identification number or exemption certificate", "ID of directors or signatories",
         "Proof of address"
       ],
       "source": "golive",

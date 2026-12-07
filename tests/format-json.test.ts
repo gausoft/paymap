@@ -26,4 +26,15 @@ describe('canonical JSON layout', () => {
 
     expect(formatJson(JSON.parse(once) as JsonValue)).toBe(once);
   });
+
+  it('wraps a long list of plain values, several per line', () => {
+    const codes = Array.from({ length: 40 }, (_, i) => `C${String(i).padStart(2, '0')}`);
+    const text = formatJson({ list: codes });
+    const lines = text.split('\n');
+
+    expect(lines.length).toBeLessThan(10);
+    expect(lines.every((line) => line.length <= 100)).toBe(true);
+    expect(JSON.parse(text)).toEqual({ list: codes });
+    expect(formatJson(JSON.parse(text) as JsonValue)).toBe(text);
+  });
 });

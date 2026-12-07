@@ -26,6 +26,7 @@ import {
   REGULATORS_FILE,
 } from './data-paths';
 import type { GlossaryFile, LoadResult, ProviderFile, RegisterFile } from './dataset-types';
+import { expandFees } from './expand-fees';
 import { readProviderFolder } from './load-provider-folder';
 import type { LoadContext, LogoList } from './load-types';
 
@@ -93,7 +94,7 @@ function loadProviders(ctx: LoadContext): ProviderFile[] {
   const providers: ProviderFile[] = [];
 
   for (const entry of listProviderEntries(ctx)) {
-    const provider = entry.folder ? parseFolder(ctx, entry.path) : parseFile(ctx, entry.path, providerSchema);
+    const provider = entry.folder ? parseFolder(ctx, entry.path) : parseSingleFile(ctx, entry.path);
 
     if (provider !== undefined) {
       providers.push({ file: entry.path, provider });
@@ -106,7 +107,28 @@ function loadProviders(ctx: LoadContext): ProviderFile[] {
 function parseFolder(ctx: LoadContext, dir: string): Provider | undefined {
   const sheet = readProviderFolder(ctx, dir);
 
-  return sheet === undefined ? undefined : parseValue(ctx, dir, sheet, providerSchema);
+  return sheet === undefined ? undefined : parseSheet(ctx, dir, sheet);
+}
+
+function parseSingleFile(ctx: LoadContext, file: string): Provider | undefined {
+  const json = readJson(ctx, file);
+
+  if (json === undefined) {
+    return undefined;
+  }
+
+  return isRecord(json.value) ? parseSheet(ctx, file, json.value) : parseValue(ctx, file, json.value, providerSchema);
+}
+
+/** A sheet as written on disk, its fee rules spelled out, checked against the schema. */
+function parseSheet(ctx: LoadContext, file: string, sheet: Record<string, unknown>): Provider | undefined {
+  expandFees(ctx, file, sheet);
+
+  return parseValue(ctx, file, sheet, providerSchema);
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
 /** The sheets of the providers directory, relative to the root, sorted by name. */

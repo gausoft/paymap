@@ -1,34 +1,12 @@
 [
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 2.00% / 1.90% / 1.80% / 1.70% / 1.65%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "collection",
     "percent": 2,
     "plan": "Business",
@@ -57,34 +35,12 @@
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 1.75,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "payout",
-    "percent": 1.75,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "payout",
-    "percent": 1.75,
-    "plan": "Business",
-    "source": "pricing-ci",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.75% / 1.70% / 1.65% / 1.60% / 1.55%."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "payout",
     "percent": 1.75,
     "plan": "Business",
@@ -93,16 +49,10 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 1.6,
-    "plan": "Business",
-    "source": "pricing-cm",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.60% / 1.50% / 1.40% / 1.30% / 1.20%."
-  },
-  {
-    "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 1.6,
     "plan": "Business",
@@ -131,7 +81,10 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "payout",
     "percent": 1.3,
     "plan": "Business",
@@ -139,35 +92,12 @@
     "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
   },
   {
-    "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "payout",
-    "percent": 1.3,
-    "plan": "Business",
-    "source": "pricing-cm",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M FCFA): 1.30% / 1.25% / 1.20% / 1.15% / 1.10%."
-  },
-  {
     "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "mpesa"},
-    "direction": "collection",
-    "percent": 4,
-    "plan": "Business",
-    "source": "pricing-rdc",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 4,
-    "plan": "Business",
-    "source": "pricing-rdc",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate."
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
     "direction": "collection",
     "percent": 4,
     "plan": "Business",
@@ -196,25 +126,11 @@
   },
   {
     "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "mpesa"},
-    "direction": "payout",
-    "percent": 3,
-    "plan": "Business",
-    "source": "pricing-rdc",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 3,
-    "plan": "Business",
-    "source": "pricing-rdc",
-    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate."
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
     "direction": "payout",
     "percent": 3,
     "plan": "Business",
@@ -396,17 +312,10 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "plan": "NovaSend Mobile app",
-    "source": "terms-cm",
-    "note": "Terms of service: withdrawing the balance is free.",
-    "vat_included": true
-  },
-  {
-    "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "withdrawal",
     "percent": 0,
     "plan": "NovaSend Mobile app",

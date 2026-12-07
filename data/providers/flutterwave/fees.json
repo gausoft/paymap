@@ -30,7 +30,10 @@
   },
   {
     "country": "NG",
-    "method": {"kind": "bank_transfer"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
     "direction": "payout",
     "fixed": {"amount": 10, "currency": "NGN"},
     "vat_included": false,
@@ -39,16 +42,10 @@
   },
   {
     "country": "NG",
-    "method": {"kind": "mobile_money"},
-    "direction": "payout",
-    "fixed": {"amount": 10, "currency": "NGN"},
-    "vat_included": false,
-    "note": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
-    "source": "pricing-ng"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "bank_transfer"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
     "direction": "payout",
     "fixed": {"amount": 25, "currency": "NGN"},
     "vat_included": false,
@@ -57,25 +54,10 @@
   },
   {
     "country": "NG",
-    "method": {"kind": "mobile_money"},
-    "direction": "payout",
-    "fixed": {"amount": 25, "currency": "NGN"},
-    "vat_included": false,
-    "note": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
-    "source": "pricing-ng"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "bank_transfer"},
-    "direction": "payout",
-    "fixed": {"amount": 50, "currency": "NGN"},
-    "vat_included": false,
-    "note": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
-    "source": "pricing-ng"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "mobile_money"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
     "direction": "payout",
     "fixed": {"amount": 50, "currency": "NGN"},
     "vat_included": false,
@@ -162,15 +144,10 @@
   },
   {
     "country": "KE",
-    "method": {"kind": "bank_transfer"},
-    "direction": "payout",
-    "fixed": {"amount": 100, "currency": "KES"},
-    "vat_included": false,
-    "source": "pricing-ke"
-  },
-  {
-    "country": "KE",
-    "method": {"kind": "mobile_money"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money"}
+    ],
     "direction": "payout",
     "fixed": {"amount": 100, "currency": "KES"},
     "vat_included": false,
@@ -406,15 +383,10 @@
   },
   {
     "country": "ZM",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
-    "direction": "collection",
-    "percent": 3,
-    "vat_included": false,
-    "source": "pricing-zm"
-  },
-  {
-    "country": "ZM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 3,
     "vat_included": false,

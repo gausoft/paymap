@@ -1,34 +1,12 @@
 [
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "collection",
     "percent": 2,
     "plan": "Published rate",
@@ -46,34 +24,12 @@
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "payout",
     "percent": 1.5,
     "plan": "Published rate",
@@ -91,16 +47,10 @@
   },
   {
     "country": "SN",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "SN",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -127,16 +77,10 @@
   },
   {
     "country": "ML",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "ML",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -154,16 +98,10 @@
   },
   {
     "country": "ML",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "ML",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "payout",
     "percent": 1.5,
     "plan": "Published rate",
@@ -172,16 +110,10 @@
   },
   {
     "country": "BF",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "BF",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -199,16 +131,10 @@
   },
   {
     "country": "BF",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "BF",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "payout",
     "percent": 1.5,
     "plan": "Published rate",
@@ -217,16 +143,10 @@
   },
   {
     "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -244,16 +164,10 @@
   },
   {
     "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
-    "direction": "payout",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "payout",
     "percent": 2,
     "plan": "Published rate",
@@ -325,16 +239,10 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 2,
     "plan": "Published rate",
@@ -352,16 +260,10 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 1.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CM",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "payout",
     "percent": 1.5,
     "plan": "Published rate",
@@ -370,16 +272,10 @@
   },
   {
     "country": "GN",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "GN",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -397,7 +293,10 @@
   },
   {
     "country": "GN",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "payout",
     "percent": 2,
     "plan": "Published rate",
@@ -405,35 +304,12 @@
     "source": "pricing"
   },
   {
-    "country": "GN",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "payout",
-    "percent": 2,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
     "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "mpesa"},
-    "direction": "collection",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Collect, Payment Links and School Fees tables show the same rate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
     "direction": "collection",
     "percent": 2.5,
     "plan": "Published rate",
@@ -451,25 +327,11 @@
   },
   {
     "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "payout",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "mpesa"},
-    "direction": "payout",
-    "percent": 2.5,
-    "plan": "Published rate",
-    "note": "Mass Payout table.",
-    "source": "pricing"
-  },
-  {
-    "country": "CD",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
     "direction": "payout",
     "percent": 2.5,
     "plan": "Published rate",

@@ -20,10 +20,8 @@
     },
     "documents": {
       "value": [
-        "Registered Yas phone number",
-        "Business licence",
-        "Tax identification number (TIN) certificate",
-        "Certificate of incorporation",
+        "Registered Yas phone number", "Business licence",
+        "Tax identification number (TIN) certificate", "Certificate of incorporation",
         "Letter of introduction for a representative"
       ],
       "source": "tz-lipa-terms",

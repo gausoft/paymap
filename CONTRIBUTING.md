@@ -41,7 +41,7 @@ cites and it has the provider's logo (see "Writing rules"). Filling in drafts is
 3. For each value, note the exact link and the date you checked it. "Not found
    on the pricing page on 2026-12-01" is a useful answer too.
 4. Comment on the issue with what you found. No code needed: a maintainer turns
-   it into a change. Developers can edit `data/providers/<slug>.json`, or the files of the folder `data/providers/<slug>/` for a large or verified sheet (its French versions are in `fr.json` there), and open
+   it into a change. Developers can edit `data/providers/<slug>.json`, or the files of the folder `data/providers/<slug>/` for a large or verified sheet (its French versions are in `fr.json` there; a fee row may list several `countries` and `methods` when they share a rate, see `docs/adr/0009-fee-rules.md`), and open
    a pull request instead.
 
 ## What counts as a source

@@ -8,6 +8,7 @@ const INDENT = 2;
 /**
  * The canonical text of a data file: standard JSON with two-space indentation, except that a list or object holding
  * only plain values (`["BJ", "CI"]`, `{"kind": "card"}`) stays on one line when it fits.
+ * A list of plain values too long for one line is wrapped, several per line.
  * Key order and array order are kept as written, so the content never changes.
  */
 export function formatJson(value: JsonValue, width: number = LINE_WIDTH): string {
@@ -29,9 +30,36 @@ function render(value: JsonValue, depth: number, used: number, width: number): s
 
 function renderArray(items: JsonValue[], depth: number, width: number): string {
   const inner = pad(depth + 1);
+
+  if (holdsOnlyPlainValues(items)) {
+    return `[\n${wrapPlainValues(items, inner, width).join(',\n')}\n${pad(depth)}]`;
+  }
+
   const lines = items.map((item, i) => `${inner}${render(item, depth + 1, inner.length + commaWidth(i, items.length), width)}`);
 
   return `[\n${lines.join(',\n')}\n${pad(depth)}]`;
+}
+
+/** The plain values of a list, as many per line as fit in the width. */
+function wrapPlainValues(items: JsonValue[], inner: string, width: number): string[] {
+  const lines: string[] = [];
+  let line: string[] = [];
+
+  items.forEach((item, i) => {
+    const flat = renderFlat(item);
+    const length = inner.length + [...line, flat].join(', ').length + commaWidth(i, items.length);
+
+    if (line.length > 0 && length > width) {
+      lines.push(`${inner}${line.join(', ')}`);
+      line = [];
+    }
+
+    line.push(flat);
+  });
+
+  lines.push(`${inner}${line.join(', ')}`);
+
+  return lines;
 }
 
 function renderObject(entries: { [key: string]: JsonValue }, depth: number, width: number): string {

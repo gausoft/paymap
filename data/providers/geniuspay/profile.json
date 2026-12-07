@@ -49,11 +49,8 @@
     "prohibited_activities": {
       "value": [
         "Activities that are illegal, fraudulent or contrary to public order",
-        "Unauthorised gambling",
-        "Counterfeit or stolen goods",
-        "Pornography, weapons or drugs",
-        "Money laundering or terrorist financing",
-        "Ponzi schemes and similar fraud"
+        "Unauthorised gambling", "Counterfeit or stolen goods", "Pornography, weapons or drugs",
+        "Money laundering or terrorist financing", "Ponzi schemes and similar fraud"
       ],
       "source": "terms"
     }

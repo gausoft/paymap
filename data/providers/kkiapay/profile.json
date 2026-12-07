@@ -23,9 +23,7 @@
     },
     "documents": {
       "value": [
-        "RCCM number and a copy",
-        "IFU tax number and a copy",
-        "Identity document of the manager"
+        "RCCM number and a copy", "IFU tax number and a copy", "Identity document of the manager"
       ],
       "source": "docs-activation",
       "note": "Companies registered in Benin. Scanned documents only."

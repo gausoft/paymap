@@ -28,8 +28,7 @@
     },
     "documents": {
       "value": [
-        "Company registration certificate (RCCM)",
-        "Tax registration certificate (DFE)",
+        "Company registration certificate (RCCM)", "Tax registration certificate (DFE)",
         "Proof of address dated within the last 6 months"
       ],
       "source": "docs-onboarding"

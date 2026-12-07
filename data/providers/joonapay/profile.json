@@ -29,9 +29,7 @@
     },
     "documents": {
       "value": [
-        "Trade register (RCCM)",
-        "Tax identifier",
-        "Proof of address",
+        "Trade register (RCCM)", "Tax identifier", "Proof of address",
         "Identity document of the representative"
       ],
       "source": "start-guide",
@@ -51,13 +49,7 @@
     },
     "ecommerce_plugins": {
       "value": [
-        "WooCommerce",
-        "Adobe Commerce",
-        "PrestaShop",
-        "OpenCart",
-        "Medusa",
-        "Saleor",
-        "Shopware",
+        "WooCommerce", "Adobe Commerce", "PrestaShop", "OpenCart", "Medusa", "Saleor", "Shopware",
         "Vendure"
       ],
       "source": "plugins",

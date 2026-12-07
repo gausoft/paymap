@@ -54,12 +54,9 @@
     },
     "prohibited_activities": {
       "value": [
-        "Activities contrary to the law",
-        "Drugs, illegal, hateful or obscene items",
-        "Products with a high probability of fraud",
-        "Financing of terrorism",
-        "Sports betting and games of chance",
-        "Unregulated or unlicensed credit"
+        "Activities contrary to the law", "Drugs, illegal, hateful or obscene items",
+        "Products with a high probability of fraud", "Financing of terrorism",
+        "Sports betting and games of chance", "Unregulated or unlicensed credit"
       ],
       "source": "terms",
       "note": "The terms say the list is neither exhaustive nor limiting."

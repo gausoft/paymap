@@ -17,10 +17,8 @@
     },
     "documents": {
       "value": [
-        "Government-issued identification",
-        "Bank Verification Number (BVN)",
-        "Personal bank account number",
-        "Contact and business owner information"
+        "Government-issued identification", "Bank Verification Number (BVN)",
+        "Personal bank account number", "Contact and business owner information"
       ],
       "source": "compliance-ng",
       "note": "Nigeria, Starter Business. Registered businesses provide CAC documents that vary by registration type."

@@ -12,27 +12,11 @@
   },
   {
     "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 1.95,
-    "vat_included": false,
-    "source": "fees",
-    "payer": "configurable",
-    "note": "Fees are deducted from each transaction and the merchant is settled the difference. For businesses outside Nigeria, passing fees on to customers is done on request to Paystack support."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 1.95,
-    "vat_included": false,
-    "source": "fees",
-    "payer": "configurable",
-    "note": "Fees are deducted from each transaction and the merchant is settled the difference. For businesses outside Nigeria, passing fees on to customers is done on request to Paystack support."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
     "direction": "collection",
     "percent": 1.95,
     "vat_included": false,
@@ -64,16 +48,10 @@
   },
   {
     "country": "EG",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "card_origin": "local",
-    "percent": 2.7,
-    "fixed": {"amount": 2.5, "currency": "EGP"},
-    "source": "fees"
-  },
-  {
-    "country": "EG",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "card_origin": "local",
     "percent": 2.7,
@@ -109,14 +87,10 @@
   },
   {
     "country": "GH",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 1.95,
-    "source": "fees"
-  },
-  {
-    "country": "GH",
-    "method": {"kind": "bank_transfer"},
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "bank_transfer"}
+    ],
     "direction": "collection",
     "percent": 1.95,
     "source": "fees"
@@ -190,27 +164,11 @@
   },
   {
     "country": "NG",
-    "method": {"kind": "bank_transfer"},
-    "direction": "collection",
-    "percent": 1.5,
-    "fixed": {"amount": 100, "currency": "NGN"},
-    "cap": {"amount": 2000, "currency": "NGN"},
-    "note": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
-    "source": "fees"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "ussd"},
-    "direction": "collection",
-    "percent": 1.5,
-    "fixed": {"amount": 100, "currency": "NGN"},
-    "cap": {"amount": 2000, "currency": "NGN"},
-    "note": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
-    "source": "fees"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "direct_debit"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "direct_debit"}
+    ],
     "direction": "collection",
     "percent": 1.5,
     "fixed": {"amount": 100, "currency": "NGN"},
@@ -276,27 +234,11 @@
   },
   {
     "country": "NG",
-    "method": {"kind": "bank_transfer"},
-    "direction": "collection",
-    "fixed": {"amount": 300, "currency": "NGN"},
-    "plan": "Educational institutions",
-    "restricted_to": "segment",
-    "note": "Flat fee for all payment methods other than local cards.",
-    "source": "fees"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "ussd"},
-    "direction": "collection",
-    "fixed": {"amount": 300, "currency": "NGN"},
-    "plan": "Educational institutions",
-    "restricted_to": "segment",
-    "note": "Flat fee for all payment methods other than local cards.",
-    "source": "fees"
-  },
-  {
-    "country": "NG",
-    "method": {"kind": "direct_debit"},
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "direct_debit"}
+    ],
     "direction": "collection",
     "fixed": {"amount": 300, "currency": "NGN"},
     "plan": "Educational institutions",

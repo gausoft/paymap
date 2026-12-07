@@ -32,8 +32,7 @@
     },
     "documents": {
       "value": [
-        "Business establishment documents for the country of activity",
-        "Mobile phone number",
+        "Business establishment documents for the country of activity", "Mobile phone number",
         "Email address"
       ],
       "source": "terms",

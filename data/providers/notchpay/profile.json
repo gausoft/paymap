@@ -31,12 +31,9 @@
     },
     "documents": {
       "value": [
-        "Business name and registration number",
-        "Business registration documents",
-        "Tax identification number",
-        "Ownership structure and beneficial owners",
-        "Director or officer information",
-        "Bank account information"
+        "Business name and registration number", "Business registration documents",
+        "Tax identification number", "Ownership structure and beneficial owners",
+        "Director or officer information", "Bank account information"
       ],
       "source": "docs-compliance",
       "note": "Business accounts; requirements depend on account type and volume."

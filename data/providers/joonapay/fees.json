@@ -81,17 +81,10 @@
   },
   {
     "country": "CG",
-    "method": {"kind": "mobile_money", "brand": "airtel-money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "vat_included": false,
-    "payer": "configurable",
-    "source": "pricing",
-    "note": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call."
-  },
-  {
-    "country": "CG",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
     "direction": "collection",
     "percent": 4.5,
     "vat_included": false,

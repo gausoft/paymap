@@ -1,39 +1,13 @@
 [
   {
     "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
-    "direction": "collection",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "djamo"},
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
     "direction": "collection",
     "percent": 1.5,
     "source": "pricing",
@@ -99,31 +73,12 @@
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "payout",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "A separate line named SEND at 0.5% is listed without explanation."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
-    "direction": "payout",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "A separate line named SEND at 0.5% is listed without explanation."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "payout",
-    "percent": 1.5,
-    "source": "pricing",
-    "note": "A separate line named SEND at 0.5% is listed without explanation."
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
     "direction": "payout",
     "percent": 1.5,
     "source": "pricing",
@@ -154,15 +109,7 @@
     "note": "A separate line named SEND at 0.5% is listed without explanation."
   },
   {
-    "country": "SN",
-    "method": {"kind": "mobile_money"},
-    "direction": "payout",
-    "percent": 2,
-    "source": "pricing",
-    "note": "A separate line named SEND at 0.5% is listed without explanation."
-  },
-  {
-    "country": "CG",
+    "countries": ["SN", "CG"],
     "method": {"kind": "mobile_money"},
     "direction": "payout",
     "percent": 2,
@@ -218,47 +165,7 @@
     "note": "Fee for sending the balance to a mobile money account."
   },
   {
-    "country": "CI",
-    "method": {"kind": "bank_transfer"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "source": "pricing",
-    "note": "Announced as free in every country."
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "bank_transfer"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "source": "pricing",
-    "note": "Announced as free in every country."
-  },
-  {
-    "country": "TG",
-    "method": {"kind": "bank_transfer"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "source": "pricing",
-    "note": "Announced as free in every country."
-  },
-  {
-    "country": "SN",
-    "method": {"kind": "bank_transfer"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "source": "pricing",
-    "note": "Announced as free in every country."
-  },
-  {
-    "country": "CG",
-    "method": {"kind": "bank_transfer"},
-    "direction": "withdrawal",
-    "percent": 0,
-    "source": "pricing",
-    "note": "Announced as free in every country."
-  },
-  {
-    "country": "BF",
+    "countries": ["CI", "BJ", "TG", "SN", "CG", "BF"],
     "method": {"kind": "bank_transfer"},
     "direction": "withdrawal",
     "percent": 0,

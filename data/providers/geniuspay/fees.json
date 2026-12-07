@@ -79,18 +79,10 @@
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 6,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "CinetPay",
-    "plan_is_processor": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "card"},
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
     "direction": "collection",
     "percent": 6,
     "fixed": {"amount": 100, "currency": "XOF"},
@@ -280,18 +272,10 @@
   },
   {
     "country": "ML",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 6,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "CinetPay",
-    "plan_is_processor": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-    "source": "pricing"
-  },
-  {
-    "country": "ML",
-    "method": {"kind": "card"},
+    "methods": [
+      {"kind": "mobile_money"},
+      {"kind": "card"}
+    ],
     "direction": "collection",
     "percent": 6,
     "fixed": {"amount": 100, "currency": "XOF"},
@@ -334,7 +318,7 @@
     "source": "pricing"
   },
   {
-    "country": "KE",
+    "countries": ["KE", "RW"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 4.5,
@@ -346,30 +330,7 @@
     "source": "pricing"
   },
   {
-    "country": "RW",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "GH",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "Paystack",
-    "plan_is_processor": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF. The pricing page lists this country for Paystack, but its detailed table labels these rows Côte d'Ivoire.",
-    "source": "pricing"
-  },
-  {
-    "country": "NG",
+    "countries": ["GH", "NG"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 4.5,
@@ -391,19 +352,7 @@
     "source": "pricing"
   },
   {
-    "country": "CD",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "CG",
+    "countries": ["CD", "CG"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 4.5,
@@ -426,31 +375,7 @@
     "source": "pricing"
   },
   {
-    "country": "GA",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "UG",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "SL",
+    "countries": ["GA", "UG", "SL"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 4.5,
@@ -484,18 +409,7 @@
     "source": "pricing"
   },
   {
-    "country": "NE",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 6,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "PaiementPro",
-    "plan_is_processor": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-    "source": "pricing"
-  },
-  {
-    "country": "GW",
+    "countries": ["NE", "GW"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 6,
@@ -517,43 +431,7 @@
     "source": "pricing"
   },
   {
-    "country": "ZM",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "TZ",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "MW",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "plan": "pawaPay",
-    "plan_is_processor": true,
-    "approximate": true,
-    "note": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-    "source": "pricing"
-  },
-  {
-    "country": "MZ",
+    "countries": ["ZM", "TZ", "MW", "MZ"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 4.5,

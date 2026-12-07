@@ -33,12 +33,9 @@
     },
     "documents": {
       "value": [
-        "Trade register extract (RCCM)",
-        "National identification number (Id. Nat.)",
-        "Tax identification number (NIF)",
-        "Articles of association",
-        "Identity document of the legal representative",
-        "Beneficial owners identification"
+        "Trade register extract (RCCM)", "National identification number (Id. Nat.)",
+        "Tax identification number (NIF)", "Articles of association",
+        "Identity document of the legal representative", "Beneficial owners identification"
       ],
       "source": "terms-rdc",
       "note": "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents."

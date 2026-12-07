@@ -1,21 +1,11 @@
 [
   {
     "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 1.8,
-    "source": "pricing"
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
-    "direction": "collection",
-    "percent": 1.8,
-    "source": "pricing"
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
+    ],
     "direction": "collection",
     "percent": 1.8,
     "source": "pricing"
@@ -38,42 +28,30 @@
   },
   {
     "country": "BJ",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "percent": 3.6,
-    "source": "pricing"
-  },
-  {
-    "country": "BJ",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "percent": 3.6,
     "source": "pricing"
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
     "direction": "collection",
     "percent": 4,
     "source": "pricing"
   },
   {
     "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 4,
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "percent": 3.6,
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "percent": 3.6,
     "source": "pricing"
@@ -94,14 +72,10 @@
   },
   {
     "country": "TG",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "percent": 3.6,
-    "source": "pricing"
-  },
-  {
-    "country": "TG",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "percent": 3.6,
     "source": "pricing"
@@ -116,14 +90,10 @@
   },
   {
     "country": "SN",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "percent": 3.6,
-    "source": "pricing"
-  },
-  {
-    "country": "SN",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "percent": 3.6,
     "source": "pricing"
@@ -137,14 +107,10 @@
   },
   {
     "country": "NE",
-    "method": {"kind": "card", "brand": "visa"},
-    "direction": "collection",
-    "percent": 3.6,
-    "source": "pricing"
-  },
-  {
-    "country": "NE",
-    "method": {"kind": "card", "brand": "mastercard"},
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
     "direction": "collection",
     "percent": 3.6,
     "source": "pricing"

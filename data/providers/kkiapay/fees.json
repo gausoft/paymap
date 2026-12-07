@@ -637,34 +637,7 @@
     "source": "docs-fees"
   },
   {
-    "country": "TG",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 1.9,
-    "payer": "customer",
-    "note": "Default payer per the docs fee page; the merchant can ask to bear the fees.",
-    "source": "docs-fees"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 1.9,
-    "payer": "customer",
-    "note": "Default payer per the docs fee page; the merchant can ask to bear the fees.",
-    "source": "docs-fees"
-  },
-  {
-    "country": "NE",
-    "method": {"kind": "mobile_money"},
-    "direction": "collection",
-    "percent": 1.9,
-    "payer": "customer",
-    "note": "Default payer per the docs fee page; the merchant can ask to bear the fees.",
-    "source": "docs-fees"
-  },
-  {
-    "country": "BF",
+    "countries": ["TG", "CI", "NE", "BF"],
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 1.9,

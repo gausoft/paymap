@@ -33,9 +33,7 @@
     },
     "documents": {
       "value": [
-        "Selfie",
-        "Photo of the front of an ID document",
-        "Photo of the back of an ID document"
+        "Selfie", "Photo of the front of an ID document", "Photo of the back of an ID document"
       ],
       "source": "help-verification"
     },

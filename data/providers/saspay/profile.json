@@ -21,9 +21,7 @@
     },
     "prohibited_activities": {
       "value": [
-        "Sports betting",
-        "Gambling, casinos and lotteries",
-        "Sale or resale of VPN services",
+        "Sports betting", "Gambling, casinos and lotteries", "Sale or resale of VPN services",
         "Sale or resale of IPTV services"
       ],
       "source": "terms",

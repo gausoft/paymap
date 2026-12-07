@@ -32,11 +32,8 @@
     },
     "documents": {
       "value": [
-        "Business registration number (RCCM)",
-        "Tax identification number",
-        "Address",
-        "Beneficial owners holding 25% or more",
-        "Directors and authorized signatories"
+        "Business registration number (RCCM)", "Tax identification number", "Address",
+        "Beneficial owners holding 25% or more", "Directors and authorized signatories"
       ],
       "source": "terms"
     }

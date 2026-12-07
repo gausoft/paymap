@@ -1,40 +1,12 @@
 [
   {
     "country": "CI",
-    "method": {"kind": "wallet", "brand": "wave"},
-    "direction": "collection",
-    "percent": 5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "vat_included": true,
-    "payer": "configurable",
-    "plan": "Free",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "orange-money"},
-    "direction": "collection",
-    "percent": 5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "vat_included": true,
-    "payer": "configurable",
-    "plan": "Free",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
-    "direction": "collection",
-    "percent": 5,
-    "fixed": {"amount": 100, "currency": "XOF"},
-    "vat_included": true,
-    "payer": "configurable",
-    "plan": "Free",
-    "source": "pricing"
-  },
-  {
-    "country": "CI",
-    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
     "direction": "collection",
     "percent": 5,
     "fixed": {"amount": 100, "currency": "XOF"},
