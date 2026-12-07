@@ -11,7 +11,7 @@
     "value": "CI",
     "source": "legal-ci"
   },
-  "summary": "Mobile wallet company with a business account that collects payments by QR code, payment link and a REST API, credited to a Djamo balance. The API takes payments between Djamo accounts only, and is open to selected partners.",
+  "summary": "Payment wallet. DJAMO Côte d'Ivoire and DJAMO Sénégal are listed as payment institutions in the UMOA. Djamo Business collects by QR code, payment link and a REST API into a Djamo balance; the API takes payments between Djamo accounts only and is open to selected partners.",
   "sources": {
     "pricing": {
       "url": "https://www.djamo.com/en-ci/pricing-business",
@@ -97,27 +97,7 @@
       "country": "CI",
       "merchant_onboarding": true,
       "collection": true,
-      "payout": true,
       "methods": [
-        {
-          "kind": "qr"
-        },
-        {
-          "kind": "wallet",
-          "brand": "wave"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "orange-money"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "mtn-momo"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "moov-money"
-        },
         {
           "kind": "wallet",
           "brand": "djamo"
@@ -126,29 +106,27 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Networks named for the payment link: Wave, Orange Money, MTN, Moov and Djamo. The QR code is described as payable from the Djamo app; the page does not list networks for it. The API accepts Djamo accounts only.",
       "source": "collection-page"
+    },
+    {
+      "country": "CI",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "wallet",
+          "brand": "djamo"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "api-page"
     },
     {
       "country": "SN",
       "merchant_onboarding": true,
       "collection": true,
-      "payout": true,
       "methods": [
-        {
-          "kind": "qr"
-        },
-        {
-          "kind": "wallet",
-          "brand": "wave"
-        },
-        {
-          "kind": "mobile_money",
-          "brand": "orange-money"
-        },
-        {
-          "kind": "mobile_money"
-        },
         {
           "kind": "wallet",
           "brand": "djamo"
@@ -157,8 +135,23 @@
       "currencies": [
         "XOF"
       ],
-      "note": "Networks named for the payment link: Wave, Orange Money, Free Money and Djamo, read from an archived copy of 2026-06-09. Free Money has no entry in the directory yet, so it is shown as mobile money without brand. The API accepts Djamo accounts only.",
-      "source": "pricing-sn"
+      "source": "pricing-sn",
+      "note": "Senegal is covered by the pricing page of the country, read from an archived copy of 2026-06-09 (not opened live)."
+    },
+    {
+      "country": "SN",
+      "payout": true,
+      "methods": [
+        {
+          "kind": "wallet",
+          "brand": "djamo"
+        }
+      ],
+      "currencies": [
+        "XOF"
+      ],
+      "source": "pricing-sn",
+      "note": "Senegal is covered by the pricing page of the country, read from an archived copy of 2026-06-09 (not opened live)."
     }
   ],
   "capabilities": [
@@ -193,23 +186,27 @@
     {
       "country": "CI",
       "method": {
-        "kind": "qr"
+        "kind": "wallet",
+        "brand": "djamo"
       },
       "direction": "collection",
       "percent": 1,
       "plan": "QR code",
       "source": "pricing",
+      "restricted_to": "in_person",
       "note": "The collection page says \"0 F Free QR code\" while this page prices collection by QR code at 1%. The page does not say which fee the 0 F refers to. The page does not say who pays the fee or whether tax is included."
     },
     {
       "country": "CI",
       "method": {
-        "kind": "mobile_money"
+        "kind": "wallet",
+        "brand": "djamo"
       },
       "direction": "collection",
       "percent": 1,
       "plan": "Payment link",
-      "source": "pricing"
+      "source": "pricing",
+      "note": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work."
     },
     {
       "country": "CI",
@@ -232,29 +229,33 @@
       "direction": "payout",
       "percent": 0.5,
       "plan": "API transfer, single or mass",
-      "source": "pricing"
+      "source": "pricing",
+      "note": "The page does not say who pays the fee or whether tax is included."
     },
     {
       "country": "SN",
       "method": {
-        "kind": "qr"
+        "kind": "wallet",
+        "brand": "djamo"
       },
       "direction": "collection",
       "percent": 1,
       "plan": "QR code",
       "source": "pricing-sn",
+      "restricted_to": "in_person",
       "note": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
     },
     {
       "country": "SN",
       "method": {
-        "kind": "mobile_money"
+        "kind": "wallet",
+        "brand": "djamo"
       },
       "direction": "collection",
       "percent": 1,
       "plan": "Payment link",
       "source": "pricing-sn",
-      "note": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
+      "note": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
     },
     {
       "country": "SN",
