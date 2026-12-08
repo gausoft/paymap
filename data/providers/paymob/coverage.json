@@ -1,0 +1,111 @@
+[
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Card networks listed for Egypt: Visa, Mastercard and American Express; the page says American Express is conditional and is enabled through the account manager. The same page lists other networks for Saudi Arabia, the UAE and Oman, which this directory does not cover. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-cards"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "orange-cash"},
+      {"kind": "mobile_money", "brand": "e-and-money"},
+      {"kind": "mobile_money", "brand": "we-pay"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Wallets listed for Egypt: Vodafone Cash, Orange Cash, e& money and We Pay, and bank wallets without a bank named. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-wallets"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "valu"},
+      {"kind": "wallet", "brand": "souhoola"},
+      {"kind": "wallet", "brand": "aman-installments"},
+      {"kind": "wallet", "brand": "premium"},
+      {"kind": "wallet", "brand": "mogo"},
+      {"kind": "wallet", "brand": "sympl"},
+      {"kind": "wallet", "brand": "halan"},
+      {"kind": "wallet", "brand": "klivvr"},
+      {"kind": "wallet", "brand": "forsa"},
+      {"kind": "wallet", "brand": "contact"},
+      {"kind": "wallet", "brand": "tru"},
+      {"kind": "wallet", "brand": "seven"},
+      {"kind": "wallet", "brand": "mylo"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Buy now, pay later providers marked EGY on the page: the customer pays in instalments while Paymob pays the merchant in full at once. Tabby and Tamara are listed for Saudi Arabia and the UAE only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-bnpl"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [],
+    "currencies": ["EGP"],
+    "note": "Bank installments, in monthly payments through partner banks, Egypt only. The page names no bank. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-bank-installments"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Apple Pay is supported in Egypt, Saudi Arabia, the UAE and Oman, with live integration only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-apple-pay"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Kiosk payments: the customer gets a payment reference and pays in cash at supported kiosk locations, Egypt only, with no refund. The page names no kiosk network; the FAQ names Fawry, Aman and Masary as cash networks. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "source": "docs-kiosk"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "meeza"},
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "e-and-money"},
+      {"kind": "mobile_money", "brand": "orange-cash"},
+      {"kind": "mobile_money", "brand": "we-pay"},
+      {"kind": "wallet", "brand": "valu"},
+      {"kind": "wallet", "brand": "premium"},
+      {"kind": "wallet", "brand": "contact"},
+      {"kind": "wallet", "brand": "souhoola"},
+      {"kind": "cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The site FAQ lists cards (Visa, Mastercard, Meeza), e-wallets (Vodafone Cash, Etisalat, Orange, We Pay), installments (valU, Premium Card, Contact, Souhoola) and cash networks (Fawry, Aman, Masary). It names no country; Etisalat is read as e& money and Orange as Orange Cash, the names of the documentation. Meeza appears here only, not on the card page of the documentation. The FAQ says some merchants can accept USD or EUR, with payouts settled in EGP.",
+    "source": "site-faq"
+  },
+  {
+    "country": "EG",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "orange-cash"},
+      {"kind": "mobile_money", "brand": "e-and-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Paymob Send channels in Egypt: Vodafone Cash, Etisalat Cash (read as e& money), Orange Cash, bank wallets, bank cards, accounts or IBAN, an instant bank channel, and Egypt Post. Wallet payouts are instant; bank payouts take hours or up to 3 working days; Egypt Post takes the next business day or two. There is no self sign-up: Paymob provisions the account.",
+    "source": "docs-disbursement"
+  }
+]
