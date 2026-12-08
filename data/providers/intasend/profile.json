@@ -1,0 +1,41 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-getting-started"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-testing",
+      "note": "A sandbox described as a full copy of IntaSend, with no real money; test keys carry a test prefix. No account was created and no call was made."
+    },
+    "official_sdks": {
+      "value": ["Python", "PHP", "Node.js", "Flutter", "Browser checkout"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Only M-Pesa collection and payout rates are published; every other brand and country is not."
+    },
+    "docs_url": "https://developers.intasend.com/"
+  },
+  "onboarding": {
+    "documents": {
+      "value": ["Certificate of incorporation", "Tax certificate", "Identity document"],
+      "source": "site-terms",
+      "note": "Clause 2.2 of the terms, summarised: certificate of registration, tax certificate and identity document."
+    }
+  },
+  "operations": {
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-getting-started",
+      "note": "Subscriptions are listed among the documented features."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Shopify", "WordPress", "WHMCS"],
+      "source": "docs-getting-started"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "site-mpesa-api"}
+  ]
+}

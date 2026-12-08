@@ -1,0 +1,10 @@
+{
+  "slug": "intasend",
+  "name": "IntaSend",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://intasend.com",
+  "headquarters": {"value": "KE", "source": "site-terms"},
+  "summary": "Payment gateway based in Kenya, with a REST API, SDKs and a sandbox. Mobile money is named for five countries. Only M-Pesa fees are published. No licence found in the Kenyan register."
+}

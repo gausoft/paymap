@@ -1,0 +1,18 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 3,
+    "source": "site-pricing",
+    "note": "The page gives 3% for all transactions, and describes it as covering all local transactions across wallets and mobile money. It names no country; Kenya is assumed, as the payout rate is in KES. The terms say fees exclude VAT and can change at any time. No rate is published for another brand, method or country."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "source": "site-pricing",
+    "note": "Flat fee per M-Pesa payout. Non-resident pricing is on request."
+  }
+]
