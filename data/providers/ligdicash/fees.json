@@ -1,0 +1,32 @@
+[
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "ligdicash"},
+    "direction": "collection",
+    "percent": 0,
+    "plan": "Consumer wallet",
+    "restricted_to": "segment",
+    "note": "Wallet page, \"Deposit: top up your wallet\": 0%. A consumer rate, not a merchant rate; it does not say whether tax is included.",
+    "source": "site-wallet"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "ligdicash"},
+    "direction": "payout",
+    "percent": 0,
+    "plan": "Consumer wallet",
+    "restricted_to": "segment",
+    "note": "Wallet page, \"C2C transfer: send to another LigdiCash wallet\": 0%. A consumer rate, not a merchant rate.",
+    "source": "site-wallet"
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "ligdicash"},
+    "direction": "withdrawal",
+    "percent": 1,
+    "plan": "Consumer wallet",
+    "restricted_to": "segment",
+    "note": "Wallet page, \"Withdrawal: withdraw at an agency\": 1%. A consumer rate, not a merchant rate.",
+    "source": "site-wallet"
+  }
+]

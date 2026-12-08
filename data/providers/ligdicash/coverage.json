@@ -1,0 +1,130 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Moov Africa and MTN Mobile Money, both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money (OTP USSD, minimum 10 XOF) and Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money (operator redirection, minimum 10 XOF), Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF) and MTN Mobile Money (guided USSD, minimum 10 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money and MTN Mobile Money, both through the LigdiCash redirection, minimum 200 XOF each. Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "GN",
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": "The Google Play and App Store descriptions of the wallet app list eight countries, without Guinea; the other pages count nine. The currency is the one of the main table.",
+    "source": "app-store"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money only, with operator redirection, minimum 100 XOF. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamani-cash"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Airtel (USSD push, minimum 10 XOF), Zamani (guided USSD, minimum 10 XOF; its technical name is Orange/Zamani Niger) and Moov Africa (USSD push, no minimum given). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "afrimoney"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money (LigdiCash redirection, minimum 10 XOF), Vodacom M-Pesa (USSD push, minimum 10 XOF), Airtel Money (USSD push, minimum 10 XOF) and Africell Money (USSD push, minimum 100 XOF). Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Orange Money, Wave and Free, all through the LigdiCash redirection, with no minimum given. The documentation calls the third one only Free; the brand is read as Free Money. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Documentation names Moov Africa and YAS (Mixx by Yas), both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "source": "docs-supported-operators"
+  }
+]

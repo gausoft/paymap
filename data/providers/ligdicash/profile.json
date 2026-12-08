@@ -1,0 +1,74 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-index"},
+    "sandbox": {
+      "value": "none",
+      "source": "docs-environments",
+      "note": "The environments page says there is no sandbox but a temporary real account for the tests, provided during integration. The FAQ of the documentation (https://developers.ligdicash.com/ressources/faq.md) says tests are made in production with real transactions. Both versions are kept."
+    },
+    "webhook_signature": {
+      "value": "none",
+      "source": "docs-callback-security",
+      "note": "Each event is sent twice, as a form and as JSON; the documentation asks the merchant to check the status again with the stored token."
+    },
+    "official_sdks": {
+      "value": ["Python", "JavaScript", "PHP", "Dart"],
+      "source": "docs-sdk-overview",
+      "note": "Dart is the Flutter SDK; a WordPress plugin is listed under e-commerce plugins."
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "site-api-pricing",
+      "note": "Merchant rates are negotiated by contract. Only the consumer wallet fees are public. The documentation FAQ says settlement terms and ceilings are also set by the contract."
+    },
+    "pricing_route": {
+      "value": "sales",
+      "source": "docs-integration-protocol",
+      "note": "Rates are negotiated with a partner manager before the contract is signed."
+    },
+    "status_page": {
+      "value": null,
+      "source": "site-status-page",
+      "note": "The site menu shows a status page and an FAQ page (https://ligdicash.com/faq); both addresses returned a not found error on 2026-12-08. The documentation says a status page is coming."
+    },
+    "docs_url": "https://developers.ligdicash.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "docs-integration-protocol",
+      "note": "Contact with a partner manager, KYC, contract, then an integration account; the merchant then creates an account in the app and the technical team activates the project. No time is published."
+    },
+    "documents": {
+      "value": [
+        "Trade and personal property credit register extract (RCCM)",
+        "Tax identification number (IFU)",
+        "Company description sheet",
+        "Other documents depending on the activity"
+      ],
+      "source": "docs-integration-protocol"
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-merchant-account",
+      "note": "One sub-account per operator; withdrawals go through the dashboard or a bank transfer made by the team. No processing time is published."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-sdk-woocommerce"
+    },
+    "payout_requirements": {
+      "value": [
+        "Payout activated on the API project",
+        "Server IP addresses allowed by LigdiCash",
+        "Enough balance on the sub-account of the operator of the recipient"
+      ],
+      "source": "docs-payout-mobile-money"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "site-bulk"}
+  ]
+}
