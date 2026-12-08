@@ -1,0 +1,38 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-home",
+      "note": "Test credentials are published in a text file of the developer site; not tried. The page footer reads 2009-2017, so the information may be old."
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "site-pricing",
+      "note": "The pricing addresses tried answered 404 and the online payments page gives no rate, only \"a per transaction fee\"."
+    },
+    "pricing_route": {
+      "value": "sales",
+      "source": "site-online",
+      "note": "The \"Get Started\" button leads to a demo request."
+    },
+    "docs_url": "https://developer.pesapal.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "site-online",
+      "note": "The \"Get Started\" button leads to a demo request. Documents and review time are not published."
+    }
+  },
+  "operations": {
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-home",
+      "note": "A recurring payments endpoint is listed; its behaviour was not read."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-home"}
+  ]
+}

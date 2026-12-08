@@ -1,0 +1,10 @@
+{
+  "slug": "pesapal",
+  "name": "Pesapal",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://www.pesapal.com",
+  "headquarters": {"value": "KE", "source": "site-home"},
+  "summary": "Payment provider with a Nairobi address, offering online and in-store payments and an API with published test credentials. Found in the Central Bank of Kenya list. No fees are published."
+}

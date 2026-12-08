@@ -1,0 +1,63 @@
+[
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "google_pay"}
+    ],
+    "currencies": ["KES"],
+    "note": "The home page names M-Pesa (including M-PESA Tap to Pay and Scan to Pay), Visa, Mastercard, Google Pay and Fitbit Pay without tying them to a country; it carries the Kenyan address, telephone numbers and regulator. Fitbit Pay is not in the brand list of this directory. The online payments page speaks of \"10+ payment methods\" and names none. No page gives the currency; the country's own currency is assumed.",
+    "source": "site-home"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["UGX", "USD"],
+    "note": "Announcement of 2022. It also names 3-D Secure and mobile money through the Pesapal Sabi POS, with no operator named.",
+    "source": "blog-uganda-licence"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [],
+    "currencies": ["TZS"],
+    "note": "Announcement of 2022: online and POS payments, with no brand named. No page gives the currency; the country's own currency is assumed.",
+    "source": "blog-tanzania-licence"
+  },
+  {
+    "country": "MW",
+    "methods": [],
+    "currencies": ["MWK"],
+    "note": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "source": "site-home"
+  },
+  {
+    "country": "RW",
+    "methods": [],
+    "currencies": ["RWF"],
+    "note": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "source": "site-about"
+  },
+  {
+    "country": "ZM",
+    "methods": [],
+    "currencies": ["ZMW"],
+    "note": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "source": "site-about"
+  },
+  {
+    "country": "ZW",
+    "methods": [],
+    "currencies": ["ZWG"],
+    "note": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "source": "site-home"
+  }
+]
