@@ -3,7 +3,7 @@
   "name": "Genuka Pay",
   "status": "verified",
   "verified_at": "2026-12-08",
-  "families": ["orchestrator"],
+  "families": ["aggregator"],
   "website": "https://pay.genuka.com",
   "summary": "Mobile money collection API with a hosted checkout, signed webhooks, SDKs and a sandbox from sign-up, for two currency zones. Not found in the UMOA payment institution lists or the Cameroonian Treasury list on 2026-12-08."
 }

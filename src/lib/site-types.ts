@@ -3,6 +3,13 @@ import type { Provider } from '../schema/provider';
 import type { Brand, Country, Place, Regulator } from '../schema/reference';
 import type { MethodKind } from './offer-types';
 
+/** A register a provider was not found in, with the countries looked up there. */
+export interface RegisterSearch {
+  readonly regulator: string;
+  readonly checkedAt: string;
+  readonly countries: string[];
+}
+
 /** Names to display for the identifiers used in data files. */
 export interface Lookups {
   /** Country code to its currency code. */
