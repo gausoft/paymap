@@ -28,7 +28,7 @@
   },
   {
     "country": "CD",
-    "method": {"kind": "card"},
+    "method": {"kind": "card", "brand": "visa"},
     "direction": "collection",
     "percent": 3.75,
     "plan": "Business",
@@ -38,7 +38,27 @@
   },
   {
     "country": "CD",
-    "method": {"kind": "card"},
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.75,
+    "plan": "Business",
+    "source": "pricing-rdc",
+    "card_origin": "local",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate."
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4.75,
+    "plan": "Business",
+    "source": "pricing-rdc",
+    "card_origin": "international",
+    "note": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate."
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "mastercard"},
     "direction": "collection",
     "percent": 4.75,
     "plan": "Business",
