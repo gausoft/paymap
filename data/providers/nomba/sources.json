@@ -1,0 +1,122 @@
+{
+  "site-home": {
+    "url": "https://nomba.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page and footer: head office in Lagos, 'Create account', business accounts, payment links, checkout, and the 'Payout and transfers' product described as sending money to any Nigerian bank."
+  },
+  "site-checkout": {
+    "url": "https://nomba.com/checkout",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Checkout page: local card rate '1.0 - 1.4%' capped at NGN 1,800, international cards 3.8%, and the payment methods listed (bank transfer, cards, Apple Pay, Google Pay, QR)."
+  },
+  "site-affiliates": {
+    "url": "https://nomba.com/affiliates",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Affiliate page: states Nomba's processing fee as 1.4% per transaction, capped at NGN 1,800."
+  },
+  "site-wire-transfers": {
+    "url": "https://nomba.com/wire-transfers",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "International wire transfers: a flat fee of 40 USD whatever the amount, in USD, GBP, EUR, CNY and NGN. The page names no country."
+  },
+  "help-checkout-settlement": {
+    "url": "https://nomba.com/faq/how-long-until-i-receive-money-from-a-checkout-sale-payment",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre answer, updated 2026-04-20: checkout payments by card, transfer, USSD and QR settle instantly into the Nomba account."
+  },
+  "help-verification": {
+    "url": "https://nomba.com/faq/how-long-does-account-verification-take",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre answer, updated 2026-03-10: account verification usually takes under 24 hours."
+  },
+  "help-pricing": {
+    "url": "https://nomba.com/faq/category/pricing-fees",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre category 'Pricing & Fees': empty ('Nothing here yet'). The pricing and fees pages of the site answer 404."
+  },
+  "docs-home": {
+    "url": "https://developer.nomba.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Developer documentation: guides, API reference, change log and a full index."
+  },
+  "docs-payment-methods": {
+    "url": "https://developer.nomba.com/docs/products/accept-payment/payment-methods.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Checkout payment methods: QR, bank transfer, cards (Mastercard, Visa, Verve; international cards; Apple Pay), mobile money for DR Congo, USSD, Pay by Bank. Cards can be tokenised for recurring billing."
+  },
+  "docs-checkout": {
+    "url": "https://developer.nomba.com/docs/products/accept-payment/checkout-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Checkout overview: hosted checkout, split payments, tokenisation, full or partial refunds."
+  },
+  "docs-drc-providers": {
+    "url": "https://developer.nomba.com/docs/products/global-collections/fetch-drc-inflow-providers.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Providers available for mobile money collection in DR Congo: M-Pesa, Airtel Money, Orange Money. The sandbox returns the same fixed list."
+  },
+  "docs-payout-countries": {
+    "url": "https://developer.nomba.com/docs/products/global-payout/supported-countries.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Global Payout: destination countries, currencies, payment methods, limits and delivery timelines."
+  },
+  "docs-payout-providers": {
+    "url": "https://developer.nomba.com/docs/products/global-payout/mobile-money-providers.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Global Payout: mobile money operators and banks by destination country."
+  },
+  "docs-webhooks": {
+    "url": "https://developer.nomba.com/docs/api-basics/webhook.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhooks are signed with HMAC SHA-256 and carry the signature in request headers."
+  },
+  "docs-environment": {
+    "url": "https://developer.nomba.com/docs/api-basics/environment.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Production and sandbox environments, with separate credentials generated together."
+  },
+  "docs-kyb": {
+    "url": "https://developer.nomba.com/docs/getting-started/acceptable-documents.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Documents asked for business verification: Nigerian company records, BVN and NIN of the owners, proof of address."
+  },
+  "docs-sdks": {
+    "url": "https://developer.nomba.com/developer-resources/plugins-and-sdks.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Plugins and SDKs: WooCommerce, OpenCart, Shopify; iOS, Android, React, React Native, Flutter and Node. The page says the plugins are meant for merchants in Nigeria."
+  },
+  "cbn-psp-register": {
+    "url": "https://www.cbn.gov.ng/PaymentsSystem/PSPs.html",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Nigeria page of payment service providers, read 2026-12-08: one line for Nomba under each of three authorisations of category D (payment solution services). No licence number or date is given."
+  },
+  "bcc-ancillary-register": {
+    "url": "https://www.bcc.cd/intermediaires-financiers/prestataires-services-connexes",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of the Congo list of approved ancillary service providers (as of 2026-07-15): one line for NOMBA FINANCIAL SERVICES DRC. No number in the extract read."
+  },
+  "bcc-messaging-register": {
+    "url": "https://www.bcc.cd/intermediaires-financiers/messageries-financieres",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of the Congo list of approved financial messaging companies: Nomba Transact DRC SARL, approval 00200/MF/B."
+  }
+}

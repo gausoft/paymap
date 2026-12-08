@@ -103,5 +103,6 @@
   {"provider": "novasend", "variant": "mark", "file": "logos/novasend-mark.png", "url": "https://portal.novasend.app/favicon.ico", "observed_at": "2026-12-02"},
   {"provider": "passerelle", "variant": "mark", "file": "logos/passerelle-mark.png", "url": "https://passerelle.abecedaire.tg/favicon.svg", "observed_at": "2026-12-02"},
   {"provider": "afribapay", "variant": "mark", "file": "logos/afribapay-mark.png", "url": "https://www.afribapay.com/wp-content/uploads/2023/12/favicon-300x300-1.png", "observed_at": "2026-12-03"},
-  {"provider": "monniz", "variant": "mark", "file": "logos/monniz-mark.png", "url": "https://monniz.shop/business/apple-touch-icon.png", "observed_at": "2026-12-06"}
+  {"provider": "monniz", "variant": "mark", "file": "logos/monniz-mark.png", "url": "https://monniz.shop/business/apple-touch-icon.png", "observed_at": "2026-12-06"},
+  {"provider": "nomba", "variant": "mark", "file": "logos/nomba-mark.png", "url": "https://nomba.com/apple-touch-icon.png", "observed_at": "2026-12-08"}
 ]

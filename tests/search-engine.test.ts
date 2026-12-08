@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
+import { describesCollection } from '../src/lib/offer-match';
 import { loadSite } from '../src/lib/site-data';
 import { buildSearchPayload } from '../src/search/build-payload';
 import { FEATURES } from '../src/search/features';
@@ -157,7 +158,7 @@ describe('a provider and what to see of it', () => {
 
 describe('several words', () => {
   it('asks for a method in the country it is stated for', () => {
-    const expected = providersWhere(({ coverage }) => coverage.some((entry) => entry.country === 'CM' && entry.collection !== false && entry.methods.some((method) => method.brand === 'mtn-momo')));
+    const expected = providersWhere(({ coverage }) => coverage.some((entry) => entry.country === 'CM' && describesCollection(entry) && entry.methods.some((method) => method.brand === 'mtn-momo')));
 
     expect(slugs('cameroun mtn')).toEqual(expected);
   });

@@ -1,0 +1,56 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-environment",
+      "note": "Test credentials are generated with the production ones in the dashboard; no credentials were requested."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["React", "React Native", "Node.js", "Flutter", "iOS", "Android"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "help-pricing",
+      "note": "Only a few rates are published, on the checkout page; the pricing and fees pages answer 404 and the help centre category is empty."
+    },
+    "docs_url": "https://developer.nomba.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-home"},
+    "documents": {
+      "value": [
+        "Certificate of incorporation",
+        "Company status report from the Corporate Affairs Commission",
+        "Board resolution",
+        "Proof of address: utility bill or bank statement under 3 months old, or a 12-month rental agreement",
+        "Bank Verification Number and National Identification Number of the owners"
+      ],
+      "source": "docs-kyb",
+      "note": "These are the documents of a company registered in Nigeria; the list differs for a business name, a partnership or an association."
+    },
+    "days": {
+      "value": {"min": 0, "max": 1},
+      "source": "help-verification",
+      "note": "Verification takes \"usually under 24 hours\"."
+    }
+  },
+  "operations": {
+    "merchant_balance": {"value": true, "source": "help-checkout-settlement"},
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-payment-methods",
+      "note": "Cards can be saved (tokenised) and charged again when a payment is due."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Shopify", "OpenCart"],
+      "source": "docs-sdks",
+      "note": "The documentation says these plugins are meant for merchants in Nigeria."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-checkout"}
+  ]
+}

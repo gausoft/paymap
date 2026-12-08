@@ -1,0 +1,207 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "apple_pay"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The documentation names Visa, Mastercard and Verve for cards. International cards are also accepted, with no network named. Checkout also offers Pay by Bank to customers in the United Kingdom and Europe. USSD goes through the customer's bank, with no bank named.",
+    "source": "docs-payment-methods"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The checkout page lists Google Pay; the documentation of payment methods does not mention it.",
+    "source": "site-checkout"
+  },
+  {
+    "country": "NG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Transfers to Nigerian banks, described on the home page.",
+    "source": "site-home"
+  },
+  {
+    "country": "NG",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["NGN"],
+    "note": "The documents asked are those of a business registered in Nigeria.",
+    "source": "docs-kyb"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "source": "docs-drc-providers"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["USD"],
+    "note": "Apple Pay and international cards are offered in DR Congo checkout for USD payments only. DR Congo accounts cannot use NGN.",
+    "source": "docs-payment-methods"
+  },
+  {
+    "country": "CD",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "The list of operators also holds a Nomba wallet. Mobile money, per transfer: 1 to 2,500 USD or 1 to 7,500,000 CDF, instant. Banks (an API example names Access Bank, Bank of Africa, Eco Bank, Equity Bank, Raw Bank and United Bank of Africa), per transfer: 1 to 500,000 USD or 3,000 to 22,000,000 CDF, same day before 5pm (UTC+1).",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "SN",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Payout to mobile money only. Per transfer: 100 to 200,000 XOF, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "CI",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Payout to mobile money only. Per transfer: 100 to 2,000,000 XOF, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "CM",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Payout to mobile money only. Per transfer: 100 to 1,000,000 XAF, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "GA",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "Payout to mobile money only. Per transfer: 200 to 500,000 XAF, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "GH",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Payout to mobile money only. Per transfer: 20 to 15,000 GHS, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "KE",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "Payout to mobile money only. Per transfer: 20 to 250,000 KES, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "RW",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": "Payout to mobile money only. Per transfer: 100 to 10,000,000 RWF, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "UG",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": "Payout to mobile money only. Per transfer: 5,500 to 5,000,000 UGX, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "ET",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["ETB"],
+    "note": "Payout to mobile money only. The operators listed are Safaricom M-Pesa and Ethio Telecom; Ethio Telecom is not named after a brand in this directory. Per transfer: 200 to 50,000 ETB, instant.",
+    "source": "docs-payout-providers"
+  },
+  {
+    "country": "NE",
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": "Payout to mobile money, with no operator named: the country is in the table of limits (500 to 500,000,000 XOF per transfer, instant) but not in the list of operators.",
+    "source": "docs-payout-countries"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [],
+    "currencies": ["TZS"],
+    "note": "Payout to mobile money, with no operator named: the country is in the table of limits (100 to 3,000,000 TZS per transfer, instant) but not in the list of operators.",
+    "source": "docs-payout-countries"
+  },
+  {
+    "country": "ZA",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Payout to bank accounts only. Per transfer: 20 to 1,800,000 ZAR, next business day, cut-off 15:30 (Johannesburg time).",
+    "source": "docs-payout-countries"
+  }
+]
