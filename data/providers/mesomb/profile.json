@@ -1,0 +1,56 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-payment"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-activate",
+      "note": "Test mode is available as soon as the account is created and moves no real money; real payments need a go-live review by MeSomb. Not tried."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "PHP", "Python", "Dart", "Java", "Kotlin"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "docs-fees",
+      "note": "The documentation says fees vary by country and operator and gives no rate. The pricing address of the site returned an error on 2026-12-08."
+    },
+    "docs_url": "https://docs.mesomb.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "online-payments",
+      "note": "Free online sign-up, then a go-live request reviewed by MeSomb; the review time is not published."
+    },
+    "documents": {
+      "value": [
+        "Identity document (passport, driver's license or national ID card)",
+        "Commercial register extract or equivalent",
+        "Tax declaration of existence with the tax identification number"
+      ],
+      "source": "docs-verification-documents"
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-how-it-works",
+      "note": "Collected money goes to the balance of the MeSomb application; the merchant then withdraws it, protected by a PIN. No processing time is published."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "recurring-payments",
+      "note": "Scheduled payments to customers' mobile wallets, such as salaries or commissions."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "PrestaShop", "WHMCS", "Odoo", "GiveWP"],
+      "source": "github-hachther",
+      "note": "Taken from the repository names of the publisher's GitHub organisation; their last updates range from 2020 to 2025."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-payment"},
+    {"kind": "bulk_payout", "source": "bulk-payments"}
+  ]
+}
