@@ -1,0 +1,40 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1,
+    "starting_rate": true,
+    "cap": {"amount": 1800, "currency": "NGN"},
+    "source": "site-checkout",
+    "note": "The checkout page gives \"1.0 - 1.4%\" per transaction, capped at 1,800 NGN, for local cards in naira; the rate each merchant pays is not stated. It does not say whether tax is included."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.4,
+    "cap": {"amount": 1800, "currency": "NGN"},
+    "source": "site-affiliates",
+    "note": "The affiliate page gives 1.4% per transaction, capped at 1,800 NGN, as Nomba's processing fee, which differs from the lower end of the checkout page."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "source": "site-checkout",
+    "note": "The checkout page gives 3.8% for international cards, with no cap. It does not say whether tax is included."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 40, "currency": "USD"},
+    "source": "site-wire-transfers",
+    "note": "International wire transfer: a flat 40 USD whatever the amount, in USD, GBP, EUR, CNY or NGN. The page names no country; it is placed under Nigeria, where the accounts are opened."
+  }
+]

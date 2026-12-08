@@ -1,0 +1,10 @@
+{
+  "slug": "nomba",
+  "name": "Nomba",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://nomba.com",
+  "headquarters": {"value": "NG", "source": "site-home"},
+  "summary": "Payment aggregator and business account provider based in Nigeria. Hosted checkout, payment links and card terminals; collects in Nigeria and DR Congo, and pays out to bank accounts and mobile money in several African countries."
+}

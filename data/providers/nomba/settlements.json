@@ -1,0 +1,10 @@
+[
+  {
+    "destination": "balance",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "source": "help-checkout-settlement",
+    "note": "Checkout payments by card, transfer, USSD and QR settle instantly into the Nomba account of the merchant. Settlement to an external bank account is not described."
+  }
+]

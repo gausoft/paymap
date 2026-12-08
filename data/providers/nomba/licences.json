@@ -1,0 +1,45 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "payment_service_provider",
+      "holder": "Nomba Financial Services Limited (Formerly Cosmic Intelligence Lab Limited)",
+      "source": "cbn-psp-register",
+      "note": "Payment solution service provider authorisation. The page gives no licence number or date."
+    },
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "payment_service_provider",
+      "holder": "Nomba Financial Services Limited (Fromerly Cosmic Intelligence Lab Limited)",
+      "source": "cbn-psp-register",
+      "note": "Payment terminal services provider authorisation; the holder is spelt as on the register. The page gives no licence number or date."
+    },
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "other",
+      "holder": "Nomba Financial Services Limited (Formerly Cosmic Intelligence Lab Limited)",
+      "source": "cbn-psp-register",
+      "note": "Super-agent authorisation. The page gives no licence number or date."
+    },
+    {
+      "country": "CD",
+      "regulator": "bcc",
+      "type": "other",
+      "holder": "NOMBA FINANCIAL SERVICES DRC",
+      "source": "bcc-ancillary-register",
+      "note": "Listed among the approved ancillary service providers; the extract read gives no number. The link with the Nomba brand rests on the name."
+    },
+    {
+      "country": "CD",
+      "regulator": "bcc",
+      "type": "other",
+      "number": "00200/MF/B",
+      "holder": "Nomba Transact DRC SARL",
+      "source": "bcc-messaging-register",
+      "note": "Listed among the approved financial messaging companies. The link with the Nomba brand rests on the name."
+    }
+  ]
+}
