@@ -1,0 +1,10 @@
+{
+  "slug": "paygate-global",
+  "name": "PayGate Global",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://paygateglobal.com",
+  "headquarters": {"value": "TG", "source": "site-home"},
+  "summary": "Payment gateway based in Lome. Collects mobile money in Togo, Benin, Cote d'Ivoire and Senegal, and Visa and Mastercard cards, with one API. Rates are published."
+}

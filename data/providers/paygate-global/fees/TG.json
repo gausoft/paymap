@@ -1,0 +1,34 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-home",
+    "note": "Priced as Flooz on the home page. No setup or monthly fee; the page does not say whether tax is included."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 3,
+    "source": "site-home",
+    "note": "Priced as T-Money on the home page. No setup or monthly fee; the page does not say whether tax is included."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "site-home",
+    "note": "One rate shown for Visa and Mastercard, with no country named. No setup or monthly fee; the page does not say whether tax is included."
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "site-home",
+    "note": "One rate shown for Visa and Mastercard, with no country named. No setup or monthly fee; the page does not say whether tax is included."
+  }
+]
