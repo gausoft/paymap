@@ -6,6 +6,7 @@ import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
 import { localeOf, localePath, switchLocale, ui } from '../i18n/translate';
 import { ANALYTICS_DOMAINS, ANALYTICS_SCRIPT, ANALYTICS_WEBSITE_ID } from '../lib/analytics-config';
 import { inlineJson } from '../lib/inline-json';
+import { markdownPath } from '../lib/markdown-path';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 import type { StructuredData } from '../lib/structured-data-types';
 import SiteFooter from './SiteFooter.astro';
@@ -37,6 +38,9 @@ const fallbackUrl = isHome ? new URL('/', Astro.site).href : pageUrl(DEFAULT_LOC
 /** Every indexed page has its own preview image; other pages share the home page's. */
 const image = new URL(shareImagePath(noindex ? `/${locale}` : Astro.url.pathname), Astro.site).href;
 const imageAlt = noindex ? 'Paymap' : title;
+
+/** Content pages are also written as Markdown; the contribution forms are tools, not content. */
+const hasMarkdown = !noindex && !/\/contribute(\/|$)/.test(Astro.url.pathname);
 ---
 
 <!doctype html>
@@ -58,6 +62,7 @@ const imageAlt = noindex ? 'Paymap' : title;
         </>
       )
     }
+    {hasMarkdown && <link rel="alternate" type="text/markdown" href={markdownPath(Astro.url.pathname)} />}
     <meta name="theme-color" content="#0e6b66" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />

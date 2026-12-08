@@ -44,7 +44,7 @@ const rules = view.methods.map((_, index) => `.picker:has(#method-${index}:check
   </div>
 
   {view.methods.map((method, index) => (
-    <div class="panel" data-panel={index}>
+    <div class="panel" data-panel={index} data-heading={label(method.key, method.name)}>
       <div class="list">
         <div class="row head">
           <span>{t.count(method.named.length)}{method.rows.length > method.named.length && ` + ${method.rows.length - method.named.length} *`}</span>
