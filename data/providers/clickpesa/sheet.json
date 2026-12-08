@@ -1,0 +1,10 @@
+{
+  "slug": "clickpesa",
+  "name": "ClickPesa",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://clickpesa.com",
+  "headquarters": {"value": "TZ", "source": "payment-gateway"},
+  "summary": "Payment gateway based in Tanzania. It collects by mobile money, card, QR code and CRDB bank channels and pays out to mobile money and banks, with fees published by amount band."
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "qr"},
+      {"kind": "bank_transfer"},
+      {"kind": "direct_debit"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing page is titled for Tanzania and states fees in TZS. It calls Mixx by Yas by its former name, Tigo Pesa. The QR code is TanQR (Lipa Namba), the bank transfer is CRDB BillPay (SimBanking, Internet Banking, Wakala, branch) and the direct debit is CRDB. The page names no bank other than CRDB.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "unionpay"}
+    ],
+    "currencies": ["USD"],
+    "note": "The pricing page names Mastercard, Visa and UnionPay with no currency; USD comes from the card payment reference, which accepts USD only. American Express is named in the documentation, not on this page.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "unionpay"}
+    ],
+    "currencies": ["USD"],
+    "note": "The card API overview names no country. The card payment reference accepts USD only, and the page says card data goes through a hosted Mastercard checkout. The pricing page does not name American Express.",
+    "source": "docs-card-api"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "ezypesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The page lists payment and payout methods together and gives no currency. EzyPesa (operated by Zantel) appears on this page only: it is absent from the pricing page and from the documentation.",
+    "source": "payment-gateway"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The documentation introduction names the four wallets for USSD push collection and shows requests in TZS. It names no country; the company's pages and licence name Tanzania only. It calls Mixx by Yas Mixx By Yas, not by its former name.",
+    "source": "docs-introduction"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The documentation introduction names four wallets for mobile payouts and the banks NMB, CRDB and GTBank in Tanzania. The pricing page names only M-Pesa, Airtel Money and Mixx by Yas for mobile money payouts; the mobile payout page says recipients always receive TZS.",
+    "source": "docs-introduction"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "qr"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing page names three wallets for mobile money payouts; HaloPesa is not on this page. The QR code is Lipa Namba and TanQR, and the bank payouts go over ACH or TISS to any bank in Tanzania, with no bank named.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "Payouts to bank accounts in Tanzania, paid from a TZS or USD balance and received in TZS. The page names no bank; the list of supported banks comes from the API.",
+    "source": "docs-bank-payout"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "qr"}
+    ],
+    "currencies": ["TZS"],
+    "note": "TanQR and Lipa Namba, powered by TIPS: the customer pays from any mobile money wallet or bank connected to TIPS, without a named wallet. The page states no currency.",
+    "source": "docs-tanqr"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "direct_debit"}
+    ],
+    "currencies": ["TZS"],
+    "note": "Scheduled debits from a CRDB account after the customer approves a mandate in the CRDB SIM-Banking app. The page states no currency and names no other bank.",
+    "source": "docs-crdb-direct-debit"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "BillPay control numbers are paid by the four wallets and by CRDB (SIM Banking, Internet Banking, Wakala). The page calls the channels Tanzanian and states no currency.",
+    "source": "docs-bill-pay"
+  }
+]
