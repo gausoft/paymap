@@ -1,0 +1,15 @@
+[
+  {
+    "country": "CM",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The documentation says: \"MTN Mobile Money and Orange Money only. There are no short-term plans to add other networks.\" No card or other way to pay is listed. Payouts go to MTN MoMo, Orange Money, a bank account or another Fapshi account.",
+    "source": "docs-getting-started"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "country": "CM",
+    "destination": "mobile_money",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "MTN MoMo and Orange Money withdrawals are \"instantaneous\", any time, with no waiting period. The time collected money takes to reach the merchant's balance is not published: the terms say the payout schedule is shown on the merchant's dashboard and may be changed.",
+    "source": "site-faq"
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 2,
+    "unit": "business_days",
+    "note": "Bank payout requests are processed within 1 to 2 working days, depending on the bank and its location. The FAQ says \"a maximum of two working days\".",
+    "source": "site-wallet"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "not_found_in": [
+    {
+      "regulator": "dgtcfm",
+      "country": "CM",
+      "checked_at": "2026-12-08",
+      "source": "treasury-register"
+    }
+  ]
+}

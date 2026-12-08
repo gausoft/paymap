@@ -1,0 +1,80 @@
+{
+  "treasury-register": {
+    "url": "https://dgtcfm.cm/en/approved-payment-institutions/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Approved payment institutions page of the Cameroonian Treasury: it names only Orange Money Cameroun and Mobile Money Corporation, and refers to the approval conditions set by the COBAC. The COBAC lists could not be reached on 2026-12-08, so no check against them was made."
+  },
+  "site-about": {
+    "url": "https://www.fapshi.com/en/newsroom/information",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "About page: a Cameroonian payment solutions provider with registration number RC/LBE/2021/B/0343, headquartered in Buea and in the US; it names no licence and no partner bank."
+  },
+  "site-pricing": {
+    "url": "https://www.fapshi.com/en/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page: 3% per successful collection, 0% on withdrawals, 2.2% on wallet or service top-ups, and a custom package for businesses that collected over 100 million FCFA. It lists \"Regulatory license\" among its security and compliance items without naming one."
+  },
+  "site-faq": {
+    "url": "https://www.fapshi.com/en/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "FAQ: top-ups, transfers between Fapshi accounts, withdrawal times and limits, the documents of the activation request, and starting without a registered business."
+  },
+  "site-terms": {
+    "url": "https://www.fapshi.com/en/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Terms: settlement funds are \"held in a deposit account at Fapshi pending Payouts\"; the payout schedule is shown on the dashboard and may be changed; a reserve may be placed on payouts; prohibited business categories."
+  },
+  "site-wallet": {
+    "url": "https://www.fapshi.com/en/products/wallet",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Wallet page: MTN MoMo and Orange Money withdrawals are instant; bank payouts take 1 to 2 working days."
+  },
+  "site-bulk-payments": {
+    "url": "https://www.fapshi.com/en/products/bulk-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Bulk payments page: money sent to several accounts at once, for salaries and similar payments."
+  },
+  "site-sdks": {
+    "url": "https://www.fapshi.com/en/developers/libraries-and-sdks",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Libraries page: Node.js, PHP and Python SDKs."
+  },
+  "site-plugins": {
+    "url": "https://www.fapshi.com/en/developers/plugins",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Plugins page: WooCommerce and GiveWP."
+  },
+  "docs-getting-started": {
+    "url": "https://docs.fapshi.com/en/api-reference/getting-started.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Getting started: Cameroon, XAF, \"MTN Mobile Money and Orange Money only\", amount limits per API transaction, no payment aggregators."
+  },
+  "docs-activate": {
+    "url": "https://docs.fapshi.com/en/guides/getting-started/activate-account.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Account activation: required before testing the API, usually within 48 hours; only Cameroonian identity documents are accepted."
+  },
+  "docs-webhook": {
+    "url": "https://docs.fapshi.com/en/api-reference/endpoint/webhook.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhooks: a static shared secret header, not a signature; one request per event and no automatic retry."
+  },
+  "docs-llms": {
+    "url": "https://docs.fapshi.com/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Documentation index for machines: allowlisted server addresses for creating transactions, separate balances per service, no idempotency keys, no refund API."
+  }
+}
