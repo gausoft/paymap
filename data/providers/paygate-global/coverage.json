@@ -12,49 +12,5 @@
     "currencies": ["XOF"],
     "note": "The pages name the networks Flooz and T-Money (the terms write TMoney); they are shown here under the brands Moov Money and Mixx by Yas of the reference list, a match the pages do not state. The home page says Togo is open to all accounts and that cards are activated on request; the terms still describe Visa as being integrated. No page names a currency; XOF is the currency of Togo. The home page also offers refunds and transfers to a mobile money account by API without naming countries or networks.",
     "source": "site-home"
-  },
-  {
-    "country": "BJ",
-    "collection": true,
-    "methods": [
-      {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money", "brand": "celtiis-cash"},
-      {"kind": "wallet", "brand": "coris-money"},
-      {"kind": "card", "brand": "visa"},
-      {"kind": "card", "brand": "mastercard"}
-    ],
-    "currencies": ["XOF"],
-    "note": "The pages say MTN, Moov, Celtiis and Coris; the matches with the brands shown are not stated. This country is flagged new and activated on request, after the account is validated. The FAQ says cards are accepted everywhere. No page names a currency; XOF is the currency of Benin.",
-    "source": "site-home"
-  },
-  {
-    "country": "CI",
-    "collection": true,
-    "methods": [
-      {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "wallet", "brand": "wave"},
-      {"kind": "card", "brand": "visa"},
-      {"kind": "card", "brand": "mastercard"}
-    ],
-    "currencies": ["XOF"],
-    "note": "The pages say MTN, Moov, Orange Money and Wave; the matches with the brands shown are not stated. This country is flagged new and activated on request, after the account is validated. The FAQ says cards are accepted everywhere. No page names a currency; XOF is the currency of Cote d'Ivoire.",
-    "source": "site-home"
-  },
-  {
-    "country": "SN",
-    "collection": true,
-    "methods": [
-      {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "wallet", "brand": "wave"},
-      {"kind": "mobile_money", "brand": "free-money"},
-      {"kind": "card", "brand": "visa"},
-      {"kind": "card", "brand": "mastercard"}
-    ],
-    "currencies": ["XOF"],
-    "note": "The pages say Orange Money, Wave and Free; the page writes Free only, and its match with the brand Free Money is not stated. This country is flagged new and activated on request, after the account is validated. The FAQ says cards are accepted everywhere. No page names a currency; XOF is the currency of Senegal.",
-    "source": "site-home"
   }
 ]

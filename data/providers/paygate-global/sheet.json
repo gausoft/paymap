@@ -6,5 +6,5 @@
   "families": ["aggregator"],
   "website": "https://paygateglobal.com",
   "headquarters": {"value": "TG", "source": "site-home"},
-  "summary": "Payment gateway based in Lome. Collects mobile money in Togo, Benin, Cote d'Ivoire and Senegal, and Visa and Mastercard cards, with one API. Rates are published."
+  "summary": "Payment gateway based in Lome. Collects mobile money in Togo (Flooz and T-Money) and Visa and Mastercard cards, with one API. Rates are published."
 }
