@@ -41,5 +41,7 @@
   {"brand": "nita", "variant": "wordmark", "file": "logos/brands/nita-wordmark.png", "url": "https://www.nitatransfert.com/assets/img/nita-logo-officiel.png", "observed_at": "2026-12-08"},
   {"brand": "telebirr", "variant": "mark", "file": "logos/brands/telebirr-mark.webp", "url": "https://telebirr.ethiotelecom.et/wp-content/uploads/2025/10/telebirr_icon_fintok.webp", "observed_at": "2026-12-08"},
   {"brand": "tnm", "variant": "mark", "file": "logos/brands/tnm-mark.svg", "url": "https://www.tnm.co.mw/_nuxt/img/tnm-logo-1.0dd9a10.svg", "observed_at": "2026-12-08"},
-  {"brand": "tnm-mpamba", "variant": "mark", "file": "logos/brands/tnm-mpamba-mark.svg", "url": "https://www.tnmmpamba.co.mw/img/Mpamba-Logo-2.22297a9f.svg", "observed_at": "2026-12-08"}
+  {"brand": "tnm-mpamba", "variant": "mark", "file": "logos/brands/tnm-mpamba-mark.svg", "url": "https://www.tnmmpamba.co.mw/img/Mpamba-Logo-2.22297a9f.svg", "observed_at": "2026-12-08"},
+  {"brand": "payflex", "variant": "mark", "file": "logos/brands/payflex-mark.png", "url": "https://payflex.co.za/wp-content/uploads/2024/12/cropped-FAVICON-2-02-200x200-1-192x192.png", "observed_at": "2026-12-08"},
+  {"brand": "happy-pay", "variant": "wordmark", "file": "logos/brands/happy-pay-wordmark.svg", "url": "https://www.happypay.co.za/logos/happypay.svg", "observed_at": "2026-12-08"}
 ]

@@ -1,0 +1,81 @@
+[
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Online payments: payment links, invoices, a payment page, an online store gateway and an API. Cards issued outside South Africa are accepted and paid in rand. Bank transfer (EFT) is offered for invoices. Diners Club cards are not accepted.",
+    "source": "site-online-payments"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Online store gateway: all Visa and Mastercard debit and credit cards, and local and international Amex cards, are accepted. SASSA and virtual cards are accepted; Diners Club, fleet, RCS and petrol cards are not. Payments are in rand only.",
+    "source": "help-gateway"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "wallet", "brand": "samsung-pay"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Card machines: tap, chip or swipe on debit and credit cards, with Amex and SASSA cards welcome. The page names no other card network; Samsung Pay is named on this page only. Yoco's 2025 withdrawal from the American Express clearing house is recorded under licences.",
+    "source": "site-card-machines"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Through Apple Pay and Google Pay the help centre says Visa, Mastercard and Amex are supported; no special activation is described.",
+    "source": "help-apple-google-pay"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "payflex"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Buy now, pay later at the online checkout, in two, three or four interest-free instalments, for eligible merchants only; Yoco decides eligibility.",
+    "source": "help-payflex"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "happy-pay"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Buy now, pay later at the online checkout, in two instalments, for eligible merchants only; Yoco decides eligibility.",
+    "source": "help-happy-pay"
+  },
+  {
+    "country": "ZA",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["ZAR"],
+    "note": "Companies registered outside South Africa are not onboarded, and the services are intended for use in South Africa only.",
+    "source": "legal-main-terms"
+  }
+]

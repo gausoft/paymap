@@ -49,5 +49,8 @@
   {"id": "afrigo", "name": "Afrigo", "kind": "card_scheme", "countries": ["NG"]},
   {"id": "gh-link", "name": "gh-link", "kind": "card_scheme", "countries": ["GH"]},
   {"id": "azampesa", "name": "AzamPesa", "kind": "wallet", "countries": ["TZ"]},
-  {"id": "unionpay", "name": "UnionPay", "kind": "card_scheme", "countries": ["TZ"]}
+  {"id": "unionpay", "name": "UnionPay", "kind": "card_scheme", "countries": ["TZ"]},
+  {"id": "samsung-pay", "name": "Samsung Pay", "kind": "wallet", "countries": ["ZA"]},
+  {"id": "payflex", "name": "Payflex", "kind": "wallet", "countries": ["ZA"]},
+  {"id": "happy-pay", "name": "Happy Pay", "kind": "wallet", "countries": ["ZA"]}
 ]

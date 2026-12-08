@@ -1,0 +1,31 @@
+{
+  "licences": [
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "other",
+      "holder": "Yoco Technologies (Pty) Limited",
+      "source": "sarb-designation-2021",
+      "note": "Designated as a clearing system participant under section 6(3)(a) of the National Payment System Act, Government Gazette no. 45649 of 2021-12-17, notice 1622. The notice says Yoco is registered with PASA as a third party payment provider and system operator, and sets conditions, among them membership of Mastercard and/or Visa and sponsorship and mentorship agreements with Absa, then the settlement bank."
+    },
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "other",
+      "holder": "Yoco Technologies (Pty) Limited",
+      "source": "sarb-designation-2025",
+      "note": "Variation of the designation, Government Gazette no. 52227 of 2025-03-07, notice 5961: Citibank N.A., South Africa Branch becomes the settlement bank in place of Absa. At Yoco's request American Express and Diners Club are removed from the designation, because Yoco no longer takes part in their clearing houses."
+    },
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "payment_service_provider",
+      "holder": "Yoco Technologies (Pty) Ltd",
+      "source": "sarb-tppp-list",
+      "note": "Listed as a third party payment provider, on two lines, under two sponsor banks (Absa and Nedbank). The list gives the registration number 2013/203377/07, while Yoco publishes 2013/119212/07 in its privacy policy; both are kept. The service columns of the list could not be matched with certainty to their headings."
+    }
+  ],
+  "not_found_in": [
+    {"regulator": "sarb", "country": "ZA", "checked_at": "2026-12-08", "source": "sarb-so-list"}
+  ]
+}

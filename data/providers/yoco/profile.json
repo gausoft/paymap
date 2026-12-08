@@ -1,0 +1,61 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-index"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-testing",
+      "note": "Test keys are available immediately in the Yoco app, so a Yoco account is needed; none was created."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["iOS", "Android"],
+      "source": "docs-sdks",
+      "note": "The payment SDKs drive a Yoco card machine from a point-of-sale app; access is limited to approved partners."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "status_page": {"value": "https://status.yoco.com/", "source": "help-home"},
+    "docs_url": "https://developer.yoco.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "help-signup-online",
+      "note": "Sign-up can take as little as five minutes; the profile is verified before the first payment. The duration of the verification is not published."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["ZA"],
+      "source": "legal-main-terms"
+    },
+    "documents": {
+      "value": [
+        "Identity document: South African ID card, ID book or passport, or a passport with a work permit or visa for foreign nationals",
+        "Live selfie taken with a phone or device camera",
+        "Email address and South African mobile number not linked to another Yoco profile",
+        "South African bank account in the name of the right account holder",
+        "Bank confirmation letter under 3 months old, only if the bank account cannot be verified automatically"
+      ],
+      "source": "help-verification",
+      "note": "Who is verified depends on the business type: for a private company, the applicant, every other director and every owner of 25% or more."
+    }
+  },
+  "operations": {
+    "transaction_limits": {
+      "value": [
+        {
+          "country": "ZA",
+          "minimum": {"amount": 2, "currency": "ZAR"}
+        }
+      ],
+      "source": "docs-testing",
+      "note": "Minimum for a payment through the Checkout API."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Wix", "Shopify"],
+      "source": "docs-plugins"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-index"}
+  ]
+}
