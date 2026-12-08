@@ -23,5 +23,8 @@
   {"brand": "verve", "variant": "wordmark", "file": "logos/brands/verve-wordmark.svg", "url": "https://myverveworld.com/build-assets/Verve-logo-dark.Dz4FhTOB_Zenuao.svg", "observed_at": "2026-11-27"},
   {"brand": "visa", "variant": "wordmark", "file": "logos/brands/visa-wordmark.png", "url": "https://cdn.visa.com/v2/assets/images/logos/visa/blue/logo.png", "observed_at": "2026-11-19"},
   {"brand": "wave", "variant": "mark", "file": "logos/brands/wave-mark.png", "url": "https://www.wave.com/img/favicon.png", "observed_at": "2026-11-19"},
-  {"brand": "zamtel-kwacha", "variant": "mark", "file": "logos/brands/zamtel-kwacha-mark.png", "url": "https://www.zamtel.zm/images/footer-logo.png", "observed_at": "2026-11-19"}
+  {"brand": "zamtel-kwacha", "variant": "mark", "file": "logos/brands/zamtel-kwacha-mark.png", "url": "https://www.zamtel.zm/images/footer-logo.png", "observed_at": "2026-11-19"},
+  {"brand": "coris-money", "variant": "mark", "file": "logos/brands/coris-money-mark.svg", "url": "https://coris.money/wp-content/uploads/2022/06/Coris-Money-Logo.svg", "observed_at": "2026-12-08"},
+  {"brand": "sankmoney", "variant": "mark", "file": "logos/brands/sankmoney-mark.png", "url": "https://sankmoney.com/android-icon-192x192.png", "observed_at": "2026-12-08"},
+  {"brand": "ligdicash", "variant": "wordmark", "file": "logos/brands/ligdicash-wordmark.png", "url": "https://ligdicash.com/logo.png", "observed_at": "2026-12-08"}
 ]
