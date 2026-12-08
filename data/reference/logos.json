@@ -108,5 +108,6 @@
   {"provider": "monniz", "variant": "mark", "file": "logos/monniz-mark.png", "url": "https://monniz.shop/business/apple-touch-icon.png", "observed_at": "2026-12-06"},
   {"provider": "nomba", "variant": "mark", "file": "logos/nomba-mark.png", "url": "https://nomba.com/apple-touch-icon.png", "observed_at": "2026-12-08"},
   {"provider": "azampay", "variant": "mark", "file": "logos/azampay-mark.png", "url": "https://azampay.com/favicon.ico", "observed_at": "2026-12-08"},
-  {"provider": "azampay", "variant": "wordmark", "file": "logos/azampay-wordmark.png", "url": "https://developerdocs.azampay.co.tz/logo.png", "observed_at": "2026-12-08"}
+  {"provider": "azampay", "variant": "wordmark", "file": "logos/azampay-wordmark.png", "url": "https://developerdocs.azampay.co.tz/logo.png", "observed_at": "2026-12-08"},
+  {"provider": "pesapal", "variant": "mark", "file": "logos/pesapal-mark.png", "url": "https://twitter.com/PesaPal", "observed_at": "2026-12-08"}
 ]
