@@ -1,0 +1,62 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "plan": "Customer pays operator fees",
+    "note": "The pricing page names no country, gives no grid by operator and does not say whether tax is included. It says the terms of service allow fees to vary by volume and method, and offers volume discounts from TZS 100 million a month.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "plan": "Merchant absorbs fees",
+    "note": "The pricing page names no country, gives no grid by operator and does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.5,
+    "vat_included": false,
+    "note": "The pricing page names no country and gives no grid by card type. It says \"plus VAT\" and does not give the VAT rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "wallet", "brand": "azampesa"},
+    "direction": "payout",
+    "fixed": {"amount": 0, "currency": "TZS"},
+    "note": "Free for a payout from AzamPesa to AzamPesa, within the AzamPay network.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 200, "currency": "TZS"},
+    "note": "The page says \"disbursement to other networks\", per transaction, without naming the networks or saying whether banks are included.",
+    "source": "pricing"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "plan": "Merchant absorbs fees",
+    "note": "Rwanda price list, marked live. It has no row for the customer-pays-operator-fees model and does not say whether tax is included.",
+    "source": "site-rwanda"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 200, "currency": "RWF"},
+    "note": "The page says \"disbursement to other networks\", per transaction, marked live, without naming the networks.",
+    "source": "site-rwanda"
+  }
+]

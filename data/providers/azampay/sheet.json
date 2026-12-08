@@ -1,0 +1,10 @@
+{
+  "slug": "azampay",
+  "name": "AzamPay",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://azampay.com",
+  "headquarters": {"value": "TZ", "source": "home"},
+  "summary": "Payment aggregator based in Tanzania, also open in Rwanda. One integration collects by mobile money, card and bank transfer and pays out to mobile money and banks."
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "destination": "any",
+    "min": 0,
+    "max": 0,
+    "unit": "days",
+    "note": "The pricing page says same-day settlements are available, without saying where the money goes, in which country, or whether this is the default.",
+    "source": "pricing"
+  },
+  {
+    "conditional": true,
+    "destination": "any",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The payment link page promises that mobile money payments are received the moment a buyer pays. It names no country.",
+    "source": "site-lipia-link"
+  }
+]

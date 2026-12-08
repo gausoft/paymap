@@ -1,0 +1,34 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-authentication"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-authentication",
+      "note": "Sandbox credentials come from a sandbox portal where a developer registers; production credentials are given after the business KYC is submitted from that portal. The sign-up was not tried."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://developerdocs.azampay.co.tz/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-authentication",
+      "note": "The account starts in the sandbox portal; the KYC documents, the delay and whether individuals are accepted are not published."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "home",
+      "note": "The home page speaks of payouts made from the same balance as collections; no page says where the balance is held or how a withdrawal works."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "WHMCS"],
+      "source": "site-integrations"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-tanzania-mobile-money"},
+    {"kind": "bulk_payout", "source": "site-disbursement"}
+  ]
+}

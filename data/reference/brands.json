@@ -47,5 +47,7 @@
   {"id": "nita", "name": "Nita", "kind": "mobile_money", "countries": ["NE"], "former_names": ["MyNita"]},
   {"id": "e-money", "name": "E-Money", "kind": "mobile_money", "countries": ["SN"]},
   {"id": "afrigo", "name": "Afrigo", "kind": "card_scheme", "countries": ["NG"]},
-  {"id": "gh-link", "name": "gh-link", "kind": "card_scheme", "countries": ["GH"]}
+  {"id": "gh-link", "name": "gh-link", "kind": "card_scheme", "countries": ["GH"]},
+  {"id": "azampesa", "name": "AzamPesa", "kind": "wallet", "countries": ["TZ"]},
+  {"id": "unionpay", "name": "UnionPay", "kind": "card_scheme", "countries": ["TZ"]}
 ]
