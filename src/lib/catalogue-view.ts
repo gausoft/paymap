@@ -171,10 +171,26 @@ export class CatalogueView {
     return mark;
   }
 
+  /** "27 verified providers", or "02 of 27 verified providers" while a filter is on. */
+  private renderCount(count: number): void {
+    const line = this.root.querySelector<HTMLElement>('[data-catalogue-count]');
+    if (!line) return;
+
+    const total = Number(line.dataset['total']);
+    const number = document.createElement('strong');
+    number.textContent = String(count).padStart(2, '0');
+    const shown = count === total;
+    const label = this.plurals.select(total) === 'one' ? line.dataset['one'] : line.dataset['other'];
+
+    line.replaceChildren(number, shown ? ` ${label}` : ` ${line.dataset['of']} ${String(total).padStart(2, '0')} ${label}`);
+  }
+
   private renderFooter(count: number): void {
     const status = this.find<HTMLElement>('[data-catalogue-status]');
     const template = this.plurals.select(count) === 'one' ? status.dataset['one'] : status.dataset['other'];
     status.textContent = (template ?? '').replace('{count}', String(count));
+
+    this.renderCount(count);
 
     this.find<HTMLElement>('[data-catalogue-more]').hidden = count <= this.limit;
 

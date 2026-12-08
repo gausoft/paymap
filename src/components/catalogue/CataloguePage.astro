@@ -45,6 +45,8 @@ const methodData = heroData(site, {
   kinds: t.methods,
   providerHref: (slug) => localePath(locale, `/providers/${slug}`),
 });
+const pad = (n: number): string => String(n).padStart(2, '0');
+const plural = (n: number): string => new Intl.PluralRules(locale).select(n);
 const absolute = (path: string): string => new URL(localePath(locale, path), Astro.site).href;
 const structuredData = [
   breadcrumbData([{ name: t.home, url: absolute('/') }, { name: t.heading, url: absolute('/providers') }]),
@@ -66,6 +68,13 @@ const offers: CatalogueOffers = {
       <span class="label">{t.eyebrow}</span>
       <h1>{t.heading}</h1>
       <p>{t.intro}</p>
+      {
+        entries.length > 0 && (
+          <p class="count" data-catalogue-count data-total={entries.length} data-one={t.counter.one} data-other={t.counter.other} data-of={t.counter.of}>
+            <strong>{pad(entries.length)}</strong> {plural(entries.length) === 'one' ? t.counter.one : t.counter.other}
+          </p>
+        )
+      }
     </header>
 
     {
@@ -188,6 +197,8 @@ const offers: CatalogueOffers = {
   }
   .intro .label { font-weight: 400; line-height: 1.45; }
   .intro h1 { font-size: var(--text-6xl); line-height: 1.02; letter-spacing: -0.025em; }
+  .intro .count { display: flex; align-items: baseline; gap: var(--space-2); font-size: var(--text-base); font-variant-numeric: tabular-nums; }
+  .intro .count strong { font-size: var(--text-3xl); line-height: 1; letter-spacing: 0.02em; color: var(--ink); }
   .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
 
   .tools { display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: calc(-1 * var(--space-4)); }

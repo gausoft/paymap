@@ -31,6 +31,7 @@ export interface CatalogueStrings {
   readonly methods: Readonly<Record<MethodKind, string>>;
   readonly more: string;
   /** Read out by screen readers after each change; `{count}` is replaced in the browser, by the plural rule of the locale. */
+  readonly counter: { readonly one: string; readonly other: string; readonly of: string };
   readonly found: { readonly one: string; readonly other: string };
   readonly countries: (count: number) => string;
   readonly licensed: (regulator: string) => string;
