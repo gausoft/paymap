@@ -19,7 +19,7 @@ function record(fees: object[]) {
   return providerSchema.parse(
     provider({
       sources: { pricing: SOURCE },
-      coverage: [{ country: 'CI', collection: true, methods: [WAVE, CARD], currencies: ['XOF'], source: 'pricing' }],
+      coverage: [{ country: 'CI', collection: true, methods: [WAVE, { kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'pricing' }],
       fees,
     }),
   );

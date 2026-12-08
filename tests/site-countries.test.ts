@@ -10,7 +10,7 @@ function coveringProvider(slug: string, countries: string[]) {
     provider({
       slug,
       sources: { evidence: SOURCE },
-      coverage: countries.map((country) => ({ country, methods: [{ kind: 'card' }], currencies: ['XOF'], source: 'evidence' })),
+      coverage: countries.map((country) => ({ country, methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' })),
     }),
   );
 }

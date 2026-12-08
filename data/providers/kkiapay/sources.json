@@ -55,5 +55,11 @@
     "url": "https://kkiapay.me/faq/",
     "kind": "official_page",
     "observed_at": "2026-12-02"
+  },
+  "pricing-en": {
+    "url": "https://kkiapay.me/pricing/?lang=en",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "English version of the pricing page; the Senegal block names the mobile money networks."
   }
 }

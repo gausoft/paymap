@@ -4,10 +4,14 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "card", "brand": "afrigo"},
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-ng"
   },
   {
@@ -15,11 +19,16 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "gh-link"},
       {"kind": "bank_transfer"},
-      {"kind": "mobile_money"}
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
     ],
     "currencies": ["GHS"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-gh"
   },
   {
@@ -27,10 +36,12 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-ke"
   },
   {
@@ -38,9 +49,11 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["MWK"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-mw"
   },
   {
@@ -48,10 +61,13 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["RWF"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-rw"
   },
   {
@@ -59,11 +75,13 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
       {"kind": "bank_transfer"},
       {"kind": "wallet"}
     ],
     "currencies": ["ZAR"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-za"
   },
   {
@@ -71,10 +89,15 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["TZS"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-tz"
   },
   {
@@ -82,10 +105,13 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["UGX"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-ug"
   },
   {
@@ -93,12 +119,14 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-zm"
   },
   {
@@ -106,10 +134,13 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-cm"
   },
   {
@@ -117,11 +148,15 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-ci"
   },
   {
@@ -129,10 +164,13 @@
     "collection": true,
     "payout": true,
     "methods": [
-      {"kind": "card"},
-      {"kind": "mobile_money"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
+    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
     "source": "pricing-sn"
   },
   {
@@ -152,8 +190,7 @@
     "country": "CI",
     "payout": true,
     "methods": [
-      {"kind": "bank_transfer"},
-      {"kind": "mobile_money"}
+      {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF"],
     "note": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section.",

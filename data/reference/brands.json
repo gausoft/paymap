@@ -38,5 +38,14 @@
   {"id": "mobi-cash", "name": "Mobi Cash", "kind": "mobile_money", "group": "Mobi Cash", "countries": ["ML"]},
   {"id": "tnm-mpamba", "name": "TNM Mpamba", "kind": "mobile_money", "group": "TNM Malawi", "countries": ["MW"]},
   {"id": "e-mola", "name": "e-Mola", "kind": "mobile_money", "group": "Movitel", "countries": ["MZ"]},
-  {"id": "express-union", "name": "Express Union Mobile", "kind": "mobile_money", "group": "Express Union", "countries": ["CM"]}
+  {"id": "express-union", "name": "Express Union Mobile", "kind": "mobile_money", "group": "Express Union", "countries": ["CM"]},
+  {"id": "ligdicash", "name": "LigdiCash", "kind": "mobile_money", "countries": ["BF", "NE"]},
+  {"id": "sankmoney", "name": "SankMoney", "kind": "mobile_money", "countries": ["BF"]},
+  {"id": "amanata", "name": "Amanata", "kind": "mobile_money", "countries": ["NE"]},
+  {"id": "amana", "name": "Amana", "kind": "mobile_money", "countries": ["NE"]},
+  {"id": "zamani-cash", "name": "Zamani Cash", "kind": "mobile_money", "countries": ["NE"]},
+  {"id": "nita", "name": "Nita", "kind": "mobile_money", "countries": ["NE"], "former_names": ["MyNita"]},
+  {"id": "e-money", "name": "E-Money", "kind": "mobile_money", "countries": ["SN"]},
+  {"id": "afrigo", "name": "Afrigo", "kind": "card_scheme", "countries": ["NG"]},
+  {"id": "gh-link", "name": "gh-link", "kind": "card_scheme", "countries": ["GH"]}
 ]

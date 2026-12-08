@@ -7,10 +7,11 @@
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -20,11 +21,13 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "wizall-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "expresso"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. The unbranded mobile money entry stands for: Free Money, Expresso.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -33,10 +36,11 @@
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -46,10 +50,11 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "coris-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -58,10 +63,11 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -69,11 +75,12 @@
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. The unbranded mobile money entry stands for: T-Money.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -82,10 +89,11 @@
     "methods": [
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -93,10 +101,11 @@
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -105,10 +114,11 @@
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -117,10 +127,11 @@
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["NGN"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -130,10 +141,11 @@
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "vodafone-cash"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["GHS"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
@@ -141,18 +153,17 @@
     "collection": true,
     "methods": [
       {"kind": "mobile_money", "brand": "mpesa"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["KES"],
-    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries.",
+    "note": "The page names no currency per country; the country's own currency is assumed. The home page (https://nyole.com/, observed 2026-11-28) lists the currencies XOF, XAF, GHS, KES, NGN and USD without mapping them to countries. Visa and MasterCard are named on the home page (observed 2026-12-08), not country by country.",
     "source": "countries"
   },
   {
     "country": "CI",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XOF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -160,9 +171,7 @@
   {
     "country": "SN",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XOF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -171,18 +180,18 @@
     "country": "BJ",
     "payout": true,
     "methods": [
-      {"kind": "mobile_money"}
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
+    "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation. Only Benin is tied to named networks there (the fee table: MTN MoMo, Moov Money, Celtiis Cash); the other countries are not mapped to networks. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
   },
   {
     "country": "BF",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XOF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -190,9 +199,7 @@
   {
     "country": "ML",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XOF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -200,9 +207,7 @@
   {
     "country": "TG",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XOF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -210,9 +215,7 @@
   {
     "country": "CM",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XAF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -220,9 +223,7 @@
   {
     "country": "GA",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XAF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -230,9 +231,7 @@
   {
     "country": "CG",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["XAF"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -240,9 +239,7 @@
   {
     "country": "NG",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["NGN"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -250,9 +247,7 @@
   {
     "country": "GH",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["GHS"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"
@@ -260,9 +255,7 @@
   {
     "country": "KE",
     "payout": true,
-    "methods": [
-      {"kind": "mobile_money"}
-    ],
+    "methods": [],
     "currencies": ["KES"],
     "note": "Payout to a mobile money account, in the 24 countries listed by the payouts documentation; the networks are not mapped per country there. The currency is assumed to be the country's own (the balance is held per currency, no mapping stated). Documentation written for accounts opened before 2026-10-17.",
     "source": "docs-payouts"

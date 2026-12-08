@@ -10,7 +10,8 @@
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "wallet", "brand": "djamo"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": "Wave, Orange Money, MTN MoMo, Moov Money, Djamo and Visa or Mastercard cards, as listed on the pricing page. The terms list other networks (Free Money, T-Money, Flooz, Airtel Money) without a country.",

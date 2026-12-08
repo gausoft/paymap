@@ -7,7 +7,8 @@
     "methods": [
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": "Maxit (Sonatel) is also listed for Senegal in the integration guide; it is not in the brand list of this directory. The integration guide of March 2026 says the test environment answered for this country; other countries are activated on request.",
@@ -23,7 +24,8 @@
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "mtn-momo"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": "The integration guide of March 2026 says the test environment answered for this country; other countries are activated on request.",
@@ -38,7 +40,8 @@
       {"kind": "wallet", "brand": "wave"},
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": "Mobicash is also listed; it is not in the brand list of this directory. Card was seen working in a test; Listed in the integration guide but not shown to work in the test environment of March 2026; countries are activated on request.",

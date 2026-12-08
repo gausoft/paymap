@@ -3,7 +3,6 @@
     "country": "BJ",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -14,7 +13,6 @@
     "country": "TG",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -25,7 +23,6 @@
     "country": "CI",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -36,18 +33,19 @@
     "country": "SN",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "source": "pricing"
+    "note": "The page names Mixx by Yas by its former name, Free Money.",
+    "source": "pricing-en"
   },
   {
     "country": "NE",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -58,7 +56,6 @@
     "country": "BF",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],

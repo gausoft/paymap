@@ -120,11 +120,12 @@
     "country": "NG",
     "collection": true,
     "methods": [
-      {"kind": "mobile_money"},
-      {"kind": "card"}
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"}
     ],
     "currencies": ["NGN"],
-    "note": "Gateways listed: Paystack. The page names no network.",
+    "note": "Gateways listed: Paystack. The page names no mobile money network for this country.",
     "source": "pricing"
   },
   {

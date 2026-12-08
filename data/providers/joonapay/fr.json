@@ -2,9 +2,7 @@
   "Abidjan business finance platform. One API collects mobile money in 11 countries and pays out in 12, with refunds on mobile money, bulk payouts and e-commerce plugins; cards and international transfers are on quote. It says its BCEAO licence application is in preparation.": "Plateforme de gestion financière pour entreprises, basée à Abidjan. Une API encaisse le mobile money dans 11 pays et verse dans 12, avec remboursements sur mobile money, versements en masse et extensions e-commerce ; les cartes et les virements internationaux sont sur devis. Elle indique que son dossier d’agrément BCEAO est en préparation.",
   "Payout only on the coverage table; no rate shown.": "Versement seulement dans le tableau de couverture ; aucun taux affiché.",
   "The currency guide lists two entries for this country, one in Congolese francs and one in US dollars.": "Le guide des devises liste deux entrées pour ce pays, l’une en francs congolais et l’autre en dollars américains.",
-  "Also Amana, Nita and Zamani, networks without their own brand entry in the directory.": "Aussi Amana, Nita et Zamani, des réseaux sans fiche de marque dans l’annuaire.",
   "The catalogue lists the old code SLL; amounts are in current leones (SLE).": "Le catalogue liste l’ancien code SLL ; les montants sont en leones actuels (SLE).",
-  "Free Money, a network without its own brand entry in the directory.": "Free Money, un réseau sans fiche de marque dans l’annuaire.",
   "Collection and payout are open, with the rate shown as on request. The network named T-Money on the site is shown here under its current brand, Mixx by Yas.": "La collecte et le versement sont ouverts, avec un taux affiché « sur demande ». Le réseau nommé T-Money sur le site est affiché ici sous sa marque actuelle, Mixx by Yas.",
   "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call.": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel.",
   "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly.": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois.",
@@ -26,5 +24,7 @@
   "Tax identifier": "Identifiant fiscal",
   "Proof of address": "Justificatif d’adresse",
   "Identity document of the representative": "Pièce d’identité du représentant",
-  "A sufficient payout balance for the country": "Un solde de versement suffisant pour le pays concerné"
+  "A sufficient payout balance for the country": "Un solde de versement suffisant pour le pays concerné",
+  "Amana, Nita and Zamani are listed in addition.": "Amana, Nita et Zamani sont aussi indiqués.",
+  "The page names this network Free Money, now Mixx by Yas.": "La page nomme ce réseau Free Money, aujourd’hui Mixx by Yas."
 }

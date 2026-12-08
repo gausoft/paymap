@@ -25,5 +25,6 @@
   "Mobile money help article: local settlements within 24 hours.": "Article d’aide sur le mobile money : reversements locaux sous 24 heures.",
   "Settlement help article. A manual transfer to the bank account is also possible at any time.": "Article d’aide sur les reversements. Un virement manuel vers le compte bancaire reste possible à tout moment.",
   "Test and live modes are switched from the dashboard settings.": "Le passage entre mode test et mode réel se fait dans les réglages du tableau de bord.",
-  "Linked as API Status from the pricing page.": "Liée sous le nom « API Status » depuis la page des tarifs."
+  "Linked as API Status from the pricing page.": "Liée sous le nom « API Status » depuis la page des tarifs.",
+  "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
 }
