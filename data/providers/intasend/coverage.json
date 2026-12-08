@@ -1,0 +1,78 @@
+[
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["KES"],
+    "note": "Collection: M-Pesa, Airtel Money and PesaLink transfers. Payout: M-Pesa, Airtel Money, bank accounts, PayBill and Till numbers. The home page FAQ says IntaSend does not process card payments and the pricing page says card payments are not supported, while the developer documentation lists cards. The pricing page says payouts go to Kenyan clients only, while the testing guide lists a cross-border payout provider.",
+    "source": "site-coverage"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "bank_transfer"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"}
+    ],
+    "currencies": ["KES"],
+    "note": "The documentation also lists cards and agent deposits, and payouts by RTGS, EFT, airtime and KPLC. No card network is named, so no card line is given. It says the checkout takes cards, Apple Pay and Google Pay in KES, USD, EUR and GBP. The home page FAQ and the pricing page say card payments are not supported.",
+    "source": "docs-countries"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": "The developer documentation names MTN and Airtel for Uganda too.",
+    "source": "site-coverage"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The page names Tigo Pesa (Mixx by Yas). The developer documentation names Vodacom, Airtel, Tigo/Yas and Halotel; that these are the same networks under other names is not confirmed.",
+    "source": "site-coverage"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": "The developer documentation names MTN and Airtel for Rwanda too.",
+    "source": "site-coverage"
+  },
+  {
+    "country": "CD",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "The page lists the brands without saying whether they apply to collection, payout or both. The developer documentation has no line for DR Congo.",
+    "source": "site-coverage"
+  }
+]
