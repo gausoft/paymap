@@ -1,0 +1,74 @@
+{
+  "bot-nps-report-2025": {
+    "url": "https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2026060211494565.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Bank of Tanzania National Payment Systems Annual Report 2025, Annex O (page 70): list of non-bank payment system providers, line 5 \"Azampay Tanzania Limited\". The list gives no licence number, category or date."
+  },
+  "home": {
+    "url": "https://azampay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page and FAQ: footer address \"Dar es Salaam, Tanzania\", payment methods named, and the payout and settlement wording."
+  },
+  "pricing": {
+    "url": "https://azampay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page, with no country and no date, amounts in TZS on the payout line: mobile money 1.0% or 3.0%, cards 3.5% plus VAT, payout TZS 200, no set-up or monthly fee, same-day settlement available."
+  },
+  "site-tanzania-mobile-money": {
+    "url": "https://azampay.com/tanzania-mobile-money-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Tanzania page: M-Pesa, Tigo Pesa and Airtel Money, same-day mobile money refunds."
+  },
+  "site-disbursement": {
+    "url": "https://azampay.com/products/disbursement",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Disbursement page: bulk payouts by CSV to NMB, CRDB, NBC and more, and to M-Pesa, Tigo Pesa, Airtel Money and HaloPesa, in Tanzania and Rwanda."
+  },
+  "site-checkout": {
+    "url": "https://azampay.com/products/checkout",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Hosted checkout page: mobile money, cards (Visa, Mastercard, American Express, UnionPay) and bank transfers. It names no country."
+  },
+  "site-lipia-link": {
+    "url": "https://azampay.com/products/lipia-link",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Payment link product page: promises instant settlement of mobile money payments."
+  },
+  "site-integrations": {
+    "url": "https://azampay.com/products/integrations",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Integrations page: ready-made WooCommerce and WHMCS plugins and a REST API with sandbox testing."
+  },
+  "site-rwanda": {
+    "url": "https://azampay.com/rwanda-mobile-money-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Rwanda page: MTN Mobile Money live; Airtel Money, cards and bank transfer payouts coming soon; its own price list (3.0% and RWF 200)."
+  },
+  "docs-tanzania-api": {
+    "url": "https://developerdocs.azampay.co.tz/tanzania/v1/schema.json",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "OpenAPI reference for Tanzania: collection providers Airtel, Tigo, Halopesa, Azampesa and Mpesa; payout providers Airtel, Azampesa and Tigo; bank collection with CRDB and NMB. It has no card route."
+  },
+  "docs-rwanda-api": {
+    "url": "https://developerdocs.azampay.co.tz/rwanda/v1/schema.json",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "OpenAPI reference for Rwanda (sandbox), amounts in RWF: collection with MTN, Airtel, GTBank and Equity; payout to MTN, Airtel and twelve banks and institutions."
+  },
+  "docs-authentication": {
+    "url": "https://developerdocs.azampay.co.tz/authentication",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Authentication guide: sandbox credentials come from the sandbox portal; production credentials are given after the business KYC is submitted from that portal."
+  }
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "azampesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The reference calls Mixx by Yas by its former name, Tigo. Bank transfers name CRDB and NMB only, with a one-time code the customer generates. The reference does not state a currency; the pricing page uses TZS.",
+    "source": "docs-tanzania-api"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "azampesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The reference lists only these three networks for payouts; HaloPesa and M-Pesa are absent from that list, and banks are not mentioned. It calls Mixx by Yas by its former name, Tigo.",
+    "source": "docs-tanzania-api"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The page covers Tanzania and Rwanda together and names banks NMB, CRDB and NBC \"and more\". It calls Mixx by Yas by its former name, Tigo Pesa, and does not list AzamPesa.",
+    "source": "site-disbursement"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["TZS"],
+    "note": "This page names three operators; the home page and the API reference also name AzamPesa and HaloPesa. It calls Mixx by Yas by its former name, Tigo Pesa.",
+    "source": "site-tanzania-mobile-money"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "azampesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The home page names no country and also names Halotel, the operator of HaloPesa, and cards without naming a card network. It calls Mixx by Yas by its former name, Tigo Pesa.",
+    "source": "home"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing page names no country and states TZS only on the payout line. The API reference for Tanzania has no card route, so how cards are taken is not documented.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "unionpay"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The checkout page names no country; the pricing page names only Visa and Mastercard. The API reference for Tanzania has no card route.",
+    "source": "site-checkout"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["RWF"],
+    "note": "Sandbox reference: production hosts are given once an account is open. Banks named for collection are GTBank and Equity. The Rwanda page of the site says Airtel Money is coming soon.",
+    "source": "docs-rwanda-api"
+  },
+  {
+    "country": "RW",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["RWF"],
+    "note": "Sandbox reference. Bank payouts name twelve banks and institutions, among them Bank of Kigali, Equity and I&M. The Rwanda page of the site says bank transfer payouts are coming soon.",
+    "source": "docs-rwanda-api"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["RWF"],
+    "note": "The page marks MTN Mobile Money as live. Airtel Money, cards and bank transfer payouts are marked coming soon. It does not name the networks of its payout price.",
+    "source": "site-rwanda"
+  }
+]
