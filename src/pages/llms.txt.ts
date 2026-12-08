@@ -22,7 +22,7 @@ export const GET: APIRoute = ({ site }) => {
     '',
     `> ${home.description}`,
     '',
-    'Open directory of payment providers in Africa. Each value on a provider sheet links to the public page it was taken from, with the date it was observed. Only reviewed providers are published. Every page also exists in French under /fr.',
+    'Open directory of payment providers in Africa. Each value on a provider sheet links to the public page it was taken from, with the date it was observed. Only reviewed providers are published. Every page also exists in French under /fr. Add .md to the address of a content page to read it as Markdown, for example /en.md.',
     '',
     '## Directory',
     '',

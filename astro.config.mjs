@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
 import { localizedNotFound } from './scripts/localized-not-found.mjs';
+import { markdownPages } from './scripts/markdown-pages';
 import { dataRoot as currentDataRoot, loadSite } from './src/lib/site-data';
 import { lastmodByUrl } from './src/lib/sitemap-lastmod';
 
@@ -43,6 +44,7 @@ export default defineConfig({
       i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
     }),
     localizedNotFound(),
+    markdownPages(),
   ],
   fonts: [
     {
