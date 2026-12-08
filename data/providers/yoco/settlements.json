@@ -1,0 +1,32 @@
+[
+  {
+    "country": "ZA",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 2,
+    "unit": "business_days",
+    "note": "Standard payout, the default: transactions are reconciled at midnight and reach the bank account 1 to 2 business days after payout, depending on the bank. Sundays and public holidays delay it. A weekly payout, by 8am on a chosen day, is also offered. A minimum balance of 10 ZAR is needed to be paid out.",
+    "source": "help-payouts"
+  },
+  {
+    "country": "ZA",
+    "destination": "bank_account",
+    "min": 1,
+    "max": 1,
+    "unit": "days",
+    "note": "Fast payout: in the bank account by 8am the next day, seven days a week, including Sundays and public holidays. Free on the Pro plan; a fee applies on the other plans.",
+    "source": "help-payouts"
+  },
+  {
+    "conditional": true,
+    "country": "ZA",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Instant payout, available every day of the year: the requested amount is paid immediately. It is not available at once to some new businesses and unlocks over time.",
+    "source": "help-payouts"
+  }
+]

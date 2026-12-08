@@ -1,0 +1,146 @@
+{
+  "site-pricing": {
+    "url": "https://www.yoco.com/za/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page: plans Core (0 ZAR a month) and Pro (499 ZAR a month) per location, in-person and online card rates by monthly card sales, and payout fees. All rates exclude VAT. A Wayback Machine copy of 2026-12-03 shows the same main rates."
+  },
+  "site-terminal-pricing": {
+    "url": "https://www.yoco.com/za/card-machines/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Card machine pricing page: in-person local card rates by monthly sales (Core and Pro) that differ from the pricing page. The page says its rates were checked in August 2026."
+  },
+  "site-card-machines": {
+    "url": "https://www.yoco.com/za/card-machines/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Card machine page: debit and credit cards, Apple Pay, Google Pay and Samsung Pay, with Amex and SASSA cards welcome. The card networks other than Amex are not named."
+  },
+  "site-online-payments": {
+    "url": "https://www.yoco.com/za/online-payments/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Online payments page: Visa, Mastercard and American Express cards, including cards issued outside South Africa, Apple Pay and Google Pay; invoices can also be paid by EFT; Diners Club cards are not accepted; paid in rand."
+  },
+  "help-plans": {
+    "url": "https://support.yoco.help/en/articles/270145-all-about-yoco-plans-and-fees",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article, marked as updated this week: three plans, Core, Plus (249 ZAR a month per location, starting at 2.10% for local in-person cards) and Pro. The pricing page lists only Core and Pro."
+  },
+  "help-payouts": {
+    "url": "https://support.yoco.help/en/articles/109595-yoco-payouts",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article on payouts: standard (1 to 2 business days), weekly, fast (by 8am the next day) and instant payouts to a bank account; minimum balance of 10 ZAR."
+  },
+  "help-signup-online": {
+    "url": "https://support.yoco.help/en/articles/884286-how-to-sign-up-with-yoco-online-only",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article: sign-up can take as little as five minutes; a once-off, non-refundable signup fee of 199 ZAR applies to merchants who do not use a Yoco card machine."
+  },
+  "help-verification": {
+    "url": "https://support.yoco.help/en/articles/291759-verification-requirements-by-business-type",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article of 2026-11-06: what every business type needs to verify (identity, South African mobile number, South African bank account) and who is verified for each business type."
+  },
+  "help-apple-google-pay": {
+    "url": "https://support.yoco.help/en/articles/110322-apple-pay-google-pay",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article: Visa, Mastercard and Amex through Apple Pay and Google Pay; same fees as all online payments."
+  },
+  "help-gateway": {
+    "url": "https://support.yoco.help/en/articles/109553-how-to-integrate-yoco-with-your-online-store",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article on the online store gateway: accepted and refused cards, and payments in South African rand only."
+  },
+  "help-payflex": {
+    "url": "https://support.yoco.help/en/articles/716444-adding-payflex-to-your-online-store",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article: Payflex as an online checkout option for eligible merchants, in two, three or four interest-free instalments; fees charged on top of the online payment fees."
+  },
+  "help-happy-pay": {
+    "url": "https://support.yoco.help/en/articles/743086-adding-happy-pay-to-your-online-store",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre article: Happy Pay as an online checkout option for eligible merchants, in two instalments; fees charged on top of the online payment fees."
+  },
+  "help-home": {
+    "url": "https://support.yoco.help/en/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Help centre home page, which links to the Yoco status page."
+  },
+  "docs-index": {
+    "url": "https://developer.yoco.com/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Index of the developer documentation: Checkout API, REST API with OAuth 2.0, webhooks, refunds, plugins, payment SDKs for iOS and Android, and an MCP server."
+  },
+  "docs-testing": {
+    "url": "https://developer.yoco.com/docs/checkout-api/testing.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Checkout API testing: test keys are available immediately in the Yoco app, live keys stay locked until a domain is verified, and payments under 2.00 ZAR are not accepted."
+  },
+  "docs-webhooks": {
+    "url": "https://developer.yoco.com/docs/api/webhooks/verifying-events.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhook events carry a signature and a timestamp in the request headers; the examples check an HMAC SHA-256 signature."
+  },
+  "docs-plugins": {
+    "url": "https://developer.yoco.com/plugins.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Plugins for WooCommerce, Wix and Shopify."
+  },
+  "docs-sdks": {
+    "url": "https://developer.yoco.com/sdks.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payment SDKs for native iOS and Android apps; access is limited to approved partners."
+  },
+  "legal-main-terms": {
+    "url": "https://a.storyblok.com/f/111633/x/5a9f3cd9a5/yoco-main-t-cs-oct-2026.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Main terms and conditions, October 2026, articles 4.1 and 4.2: open to South African individuals, businesses registered and operating in South Africa and foreign nationals allowed to work or trade there; companies registered outside South Africa are not onboarded and the services are intended for South Africa only."
+  },
+  "legal-privacy": {
+    "url": "https://a.storyblok.com/f/111633/x/2bedb6901b/privacy-policy-october-2026-pdf.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Privacy policy, October 2026: Yoco Technologies Pty Ltd, registration number 2013/119212/07, 20 Kloof Street, Gardens, Cape Town."
+  },
+  "sarb-designation-2021": {
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202112/45649gon1622.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Government Gazette no. 45649 of 2021-12-17, notice 1622: designation of Yoco Technologies (Pty) Limited as a clearing system participant under section 6(3)(a) of the National Payment System Act, with conditions."
+  },
+  "sarb-designation-2025": {
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202503/52227gon5961.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Government Gazette no. 52227 of 2025-03-07, notice 5961: variation of the designation. Citibank N.A., South Africa Branch replaces Absa as settlement bank, and American Express and Diners Club are removed at Yoco's request because it no longer takes part in their clearing houses."
+  },
+  "sarb-tppp-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-tppp-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "South African Reserve Bank public list of third party payment providers, October 2026 (dated 2026-10-13): Yoco Technologies (Pty) Ltd appears on two lines, under two sponsor banks. The registration number on the list differs from the one Yoco publishes."
+  },
+  "sarb-so-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-so-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "South African Reserve Bank public list of system operators, October 2026 (dated 2026-10-13): the name Yoco does not appear in the text."
+  }
+}
