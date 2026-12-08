@@ -12,5 +12,6 @@
   {"id": "bou", "name": "Bank of Uganda", "countries": ["UG"], "website": "https://www.bou.or.ug"},
   {"id": "bot", "name": "Bank of Tanzania", "countries": ["TZ"], "website": "https://www.bot.go.tz"},
   {"id": "bcrg", "name": "Central Bank of the Republic of Guinea", "countries": ["GN"], "website": "https://www.bcrg-guinee.org"},
-  {"id": "bcc", "name": "Central Bank of the Congo", "countries": ["CD"], "website": "https://www.bcc.cd"}
+  {"id": "bcc", "name": "Central Bank of the Congo", "countries": ["CD"], "website": "https://www.bcc.cd"},
+  {"id": "dgtcfm", "name": "Directorate General of the Treasury, Financial and Monetary Cooperation (Cameroon)", "countries": ["CM"], "website": "https://dgtcfm.cm"}
 ]

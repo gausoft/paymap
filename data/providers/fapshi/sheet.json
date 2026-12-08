@@ -1,0 +1,14 @@
+{
+  "slug": "fapshi",
+  "name": "Fapshi",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://fapshi.com",
+  "headquarters": {
+    "value": "CM",
+    "source": "site-about",
+    "note": "The page says the company is \"headquartered in Buea - Cameroon, and in the US\" and gives the registration number RC/LBE/2021/B/0343. The terms and the footer name the publisher \"Fapshi, Inc.\"; no page gives its state or country of incorporation or a postal address. A press profile (We Are Tech, published 2026-04-22, https://www.wearetech.africa/fr/fils/tech-stars/avec-fapshi-le-camerounais-joachim-ukaegbu-centralise-les-paiements-des-entreprises) says the company was founded in 2022, while the registration number carries 2021. Its anti-money-laundering policy (https://www.fapshi.com/en/aml-policy) is that of \"Fapshi, Inc. and its subsidiaries and affiliates\" and cites American rules: the OFAC SDN list, \"applicable BSA regulations and FINRA rules\". Pages read on 2026-12-08."
+  },
+  "summary": "Payment platform for Cameroon: collects by MTN MoMo and Orange Money only, with one published flat fee, a test environment and SDKs. Not found in the Treasury list of approved payment institutions on 2026-12-08."
+}
