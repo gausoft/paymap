@@ -1,0 +1,119 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-coverage"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-mode",
+      "note": "Sandbox keys and test numbers are available from sign-up and move no real money; the live application needs the company verification. Not tried."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 of the raw body, in the Signature header."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "PHP"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "docs-pricing"},
+    "docs_url": "https://pay.genuka.com/fr/docs"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "home",
+      "note": "Company verification is required before live collection."
+    },
+    "documents": {
+      "value": [
+        "Business registration",
+        "Tax ID",
+        "Company statutes",
+        "Board minutes",
+        "Non-bankruptcy certificate",
+        "Proof of address: utility bill, rent receipt, residence certificate or location plan",
+        "Identity document: national ID, passport or nationality certificate"
+      ],
+      "source": "docs-kyc",
+      "note": "The dashboard shows which documents are required for the entity type."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-payouts",
+      "note": "The payouts page shows a balance and a settlement account per environment, and the documentation says payouts are debited from it. The home page says funds never pass through Genuka Pay and are held by approved payment providers. No page names a partner bank or institution."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "country": "CM",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "GA",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "TD",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "CG",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "CF",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "GQ",
+          "minimum": {"amount": 100, "currency": "XAF"},
+          "maximum": {"amount": 500000, "currency": "XAF"}
+        },
+        {
+          "country": "CI",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        },
+        {
+          "country": "SN",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        },
+        {
+          "country": "BF",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        },
+        {
+          "country": "TG",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        },
+        {
+          "country": "ML",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        },
+        {
+          "country": "BJ",
+          "minimum": {"amount": 100, "currency": "XOF"},
+          "maximum": {"amount": 500000, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-coverage",
+      "note": "Limit of each payment in live mode, in the currency of the country: 100 minimum, and a maximum of 100,000 at level 1 (verified e-mail) or 500,000 at levels 2 and 3 (identity or company validated); the maximum shown is the higher one. Monthly caps are 300,000, 1,500,000 and 10,000,000 by level."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "subscriptions-page",
+      "note": "Subscription billing: the payer approves each invoice by mobile money, nothing is debited automatically."
+    }
+  }
+}

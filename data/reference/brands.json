@@ -72,5 +72,6 @@
   {"id": "mylo", "name": "Mylo", "kind": "wallet", "countries": ["EG"]},
   {"id": "cib", "name": "CIB", "kind": "card_scheme", "group": "SATIM", "countries": ["DZ"]},
   {"id": "edahabia", "name": "Edahabia", "kind": "card_scheme", "group": "Algérie Poste", "countries": ["DZ"]},
-  {"id": "free-money", "name": "Free Money", "kind": "mobile_money", "countries": ["SN"]}
+  {"id": "free-money", "name": "Free Money", "kind": "mobile_money", "countries": ["SN"]},
+  {"id": "muni-dinero", "name": "Muni Dinero", "kind": "mobile_money", "countries": ["GQ"]}
 ]
