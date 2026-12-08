@@ -1,0 +1,39 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-introduction"},
+    "sandbox": {
+      "value": "none",
+      "source": "docs-sandbox",
+      "note": "The company says it provides no sandbox: every API call, including from its API explorer, runs in production and moves real funds. The API is closed until the KYC is approved."
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://docs.clickpesa.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-onboarding",
+      "note": "The guide says registered businesses (individuals and organisations) in Tanzania can open an account, that sign-up takes under 3 minutes, and that the option \"not registered / individual\" is no longer offered. Before the KYC is approved, the account is limited to 100,000 TZS in total and has no API access. A non-refundable KYC search fee of 25,000 TZS is listed on the pricing page."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-withdraws",
+      "note": "The account holds a balance in TZS and in USD, withdrawn to a settlement bank account."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-plugins"
+    },
+    "payout_requirements": {
+      "value": [
+        "A whitelisted server IP address: payout calls through the API are denied without one"
+      ],
+      "source": "docs-whitelist-ip"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "payment-gateway"}
+  ]
+}

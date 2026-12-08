@@ -1,0 +1,98 @@
+{
+  "bot-nps-report-2025": {
+    "url": "https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2026060211494565.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Bank of Tanzania National Payment Systems Annual Report 2025, Annex O: list of non-bank payment system providers, line 16 \"DLT CP Tanzania Company Limited, T/A Clickpesa\". The list gives no licence number, category or date."
+  },
+  "bot-nps-report-2023": {
+    "url": "https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2024082116493467.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Bank of Tanzania National Payment System Annual Report for 2023: DLT CP Tanzania Company Limited is named among the payment service providers newly licensed in 2023 and in the list of non-bank providers."
+  },
+  "payment-gateway": {
+    "url": "https://clickpesa.com/payment-gateway/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Payment Gateway page, titled for Tanzania: footer address in Dar es Salaam and licence statement, payment and payout methods named (Airtel Money, HaloPesa, M-Pesa, Mixx by Yas, EzyPesa, cards), bulk payouts and self-initiated settlement."
+  },
+  "security": {
+    "url": "https://clickpesa.com/security/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Security page: the licence statement naming the Bank of Tanzania and the number NBPSL No. 0000-31, as the company declares it."
+  },
+  "pricing": {
+    "url": "https://clickpesa.com/payment-gateway/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page, titled for Tanzania, observed 08/12/2026: fees by amount band in TZS for mobile money collection and payout, percentages for BillPay, CRDB, TanQR and cards, bank payout fees and activation fees."
+  },
+  "docs-introduction": {
+    "url": "https://docs.clickpesa.com/home/introduction.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Documentation introduction: no sandbox, mobile money wallets for collection and payout, banks NMB, CRDB and GTBank named for payouts in Tanzania, example requests in TZS."
+  },
+  "docs-card-api": {
+    "url": "https://docs.clickpesa.com/payment-api/card-payment-api/card-payment-api-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Card API overview: Visa, MasterCard, American Express and UnionPay, through a hosted Mastercard checkout; the company says it does not collect or store card data. The currency comes from the initiate card payment reference of the same documentation (https://docs.clickpesa.com/api-reference/collection/card-payment/initiate-card-payment.md), which accepts USD only."
+  },
+  "docs-tanqr": {
+    "url": "https://docs.clickpesa.com/tan-qr/tan-qr-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "TanQR and Lipa Namba overview: collection powered by TIPS, payments said to be instant."
+  },
+  "docs-crdb-direct-debit": {
+    "url": "https://docs.clickpesa.com/crdb-direct-debit/crdb-direct-debit-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "CRDB Direct Debit overview: scheduled collections from a customer's CRDB account after the customer approves a mandate in the CRDB SIM-Banking app."
+  },
+  "docs-bill-pay": {
+    "url": "https://docs.clickpesa.com/bill-pay/bill-pay-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "BillPay overview: control numbers paid by mobile money (Mixx By Yas, Airtel Money, Halopesa, M-Pesa) and by CRDB SIM Banking, Internet Banking and Wakala; payments said to be instant."
+  },
+  "docs-bank-payout": {
+    "url": "https://docs.clickpesa.com/payout-api/bank-payout-api/bank-payout-api-overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Bank Payout API overview: payouts to bank accounts in Tanzania, paid from TZS or USD, received in TZS, over ACH up to 20,000,000 TZS and RTGS above."
+  },
+  "docs-withdraws": {
+    "url": "https://docs.clickpesa.com/dashboard/account/withdraws.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Withdrawal guide: the TZS or USD balance is withdrawn to a settlement bank account, by ACH or RTGS."
+  },
+  "docs-onboarding": {
+    "url": "https://docs.clickpesa.com/home/onboarding.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Onboarding guide: registered businesses in Tanzania, free sign-up, KYC with the BRELA registry, and the limits before KYC approval."
+  },
+  "docs-sandbox": {
+    "url": "https://docs.clickpesa.com/home/sandbox-and-testing-environment.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Sandbox page: the company provides no sandbox, and every API call moves real funds."
+  },
+  "docs-whitelist-ip": {
+    "url": "https://docs.clickpesa.com/home/whitelisted-ip-address.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Whitelist IP guide: payout calls are denied without a whitelisted server address."
+  },
+  "docs-plugins": {
+    "url": "https://docs.clickpesa.com/sdk-plugins/plugins-and-extensions.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Plugins page: one official plugin (WooCommerce); the Laravel, Python and Node.js packages are community-built and unsupported."
+  }
+}

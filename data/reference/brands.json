@@ -52,5 +52,6 @@
   {"id": "unionpay", "name": "UnionPay", "kind": "card_scheme", "countries": ["TZ"]},
   {"id": "samsung-pay", "name": "Samsung Pay", "kind": "wallet", "countries": ["ZA"]},
   {"id": "payflex", "name": "Payflex", "kind": "wallet", "countries": ["ZA"]},
-  {"id": "happy-pay", "name": "Happy Pay", "kind": "wallet", "countries": ["ZA"]}
+  {"id": "happy-pay", "name": "Happy Pay", "kind": "wallet", "countries": ["ZA"]},
+  {"id": "ezypesa", "name": "EzyPesa", "kind": "mobile_money", "group": "Zantel", "countries": ["TZ"]}
 ]

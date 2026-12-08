@@ -1,0 +1,2726 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 899, "currency": "TZS"}
+    },
+    "fixed": {"amount": 54, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 900, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 92, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 124, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4399, "currency": "TZS"}
+    },
+    "fixed": {"amount": 380, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4400, "currency": "TZS"},
+      "to": {"amount": 8999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 580, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 9000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 920, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1150, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1572, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 95999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2136, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 96000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3240, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3660, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4080, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4340, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4820, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6146, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000000, "currency": "TZS"},
+      "to": {"amount": 1999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7210, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000000, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7960, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 899, "currency": "TZS"}
+    },
+    "fixed": {"amount": 54, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 900, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 92, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 124, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4399, "currency": "TZS"}
+    },
+    "fixed": {"amount": 380, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4400, "currency": "TZS"},
+      "to": {"amount": 8999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 580, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 9000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 920, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1150, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1572, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 95999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2136, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 96000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3240, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3660, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4080, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4340, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4820, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6146, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000000, "currency": "TZS"},
+      "to": {"amount": 1999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7210, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000000, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7960, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 899, "currency": "TZS"}
+    },
+    "fixed": {"amount": 54, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 900, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 92, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 124, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4399, "currency": "TZS"}
+    },
+    "fixed": {"amount": 380, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4400, "currency": "TZS"},
+      "to": {"amount": 8999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 580, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 9000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 920, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1150, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1572, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 95999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2136, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 96000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3240, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3660, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4080, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4340, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4820, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5230, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6146, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000000, "currency": "TZS"},
+      "to": {"amount": 1999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7210, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000000, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7960, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 899, "currency": "TZS"}
+    },
+    "fixed": {"amount": 64, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 900, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 102, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 134, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 270, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4399, "currency": "TZS"}
+    },
+    "fixed": {"amount": 424, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 4400, "currency": "TZS"},
+      "to": {"amount": 4999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 560, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 5000, "currency": "TZS"},
+      "to": {"amount": 5999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 640, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 6000, "currency": "TZS"},
+      "to": {"amount": 6999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 740, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 7000, "currency": "TZS"},
+      "to": {"amount": 7999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 840, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 8000, "currency": "TZS"},
+      "to": {"amount": 8999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 940, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 9000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1140, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1550, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2072, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 95999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3096, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 96000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5240, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4598, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge. As published, this band costs less than the band below it (5,240 TZS for 96,000 to 199,999); the figures are copied without correction.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7500, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 10000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 10500, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000000, "currency": "TZS"},
+      "to": {"amount": 1399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 12000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1400000, "currency": "TZS"},
+      "to": {"amount": 1999999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 13000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2000000, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 15000, "currency": "TZS"},
+    "payer": "customer",
+    "plan": "USSD push",
+    "note": "Paid by the customer on top of the operator's own charge, and shown to the customer at checkout. The page, titled for Tanzania, does not say whether tax is included. The grouping of M-Pesa, Airtel Money and HaloPesa in one table, and of Mixx by Yas in the other, is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "BillPay",
+    "note": "Paid by the business. The page gives one band from 500 to 5,000,000 TZS and does not say whether tax is included. Which wallet takes which rate is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "BillPay",
+    "note": "Paid by the business. The page gives one band from 500 to 5,000,000 TZS and does not say whether tax is included. Which wallet takes which rate is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "percent": 2,
+    "payer": "merchant",
+    "plan": "BillPay",
+    "note": "Paid by the business. The page gives one band from 500 to 5,000,000 TZS and does not say whether tax is included. Which wallet takes which rate is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "percent": 2.5,
+    "payer": "merchant",
+    "plan": "BillPay",
+    "note": "Paid by the business. The page gives one band from 500 to 5,000,000 TZS and does not say whether tax is included. Which wallet takes which rate is read from the page layout.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000, "currency": "TZS"},
+      "to": {"amount": 100000000, "currency": "TZS"}
+    },
+    "percent": 1,
+    "payer": "merchant",
+    "plan": "CRDB BillPay",
+    "note": "Paid by the business, for CRDB SimBanking, Internet Banking, Wakala and branch payments. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "direct_debit"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 0, "currency": "TZS"},
+      "to": {"amount": 100000000, "currency": "TZS"}
+    },
+    "percent": 2,
+    "payer": "merchant",
+    "plan": "CRDB direct debit",
+    "note": "Paid by the business, for scheduled collections from a CRDB account after the customer approves a mandate. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 2,
+    "payer": "merchant",
+    "plan": "TanQR and Lipa Namba",
+    "note": "Paid by the merchant. The page gives no amount band and does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4.85,
+    "payer": "customer",
+    "note": "Paid by the customer. One rate for Mastercard, Visa and UnionPay with no currency, no amount band and no statement on tax; the card reference accepts USD only.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4.85,
+    "payer": "customer",
+    "note": "Paid by the customer. One rate for Mastercard, Visa and UnionPay with no currency, no amount band and no statement on tax; the card reference accepts USD only.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "unionpay"},
+    "direction": "collection",
+    "percent": 4.85,
+    "payer": "customer",
+    "note": "Paid by the customer. One rate for Mastercard, Visa and UnionPay with no currency, no amount band and no statement on tax; the card reference accepts USD only.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100, "currency": "TZS"},
+      "to": {"amount": 999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 52, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 72, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 104, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 116, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 168, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 5000, "currency": "TZS"},
+      "to": {"amount": 6999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 234, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 7000, "currency": "TZS"},
+      "to": {"amount": 7999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 360, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 8000, "currency": "TZS"},
+      "to": {"amount": 9999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 430, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 10000, "currency": "TZS"},
+      "to": {"amount": 14999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 642, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 15000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 680, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 29999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 700, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 30000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 980, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1038, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 99999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1460, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1868, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2220, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3180, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3764, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4672, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 699999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5712, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 700000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6560, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 899999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7800, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 900000, "currency": "TZS"},
+      "to": {"amount": 1000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 8508, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000001, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9346, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000001, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9890, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100, "currency": "TZS"},
+      "to": {"amount": 999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 52, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 72, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 104, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 116, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 168, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 5000, "currency": "TZS"},
+      "to": {"amount": 6999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 234, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 7000, "currency": "TZS"},
+      "to": {"amount": 7999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 360, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 8000, "currency": "TZS"},
+      "to": {"amount": 9999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 430, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 10000, "currency": "TZS"},
+      "to": {"amount": 14999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 642, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 15000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 680, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 29999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 700, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 30000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 980, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1038, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 99999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1460, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1868, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2220, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3180, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3764, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4672, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 699999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5712, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 700000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6560, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 899999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7800, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 900000, "currency": "TZS"},
+      "to": {"amount": 1000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 8508, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000001, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9346, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000001, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9890, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100, "currency": "TZS"},
+      "to": {"amount": 999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 52, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 72, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 104, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 116, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 168, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 5000, "currency": "TZS"},
+      "to": {"amount": 6999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 234, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 7000, "currency": "TZS"},
+      "to": {"amount": 7999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 360, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 8000, "currency": "TZS"},
+      "to": {"amount": 9999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 430, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 10000, "currency": "TZS"},
+      "to": {"amount": 14999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 642, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 15000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 680, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 29999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 700, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 30000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 980, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1038, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 99999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1460, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1868, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2220, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3180, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3764, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4672, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 699999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5712, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 700000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6560, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 899999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7800, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 900000, "currency": "TZS"},
+      "to": {"amount": 1000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 8508, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000001, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9346, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000001, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9890, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Mobile money payout",
+    "note": "The business chooses to add the fee to the amount sent or to deduct it from the amount received. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100, "currency": "TZS"},
+      "to": {"amount": 999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 52, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000, "currency": "TZS"},
+      "to": {"amount": 1999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 72, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 2000, "currency": "TZS"},
+      "to": {"amount": 2999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 104, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000, "currency": "TZS"},
+      "to": {"amount": 3999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 116, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 4000, "currency": "TZS"},
+      "to": {"amount": 4999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 168, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 5000, "currency": "TZS"},
+      "to": {"amount": 6999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 234, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 7000, "currency": "TZS"},
+      "to": {"amount": 7999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 360, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 8000, "currency": "TZS"},
+      "to": {"amount": 9999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 430, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 10000, "currency": "TZS"},
+      "to": {"amount": 14999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 642, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 15000, "currency": "TZS"},
+      "to": {"amount": 19999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 680, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 20000, "currency": "TZS"},
+      "to": {"amount": 29999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 700, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 30000, "currency": "TZS"},
+      "to": {"amount": 39999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 980, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 40000, "currency": "TZS"},
+      "to": {"amount": 49999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1038, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 50000, "currency": "TZS"},
+      "to": {"amount": 99999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1460, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 100000, "currency": "TZS"},
+      "to": {"amount": 199999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 1868, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 200000, "currency": "TZS"},
+      "to": {"amount": 299999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2220, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 300000, "currency": "TZS"},
+      "to": {"amount": 399999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3180, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 400000, "currency": "TZS"},
+      "to": {"amount": 499999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 3764, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 500000, "currency": "TZS"},
+      "to": {"amount": 599999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 4672, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 600000, "currency": "TZS"},
+      "to": {"amount": 699999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 5712, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 700000, "currency": "TZS"},
+      "to": {"amount": 799999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 6560, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 800000, "currency": "TZS"},
+      "to": {"amount": 899999, "currency": "TZS"}
+    },
+    "fixed": {"amount": 7800, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 900000, "currency": "TZS"},
+      "to": {"amount": 1000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 8508, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 1000001, "currency": "TZS"},
+      "to": {"amount": 3000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9346, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 3000001, "currency": "TZS"},
+      "to": {"amount": 5000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 9890, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Lipa Namba and TanQR payout",
+    "note": "Same table as mobile money payouts, copied identically on the page. The business chooses to add the fee or to deduct it. The page does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 0, "currency": "TZS"},
+      "to": {"amount": 20000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 2360, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Bank ACH",
+    "note": "The page says the payout goes to any bank in Tanzania. The business chooses to add the fee or to deduct it. It does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 0, "currency": "TZS"},
+      "to": {"amount": 1000000000, "currency": "TZS"}
+    },
+    "fixed": {"amount": 11800, "currency": "TZS"},
+    "payer": "configurable",
+    "plan": "Bank TISS in TZS",
+    "note": "The page says the payout goes to any bank in Tanzania. The business chooses to add the fee or to deduct it. It does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "band": {
+      "from": {"amount": 0, "currency": "USD"},
+      "to": {"amount": 1000000, "currency": "USD"}
+    },
+    "fixed": {"amount": 7.5, "currency": "USD"},
+    "payer": "configurable",
+    "plan": "Bank TISS in USD",
+    "note": "The page says the payout goes to any bank in Tanzania. The business chooses to add the fee or to deduct it. It does not say whether tax is included.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "setup",
+    "fixed": {"amount": 250000, "currency": "TZS"},
+    "plan": "Channel activation",
+    "note": "One-off activation fee for the channel. The pricing page lists it among its solutions; the documentation adds that it cannot be paid before the KYC is approved.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "setup",
+    "fixed": {"amount": 250000, "currency": "TZS"},
+    "plan": "Channel activation",
+    "note": "One-off activation fee for the channel. The pricing page lists it among its solutions; the documentation adds that it cannot be paid before the KYC is approved.",
+    "source": "pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card"},
+    "direction": "setup",
+    "fixed": {"amount": 250000, "currency": "TZS"},
+    "plan": "Channel activation",
+    "note": "One-off activation fee for the channel. The pricing page lists it among its solutions; the documentation adds that it cannot be paid before the KYC is approved.",
+    "source": "pricing"
+  }
+]
