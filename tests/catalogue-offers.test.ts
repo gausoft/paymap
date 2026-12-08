@@ -22,8 +22,8 @@ const OPEN_PAY: Provider = providerSchema.parse(
     sources: { evidence: SOURCE },
     onboarding: { individuals_allowed: { value: true, source: 'evidence' } },
     coverage: [
-      { country: 'CI', methods: [ORANGE, { kind: 'card' }], currencies: ['XOF'], source: 'evidence' },
-      { country: 'SN', methods: [{ kind: 'card' }], currencies: ['XOF'], collection: false, source: 'evidence' },
+      { country: 'CI', methods: [ORANGE, { kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' },
+      { country: 'SN', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XOF'], collection: false, source: 'evidence' },
     ],
   }),
 );
@@ -43,7 +43,7 @@ const CARD_ONLY: Provider = providerSchema.parse(
     slug: 'card-only',
     name: 'Card Only',
     sources: { evidence: SOURCE },
-    coverage: [{ country: 'CI', methods: [{ kind: 'card' }], currencies: ['XOF'], source: 'evidence' }],
+    coverage: [{ country: 'CI', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' }],
   }),
 );
 
@@ -72,7 +72,7 @@ function slugs(query: Partial<CatalogueQuery>): string[] {
 
 describe('offerKeys', () => {
   it('gives a branded method both its kind and its brand, and skips coverage without collection', () => {
-    expect(offerKeys(OPEN_PAY).sort()).toEqual(['CI:card', 'CI:mobile_money', 'CI:mobile_money.orange-money']);
+    expect(offerKeys(OPEN_PAY).sort()).toEqual(['CI:card', 'CI:card.visa', 'CI:mobile_money', 'CI:mobile_money.orange-money']);
   });
 
   it('skips coverage whose source only describes payouts, keeps coverage that says both', () => {

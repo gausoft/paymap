@@ -27,7 +27,7 @@ export const LICENCE = {
 export const CLAIMS: Array<{ name: string; overrides: Record<string, unknown> }> = [
   {
     name: 'coverage',
-    overrides: { coverage: [{ country: 'TG', methods: [{ kind: 'mobile_money' }], currencies: ['XOF'], source: 'evidence' }] },
+    overrides: { coverage: [{ country: 'TG', methods: [{ kind: 'mobile_money', brand: 'orange-money' }], currencies: ['XOF'], source: 'evidence' }] },
   },
   { name: 'capability', overrides: { capabilities: [{ kind: 'refund', source: 'evidence' }] } },
   { name: 'licence', overrides: { licences: [{ ...LICENCE, number: undefined, source: 'evidence' }] } },
