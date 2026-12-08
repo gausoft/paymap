@@ -1,0 +1,53 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": false,
+      "source": "site-home",
+      "note": "The home page shows one sample request (POST /api/v1/pay with a token, phone number, amount, identifier and network) and says the full documentation is in the merchant space, once the account is open. Not read."
+    },
+    "public_pricing": {"value": true, "source": "site-home"}
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-signup",
+      "note": "The home page says account opening is free, with no setup or monthly fee."
+    },
+    "documents": {
+      "value": [
+        "RCCM number",
+        "CFE card (company registration)",
+        "Tax card",
+        "Flooz and/or TMoney merchant account",
+        "Website or mobile app",
+        "E-mail address"
+      ],
+      "source": "site-terms",
+      "note": "The FAQ of the home page asks for the CFE and the tax card in the dashboard; the terms (B.2) ask for the RCCM number, a Flooz and/or TMoney merchant account, a website or mobile app and an e-mail address, and make a bank account optional. For a company outside Togo the terms ask for the RCCM number of the country concerned. The terms add that proof of business and activity can be requested at any time, for example a gambling licence."
+    },
+    "days": {
+      "value": {"min": 1, "max": 1},
+      "source": "site-home",
+      "note": "The FAQ says activation usually takes 24 working hours."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "site-terms",
+      "note": "The terms (A.1 and B.1.2) say the collection API is open to individuals and companies and that individuals can receive payments from other individuals; B.2 still asks for an RCCM number."
+    }
+  },
+  "operations": {
+    "prohibited_activities": {
+      "value": [
+        "Activities that break a law, a contract, an order or a regulation",
+        "Products that risk consumer safety, drugs and related items, illegal items, items promoting hatred, violence or racial intolerance, obscene items",
+        "Products or services that government agencies identify as highly likely to involve fraud",
+        "Activities related to or financing terrorism"
+      ],
+      "source": "site-terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-home"}
+  ]
+}

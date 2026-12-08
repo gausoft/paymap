@@ -1,0 +1,32 @@
+{
+  "site-home": {
+    "url": "https://paygateglobal.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page: networks by country, card payments, pricing, FAQ, sample API request, footer with the Lome address and the line 2016-2026 BHK Konsulting SARL. No currency is named. Identical to the copy read on 2026-11-30."
+  },
+  "site-terms": {
+    "url": "https://paygateglobal.com/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Terms of use: publisher BHK KONSULTING SARL, products (collection by Flooz and TMoney, Visa described as being integrated), eligibility, payout rhythm, reserve clause B.6, prohibited activities A.9, OHADA court."
+  },
+  "site-signup": {
+    "url": "https://paygateglobal.com/nouveau-compte",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Sign-up form: full name, e-mail, phone number, password, company name, description of the activity, acceptance of the terms."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31, 34 entries: no line for PayGate Global, PayGate or BHK Konsulting."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "UMOA list of e-money institutions and payment institutions as of 2026-06-29: no line for PayGate Global, PayGate or BHK Konsulting. For Togo it lists three payment institutions and one e-money institution."
+  }
+}

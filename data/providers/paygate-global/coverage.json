@@ -1,0 +1,16 @@
+[
+  {
+    "country": "TG",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The pages name the networks Flooz and T-Money (the terms write TMoney); they are shown here under the brands Moov Money and Mixx by Yas of the reference list, a match the pages do not state. The home page says Togo is open to all accounts and that cards are activated on request; the terms still describe Visa as being integrated. No page names a currency; XOF is the currency of Togo. The home page also offers refunds and transfers to a mobile money account by API without naming countries or networks.",
+    "source": "site-home"
+  }
+]
