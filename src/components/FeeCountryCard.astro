@@ -9,7 +9,7 @@ import type { FeeCountry, FeeSection } from '../lib/fee-sheet-types';
 import type { Lookups } from '../lib/site-types';
 
 /**
- * The fees of one country: one line per rate, the methods on the left, the rate on the right,
+ * The fees of one country: one line per method, the method on the left, the rate on the right,
  * the conditions written under it. A plan forms its own block. Past the first lines, the rest
  * unfolds on demand so the cards of a grid keep close heights; without script every line shows.
  */
@@ -24,14 +24,17 @@ interface Props {
 }
 
 /** Lines shown folded; a fold that would hide a single line is not worth its button. */
-const FIRST_LINES = 3;
+const FIRST_LINES = 6;
 
 const { locale, direction, card, currencies, lookups, strings } = Astro.props;
 const total = card.blocks.reduce((sum, block) => sum + block.lines.length, 0);
 const extra = total - FIRST_LINES > 1 ? total - FIRST_LINES : 0;
 const listId = `fees-${direction}-${card.country}`;
 const starts = card.blocks.map((_, b) => card.blocks.slice(0, b).reduce((sum, block) => sum + block.lines.length, 0));
-const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_LINES ? '' : undefined);
+const lines = card.blocks.flatMap((block) => block.lines);
+// A group of joined lines folds as a whole, so no method is left without the note under its group.
+const head = (index: number): number => (index > 0 && lines[index - 1]?.joined ? head(index - 1) : index);
+const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= FIRST_LINES ? '' : undefined);
 ---
 
 <article class="fee-card" data-fee-card>
@@ -50,7 +53,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
           {block.common !== '' && <p class="fee-plan-common" data-fee-extra={folded(starts[b] ?? 0)}><NoteText locale={locale} note={block.common} /></p>}
           <ul class="fee-lines">
             {block.lines.map((line, l) => (
-              <li class="fee-line" data-fee-extra={folded((starts[b] ?? 0) + l)}>
+              <li class:list={['fee-line', { 'is-joined': line.joined }]} data-fee-extra={folded((starts[b] ?? 0) + l)}>
                 <div class="fee-what">
                   {line.chips.length > 0 && (
                     <div class="fee-chips">
@@ -118,6 +121,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_L
   .fee-plan-common { margin: var(--space-1) 0 0; font-size: var(--text-2xs); color: var(--ink-3); }
   .fee-lines { margin: 0; padding: 0; list-style: none; }
   .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-1) var(--space-5); padding: var(--space-3-5) 0; border-bottom: 1px solid var(--line); }
+  .fee-line.is-joined { border-bottom: 0; padding-bottom: 0; }
   .fee-line:last-child, .fee-lines.is-cut .fee-line:has(+ [hidden]) { border-bottom: 0; }
   .fee-card [hidden] { display: none; }
   .fee-what { display: flex; flex-direction: column; gap: var(--space-1-5); min-width: 0; }

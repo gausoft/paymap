@@ -28,7 +28,7 @@ export interface FeeBlock {
   lines: FeePriceLine[];
 }
 
-/** The methods sharing one rate in a country, with the conditions written out. */
+/** One method of a country at its rate, with the conditions written out. */
 export interface FeePriceLine {
   chips: FeeChip[];
   rate: string;
@@ -36,6 +36,8 @@ export interface FeePriceLine {
   limits: string;
   /** The conditions of the line, in full sentences. */
   note: string;
+  /** The next line is another method of the same group: no separator between them. */
+  joined: boolean;
 }
 
 /** A card without brand is named by its origin; any other method shows its own chip. */
