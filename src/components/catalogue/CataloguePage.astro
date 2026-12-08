@@ -200,7 +200,8 @@ const offers: CatalogueOffers = {
   .intro .label { font-weight: 400; line-height: 1.45; }
   .intro h1 { font-size: var(--text-6xl); line-height: 1.02; letter-spacing: -0.025em; }
   .intro .count { display: flex; align-items: baseline; gap: var(--space-2); font-size: var(--text-base); font-variant-numeric: tabular-nums; }
-  .intro .count strong { font-size: var(--text-3xl); line-height: 1; letter-spacing: 0.02em; color: var(--ink); }
+  /* The script rewrites the number, so the rule must also reach an element it creates. */
+  .intro .count :global(strong) { font-size: var(--text-5xl); font-weight: 700; line-height: 1; letter-spacing: 0.02em; color: var(--ink); }
   .intro p { max-width: 620px; margin: 0; color: var(--ink-2); line-height: 1.45; }
 
   .tools { display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: calc(-1 * var(--space-4)); }
