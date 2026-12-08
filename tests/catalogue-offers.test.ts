@@ -135,18 +135,18 @@ describe('answersChoice', () => {
 
 describe('filterCatalogue by offer', () => {
   it('keeps every provider collecting in a country, with any method', () => {
-    expect(slugs({ wishes: [{ country: 'CI', method: null }] })).toEqual(['card-only', 'firm-pay', 'open-pay']);
+    expect(slugs({ sort: 'name', wishes: [{ country: 'CI', method: null }] })).toEqual(['card-only', 'firm-pay', 'open-pay']);
     expect(slugs({ wishes: [{ country: 'SN', method: null }] })).toEqual([]);
   });
 
   it('narrows to a method in that country', () => {
-    expect(slugs({ wishes: [{ country: 'CI', method: ORANGE }] })).toEqual(['firm-pay', 'open-pay']);
-    expect(slugs({ wishes: [{ country: 'CI', method: CARD }] })).toEqual(['card-only', 'open-pay']);
+    expect(slugs({ sort: 'name', wishes: [{ country: 'CI', method: ORANGE }] })).toEqual(['firm-pay', 'open-pay']);
+    expect(slugs({ sort: 'name', wishes: [{ country: 'CI', method: CARD }] })).toEqual(['card-only', 'open-pay']);
   });
 
   it('keeps the providers meeting every pair, else those meeting the most', () => {
     expect(result({ wishes: [{ country: 'CI', method: ORANGE }, { country: 'CI', method: CARD }] })).toEqual({ slugs: ['open-pay'], answered: 2 });
-    expect(result({ wishes: [{ country: 'CI', method: CARD }, { country: 'SN', method: CARD }] })).toEqual({
+    expect(result({ sort: 'name', wishes: [{ country: 'CI', method: CARD }, { country: 'SN', method: CARD }] })).toEqual({
       slugs: ['card-only', 'open-pay'],
       answered: 1,
     });
@@ -163,17 +163,24 @@ describe('catalogue address', () => {
   const all = (): boolean => true;
 
   it('reads every pair, the profile and the rest, and writes them back unchanged', () => {
-    const search = '?offer=CI.mobile_money.orange-money&offer=SN&profile=individual&family=wallet&sort=countries&q=pay';
+    const search = '?offer=CI.mobile_money.orange-money&offer=SN&profile=individual&family=wallet&sort=name&q=pay';
     const query = readAddress(search, all);
 
     expect(query).toEqual({
       family: 'wallet',
       text: 'pay',
-      sort: 'countries',
+      sort: 'name',
       wishes: [{ country: 'CI', method: ORANGE }, { country: 'SN', method: null }],
       profile: 'individual',
     });
     expect(addressSearch(query)).toBe(search);
+  });
+
+  it('leaves the default order out of the address and keeps an explicit name order', () => {
+    expect(addressSearch({ ...EMPTY_QUERY, sort: 'countries' })).toBe('');
+    expect(addressSearch({ ...EMPTY_QUERY, sort: 'name' })).toBe('?sort=name');
+    expect(readAddress('?sort=name', all).sort).toBe('name');
+    expect(readAddress('', all).sort).toBe('countries');
   });
 
   it('still reads the older country and method address', () => {

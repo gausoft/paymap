@@ -28,7 +28,9 @@ interface Props {
 const { locale } = Astro.props;
 const t = catalogueStrings(locale);
 const site = currentSite();
-const entries = catalogueEntries(site.published, site.lookups.marks, (slug) => localePath(locale, `/providers/${slug}`), site.lookups.roundMarks);
+const entries = catalogueEntries(site.published, site.lookups.marks, (slug) => localePath(locale, `/providers/${slug}`), site.lookups.roundMarks).sort(
+  (a, b) => b.countries - a.countries || a.name.localeCompare(b.name, 'en'),
+);
 const families = catalogueFamilies(entries);
 const items: CatalogueItem[] = entries.map(({ slug, name, families, countries, terms, offers, individuals }) => ({
   slug,
@@ -98,8 +100,8 @@ const offers: CatalogueOffers = {
               </label>
 
               <div class="sort" role="group" aria-label={t.sortLabel}>
-                <button type="button" aria-pressed="true" data-sort="name">{t.sort.name}</button>
-                <button type="button" aria-pressed="false" data-sort="countries">{t.sort.countries}</button>
+                <button type="button" aria-pressed="false" data-sort="name">{t.sort.name}</button>
+                <button type="button" aria-pressed="true" data-sort="countries">{t.sort.countries}</button>
               </div>
 
               <div class="sort layout" role="group" aria-label={t.view.label}>
