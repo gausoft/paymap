@@ -30,5 +30,16 @@
   {"brand": "american-express", "variant": "mark", "file": "logos/brands/american-express-mark.svg", "url": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg", "observed_at": "2026-12-08"},
   {"brand": "azampesa", "variant": "wordmark", "file": "logos/brands/azampesa-wordmark.svg", "url": "https://www.azampesa.com/logo.svg", "observed_at": "2026-12-08"},
   {"brand": "halopesa", "variant": "wordmark", "file": "logos/brands/halopesa-wordmark.png", "url": "https://halopesa.co.tz/images/applications-system.png", "observed_at": "2026-12-08"},
-  {"brand": "unionpay", "variant": "wordmark", "file": "logos/brands/unionpay-wordmark.png", "url": "https://www.unionpayintl.com/imp_file/global/cn/static/images/logo.png", "observed_at": "2026-12-08"}
+  {"brand": "unionpay", "variant": "wordmark", "file": "logos/brands/unionpay-wordmark.png", "url": "https://www.unionpayintl.com/imp_file/global/cn/static/images/logo.png", "observed_at": "2026-12-08"},
+  {"brand": "afrigo", "variant": "wordmark", "file": "logos/brands/afrigo-wordmark.png", "url": "https://afrigopay.com.ng/wp-content/uploads/2023/09/Afrigo-Logo.png", "observed_at": "2026-12-08"},
+  {"brand": "amana", "variant": "wordmark", "file": "logos/brands/amana-wordmark.png", "url": "https://amana-transfert.com/wp-content/uploads/2022/11/amana-logo-1.png", "observed_at": "2026-12-08"},
+  {"brand": "ecocash", "variant": "wordmark", "file": "logos/brands/ecocash-wordmark.png", "url": "https://www.econet.co.zw/wp-content/uploads/2025/06/Ecocash-Logo.png", "observed_at": "2026-12-08"},
+  {"brand": "gim-uemoa", "variant": "wordmark", "file": "logos/brands/gim-uemoa-wordmark.jpg", "url": "https://www.gim-uemoa.org/themes/gavias_kunco/logo.jpg", "observed_at": "2026-12-08"},
+  {"brand": "meeza", "variant": "mark", "file": "logos/brands/meeza-mark.png", "url": "https://meeza-eg.com/wp-content/uploads/2019/10/logo-01-1.png", "observed_at": "2026-12-08"},
+  {"brand": "movitel", "variant": "mark", "file": "logos/brands/movitel-mark.png", "url": "https://www.movitel.co.mz/themes/movitel/images/logo3.png", "observed_at": "2026-12-08"},
+  {"brand": "nita", "variant": "mark", "file": "logos/brands/nita-mark.png", "url": "https://www.nitatransfert.com/apple-touch-icon.png", "observed_at": "2026-12-08"},
+  {"brand": "nita", "variant": "wordmark", "file": "logos/brands/nita-wordmark.png", "url": "https://www.nitatransfert.com/assets/img/nita-logo-officiel.png", "observed_at": "2026-12-08"},
+  {"brand": "telebirr", "variant": "mark", "file": "logos/brands/telebirr-mark.webp", "url": "https://telebirr.ethiotelecom.et/wp-content/uploads/2025/10/telebirr_icon_fintok.webp", "observed_at": "2026-12-08"},
+  {"brand": "tnm", "variant": "mark", "file": "logos/brands/tnm-mark.svg", "url": "https://www.tnm.co.mw/_nuxt/img/tnm-logo-1.0dd9a10.svg", "observed_at": "2026-12-08"},
+  {"brand": "tnm-mpamba", "variant": "mark", "file": "logos/brands/tnm-mpamba-mark.svg", "url": "https://www.tnmmpamba.co.mw/img/Mpamba-Logo-2.22297a9f.svg", "observed_at": "2026-12-08"}
 ]
