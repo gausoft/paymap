@@ -1,0 +1,81 @@
+{
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31: no line for MeSomb or Hachther."
+  },
+  "privacy": {
+    "url": "https://mesomb.com/en/privacy-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Privacy policy: MeSomb is a product of HACHTHER SARL, a company established in Cameroon."
+  },
+  "online-payments": {
+    "url": "https://mesomb.com/en/online-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Online payments page: free online sign-up and the list of fourteen countries where the service is available."
+  },
+  "docs-payment": {
+    "url": "https://docs.mesomb.com/development/payment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payment API reference: collection, deposit and refund; the services and country codes the API accepts; XAF as default currency and Cameroon as default country."
+  },
+  "docs-fees": {
+    "url": "https://docs.mesomb.com/introduction/fees-and-settlement",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Fees and settlement basics: fees vary by country and operator; no rate is given."
+  },
+  "docs-how-it-works": {
+    "url": "https://docs.mesomb.com/introduction/how-it-works",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "How MeSomb works: funds collected reach the balance of the application, from which the merchant withdraws."
+  },
+  "docs-activate": {
+    "url": "https://docs.mesomb.com/getting-started/account/activate",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Account activation: test mode from account creation, then a go-live review by MeSomb."
+  },
+  "docs-verification-documents": {
+    "url": "https://docs.mesomb.com/getting-started/account/acceptable-verification-documents",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Acceptable verification documents for African countries: identity and legal entity documents."
+  },
+  "docs-sdks": {
+    "url": "https://docs.mesomb.com/development/sdks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "SDK page: JavaScript, PHP, Python, Dart, Java and Kotlin libraries presented as official."
+  },
+  "bulk-payments": {
+    "url": "https://mesomb.com/en/services/bulk-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Bulk payments page: a list of recipients paid in one authorised batch."
+  },
+  "recurring-payments": {
+    "url": "https://mesomb.com/en/services/recurring-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Recurring payments page: scheduled payments to customers' mobile wallets."
+  },
+  "plugin-woocommerce": {
+    "url": "https://en-gb.wordpress.org/plugins/mesomb-for-woocommerce/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "WordPress.org page of the WooCommerce plugin, published by Hachther LLC: its description and FAQ name Cameroon and Niger and the operators for each; the changelog lists the other countries.",
+    "confidence": "medium"
+  },
+  "github-hachther": {
+    "url": "https://github.com/hachther",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "GitHub organisation of the publisher: libraries and payment modules named after MeSomb, with their last update dates."
+  }
+}

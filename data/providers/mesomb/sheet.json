@@ -1,0 +1,10 @@
+{
+  "slug": "mesomb",
+  "name": "MeSomb",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://mesomb.com",
+  "headquarters": {"value": "CM", "source": "privacy"},
+  "summary": "Payment aggregator with a REST API, libraries in six languages and a free test mode. Mobile money brands are named for Cameroon and Niger only. No fees are published."
+}
