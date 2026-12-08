@@ -201,6 +201,8 @@ export interface LicenceStrings {
   readonly holder: (holder: string) => string;
   /** The chip of a licence held by a partner, from the name of its type: `Partner bank`. */
   readonly partner: (type: string) => string;
-  /** `country` is absent when the register is not national. */
-  readonly notFound: (register: string, country: string | undefined, date: string) => string;
+  /** The countries looked up are shown as flags beside the sentence. */
+  readonly notFound: (register: string, date: string) => string;
+  /** Said once under the list. */
+  readonly partnerCaveat: string;
 }

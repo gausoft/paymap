@@ -147,8 +147,8 @@ export const PROVIDER_FR: ProviderStrings = {
   licences: {
     holder: (holder) => `titulaire : ${holder}`,
     partner: (type) => `${type} partenaire`,
-    notFound: (register, country, date) =>
-      `Non trouvé dans le registre ${register}${country === undefined ? '' : ` pour ${country}`}, vérifié le ${date}. Un service peut opérer via un partenaire agréé.`,
+    notFound: (register, date) => `Non trouvé dans le registre ${register}, vérifié le ${date}.`,
+    partnerCaveat: 'Un service peut opérer via un partenaire agréé.',
   },
   methods: {
     card: 'Carte',

@@ -42,7 +42,7 @@
     "merchant_balance": {
       "value": true,
       "source": "docs-payouts",
-      "note": "The payouts page shows a balance and a settlement account per environment, and the documentation says payouts are debited from it. The home page says funds never pass through Genuka Pay and are held by approved payment providers. No page names a partner bank or institution."
+      "note": "The payouts page shows a balance and a settlement account per environment, and the documentation says payouts are debited from it. The home page says funds never pass through Genuka Pay and are held by approved payment providers. No page names a partner bank or institution. The coverage guide says the merchant chooses an operator, not a provider, and Genuka Pay handles the routing behind it. The terms call the platform an orchestrator; it is listed as an aggregator because the merchant connects no provider account of their own."
     },
     "transaction_limits": {
       "value": [
