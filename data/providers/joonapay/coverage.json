@@ -111,10 +111,12 @@
     "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"},
       {"kind": "mobile_money", "brand": "moov-money"},
-      {"kind": "mobile_money"}
+      {"kind": "mobile_money", "brand": "amana"},
+      {"kind": "mobile_money", "brand": "nita"},
+      {"kind": "mobile_money", "brand": "zamani-cash"}
     ],
     "currencies": ["XOF"],
-    "note": "Also Amana, Nita and Zamani, networks without their own brand entry in the directory.",
+    "note": "Amana, Nita and Zamani are listed in addition.",
     "source": "coverage"
   },
   {
@@ -146,10 +148,10 @@
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
       {"kind": "wallet", "brand": "wave"},
-      {"kind": "mobile_money"}
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "note": "Free Money, a network without its own brand entry in the directory.",
+    "note": "The page names this network Free Money, now Mixx by Yas.",
     "source": "coverage"
   },
   {

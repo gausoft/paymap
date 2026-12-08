@@ -8,7 +8,6 @@
   "Gateways listed: PAL, PaiementPro, CinetPay. The page also lists Mobicash.": "Passerelles indiquées : PAL, PaiementPro, CinetPay. La page cite aussi Mobicash.",
   "Gateways listed: pawaPay.": "Passerelles indiquées : pawaPay.",
   "Gateways listed: Paystack. The page calls Telecel Cash by its former name, Vodafone Cash.": "Passerelles indiquées : Paystack. La page désigne Telecel Cash par son ancien nom, Vodafone Cash.",
-  "Gateways listed: Paystack. The page names no network.": "Passerelles indiquées : Paystack. La page ne nomme aucun réseau.",
   "Gateways listed: pawaPay, CinetPay. The page also lists Orange and M-Pesa for this country.": "Passerelles indiquées : pawaPay, CinetPay. La page cite aussi Orange et M-Pesa pour ce pays.",
   "Gateways listed: PaiementPro, CinetPay.": "Passerelles indiquées : PaiementPro, CinetPay.",
   "Gateways listed: PaiementPro.": "Passerelles indiquées : PaiementPro.",
@@ -34,5 +33,6 @@
   "Counterfeit or stolen goods": "Produits contrefaits ou volés",
   "Pornography, weapons or drugs": "Pornographie, armes ou drogues",
   "Money laundering or terrorist financing": "Blanchiment d’argent ou financement du terrorisme",
-  "Ponzi schemes and similar fraud": "Pyramides de Ponzi et fraudes similaires"
+  "Ponzi schemes and similar fraud": "Pyramides de Ponzi et fraudes similaires",
+  "Gateways listed: Paystack. The page names no mobile money network for this country.": "Passerelle indiquée : Paystack. La page ne nomme aucun réseau de mobile money pour ce pays."
 }

@@ -76,5 +76,11 @@
     "kind": "regulator_register",
     "observed_at": "2026-12-07",
     "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for Chariow, Axa Zara or MiMo Global."
+  },
+  "api-payment-countries": {
+    "url": "https://api.chariow.com/utils/payment/countries",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Public API behind the coverage page: lists, per country, the payment methods offered to buyers, with names of local operators."
   }
 }
