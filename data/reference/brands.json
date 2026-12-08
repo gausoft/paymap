@@ -69,5 +69,7 @@
   {"id": "mogo", "name": "MOGO", "kind": "wallet", "countries": ["EG"]},
   {"id": "klivvr", "name": "Klivvr", "kind": "wallet", "countries": ["EG"]},
   {"id": "seven", "name": "Seven", "kind": "wallet", "countries": ["EG"]},
-  {"id": "mylo", "name": "Mylo", "kind": "wallet", "countries": ["EG"]}
+  {"id": "mylo", "name": "Mylo", "kind": "wallet", "countries": ["EG"]},
+  {"id": "cib", "name": "CIB", "kind": "card_scheme", "group": "SATIM", "countries": ["DZ"]},
+  {"id": "edahabia", "name": "Edahabia", "kind": "card_scheme", "group": "Algérie Poste", "countries": ["DZ"]}
 ]

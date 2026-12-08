@@ -1,0 +1,68 @@
+[
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The page names CIB and EDAHABIA cards for payments in Algeria and payment via QR code. It also says Visa and MasterCard are coming soon, so they are not listed here as accepted. The currency comes from the terms and the documentation, not from this page.",
+    "source": "site-method"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The FAQ says CIB and EDAHABIA cards are supported, with Visa and MasterCard coming soon. The title of the same page reads \"Payment Acceptance through Visa & Mastercard\". Both statements are kept; Visa and Mastercard are not listed here as accepted.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The terms let merchants collect payments by CIB and EDAHABIA cards and require an adult of Algerian nationality, legally residing in Algeria, or a legal entity subject to Algerian law. Receipts and transactions are denominated in DZD.",
+    "source": "site-terms"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["DZD"],
+    "note": "Payment links, created without a website, accept CIB, Edahabia and QR code payments. The page states no currency.",
+    "source": "site-link"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The checkout accepts DZD only. The payment methods are edahabia (default), cib and chargily_app; with chargily_app a QR code address is returned, so the QR code is the one of the Chargily application. The customer can change the method on the checkout page.",
+    "source": "docs-checkout"
+  },
+  {
+    "country": "DZ",
+    "methods": [],
+    "currencies": ["DZD"],
+    "note": "The SATIM site presents the CIB card and does not name Chargily; it publishes no list of merchants, aggregators or integrators. The documentation of Chargily speaks of CIB of SATIM and EDAHABIA of Algérie Poste; neither SATIM nor Algérie Poste confirms it on the pages read, and no page of Algérie Poste was read. No currency is stated by this page.",
+    "source": "satim-home"
+  }
+]

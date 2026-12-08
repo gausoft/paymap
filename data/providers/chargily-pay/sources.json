@@ -1,0 +1,93 @@
+{
+  "site-pricing": {
+    "url": "https://chargily.com/business/pay/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "confidence": "medium",
+    "note": "Pricing page: four plans (Starter, Comfort, Supreme, Elite) with minimum and maximum per transaction, withdrawal and refund commissions, and the FAQ. The FAQ names CIB and EDAHABIA cards and says Visa and MasterCard are coming soon, while the title of the page reads \"Payment Acceptance through Visa & Mastercard\". The footer reads \"© Chargily Inc. 2026\"."
+  },
+  "site-method": {
+    "url": "https://chargily.com/business/pay/method",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Payment methods page: CIB and EDAHABIA cards, payment via QR code, and \"soon Visa and MasterCard\". Its title reads \"Payment Acceptance through Visa & Mastercard\"."
+  },
+  "site-link": {
+    "url": "https://chargily.com/business/pay/link",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Payment links page: a link can be created without a website; the accepted methods listed are CIB Card, EDAHABIA Card and QR Code Payments."
+  },
+  "site-terms": {
+    "url": "https://chargily.com/business/pay/term",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Specific terms of use for merchants, dated M'sila 01/07/2024. The E-SUPPLIER is the company CHARGILY EURL. Merchants must be adults of Algerian nationality, legally residing in Algeria, or legal entities subject to Algerian law; transactions are denominated in DZD; the last transactions are kept in the hold balance for 48 hours. The legal notice, terms of service, privacy and cookies links of the footer (chargily.com/company/legal, /term, /privacy, /cookie) returned an error 404 on 2026-12-08."
+  },
+  "site-about": {
+    "url": "https://chargily.com/about",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "About page: a fintech and digital services company founded and operating in Algeria; founded in 2015 as Nessplus Telecom, became Chargily in 2019. The footer of every page reads \"© Chargily Inc. 2026\". A page of the Wefunder platform (https://wefunder.com/chargily) describes Chargily Inc. as a new Delaware company created for the United States; no page read explains the link between CHARGILY EURL and Chargily Inc."
+  },
+  "docs-home": {
+    "url": "https://dev.chargily.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Public developer documentation of Chargily Pay, version 2, with an index for machines. The introduction speaks of integrating e-payment through \"EDAHABIA of Algerie Poste and CIB of SATIM\"; the page does not say that SATIM or Algérie Poste confirm it."
+  },
+  "docs-create-account": {
+    "url": "https://dev.chargily.com/pay-v2/create-account.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Account creation: online registration with e-mail confirmation, or Google or GitHub sign-in; the account starts in test mode."
+  },
+  "docs-account-verification": {
+    "url": "https://dev.chargily.com/pay-v2/account-verification.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Test mode is usable immediately after creating an account, without real funds; live payments need the user account, then the application, to be reviewed and approved by a member of the team. No delay is given."
+  },
+  "docs-checkout": {
+    "url": "https://dev.chargily.com/pay-v2/api-reference/checkouts/create.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Create a checkout: currency dzd only; payment_method edahabia (default), cib or chargily_app, with a QR code address returned for chargily_app; the customer can change method on the checkout page; fees can be paid by the merchant, the customer or split."
+  },
+  "docs-fees": {
+    "url": "https://dev.chargily.com/pay-v2/fees.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Fees page: 0% fee on all transactions during the first month, then a plan to choose; for each transaction the merchant can pay the fees or pass them to the customer."
+  },
+  "docs-webhooks": {
+    "url": "https://dev.chargily.com/pay-v2/webhooks.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhooks: HTTPS POST with a JSON payload and a signature header holding an HMAC of the payload, computed with the secret key (SHA-256 in the sample)."
+  },
+  "github-chargily": {
+    "url": "https://github.com/Chargily",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "GitHub organisation of the publisher, read through the public API without credentials: Chargily Pay version 2 libraries and plugins with their last push dates (from 2024-03-11 to 2026-10-25). The older \"epay\" packages were last pushed between 2022 and 2023."
+  },
+  "boa-cmb-page": {
+    "url": "https://www.bank-of-algeria.dz/communique-du-conseil-monetaire-et-bancaire/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Bank of Algeria page of the communiqué of the Monetary and Banking Council: no line for Chargily. The site pages read, including the regulations page (https://www.bank-of-algeria.dz/inclusion-financiere-reglement/, which lists regulation no. 25-02 on payment service providers), publish no list of approved payment service providers."
+  },
+  "boa-communique-2026-09": {
+    "url": "https://www.bank-of-algeria.dz/stoodroa/2026/09/communique-23-09-2026FR.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Communiqué of the Monetary and Banking Council of 2026-09-23: authorises Djezzy Payment Services to be set up as a payment service provider under regulation no. 25-02, to be followed by an approval request within 12 months. Chargily is not named."
+  },
+  "satim-home": {
+    "url": "https://www.satim-dz.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page of SATIM, the interbank payment operator: it presents the CIB card and publishes no list of merchants, aggregators or integrators; Chargily is not named. Its e-payment page (https://www.satim-dz.com/to-spot-epaiement/) returned an error 404 on 2026-12-08."
+  }
+}

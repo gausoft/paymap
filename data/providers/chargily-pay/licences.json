@@ -1,0 +1,11 @@
+{
+  "not_found_in": [
+    {
+      "regulator": "boa",
+      "country": "DZ",
+      "checked_at": "2026-12-08",
+      "source": "boa-communique-2026-09"
+    },
+    {"regulator": "boa", "country": "DZ", "checked_at": "2026-12-08", "source": "boa-cmb-page"}
+  ]
+}

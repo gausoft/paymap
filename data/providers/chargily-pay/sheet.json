@@ -1,0 +1,14 @@
+{
+  "slug": "chargily-pay",
+  "name": "Chargily Pay",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://chargily.com",
+  "headquarters": {
+    "value": "DZ",
+    "source": "site-about",
+    "note": "The page says the company is founded and operating in Algeria; it gives no address."
+  },
+  "summary": "Online payment gateway for merchants in Algeria. Checkout, payment links and QR code, with CIB and Edahabia cards, in Algerian dinar. Four plans from 0% to 4.5%, with a minimum and a maximum per transaction."
+}
