@@ -39,15 +39,13 @@ function sections(fees: object[], coverage: object[] = []): FeeSection[] {
 }
 
 describe('feeSections', () => {
-  it('puts the methods at the same rate on one line and keeps the limits apart from the rate', () => {
+  it('gives each method its own line at a shared rate and keeps the limits apart from the rate', () => {
     const [section] = sections([fee('TG', MOMO, 2, { cap: { amount: 5000, currency: 'XOF' } }), fee('TG', CARD, 2, { cap: { amount: 5000, currency: 'XOF' }, card_origin: 'local' }), fee('TG', CARD, 3, { card_origin: 'international' })]);
     const lines = section?.cards[0]?.blocks[0]?.lines ?? [];
 
-    expect(lines).toHaveLength(2);
-    expect(lines[0]?.chips.map((chip) => (chip.kind === 'card' ? chip.label : chip.method.brand))).toEqual(['mtn-momo', 'Local card']);
-    expect(lines[0]?.rate).toBe('2 %');
-    expect(lines[0]?.limits).toMatch(/^max /);
-    expect(lines[1]?.chips).toEqual([{ kind: 'card', label: 'Card from outside UEMOA' }]);
+    expect(lines.map((line) => line.chips.map((chip) => (chip.kind === 'card' ? chip.label : chip.method.brand)))).toEqual([['mtn-momo'], ['Local card'], ['Card from outside UEMOA']]);
+    expect(lines.map((line) => line.rate)).toEqual(['2 %', '2 %', '3 %']);
+    expect(lines.slice(0, 2).every((line) => /^max /.test(line.limits))).toBe(true);
   });
 
   it('says once under the direction what every fee shares, and nothing again on the lines', () => {
@@ -192,5 +190,20 @@ describe('rates read from a merchant account', () => {
     const section = read([fee('TG', MOMO, 3, { source: 'account' }), fee('BJ', CARD, 5, { note: 'Home page' })]);
 
     expect(section?.shared).toBe('Paid by the merchant.');
+  });
+});
+
+describe('methods sharing a rate', () => {
+  it('says each origin on every line and the rest once, under the last of its group', () => {
+    const extra = { note: 'Tiered.' };
+    const [section] = sections([
+      fee('TG', VISA, 3, { ...extra, card_origin: 'local' }), fee('TG', MASTERCARD, 3, { ...extra, card_origin: 'local' }),
+      fee('TG', VISA, 4, { ...extra, card_origin: 'international' }), fee('TG', MASTERCARD, 4, { ...extra, card_origin: 'international' }),
+    ]);
+    const lines = section?.cards[0]?.blocks[0]?.lines ?? [];
+
+    expect(lines.map((line) => line.joined)).toEqual([true, false, true, false]);
+    expect(lines.every((line) => line.note !== '')).toBe(true);
+    expect(lines[0]?.note).not.toBe(lines[2]?.note);
   });
 });

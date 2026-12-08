@@ -19,12 +19,11 @@
   },
   {
     "country": "EG",
-    "method": {"kind": "card"},
+    "method": {"kind": "card", "brand": "meeza"},
     "direction": "collection",
     "card_origin": "local",
     "percent": 2,
     "fixed": {"amount": 2.5, "currency": "EGP"},
-    "note": "Meeza cards.",
     "source": "fees"
   },
   {

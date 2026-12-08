@@ -1,7 +1,15 @@
 [
   {
     "country": "ML",
-    "method": {"kind": "card"},
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account."
+  },
+  {
+    "country": "ML",
+    "method": {"kind": "card", "brand": "mastercard"},
     "direction": "collection",
     "percent": 5,
     "source": "home",

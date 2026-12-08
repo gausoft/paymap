@@ -52,7 +52,7 @@ const NOTHING: Lift = { payer: undefined, vat: undefined, note: undefined };
 
 /**
  * Fees by direction in the schema order, one card per country in coverage order. In a card,
- * the methods at the same rate share one line, conditions are written under it, and each plan
+ * each method has its own line, the lines of a same rate stay joined, and each plan
  * forms its own block. Whatever a direction or a country shares is said once, above.
  */
 export function feeSections(provider: Provider, lookups: Lookups, strings: ProviderStrings): FeeSection[] {
@@ -235,7 +235,7 @@ function originText(origin: Origin, context: SheetContext): string {
 }
 
 /**
- * The fees at the same rate, conditions and origin share one line, cheapest line first, ties in
+ * The fees at the same rate, conditions and origin form one group, cheapest first, ties in
  * data order. A tiered schedule keeps its band order. A branded card says where it comes from,
  * unless a card of the same line already does.
  */
@@ -245,14 +245,30 @@ function priceLines(entries: Entry[], context: SheetContext): FeePriceLine[] {
   const told = (item: Entry): Origin | null => originTold(item, entries, context);
   const keys = distinct(ordered.map((item) => JSON.stringify([item.key, told(item)])));
 
-  return keys.map((key) => {
+  return keys.flatMap((key) => {
     const group = entries.filter((item) => JSON.stringify([item.key, told(item)]) === key);
     const first = group[0] as Entry;
     const chips = distinctBy(group.flatMap((item) => (item.chip === null ? [] : [item.chip])), chipKey);
     const origin = told(first);
 
-    return { chips, rate: first.rate, limits: first.limits, note: sentences([origin === null ? undefined : originText(origin, context), ...first.sentences]) };
+    const originSentence = origin === null ? '' : sentences([originText(origin, context)]);
+
+    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false }, originSentence);
   });
+}
+
+/**
+ * Each method keeps its own line, even at a shared rate. The lines of a group stay joined: each
+ * says its origin, and the rest the group states is written once, under the last.
+ */
+function perMethod(line: FeePriceLine, originSentence: string): FeePriceLine[] {
+  if (line.chips.length < 2) {
+    return [line];
+  }
+
+  const last = line.chips.length - 1;
+
+  return line.chips.map((chip, index) => ({ ...line, chips: [chip], note: index === last ? line.note : originSentence, joined: index !== last }));
 }
 
 /**

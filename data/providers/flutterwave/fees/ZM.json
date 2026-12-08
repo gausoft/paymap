@@ -17,11 +17,10 @@
   },
   {
     "country": "ZM",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "zamtel-kwacha"},
     "direction": "collection",
     "percent": 3,
     "vat_included": false,
-    "note": "Zamtel Money.",
     "source": "pricing-zm"
   },
   {

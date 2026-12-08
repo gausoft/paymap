@@ -1,7 +1,7 @@
 [
   {
     "country": "CM",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "express-union"},
     "direction": "collection",
     "percent": 2,
     "plan": "Published rate",
@@ -28,7 +28,16 @@
   },
   {
     "country": "CM",
-    "method": {"kind": "card"},
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": "Published rate",
+    "note": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+    "source": "pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "card", "brand": "mastercard"},
     "direction": "collection",
     "percent": 3.5,
     "plan": "Published rate",
