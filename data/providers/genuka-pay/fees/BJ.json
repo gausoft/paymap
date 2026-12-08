@@ -1,0 +1,13 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": "All-in rate, operator fees included. The pricing guide gives a minimum of 50; the home page gives 25. The row follows the guide.",
+    "source": "docs-pricing"
+  }
+]

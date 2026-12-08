@@ -1,0 +1,24 @@
+[
+  {
+    "country": "TD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "minimum": {"amount": 50, "currency": "XAF"},
+    "payer": "configurable",
+    "note": "All-in rate, operator fees included. The pricing guide gives a minimum of 50; the home page gives 25. The row follows the guide.",
+    "source": "docs-pricing"
+  },
+  {
+    "country": "TD",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "minimum": {"amount": 50, "currency": "XAF"},
+    "payer": "configurable",
+    "note": "All-in rate, operator fees included. The pricing guide gives a minimum of 50; the home page gives 25. The row follows the guide.",
+    "source": "docs-pricing"
+  }
+]

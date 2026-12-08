@@ -1,0 +1,126 @@
+[
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The coverage guide also lists CARD for Cameroon, a bank card payment through a redirect, on activation of the account. It names no card network, so no card line is shown.",
+    "source": "docs-coverage"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "TD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The home page says Congo-Brazzaville; the guides say Congo.",
+    "source": "docs-coverage"
+  },
+  {
+    "country": "CF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "GQ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "muni-dinero"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The coverage guide lists the code MUNI_DINERO and the test numbers name Muni Dinero.",
+    "source": "docs-coverage"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "free-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide lists the operator codes ORANGE and FREE. It calls the second one only FREE; the brand is read as Free Money.",
+    "source": "docs-coverage"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide lists the operator codes TMONEY and MOOV, and the test numbers name TMoney. The reference file lists T-Money as a former name of Mixx by Yas, so it is shown under that brand.",
+    "source": "docs-coverage"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-coverage"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-coverage"
+  }
+]
