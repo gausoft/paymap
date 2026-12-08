@@ -43,5 +43,13 @@
   {"brand": "tnm", "variant": "mark", "file": "logos/brands/tnm-mark.svg", "url": "https://www.tnm.co.mw/_nuxt/img/tnm-logo-1.0dd9a10.svg", "observed_at": "2026-12-08"},
   {"brand": "tnm-mpamba", "variant": "mark", "file": "logos/brands/tnm-mpamba-mark.svg", "url": "https://www.tnmmpamba.co.mw/img/Mpamba-Logo-2.22297a9f.svg", "observed_at": "2026-12-08"},
   {"brand": "payflex", "variant": "mark", "file": "logos/brands/payflex-mark.png", "url": "https://payflex.co.za/wp-content/uploads/2024/12/cropped-FAVICON-2-02-200x200-1-192x192.png", "observed_at": "2026-12-08"},
-  {"brand": "happy-pay", "variant": "wordmark", "file": "logos/brands/happy-pay-wordmark.svg", "url": "https://www.happypay.co.za/logos/happypay.svg", "observed_at": "2026-12-08"}
+  {"brand": "happy-pay", "variant": "wordmark", "file": "logos/brands/happy-pay-wordmark.svg", "url": "https://www.happypay.co.za/logos/happypay.svg", "observed_at": "2026-12-08"},
+  {"brand": "orange-cash", "variant": "wordmark", "file": "logos/brands/orange-cash-wordmark.jpg", "url": "https://cdn.orange.eg/images/OrangeSubMenus/OrangeCash_220x115_20250922083816809.jpg", "observed_at": "2026-12-08"},
+  {"brand": "valu", "variant": "mark", "file": "logos/brands/valu-mark.png", "url": "https://valu.com.eg/og-preview.png", "observed_at": "2026-12-08"},
+  {"brand": "premium", "variant": "mark", "file": "logos/brands/premium-mark.png", "url": "https://framerusercontent.com/images/Mcdzjfvu4uaPWqnDNZH0XkC1W8E.png", "observed_at": "2026-12-08"},
+  {"brand": "contact", "variant": "mark", "file": "logos/brands/contact-mark.png", "url": "https://contact-app-prod.s3.us-east-2.amazonaws.com/contact.eg/apple-touch-icon.png", "observed_at": "2026-12-08"},
+  {"brand": "halan", "variant": "mark", "file": "logos/brands/halan-mark.png", "url": "https://halan.com/wp-content/uploads/2022/07/favicon.png", "observed_at": "2026-12-08"},
+  {"brand": "klivvr", "variant": "mark", "file": "logos/brands/klivvr-mark.png", "url": "https://klivvr.com/_next/static/media/klivvrLogo.29c210f2.png", "observed_at": "2026-12-08"},
+  {"brand": "mogo", "variant": "wordmark", "file": "logos/brands/mogo-wordmark.svg", "url": "https://mogo-eg.com/_next/static/media/Logo.c0bc6811.svg", "observed_at": "2026-12-08"},
+  {"brand": "seven", "variant": "wordmark", "file": "logos/brands/seven-wordmark.svg", "url": "https://seven.eg/_nuxt/seven_logo.Dvix4nT5.svg", "observed_at": "2026-12-08"}
 ]

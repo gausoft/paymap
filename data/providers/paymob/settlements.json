@@ -1,0 +1,43 @@
+[
+  {
+    "conditional": true,
+    "country": "EG",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 48,
+    "unit": "business_hours",
+    "note": "The site FAQ says the money is transferred to the bank account within 48 business hours. Other pages give other delays.",
+    "source": "site-faq"
+  },
+  {
+    "conditional": true,
+    "country": "EG",
+    "destination": "bank_account",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Terms for Egypt: proceeds are paid on the next business day after the card network gives Paymob the details of the transaction, to the bank account at the settlement frequency chosen in the merchant application form. A business day excludes Friday, Saturday and legal holidays in Egypt. Other pages give other delays.",
+    "source": "site-terms"
+  },
+  {
+    "conditional": true,
+    "country": "EG",
+    "destination": "any",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Paymob listing on a marketplace of a third party: settlement within one business day for most payment methods. The listing names five countries and not the one this applies to. Other pages give other delays.",
+    "source": "woocommerce-listing"
+  },
+  {
+    "conditional": true,
+    "country": "EG",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 7,
+    "max": 7,
+    "unit": "days",
+    "note": "A third-party comparison says the Paymob Egypt pricing page states weekly settlement; that page returned an error when read here, so the claim is not confirmed. Other pages give other delays.",
+    "source": "startupik-egypt"
+  }
+]

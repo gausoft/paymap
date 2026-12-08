@@ -1,0 +1,129 @@
+{
+  "about-paymob": {
+    "url": "https://paymob.com/about/about-paymob",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "About page: a timeline that says Paymob was founded in Cairo in 2015. It gives no registered company name, registration number or Egyptian address."
+  },
+  "about-paymob-licence": {
+    "url": "https://paymob.com/about/about-paymob",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "confidence": "low",
+    "note": "The same timeline, entry 2018-2019: Paymob says it became the first fintech licensed as a payment facilitator by the Central Bank of Egypt. A statement of the provider, not checked against a register."
+  },
+  "cbe-pos": {
+    "url": "https://www.cbe.org.eg/en/payment-systems-and-services/payment-services/payment-acceptance/pos",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Egypt page on point-of-sale acceptance: a table of nine licensed banks, updated 2023-03-23, and a reference to the regulations on technical payment aggregators and payment facilitators. It publishes no list of aggregators or facilitators; the word Paymob does not appear."
+  },
+  "cbe-licensing": {
+    "url": "https://www.cbe.org.eg/en/financial-stability/licensing",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Egypt licensing page: directories of exchange offices, transfer companies, custodian banks, market makers, representative offices and banks. No directory of aggregators or facilitators; the word Paymob does not appear."
+  },
+  "site-faq": {
+    "url": "https://paymob.com/support/faqs",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Site FAQ: payment methods by family, documents, transfer delay, activation time, commission. It names no country for the payment methods, and says Paymob operates in Egypt, Saudi Arabia, the UAE and Oman."
+  },
+  "site-terms": {
+    "url": "https://paymob.com/support/Terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Terms and conditions, in a section for each of Egypt, the UAE and Oman. The Egypt section on settlements and proceeds is read here."
+  },
+  "docs-cards": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/cards-all-regions",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Card payments, updated 2026-10-05: networks by region, with Egypt listed on its own."
+  },
+  "docs-wallets": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/mobile-wallets-egy-ksa",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Mobile wallets, updated 2026-06-01: the wallets listed for Egypt."
+  },
+  "docs-bnpl": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/bnpls-egy-ksa-uae",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Buy now, pay later providers, updated 2026-06-16, each with its regions."
+  },
+  "docs-bank-installments": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/bank-installments-egy",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Bank installments, updated 2026-06-01: monthly payments through partner banks, Egypt only."
+  },
+  "docs-kiosk": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/kiosk-egy",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Kiosk payments, updated 2026-06-01: a payment reference paid in cash at kiosk locations, Egypt only."
+  },
+  "docs-apple-pay": {
+    "url": "https://developers.paymob.com/paymob-docs/payments-and-features/payment-methods/apple-pay-all-regions",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Apple Pay, updated 2026-06-01: supported in Egypt, Saudi Arabia, the UAE and Oman."
+  },
+  "docs-disbursement": {
+    "url": "https://developers.paymob.com/paymob-docs/beyond-payments/payouts/disbursement-channels",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payout channels of Paymob Send, updated 2026-07-15: wallets, bank accounts and Egypt Post, with delays and limits."
+  },
+  "docs-payouts": {
+    "url": "https://developers.paymob.com/paymob-docs/beyond-payments/payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Paymob Send overview, updated 2026-07-15: payments to recipients one by one or in bulk, available in Egypt, the UAE and Saudi Arabia, with an account provisioned by Paymob."
+  },
+  "docs-checklist": {
+    "url": "https://developers.paymob.com/paymob-docs/getting-started/integration-checklist",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Go-live checklist, updated 2026-07-14: account creation gives access to the dashboard and the test environment, then documents, contract, risk review and live credentials."
+  },
+  "docs-overview": {
+    "url": "https://developers.paymob.com/paymob-docs/getting-started/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Documentation overview: integration options, with the mobile SDKs named."
+  },
+  "docs-faqs": {
+    "url": "https://developers.paymob.com/paymob-docs/need-help/faqs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Developer FAQ, updated 2026-10-04: callbacks, an HMAC secret on the API keys page, and no global account, only an account for one region."
+  },
+  "docs-plugins": {
+    "url": "https://developers.paymob.com/paymob-docs/integration-paths/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Plugins page, updated 2026-11-05: the e-commerce platforms with a Paymob plugin."
+  },
+  "site-subscriptions": {
+    "url": "https://paymob.com/products/pay-accept/Subscriptions",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Recurring payments product page: plans management, card verification and payment retries."
+  },
+  "woocommerce-listing": {
+    "url": "https://woocommerce.com/products/paymob/",
+    "kind": "third_party",
+    "observed_at": "2026-12-08",
+    "note": "Paymob listing on the WooCommerce marketplace: settlement within one business day for most payment methods; countries listed are Egypt, Oman, Pakistan, Saudi Arabia and the UAE."
+  },
+  "startupik-egypt": {
+    "url": "https://startupik.com/payment-gateways-for-startups-in-egypt/",
+    "kind": "third_party",
+    "observed_at": "2026-12-08",
+    "note": "Comparison of payment gateways in Egypt, published 2026-11-18: says the Paymob Egypt pricing page states weekly settlement. The article says Paymob's pages blocked its fetches, and that pricing page returned a 404 error when read here."
+  }
+}

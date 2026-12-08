@@ -1,0 +1,80 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-overview"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-checklist",
+      "note": "Account creation gives access to the dashboard and the test environment; the live account follows document review, contract and risk approval. A test account was not created."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-faqs",
+      "note": "The developer FAQ speaks of an HMAC secret on the API keys page; the pages on the HMAC calculation were not read."
+    },
+    "official_sdks": {
+      "value": ["iOS", "Android", "Flutter", "React Native"],
+      "source": "docs-overview"
+    },
+    "public_pricing": {
+      "value": false,
+      "source": "site-faq",
+      "note": "The FAQ says a commission is deducted per transaction according to the type of business, and some plans may include monthly fees; it gives no rate. The pricing addresses of the site returned a 404 error on 2026-12-08."
+    },
+    "docs_url": "https://developers.paymob.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-checklist",
+      "note": "Account creation comes first, then document validation, contract, risk approval and live credentials. Paymob Send accounts are provisioned by Paymob, with no self sign-up."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "site-faq",
+      "note": "The FAQ says the services are available to individuals (freelancers), SMEs and large corporations; it names no country."
+    },
+    "documents": {
+      "value": [
+        "Commercial registration",
+        "Tax card",
+        "Bank account details or IBAN",
+        "Copy of the national ID of the owner or authorised signatory"
+      ],
+      "source": "site-faq",
+      "note": "The FAQ names no country; the commercial registration and tax card are Egyptian documents. Without them, a point-of-sale contract can use a lease or ownership contract with a utility bill, and an online contract can use the national ID with an active website."
+    },
+    "days": {
+      "value": {"min": 1, "max": 3},
+      "source": "site-faq",
+      "note": "The FAQ says activation takes 24 to 72 hours after all documents are uploaded."
+    }
+  },
+  "operations": {
+    "recurring_payments": {"value": true, "source": "site-subscriptions"},
+    "ecommerce_plugins": {
+      "value": [
+        "Shopify",
+        "WordPress",
+        "OpenCart",
+        "Magento",
+        "Odoo",
+        "WHMCS",
+        "CS-Cart",
+        "ZenCart",
+        "osCommerce",
+        "Laravel-Bagisto",
+        "Drupal",
+        "PrestaShop",
+        "Joomla",
+        "Staah",
+        "Xero"
+      ],
+      "source": "docs-plugins",
+      "note": "Listed as plugins available on the documentation page."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-cards"},
+    {"kind": "bulk_payout", "source": "docs-payouts"}
+  ]
+}
