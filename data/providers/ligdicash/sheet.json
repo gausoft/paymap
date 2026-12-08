@@ -1,0 +1,10 @@
+{
+  "slug": "ligdicash",
+  "name": "LigdiCash",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator", "wallet"],
+  "website": "https://ligdicash.com",
+  "headquarters": {"value": "BF", "source": "play-store"},
+  "summary": "Payment aggregator and mobile wallet with an API documented in French and official SDKs. It has no sandbox, publishes no merchant fees, and was not found in the licence registers read."
+}

@@ -1,0 +1,116 @@
+{
+  "bceao-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "BCEAO list of licensed payment institutions in the UMOA as of 2026-08-31, 34 institutions: no line for LigdiCash. The Burkina Faso lines are Intouch and Kerry Payments."
+  },
+  "cb-umoa-list-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Banking Commission of the UMOA, list of electronic money institutions and payment institutions updated 2026-06-29: a search for the name finds nothing."
+  },
+  "bceao-eme-page-2026-02": {
+    "url": "https://www.bceao.int/fr/content/etablissements-de-monnaie-electronique",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "BCEAO page on electronic money institutions, decentralised financial systems and bank and operator partnerships, as of 2026-02-28: no line for LigdiCash."
+  },
+  "pispi-participants-press": {
+    "url": "https://www.financialafrik.com/2026/10/01/bceao-liste-des-175-participants-autorises-a-ouvrir-les-services-de-pi-spi-au-public-au-30-septembre-2026/",
+    "kind": "press",
+    "observed_at": "2026-12-08",
+    "note": "Press article listing the 175 participants allowed to open PI-SPI services to the public as of 2026-09-30: LigdiCash is not among the Burkina Faso names read."
+  },
+  "site-api-pricing": {
+    "url": "https://ligdicash.com/api-et-tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "API and pricing page: 9 countries, mobile money and Visa/Mastercard; rates are not given (\"contact us and discover our rates\"). The home page says \"9+\" countries for merchants and eight African countries for wallet transfers, and the terms of use (https://ligdicash.com/conditions-generales-utilisation) show an unfilled phone number template."
+  },
+  "site-wallet": {
+    "url": "https://ligdicash.com/portefeuille",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Wallet page: deposit 0%, transfer to another LigdiCash wallet 0%, withdrawal at an agency 1%, with agencies in the provinces of Burkina Faso."
+  },
+  "site-bulk": {
+    "url": "https://ligdicash.com/bulk",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Bulk page: payments to many beneficiaries from an Excel file, three-level approval, scheduled execution; obtained by contacting the team, KYC and contract."
+  },
+  "site-status-page": {
+    "url": "https://ligdicash.com/status-page",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Status address shown in the site menu: it returned a not found error on 2026-12-08."
+  },
+  "play-store": {
+    "url": "https://play.google.com/store/apps/details?id=com.app.ligdicash&hl=fr",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Google Play page of the app: developer address in Bobo-Dioulasso, Burkina Faso; the description lists eight countries, without Guinea."
+  },
+  "app-store": {
+    "url": "https://apps.apple.com/fr/app/ligdicash/id6745178263",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "App Store page of the app: the description lists the same eight countries as Google Play, without Guinea."
+  },
+  "docs-index": {
+    "url": "https://developers.ligdicash.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Documentation home, in French, with a page index for tools and agents."
+  },
+  "docs-supported-operators": {
+    "url": "https://developers.ligdicash.com/reference/operateurs-supportes.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Master table of supported operators: 9 countries, validation mode and minimum amount in XOF for each operator, the LigdiCash wallet and bank cards."
+  },
+  "docs-environments": {
+    "url": "https://developers.ligdicash.com/concepts/environnements.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Integration environments: no sandbox, a temporary real account for the tests during integration, one base URL."
+  },
+  "docs-integration-protocol": {
+    "url": "https://developers.ligdicash.com/essentials/protocole-integration.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Integration protocol: contact with a partner manager, KYC, rate negotiation and contract, integration account, tests, signed completion report, then production."
+  },
+  "docs-callback-security": {
+    "url": "https://developers.ligdicash.com/api-paiement/callback/securisation.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Callback security: the notification is not signed; the merchant must check the status again with the stored token."
+  },
+  "docs-sdk-overview": {
+    "url": "https://developers.ligdicash.com/sdk/vue-ensemble.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Official SDKs: Python, JavaScript or TypeScript, PHP and Dart or Flutter, and a WordPress plugin."
+  },
+  "docs-sdk-woocommerce": {
+    "url": "https://developers.ligdicash.com/sdk/wordpress-woocommerce.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "WordPress and WooCommerce plugin."
+  },
+  "docs-merchant-account": {
+    "url": "https://developers.ligdicash.com/concepts/compte-marchand.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Merchant account: one sub-account per operator, with withdrawals from the dashboard or a bank transfer."
+  },
+  "docs-payout-mobile-money": {
+    "url": "https://developers.ligdicash.com/api-paiement/payout/vers-mobile-money.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payout to a mobile money number: needs the payout to be activated, server addresses allowed by LigdiCash and a funded operator sub-account."
+  }
+}
