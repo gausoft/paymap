@@ -1,0 +1,43 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-payment-modal",
+      "note": "The documentation asks to create a free sandbox account to get test keys; no account was created."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhook-signature"},
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "The pricing page and the general terms give different local and international card rates."
+    },
+    "docs_url": "https://docs.squadco.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-home"},
+    "documents": {
+      "value": [
+        "Bank Verification Number and/or National Identification Number",
+        "Corporate Affairs Commission documents for a registered business"
+      ],
+      "source": "site-home",
+      "note": "The about page says an account can be used without a registered business."
+    }
+  },
+  "operations": {
+    "merchant_balance": {"value": true, "source": "site-about"},
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-initiate-payment",
+      "note": "A card can be tokenised with the is_recurring flag and charged again later."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-woocommerce"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refund-api"}
+  ]
+}
