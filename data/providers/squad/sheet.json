@@ -1,0 +1,9 @@
+{
+  "slug": "squad",
+  "name": "Squad",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://squadco.com",
+  "summary": "Payment gateway for businesses in Nigeria. Payment links, online checkout, virtual accounts and bank payouts, with cards, USSD and bank transfer to collect."
+}

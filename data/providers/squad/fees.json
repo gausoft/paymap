@@ -1,0 +1,104 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "Payment link, local transaction: 1.2% per transaction, no setup cost, capped at 1,500 NGN. It does not say whether tax is included."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "percent": 1.2,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.2,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "fixed": {"amount": 2.5, "currency": "USD"},
+    "band": {
+      "to": {"amount": 50, "currency": "USD"}
+    },
+    "source": "site-pricing",
+    "note": "Payment link, international transaction below 50 USD."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "fixed": {"amount": 5, "currency": "USD"},
+    "band": {
+      "from": {"amount": 50, "currency": "USD"},
+      "to": {"amount": 120, "currency": "USD"}
+    },
+    "source": "site-pricing",
+    "note": "Payment link, international transaction between 50 and 120 USD."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.3,
+    "band": {
+      "from": {"amount": 120, "currency": "USD"}
+    },
+    "source": "site-pricing",
+    "note": "Payment link, international transaction over 120 USD."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "source": "site-terms",
+    "note": "The general terms (article 1.2) give 1.2% plus 50 NGN as merchant fee and mention no cap, which differs from the pricing page. Rates for travel and entertainment merchants are agreed separately."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.7,
+    "source": "site-terms",
+    "note": "The general terms (article 1.2) give a flat 3.7% for international cards, which differs from the tiers of the pricing page."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 0.25,
+    "cap": {"amount": 1000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "Virtual account: 0.25% per transaction, no setup cost, capped at 1,000 NGN per transaction."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 8, "currency": "NGN"},
+    "starting_rate": true,
+    "source": "site-pricing",
+    "note": "Transfer service: \"From ₦8 - ₦40\" to any financial institution in Nigeria, no setup cost. The page does not say what sets the amount between 8 and 40 NGN."
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "site-home": {
+    "url": "https://squadco.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page: sign-up steps (create an account, complete KYC with BVN and/or NIN and CAC documents for a registered business), settlements 'within 24 hours or upon request', and the footer line 'HabariPay is licensed by the Central Bank of Nigeria'."
+  },
+  "site-pricing": {
+    "url": "https://squadco.com/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page: payment link at 1.2% capped at NGN 1,500 (Mastercard, Visa, USSD, bank transfer), international tiers in USD, virtual account at 0.25% capped at NGN 1,000, transfers from NGN 8 to NGN 40."
+  },
+  "site-about": {
+    "url": "https://squadco.com/about/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "About page and FAQ: money is credited to the merchant wallet within 24 hours after payment; an account can be used without a registered business. The page footer reads 2024."
+  },
+  "site-terms": {
+    "url": "https://squadco.com/terms.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "HabariPay Limited Standard Terms and Conditions, article 1.2: 1.2% plus NGN 50 as merchant fee, 3.7% flat for international cards. Article 1.3: settlement frequency follows the services application."
+  },
+  "docs-home": {
+    "url": "https://docs.squadco.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Developer documentation: payments, virtual accounts, transfers, refunds, disputes and chargebacks, webhooks. A sandbox account is created separately from the live account."
+  },
+  "docs-payment-modal": {
+    "url": "https://docs.squadco.com/Payments/squad-payment-modal",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payment modal: channels card, bank, ussd and transfer; currency NGN or USD; the table of USSD shortcodes of 18 banks; bank transfer with a preset account number."
+  },
+  "docs-initiate-payment": {
+    "url": "https://docs.squadco.com/Payments/Initiate-payment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Initiate payment: card tokenisation with the is_recurring flag, and the pass_charge flag deciding whether the customer or the merchant bears the fee."
+  },
+  "docs-google-pay": {
+    "url": "https://docs.squadco.com/Payments/google-pay",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Google Pay: Visa and Mastercard cards saved in a Google account, web only, in NGN and USD; charged at the same rate as cards."
+  },
+  "docs-direct-debit": {
+    "url": "https://docs.squadco.com/Payments/direct-debit",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Direct debit by mandate: the create-mandate endpoint is described for a GTBank account (bank code 058), amounts in naira."
+  },
+  "docs-virtual-account": {
+    "url": "https://docs.squadco.com/Virtual-accounts/virtual-account",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Virtual accounts: account numbers reserved for customers; money sent to one is credited to the merchant's GTBank physical account and notified by webhook."
+  },
+  "docs-refund-api": {
+    "url": "https://docs.squadco.com/Others/refund-api",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Refund API: full or partial refund of a successful transaction."
+  },
+  "docs-webhook-signature": {
+    "url": "https://docs.squadco.com/webhook-direct-url/signature-validation",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhook signature: header x-squad-encrypted-body holding an HMAC SHA512 signature of the payload, signed with the secret key."
+  },
+  "docs-woocommerce": {
+    "url": "https://docs.squadco.com/Payments/squad-woo-squad-plugin",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "WooCommerce plugin for WordPress sites, with card, bank transfer, USSD and direct bank account debit."
+  },
+  "cbn-psp-register": {
+    "url": "https://www.cbn.gov.ng/PaymentsSystem/PSPs.html",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Nigeria page of payment service providers, read 2026-12-08: 'Habaripay Limited' on line 7 of category C, Switching & Processing Licence. Not found in categories B, D, E and F of the same page. No licence number or date is given."
+  }
+}

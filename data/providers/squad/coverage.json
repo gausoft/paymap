@@ -1,0 +1,76 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "ussd"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN", "USD"],
+    "note": "The pricing page names Mastercard, Visa, USSD and bank transfer for payment links, with international transactions priced in USD.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "ussd"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN", "USD"],
+    "note": "USSD shortcodes listed: Access (Diamond) Bank 426, Access Bank 901, EcoBank 326, First City Monument Bank 329, Fidelity Bank 770, First Bank 894, Guaranty Trust 737, Heritage Bank 745, Keystone Bank 7111, Rubies (Highstreet) MFB 779, Stanbic IBTC Bank 909, Sterling Bank 822, United Bank for Africa 919, Union Bank 826, Unity Bank 7799, VFD Bank 5037, Wema Bank 945, Zenith Bank 966. Bank transfer shows the customer a preset account number. The currency parameter allows NGN or USD; the page does not say which channels accept USD, and a code sample of the page mentions KSH amounts.",
+    "source": "docs-payment-modal"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "google_pay"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["NGN", "USD"],
+    "note": "Google Pay is offered on the web only, to customers using a Chromium-based browser such as Google Chrome.",
+    "source": "docs-google-pay"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "direct_debit"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The create-mandate endpoint is described for a GTBank account only (bank code 058).",
+    "source": "docs-direct-debit"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "virtual_account"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Money sent to a virtual account is credited to the merchant's GTBank physical account. The documentation page names no currency; NGN comes from the cap of the pricing page.",
+    "source": "docs-virtual-account"
+  },
+  {
+    "country": "NG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Transfers to any financial institution in Nigeria, priced in naira on the pricing page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["NGN"],
+    "note": "The sign-up steps ask for a Bank Verification Number and/or National Identification Number, and Corporate Affairs Commission documents for a registered business.",
+    "source": "site-home"
+  }
+]

@@ -1,9 +1,0 @@
-{
-  "slug": "squad",
-  "name": "Squad",
-  "status": "draft",
-  "families": ["aggregator"],
-  "website": "https://squadco.com",
-  "summary": "Payment platform for businesses to collect payments through cards, bank transfers and USSD.",
-  "sources": {}
-}

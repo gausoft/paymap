@@ -1,0 +1,18 @@
+[
+  {
+    "destination": "balance",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": "The FAQ says money is credited to the merchant wallet within 24 hours after payment. The general terms leave the frequency to the services application and exclude Sundays and public holidays.",
+    "source": "site-about"
+  },
+  {
+    "destination": "any",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": "The home page says payouts and settlements are made within 24 hours or upon request.",
+    "source": "site-home"
+  }
+]
