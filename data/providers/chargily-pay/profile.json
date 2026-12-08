@@ -1,0 +1,66 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-account-verification",
+      "note": "Test mode is usable as soon as the account is created and moves no real funds; live payments need a review of the user account, then of the application, by the team. No delay is published. Not tried."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "The signature header holds an HMAC of the payload computed with the secret key; the samples use SHA-256."
+    },
+    "official_sdks": {
+      "value": ["PHP", "JavaScript", "Python", "C#", "Dart", "Java", "Go", "Swift", "Kotlin"],
+      "source": "github-chargily",
+      "note": "Libraries named Chargily Pay in the GitHub organisation of the publisher, last pushed between 2024-03-11 and 2026-10-25. A NestJS package also exists."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "The FAQ says there are no subscription or activation fees."
+    },
+    "docs_url": "https://dev.chargily.com/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-create-account",
+      "note": "Online registration with e-mail confirmation; the account starts in test mode. The review time for live payments is not published."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["DZ"],
+      "source": "site-terms",
+      "note": "The terms accept an individual or a legal entity, of Algerian nationality or legally residing in Algeria, or subject to Algerian law."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "The pricing page speaks of a balance held for 24 to 72 hours depending on the plan, and of withdrawals."
+    },
+    "ecommerce_plugins": {
+      "value": ["WordPress", "Odoo", "Shopify", "WHMCS", "OpenCart"],
+      "source": "github-chargily",
+      "note": "Chargily Pay version 2 plugins of the GitHub organisation, last pushed between 2024-03-11 and 2026-03-22."
+    },
+    "prohibited_activities": {
+      "value": [
+        "Gambling, betting, and lotteries",
+        "Alcoholic beverages and tobacco",
+        "Pharmaceutical products",
+        "Products infringing on intellectual, industrial, or commercial property rights",
+        "Any goods or services prohibited by applicable legislation",
+        "Any goods or services requiring an official contract",
+        "Digital and foreign currencies (currency exchange service)"
+      ],
+      "source": "site-terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-pricing"}
+  ]
+}

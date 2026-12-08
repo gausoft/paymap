@@ -1,0 +1,197 @@
+[
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "collection",
+    "percent": 0,
+    "plan": "Starter",
+    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "collection",
+    "percent": 0,
+    "plan": "Starter",
+    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 0,
+    "plan": "Starter",
+    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "collection",
+    "percent": 1.5,
+    "minimum": {"amount": 15, "currency": "DZD"},
+    "cap": {"amount": 1500, "currency": "DZD"},
+    "plan": "Comfort",
+    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "collection",
+    "percent": 1.5,
+    "minimum": {"amount": 15, "currency": "DZD"},
+    "cap": {"amount": 1500, "currency": "DZD"},
+    "plan": "Comfort",
+    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1.5,
+    "minimum": {"amount": 15, "currency": "DZD"},
+    "cap": {"amount": 1500, "currency": "DZD"},
+    "plan": "Comfort",
+    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "collection",
+    "percent": 3,
+    "minimum": {"amount": 30, "currency": "DZD"},
+    "cap": {"amount": 3000, "currency": "DZD"},
+    "plan": "Supreme",
+    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "collection",
+    "percent": 3,
+    "minimum": {"amount": 30, "currency": "DZD"},
+    "cap": {"amount": 3000, "currency": "DZD"},
+    "plan": "Supreme",
+    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 3,
+    "minimum": {"amount": 30, "currency": "DZD"},
+    "cap": {"amount": 3000, "currency": "DZD"},
+    "plan": "Supreme",
+    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "collection",
+    "percent": 4.5,
+    "minimum": {"amount": 45, "currency": "DZD"},
+    "cap": {"amount": 4500, "currency": "DZD"},
+    "plan": "Elite",
+    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "collection",
+    "percent": 4.5,
+    "minimum": {"amount": 45, "currency": "DZD"},
+    "cap": {"amount": 4500, "currency": "DZD"},
+    "plan": "Elite",
+    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 4.5,
+    "minimum": {"amount": 45, "currency": "DZD"},
+    "cap": {"amount": 4500, "currency": "DZD"},
+    "plan": "Elite",
+    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "collection",
+    "percent": 0,
+    "payer": "configurable",
+    "plan": "First month",
+    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "source": "docs-fees"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "collection",
+    "percent": 0,
+    "payer": "configurable",
+    "plan": "First month",
+    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "source": "docs-fees"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 0,
+    "payer": "configurable",
+    "plan": "First month",
+    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "source": "docs-fees"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "wallet"},
+    "direction": "withdrawal",
+    "percent": 1.5,
+    "minimum": {"amount": 150, "currency": "DZD"},
+    "note": "Applies when the number of free withdrawals included in the plan per calendar month is exceeded. The page does not say where a withdrawal is paid.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "cib"},
+    "direction": "refund",
+    "percent": 2,
+    "minimum": {"amount": 20, "currency": "DZD"},
+    "cap": {"amount": 2000, "currency": "DZD"},
+    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "card", "brand": "edahabia"},
+    "direction": "refund",
+    "percent": 2,
+    "minimum": {"amount": 20, "currency": "DZD"},
+    "cap": {"amount": 2000, "currency": "DZD"},
+    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "method": {"kind": "qr"},
+    "direction": "refund",
+    "percent": 2,
+    "minimum": {"amount": 20, "currency": "DZD"},
+    "cap": {"amount": 2000, "currency": "DZD"},
+    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "source": "site-pricing"
+  }
+]
