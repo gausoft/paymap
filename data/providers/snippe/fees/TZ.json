@@ -1,0 +1,74 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "Per transaction, no monthly charge. The terms say fees are deducted before settlement unless otherwise agreed, and do not say whether tax is included. The pricing page says there are no tiers or upsells and includes API access; the verification page announces a one-time access fee of 100,000 TZS for the full API option (the payment link is free).",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "Per transaction, no monthly charge. The terms say fees are deducted before settlement unless otherwise agreed, and do not say whether tax is included.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "Per transaction, no monthly charge. The terms say fees are deducted before settlement unless otherwise agreed, and do not say whether tax is included.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "Per transaction, no monthly charge. The terms say fees are deducted before settlement unless otherwise agreed, and do not say whether tax is included.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "The pricing table names TIPS Dynamic QR at this rate. The terms say fees are deducted before settlement unless otherwise agreed, and do not say whether tax is included.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "TZS"},
+    "note": "The pricing table gives a flat fee per disbursement on the line Mobile Money (MNO) without naming the networks; the networks come from the documentation payout page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "TZS"},
+    "note": "The pricing table gives a flat fee per disbursement on the line Mobile Money (MNO) without naming the networks; the networks come from the documentation payout page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "TZS"},
+    "note": "The pricing table gives a flat fee per disbursement on the line Mobile Money (MNO) without naming the networks; the networks come from the documentation payout page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "TZS"},
+    "note": "Flat fee per disbursement to a bank account.",
+    "source": "site-pricing"
+  }
+]

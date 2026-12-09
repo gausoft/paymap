@@ -1,0 +1,31 @@
+[
+  {
+    "country": "TZ",
+    "destination": "balance",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The pricing table lists settlement as Instant for each collection method, and its FAQ says payments settle to the Snippe balance instantly. The home page FAQ says payments are settled to a wallet or bank.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "destination": "mobile_money",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The FAQ says the merchant withdraws from the balance to mobile money and that mobile money payouts are instant.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 2,
+    "unit": "business_days",
+    "note": "The pricing table says bank transfers take minutes to 2 business days.",
+    "source": "site-pricing"
+  }
+]

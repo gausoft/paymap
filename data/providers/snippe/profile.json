@@ -1,0 +1,72 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs",
+      "note": "Every account is assigned a signing key; the signature header is described as present if configured."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "Python", "PHP"],
+      "source": "docs"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Rates by method are published. A separate offer exists for more than 500 million shillings in yearly sales, without a published rate."
+    },
+    "status_page": {"value": "https://snippe-status.instatus.com/", "source": "status-page"},
+    "docs_url": "https://docs.snippe.sh"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-home"},
+    "documents": {
+      "value": [
+        "National ID, driver's licence or passport",
+        "Tax identification number (TIN) and certificate",
+        "Business registration number and licence (registered business)",
+        "Registration certificate (non-profit organization)"
+      ],
+      "source": "site-kyc",
+      "note": "The documents depend on the business type: sole proprietor, registered business or non-profit organization. Identity is checked through an external verification provider, or by manual review of the documents."
+    },
+    "days": {
+      "value": {"min": 1, "max": 2},
+      "source": "site-kyc",
+      "note": "The page says business document review usually takes 1 to 2 business days."
+    }
+  },
+  "operations": {
+    "merchant_balance": {"value": true, "source": "docs"},
+    "transaction_limits": {
+      "value": [
+        {
+          "country": "TZ",
+          "minimum": {"amount": 500, "currency": "TZS"}
+        }
+      ],
+      "source": "docs",
+      "note": "The documentation says the maximum varies by account type."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "WHMCS"],
+      "source": "docs"
+    },
+    "payout_requirements": {
+      "value": ["Enough balance in the Snippe account to cover the payout and its fee"],
+      "source": "docs"
+    },
+    "prohibited_activities": {
+      "value": [
+        "illegal activity",
+        "fraud",
+        "sale of prohibited goods",
+        "circumventing sanctions or transaction limits"
+      ],
+      "source": "site-terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-terms"}
+  ]
+}

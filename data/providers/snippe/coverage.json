@@ -1,0 +1,56 @@
+[
+  {
+    "country": "TZ",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["TZS"],
+    "note": "The documentation says only Tanzanian shillings are supported. The terms say Snippe operates under Tanzanian law, including the National Payment System Act, 2015, and is subject to oversight by the Bank of Tanzania; they give no licence number. Account verification asks for Tanzanian identity and tax documents. No page names another country.",
+    "source": "docs"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing page lists M-Pesa, Airtel Money, Halopesa and Mixx by Yas and states no currency for collection; the documentation says only Tanzanian shillings are supported and names the networks Airtel Money, M-Pesa, Mixx by Yas and Halotel. The reference list files Halotel mobile money as HaloPesa, a match the documentation does not state. Customers authorize with a USSD push on their phone.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing FAQ says Tigopesa is coming soon, while its own table already lists Mixx by Yas and the home page FAQ names Tigo Pesa among the wallets: the pages contradict each other on whether Tigo Pesa is available. The reference list gives Tigo Pesa as a former name of Mixx by Yas, a match no page states.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "qr"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing table and the terms name TIPS Dynamic QR. No page states a currency for it; the documentation says only Tanzanian shillings are supported.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The mobile money payout page lists Airtel Money, Mixx by Yas and HaloPesa; the payouts overview adds M-Pesa, which is left out here because the payout page does not list it. Bank transfers go to the 40 Tanzanian banks listed by code in the documentation. The documentation sets a minimum payout of 5,000 shillings and says the payout and its fee are deducted from the Snippe balance.",
+    "source": "docs"
+  }
+]
