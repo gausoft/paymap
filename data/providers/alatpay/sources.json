@@ -9,7 +9,7 @@
     "url": "https://alatpay.ng/pricing",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "Pricing page, rendered and read on 2026-12-09: five rates for Nigeria with their caps, and one international rate. No setup, monthly or settlement fee is listed. Its text names no card network."
+    "note": "Pricing page, rendered and read on 2026-12-09: four local rates for Nigeria (cards, bank transfer, 'Bank Details, QR Code, Pay by Phone', static wallet) with their caps, and one international rate. No setup, monthly or settlement fee is listed. Its text names no card network."
   },
   "site-terms": {
     "url": "https://alatpay.ng/terms-and-conditions",
@@ -75,7 +75,7 @@
     "url": "https://docs.alatpay.ng/SDKs",
     "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "SDK page listing .NET, Flutter, React and Kotlin. It links the NuGet package ALATPay.NET, the pub.dev package alatpay_sdk, the npm package react-alatpay and the GitHub repository ALATPay/alatpay-kotlin."
+    "note": "SDK page listing .NET, Flutter, React and Kotlin. It names no package or repository in its text."
   },
   "cbn-commercial-banks": {
     "url": "https://www.cbn.gov.ng/Supervision/Inst-DM.html",
