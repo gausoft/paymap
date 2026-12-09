@@ -1,0 +1,46 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 3.5,
+    "source": "pricing-tg"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "source": "pricing-tg"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 3.5,
+    "source": "pricing-tg"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 3.5,
+    "source": "pricing-tg"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "The page names this method \"Carte bancaire\" without a network; Visa and Mastercard come from the documentation page on countries and operators, which describes the card as a Visa / Mastercard card, a match the pricing page does not state. Payout by card is shown as not available.",
+    "source": "pricing-tg"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "Same rate as the Visa row, with the same reading of the page.",
+    "source": "pricing-tg"
+  }
+]

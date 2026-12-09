@@ -1,0 +1,91 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here. The documentation adds payouts by bank transfer in Côte d'Ivoire, which the pricing page does not list.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "source": "pricing-bf"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The page states the currency XAF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "source": "pricing-cg"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "source": "pricing-sn"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "source": "pricing-tg"
+  }
+]

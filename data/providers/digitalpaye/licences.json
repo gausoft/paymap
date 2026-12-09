@@ -1,0 +1,64 @@
+{
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "BF",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BF",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "TG",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "TG",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}
