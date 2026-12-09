@@ -1,0 +1,190 @@
+[
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "The pricing page lists \"Mobile money collections\" at 3% per successful transaction without naming the networks; MTN and Airtel come from the Uganda guide, a match the pricing page does not state. The pricing page says failed or pending collections cost nothing, that fees may vary by business agreement and that taxes may apply. The wallet agreement (page dated 2026-06-05) also gives 3% for collections of UGX 500 and above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "The pricing page lists \"Mobile money collections\" at 3% per successful transaction without naming the networks; MTN and Airtel come from the Uganda guide, a match the pricing page does not state. The pricing page says failed or pending collections cost nothing, that fees may vary by business agreement and that taxes may apply. The wallet agreement (page dated 2026-06-05) also gives 3% for collections of UGX 500 and above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "The pricing page gives 5% per successful card payment without naming a network; Visa and Mastercard come from the home page and the wallet agreement, a match the pricing page does not state. The pricing page does not say whether the rate depends on the origin of the card. The wallet agreement also gives 5% per card collection.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "The pricing page gives 5% per successful card payment without naming a network; Visa and Mastercard come from the home page and the wallet agreement, a match the pricing page does not state. The pricing page does not say whether the rate depends on the origin of the card. The wallet agreement also gives 5% per card collection.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 1000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 500, "currency": "UGX"},
+      "to": {"amount": 50000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 50001, "currency": "UGX"},
+      "to": {"amount": 300000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 2800, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 300001, "currency": "UGX"},
+      "to": {"amount": 750000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 5000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 750001, "currency": "UGX"},
+      "to": {"amount": 5000000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 1000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 500, "currency": "UGX"},
+      "to": {"amount": 50000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 50001, "currency": "UGX"},
+      "to": {"amount": 300000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 2800, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 300001, "currency": "UGX"},
+      "to": {"amount": 750000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 5000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 750001, "currency": "UGX"},
+      "to": {"amount": 5000000, "currency": "UGX"}
+    },
+    "note": "Flat fee per payout, for the amount band shown. The pricing page names no network: MTN and Airtel come from the Uganda guide, a match the page does not state. The wallet agreement (page dated 2026-06-05) lists other withdrawal charges: 3% from UGX 10,000, 10% from UGX 5,001 to 9,999 and UGX 500 up to UGX 5,000.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 5000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 2500, "currency": "UGX"},
+      "to": {"amount": 250000, "currency": "UGX"}
+    },
+    "note": "Flat fee per transfer, for the amount band shown; the pricing page says the recipient receives the full amount sent. The wallet agreement (page dated 2026-06-05) lists the same five bands and charges. The public pricing page of the documentation lists four bands: UGX 5,000 from UGX 2,500 to 250,000, UGX 7,500 up to UGX 1,000,000, UGX 10,000 up to UGX 5,000,000 and UGX 15,000 above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 6000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 250001, "currency": "UGX"},
+      "to": {"amount": 500000, "currency": "UGX"}
+    },
+    "note": "Flat fee per transfer, for the amount band shown; the pricing page says the recipient receives the full amount sent. The wallet agreement (page dated 2026-06-05) lists the same five bands and charges. The public pricing page of the documentation lists four bands: UGX 5,000 from UGX 2,500 to 250,000, UGX 7,500 up to UGX 1,000,000, UGX 10,000 up to UGX 5,000,000 and UGX 15,000 above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 9000, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 500001, "currency": "UGX"},
+      "to": {"amount": 1000000, "currency": "UGX"}
+    },
+    "note": "Flat fee per transfer, for the amount band shown; the pricing page says the recipient receives the full amount sent. The wallet agreement (page dated 2026-06-05) lists the same five bands and charges. The public pricing page of the documentation lists four bands: UGX 5,000 from UGX 2,500 to 250,000, UGX 7,500 up to UGX 1,000,000, UGX 10,000 up to UGX 5,000,000 and UGX 15,000 above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 13500, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 1000001, "currency": "UGX"},
+      "to": {"amount": 2000000, "currency": "UGX"}
+    },
+    "note": "Flat fee per transfer, for the amount band shown; the pricing page says the recipient receives the full amount sent. The wallet agreement (page dated 2026-06-05) lists the same five bands and charges. The public pricing page of the documentation lists four bands: UGX 5,000 from UGX 2,500 to 250,000, UGX 7,500 up to UGX 1,000,000, UGX 10,000 up to UGX 5,000,000 and UGX 15,000 above.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 16500, "currency": "UGX"},
+    "band": {
+      "from": {"amount": 2000001, "currency": "UGX"},
+      "to": {"amount": 50000000, "currency": "UGX"}
+    },
+    "note": "Flat fee per transfer, for the amount band shown; the pricing page says the recipient receives the full amount sent. The wallet agreement (page dated 2026-06-05) lists the same five bands and charges. The public pricing page of the documentation lists four bands: UGX 5,000 from UGX 2,500 to 250,000, UGX 7,500 up to UGX 1,000,000, UGX 10,000 up to UGX 5,000,000 and UGX 15,000 above.",
+    "source": "site-pricing"
+  }
+]

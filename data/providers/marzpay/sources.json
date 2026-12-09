@@ -1,0 +1,128 @@
+{
+  "site-contact": {
+    "url": "https://wallet.wearemarz.com/contact",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Contact page: office address in Kampala, support e-mail, phone and WhatsApp."
+  },
+  "site-pricing": {
+    "url": "https://wallet.wearemarz.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page: 3% mobile money and 5% card collections, flat payout and bank transfer fees in Ugandan shillings. Read as rendered HTML; the market selector shows Uganda only."
+  },
+  "terms": {
+    "url": "https://wallet.wearemarz.com/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service, version 1.1, effective 2026-01-01: wallets and settlement, prohibited use."
+  },
+  "site-register": {
+    "url": "https://wallet.wearemarz.com/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Account sign-up form: account types, documents, countries offered in the form."
+  },
+  "site-services": {
+    "url": "https://wallet.wearemarz.com/landing-services",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Services page: mobile money collections and disbursements, bulk payments, bank payouts, cards, bills."
+  },
+  "service-availability": {
+    "url": "https://wallet.wearemarz.com/service-availability",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Service availability commitment effective 2026-10-19: processing-time targets and availability commitment."
+  },
+  "docs-index": {
+    "url": "https://wallet.wearemarz.com/documentation/index",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Documentation home: markets, networks and currencies, how a collection settles, rules that apply everywhere."
+  },
+  "docs-getting-started": {
+    "url": "https://wallet.wearemarz.com/documentation/start-here/getting-started",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Quickstart: sign-up, verification delay, sandbox until approval, subscriptions per market, IP allowlist for payouts."
+  },
+  "docs-sandbox": {
+    "url": "https://wallet.wearemarz.com/documentation/start-here/sandbox-mode",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox mode: enabled by default when a business signs up, same base URL as production."
+  },
+  "docs-webhooks": {
+    "url": "https://wallet.wearemarz.com/documentation/platform/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks: events, and verification of the HMAC-SHA256 signature when signing is on."
+  },
+  "docs-collections": {
+    "url": "https://wallet.wearemarz.com/documentation/payments/collections",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Collections guide: mobile money in 12 markets, funds credited to the main wallet."
+  },
+  "docs-card-payments": {
+    "url": "https://wallet.wearemarz.com/documentation/payments/card-payments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Card payments guide: UGX and USD, card wallets, settlement hold of 7 days for businesses and 30 days for individuals."
+  },
+  "docs-faq": {
+    "url": "https://wallet.wearemarz.com/documentation/help/faq",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Documentation FAQ: markets, currencies, delays, refunds, fees."
+  },
+  "docs-uganda": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/uganda",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Uganda guide: MTN and Airtel, UGX."
+  },
+  "docs-kenya": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/kenya",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Kenya guide: M-Pesa, KES."
+  },
+  "docs-rwanda": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/rwanda",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Rwanda guide: MTN and Airtel, RWF."
+  },
+  "docs-drc": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/drc",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "DRC guide: Vodacom, Airtel and Orange, CDF and USD wallets."
+  },
+  "docs-zambia": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/zambia",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Zambia guide: MTN, Airtel and Zamtel, ZMW."
+  },
+  "docs-cameroon": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/cameroon",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Cameroon guide: MTN and Orange, XAF."
+  },
+  "docs-west-africa": {
+    "url": "https://wallet.wearemarz.com/documentation/countries/west-africa",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Guide for Benin, Cote d'Ivoire, Gabon, Congo-Brazzaville, Senegal and Sierra Leone: networks, currencies, minimum collection."
+  },
+  "bou-list": {
+    "url": "https://bou.or.ug/financial_infrastructure_innovation",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Directory of payment service providers, payment system operators and issuers supervised by the Bank of Uganda, 61 entries, loaded by the page from the Bank's public data endpoint (last modified 2026-11-30). The list carries no per-entry date; 2026-12-09 is the date it was read. The 61 names were read in full: none is Marz, MarzPay or Marz Innovations Limited."
+  }
+}

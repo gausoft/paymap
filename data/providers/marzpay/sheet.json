@@ -1,0 +1,10 @@
+{
+  "slug": "marzpay",
+  "name": "MarzPay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://wallet.wearemarz.com",
+  "headquarters": {"value": "UG", "source": "site-contact"},
+  "summary": "Payment platform based in Uganda, with a merchant wallet. Collects mobile money in several countries and cards in Uganda, and pays out to mobile money and, in Uganda, to banks, with an API. Rates are published for Uganda."
+}

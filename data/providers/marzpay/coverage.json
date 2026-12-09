@@ -1,0 +1,166 @@
+[
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. Rates are on the pricing page.",
+    "source": "docs-uganda"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["UGX", "USD"],
+    "note": "The card guide names no network: Visa and Mastercard come from the home page and from the wallet agreement (\"Visa, Mastercard, or other supported providers\"), a match the guide does not state. The guide says MarzPay must enable card payments on the account, in UGX, USD or both, and that USD cards credit a USD settlement wallet, not the Uganda wallet.",
+    "source": "docs-card-payments"
+  },
+  {
+    "country": "UG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["UGX"],
+    "note": "The pricing page lists transfers from the wallet to a bank account; the home page says transfers go to more than 26 Ugandan banks. The documentation home says bank transfers are live in Uganda only.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "The guide names M-Pesa; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-kenya"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": "The guide names MTN Rwanda and Airtel Rwanda; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-rwanda"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": "The guide names Vodacom DRC, Airtel DRC and Orange DRC; they are entered under the mobile money brand of the same operator, a match the guide does not state. Vodacom is shown under the M-Pesa brand, a match the guide does not state. The guide says DRC has two wallets, CDF and USD, and that the currency is sent on every collection and payout. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-drc"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": "The guide names MTN Zambia, Airtel Zambia and Zamtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-zambia"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The guide names MTN Cameroon and Orange Cameroon; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-cameroon"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide names MTN and Moov; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide names MTN and Orange; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The guide names Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "free-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide names Orange and Free; they are entered under the mobile money brand of the same operator, a match the guide does not state. Free is shown under the Free Money brand, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The guide names Orange; they are entered under the mobile money brand of the same operator, a match the guide does not state. No page of the site gives a rate for this country: the pricing pages detail Uganda only.",
+    "source": "docs-west-africa"
+  }
+]
