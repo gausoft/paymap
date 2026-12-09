@@ -1,0 +1,62 @@
+{
+  "site-pricing": {
+    "url": "https://konnect.network/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page, French and English versions identical: rates by payment method, \"no subscription, no setup fee\", rates called indicative with the contractual detail left to the terms of use, Tunis address and the claim of a payment facilitator certified by the Central Bank of Tunisia."
+  },
+  "site-gateway": {
+    "url": "https://konnect.network/services/payment-gateway/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Gateway page: accepted payment methods, online sign-up for freelancers, SMEs, companies and associations, automatic transfers to the merchant's bank account."
+  },
+  "terms": {
+    "url": "https://konnect.network/conditions/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of use, undated. The fees article says opening a payment account gives rise to a flat monthly fee, with no amount stated, while the pricing page says no subscription. Refunds: the merchant gives the instruction in the dashboard and Konnect credits the card or sends a transfer within 5 business days of the request."
+  },
+  "docs-getting-started": {
+    "url": "https://docs.konnect.network/docs/en/overview/getting-started",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Account creation on a sandbox and a production dashboard, identity and entity verification, and the integration routes: payment links, WooCommerce, PrestaShop, WHMCS and API."
+  },
+  "docs-environments": {
+    "url": "https://docs.konnect.network/docs/en/overview/environments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox and production addresses for the API and the dashboard, and test cards."
+  },
+  "docs-initiate-payment": {
+    "url": "https://docs.konnect.network/docs/en/api-integration/endpoints/initiate-payment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payment initiation request: currency TND, EUR or USD with automatic conversion of non-TND payments, and the accepted payment methods wallet, bank_card and e-DINAR."
+  },
+  "status-page": {
+    "url": "https://status.konnect.network",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Public status page of the production and sandbox services."
+  },
+  "bct-agreements-page": {
+    "url": "https://www.bct.gov.tn/bct/siteprod/page.jsp?id=229",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Tunisia page on the granting and withdrawal of licences: no decision naming Konnect."
+  },
+  "bct-supervision-report-2025": {
+    "url": "https://www.bct.gov.tn/bct/siteprod/documents/sup_bc_fr.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Tunisia report on banking supervision, year 2025: list of licensed payment institutions with no line for Konnect."
+  },
+  "bct-financial-statistics-236": {
+    "url": "https://www.bct.gov.tn/bct/siteprod/documents/BSF_fr.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Tunisia financial statistics bulletin no. 236 (October 2026): list of payment institutions with no line for Konnect."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "not_found_in": [
+    {
+      "regulator": "bct",
+      "country": "TN",
+      "checked_at": "2026-12-09",
+      "source": "bct-agreements-page"
+    },
+    {
+      "regulator": "bct",
+      "country": "TN",
+      "checked_at": "2026-12-09",
+      "source": "bct-supervision-report-2025"
+    },
+    {
+      "regulator": "bct",
+      "country": "TN",
+      "checked_at": "2026-12-09",
+      "source": "bct-financial-statistics-236"
+    }
+  ]
+}
