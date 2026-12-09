@@ -1,0 +1,10 @@
+{
+  "slug": "kashier",
+  "name": "Kashier",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://www.kashier.io",
+  "headquarters": {"value": "EG", "source": "site-pricing"},
+  "summary": "Payment gateway for businesses in Egypt. Collects cards, wallets and installments through a hosted checkout, payment links and an API, and sends payouts."
+}

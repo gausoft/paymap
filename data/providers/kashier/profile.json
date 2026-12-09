@@ -1,0 +1,56 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs",
+      "note": "The documentation offers a free test account with test keys."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs"},
+    "official_sdks": {
+      "value": ["Android", "iOS", "Flutter"],
+      "source": "docs"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Only the online card rate is published. Wallets, installments, terminals, payouts, international cards and faster settlement are quoted by sales."
+    },
+    "docs_url": "https://developers.kashier.io/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-faq"},
+    "documents": {
+      "value": ["Commercial register", "Tax card"],
+      "source": "site-faq",
+      "note": "The page says freelancers with a professional license, such as doctors and lawyers, can apply without them, and that the documents needed depend on the business type."
+    },
+    "days": {
+      "value": {"min": 1, "max": 2},
+      "source": "site-faq",
+      "note": "The page says most eligible businesses go live within 24 to 48 hours."
+    }
+  },
+  "operations": {
+    "recurring_payments": {"value": true, "source": "docs"},
+    "ecommerce_plugins": {
+      "value": [
+        "WooCommerce",
+        "Shopify",
+        "Magento",
+        "PrestaShop",
+        "OpenCart",
+        "CS-Cart",
+        "Odoo",
+        "VikBooking",
+        "WHMCS",
+        "Wix"
+      ],
+      "source": "docs"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-cards"},
+    {"kind": "bulk_payout", "source": "site-payouts"}
+  ]
+}

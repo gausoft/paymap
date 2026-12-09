@@ -1,0 +1,32 @@
+[
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": "Online cards, per successful payment. Failed and refunded payments are not charged. The pricing table lists international cards on a separate line quoted by sales; the page does not say whether this rate covers them. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": "Online cards, per successful payment. Failed and refunded payments are not charged. The pricing table lists international cards on a separate line quoted by sales; the page does not say whether this rate covers them. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "meeza"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": "The pricing page lists Meeza at this online card rate. The cards page says the Meeza and American Express rates are quoted by the sales team. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+    "source": "site-pricing"
+  }
+]
