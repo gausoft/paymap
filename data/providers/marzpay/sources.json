@@ -123,24 +123,6 @@
     "url": "https://bou.or.ug/financial_infrastructure_innovation",
     "kind": "regulator_register",
     "observed_at": "2026-12-09",
-    "note": "Directory of payment service providers, payment system operators and issuers supervised by the Bank of Uganda, 61 entries, loaded by the page from the Bank's public data endpoint (last modified 2026-11-30). The list carries no per-entry date; 2026-12-09 is the date it was read. The 61 names were read in full: none is Marz, MarzPay or Marz Innovations Limited. The provider's wallet agreement says Marz Innovations Limited operates under the oversight of the Bank of Uganda and adheres to the National Payment Systems Act (source wallet-policy): these are the provider's own statements, not a finding of this list. The service availability page speaks of a \"Partner Provider\", so the absence of a name in this list says nothing about a possible backing by an authorised partner."
-  },
-  "site-home": {
-    "url": "https://wallet.wearemarz.com/",
-    "kind": "official_page",
-    "observed_at": "2026-12-09",
-    "note": "Home page: product claims by the provider, including Visa and Mastercard acceptance with instant settlement, transfers to 26+ Ugandan banks and 12 live markets."
-  },
-  "wallet-policy": {
-    "url": "https://wallet.wearemarz.com/wallet-policy",
-    "kind": "official_page",
-    "observed_at": "2026-12-09",
-    "note": "Wallet agreement of Marz Innovations Limited, last updated 2026-06-05 according to the page: payment options, fee schedule (collections, withdrawals, wallet to bank, cards) and the provider's statements about the Bank of Uganda and the National Payment Systems Act."
-  },
-  "docs-public-pricing": {
-    "url": "https://wallet.wearemarz.com/documentation/start-here/public-pricing",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Public pricing page of the documentation: Uganda rates for collections, mobile money payouts and bank transfers (four bank transfer bands), and the list of other markets."
+    "note": "Directory of payment service providers, payment system operators and issuers supervised by the Bank of Uganda, 61 entries, loaded by the page from the Bank's public data endpoint (last modified 2026-11-30). The list carries no per-entry date; 2026-12-09 is the date it was read. The 61 names were read in full: none is Marz, MarzPay or Marz Innovations Limited. The provider's wallet agreement says Marz Innovations Limited operates under the oversight of the Bank of Uganda and adheres to the National Payment Systems Act: these are the provider's own statements, not a finding of this list. The service availability page speaks of a \"Partner Provider\", so the absence of a name in this list says nothing about a possible backing by an authorised partner."
   }
 }

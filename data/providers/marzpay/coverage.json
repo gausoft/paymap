@@ -19,7 +19,7 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["UGX", "USD"],
-    "note": "The card guide names no network: Visa and Mastercard come from the home page and from the wallet agreement (\"Visa, Mastercard, or other supported providers\"), a match the guide does not state. The guide says MarzPay must enable card payments on the account, in UGX, USD or both, and that USD cards credit a USD settlement wallet, not the Uganda wallet.",
+    "note": "The card guide names no network: Visa and Mastercard are entered without a network named by the guide. The guide says MarzPay must enable card payments on the account, in UGX, USD or both, and that USD cards credit a USD settlement wallet, not the Uganda wallet.",
     "source": "docs-card-payments"
   },
   {
@@ -29,8 +29,8 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["UGX"],
-    "note": "The public pricing page of the documentation lists transfers from the wallet to a bank account (the site pricing page does too); the home page says transfers go to more than 26 Ugandan banks. The documentation home says bank transfers are live in Uganda only.",
-    "source": "docs-public-pricing"
+    "note": "The pricing page lists transfers from the wallet to a bank account. The documentation home says bank transfers are live in Uganda only.",
+    "source": "site-pricing"
   },
   {
     "country": "KE",

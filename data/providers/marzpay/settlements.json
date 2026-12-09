@@ -25,7 +25,7 @@
     "min": 7,
     "max": 7,
     "unit": "days",
-    "note": "Card collections only. The net amount is credited to the card wallet at once, then held for the settlement hold, 7 days by default for businesses, and becomes available on the card wallet after it. Held funds cannot be transferred, sent or banked until they mature.",
+    "note": "Card collections only. The net amount is credited to the card wallet at once, then held for the settlement hold, 7 days by default for businesses, and becomes available on the card wallet after it. Held funds cannot be transferred, sent or banked until they mature. The home page of the provider promises instant settlement for cards; the card guide gives this hold.",
     "source": "docs-card-payments"
   },
   {
@@ -37,16 +37,6 @@
     "unit": "days",
     "note": "Card collections only. Same hold as above, 30 days by default for individual accounts.",
     "source": "docs-card-payments"
-  },
-  {
-    "conditional": true,
-    "destination": "balance",
-    "trigger": "automatic",
-    "min": 0,
-    "max": 0,
-    "unit": "minutes",
-    "note": "Card collections only. The home page says card processing comes with \"instant settlement\" and that \"Cards settle straight into your balance.\"; the card guide says the net amount is held for 7 days by default for businesses and 30 days for individuals (see the entries above).",
-    "source": "site-home"
   },
   {
     "destination": "mobile_money",
