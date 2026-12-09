@@ -14,7 +14,7 @@
     "official_sdks": {
       "value": ["Node.js", "PHP", "Flutter", "JavaScript", "React", "Android"],
       "source": "github-org",
-      "note": "Libraries in the GitHub organisation linked from the site, last pushed on 2026-07-08. The documentation pages of the Node.js, PHP and Flutter libraries say that the generic operator code and the country, introduced by the December 2026 changelog, must be sent, and tell the reader to check that the installed version sends them. A Swift repository also exists with the description of the Android one, so it is not listed."
+      "note": "Libraries in the GitHub organisation linked from the site, last pushed on 2026-07-08. The documentation pages of the Node.js, PHP and Flutter libraries say that the generic operator code and the country, introduced by the December 2026 changelog, must be sent, and tell the reader to check that the installed version sends them. The documentation describes the Node.js, PHP, Flutter and React / JavaScript libraries; the Android one appears only on GitHub. A Swift repository also exists with the description of the Android one; it is not listed."
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://digitalpaye.gitbook.io/docs"
@@ -33,9 +33,9 @@
       "note": "Successful collections credit a balance per currency; withdrawals to an account of the merchant are made from the dashboard. No delay is stated."
     },
     "ecommerce_plugins": {
-      "value": ["WooCommerce", "PrestaShop", "WordPress Donate"],
+      "value": ["WooCommerce", "PrestaShop", "WordPress Donate", "PrestaShop Donate"],
       "source": "github-org",
-      "note": "Repositories of the organisation, last pushed on 2026-07-08; the documentation describes the WooCommerce plugin and the WordPress donation plugin."
+      "note": "Repositories of the organisation, last pushed on 2026-07-08; the documentation describes the WooCommerce plugin and the WordPress donation plugin. The PrestaShop Donate repository is described as a module to accept donations."
     },
     "payout_requirements": {
       "value": [

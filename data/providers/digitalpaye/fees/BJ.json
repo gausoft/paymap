@@ -33,6 +33,7 @@
     "method": {"kind": "mobile_money", "brand": "moov-money"},
     "direction": "payout",
     "percent": 1.5,
+    "note": "The page names this method \"Flooz money\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
     "source": "pricing-bj"
   },
   {

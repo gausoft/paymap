@@ -49,7 +49,7 @@
     "method": {"kind": "mobile_money", "brand": "moov-money"},
     "direction": "payout",
     "fixed": {"amount": 250, "currency": "XOF"},
-    "note": "A fixed amount per payout; the page gives no percentage for this method.",
+    "note": "A fixed amount per payout; the page gives no percentage for this method. The page names this method \"Moov Flooz\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
     "source": "pricing-ci"
   },
   {
@@ -73,6 +73,7 @@
     "method": {"kind": "wallet", "brand": "wave"},
     "direction": "payout",
     "percent": 2,
+    "note": "The page names this method \"Wave Money\"; matched to Wave, a match the page does not state.",
     "source": "pricing-ci"
   },
   {
