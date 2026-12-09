@@ -6,5 +6,5 @@
   "families": ["aggregator"],
   "website": "https://xpay.app",
   "headquarters": {"value": "EG", "source": "site-contact"},
-  "summary": "Payment gateway for businesses in Egypt. Takes cards, Fawry and valU payments through a hosted checkout, payment links and an API, and settles to a bank account in Egyptian pounds."
+  "summary": "Payment gateway for businesses in Egypt. Takes cards, Fawry and valU payments through a hosted checkout, payment links and an API, and settles in Egyptian pounds to a bank account or a mobile wallet."
 }

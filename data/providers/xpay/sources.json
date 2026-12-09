@@ -51,7 +51,7 @@
     "url": "https://docs.xpay.app/en/features/account-and-operations/payouts-and-settlement",
     "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "Collected money sits in a balance and is paid out every Monday and Wednesday, with no instant payout; a month of valU payments is paid once, around the 10th of the next month. The schedule is the same for every account, and payouts are in Egyptian pounds only. No delay in days is given, so no settlement entry is written. A blog article dated 2026-06-20 says the schedule is set per account, automatic or manual."
+    "note": "Collected money sits in a balance and is paid out every Monday and Wednesday, with no instant payout; a month of valU payments is paid once, around the 10th of the next month. The schedule is the same for every account, and payouts are in Egyptian pounds only. No delay in days is given, so no settlement entry is written."
   },
   "docs-webhooks": {
     "url": "https://docs.xpay.app/en/integrate/webhooks/verifying-signatures",

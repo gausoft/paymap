@@ -27,7 +27,7 @@
       {"kind": "cash"}
     ],
     "currencies": ["EGP"],
-    "note": "The FAQ names \"ValU (buy now, pay later)\" and \"Fawry (cash at thousands of outlets)\". The reference list files valU as a wallet, a match the page does not state. No page states a currency for these two methods; the local currency is assumed. The home page FAQ also mentions digital wallets, bank transfers and mobile payments without naming them, and a blog article names mobile wallets and InstaPay; none is listed here for lack of a method named on a pricing, features, FAQ or documentation page.",
+    "note": "The FAQ names \"ValU (buy now, pay later)\" and \"Fawry (cash at thousands of outlets)\". The reference list files valU as a wallet, a match the page does not state. No page states a currency for these two methods; the local currency is assumed.",
     "source": "site-faq"
   },
   {

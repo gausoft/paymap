@@ -52,7 +52,7 @@
     "ecommerce_plugins": {
       "value": ["WooCommerce", "Odoo", "Magento"],
       "source": "docs-plugins",
-      "note": "The FAQ and the SME page of the website say that no native plugins exist or that they are on the roadmap."
+      "note": "The FAQ says XPay does not provide native, pre-built plugins for platforms such as Shopify or WooCommerce."
     },
     "prohibited_activities": {
       "value": ["Crypto", "Forex", "Top-ups and wallet cash-in", "Gambling", "Adult content"],
