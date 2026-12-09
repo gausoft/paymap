@@ -1,0 +1,127 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "direct_debit"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The page groups local cards, bank transfer, USSD, bank account and QR under one rate and names no card network; Visa, Mastercard and Verve come from the documentation, a match the page does not state. An Enterprise offer is priced on request.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["GHS"],
+    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom); no mobile money line is shown. The currency is the one the documentation lists for Ghana.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["KES"],
+    "note": "The page also names Equitel and Telkom for mobile money; they have no brand in the reference list and are not shown. The currency is the one the documentation lists for Kenya.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "mobile_money", "brand": "e-money"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page shows Wave among the mobile money networks. The currency is the one the documentation lists for Senegal.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page also names Mobi Casha and Yup for mobile money; they have no brand in the reference list and are not shown. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Zamtel and AirtelTigo); no mobile money line is shown. The currency is the one the documentation lists for Tanzania.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["UGX"],
+    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom and AirtelTigo); no mobile money line is shown. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "visa"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page also names Yup for mobile money; it has no brand in the reference list and is not shown. No page states a currency for this country; the local currency is assumed. The country page for Côte d'Ivoire mentions only cards, while the pricing page publishes mobile money.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "bank_transfer"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "The page groups local cards, EFT and QR under one rate and names no card network; Visa and Mastercard come from the documentation, a match the page does not state. The page names no mobile money for South Africa. An Enterprise offer is priced on request. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+    "source": "site-pricing"
+  }
+]

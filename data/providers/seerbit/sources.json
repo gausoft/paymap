@@ -1,0 +1,62 @@
+{
+  "site-pricing": {
+    "url": "https://www.seerbit.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page with one panel per country: local payment methods or mobile money, local cards and international cards. Each panel checked on 2026-12-09. The South Africa panel states its cap in NGN (2,000 NGN), not in the local currency. Several panels list mobile money network names that do not operate in the country (for example Vodacom in Ghana and Uganda, Zamtel in Tanzania)."
+  },
+  "site-privacy": {
+    "url": "https://www.seerbit.com/acceptable-use-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Privacy notice: contact address of SeerBit in Lagos."
+  },
+  "signup": {
+    "url": "https://dashboard.seerbit.com/#/auth/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up form: first name, last name, business country, business name, e-mail, phone number and password. Page read, nothing entered."
+  },
+  "docs-methods": {
+    "url": "https://doc.seerbit.com/payment-methods/overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Overview of the ways to pay: card payments (Mastercard, Visa and Verve), bank account, transfer, USSD, mobile money and in-store terminal."
+  },
+  "docs-settlement": {
+    "url": "https://doc.seerbit.com/online-payments/after-payments/receive-settlement.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Settlement schedule by country, local and international payments. Settlement is automatic and paid after charges are deducted."
+  },
+  "docs-test-live": {
+    "url": "https://doc.seerbit.com/test-and-live.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Test mode is available on sign-up; live keys come after the business is approved. The base address is the same in both modes."
+  },
+  "docs-webhooks": {
+    "url": "https://doc.seerbit.com/online-payments/after-payments/webhook-events.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Each delivery carries an X-Webhook-Signature header, an HMAC-SHA256 of the request body."
+  },
+  "docs-sdks": {
+    "url": "https://doc.seerbit.com/sdks/overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "List of official server, web and mobile libraries."
+  },
+  "docs-plugins": {
+    "url": "https://doc.seerbit.com/online-payments/integrations/e-commerce-plugin.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "E-commerce plugins: WooCommerce, Magento, Wix, Zoho Books and Ecwid."
+  },
+  "docs-subscription": {
+    "url": "https://doc.seerbit.com/online-payments/payment-features/subscription.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Recurring payments (subscriptions) with plans."
+  }
+}
