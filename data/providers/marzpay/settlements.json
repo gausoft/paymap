@@ -39,6 +39,16 @@
     "source": "docs-card-payments"
   },
   {
+    "conditional": true,
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Card collections only. The home page says card processing comes with \"instant settlement\" and that \"Cards settle straight into your balance.\"; the card guide says the net amount is held for 7 days by default for businesses and 30 days for individuals (see the entries above).",
+    "source": "site-home"
+  },
+  {
     "destination": "mobile_money",
     "min": 1,
     "max": 5,
