@@ -134,5 +134,6 @@
   {"provider": "paychangu", "variant": "mark", "file": "logos/paychangu-mark.png", "url": "https://paychangu.com/PayChangu%20blue.png", "observed_at": "2026-12-09"},
   {"provider": "monime", "variant": "mark", "file": "logos/monime-mark.png", "url": "https://monime.io/apple-touch-icon.png", "observed_at": "2026-12-09"},
   {"provider": "modem-pay", "variant": "mark", "file": "logos/modem-pay-mark.png", "url": "https://modempay.com/android-chrome-192x192.png", "observed_at": "2026-12-09"},
-  {"provider": "digitalpaye", "variant": "mark", "file": "logos/digitalpaye-mark.png", "url": "https://digitalpaye.com/assets/images/icons/apple-touch-icon.png", "observed_at": "2026-12-09"}
+  {"provider": "digitalpaye", "variant": "mark", "file": "logos/digitalpaye-mark.png", "url": "https://digitalpaye.com/assets/images/icons/apple-touch-icon.png", "observed_at": "2026-12-09"},
+  {"provider": "xpay", "variant": "mark", "file": "logos/xpay-mark.png", "url": "https://xpay.app/apple-touch-icon.png", "observed_at": "2026-12-09"}
 ]
