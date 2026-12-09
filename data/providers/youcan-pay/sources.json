@@ -58,11 +58,5 @@
     "kind": "official_docs",
     "observed_at": "2026-12-09",
     "note": "Refund endpoint, full or partial."
-  },
-  "docs-payment-flow": {
-    "url": "https://docs.youcan.shop/youcan-pay/payment-flow.md",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Payment flow of the developer documentation: the tokenize call takes an ISO-4217 currency code, and a Moroccan card paying in another currency is converted to MAD."
   }
 }

@@ -22,17 +22,6 @@
     "country": "MA",
     "collection": true,
     "methods": [
-      {"kind": "card", "brand": "visa"},
-      {"kind": "card", "brand": "mastercard"}
-    ],
-    "currencies": ["MAD"],
-    "note": "The payment-flow documentation says the payment creation call takes an ISO-4217 currency code and that when a Moroccan card pays in another currency, YouCan Pay converts the amount to MAD; the minimum is stated in USD. No page names the other currencies accepted, so the list is unchanged. The documentation names no card network; Visa and Mastercard are the networks the FAQ names, a match the documentation does not state.",
-    "source": "docs-payment-flow"
-  },
-  {
-    "country": "MA",
-    "collection": true,
-    "methods": [
       {"kind": "cash"}
     ],
     "currencies": ["MAD"],
