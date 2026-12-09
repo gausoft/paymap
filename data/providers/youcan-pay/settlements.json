@@ -6,7 +6,7 @@
     "min": 4,
     "max": 10,
     "unit": "business_days",
-    "note": "Wire transfer to a bank account after a withdrawal request, depending on the bank's policy; the FAQ says it can be requested once the balance is above 500 MAD. A withdrawal at a CashPlus agency is said to be collectable the moment it is requested. The page says an identity check comes first.",
+    "note": "Wire transfer to a bank account after a withdrawal request, depending on the bank's policy. A withdrawal at a CashPlus agency is said to be collectable the moment it is requested. The page says an identity check comes first.",
     "source": "site-how-to-use"
   },
   {
@@ -26,7 +26,7 @@
     "min": 30,
     "max": 30,
     "unit": "days",
-    "note": "The page says 30% of the volume collected is retained for fraud, chargebacks and refunds, and the amount retained in one week is returned after 30 days. The how-it-works page says 28 days.",
+    "note": "The page says 30% of the volume collected is retained for fraud, chargebacks and refunds, and the amount retained in one week is returned after 30 days. The how-it-works page says 28 days. The French version of the pricing page says 30% of the amount collected by an international seller (\"vendeur international\"), where the English page and the FAQ say \"a seller\".",
     "source": "site-pricing"
   }
 ]

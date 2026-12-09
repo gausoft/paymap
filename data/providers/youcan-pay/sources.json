@@ -15,7 +15,7 @@
     "url": "https://youcanpay.com/faq",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "Card networks named, rates for Moroccan and international cards with examples in MAD, who may use the service, withdrawal by wire transfer. The French version of the page was read as well."
+    "note": "Card networks named, rates for Moroccan and international cards with examples in MAD, who may use the service, withdrawal by wire transfer. The French version of the page was read as well. Withdrawal by wire transfer can be requested once the balance is above 500 MAD."
   },
   "site-about": {
     "url": "https://youcanpay.com/about-us",
@@ -45,7 +45,7 @@
     "url": "https://docs.youcan.shop/youcan-pay/integrations.md",
     "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "SDK page of the developer documentation: lists a PHP SDK only. The GitHub organization of YouCan also holds repositories for Flutter, Android and iOS."
+    "note": "SDK page of the developer documentation: lists a PHP SDK only."
   },
   "docs-webhooks": {
     "url": "https://docs.youcan.shop/youcan-pay/webhooks.md",
@@ -58,5 +58,11 @@
     "kind": "official_docs",
     "observed_at": "2026-12-09",
     "note": "Refund endpoint, full or partial."
+  },
+  "docs-payment-flow": {
+    "url": "https://docs.youcan.shop/youcan-pay/payment-flow.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payment flow of the developer documentation: the tokenize call takes an ISO-4217 currency code, and a Moroccan card paying in another currency is converted to MAD."
   }
 }
