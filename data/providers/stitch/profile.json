@@ -1,0 +1,57 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "Webhooks are delivered through a third-party service; the documentation gives an HMAC-SHA256 check with the signing secret of each subscription."
+    },
+    "official_sdks": {
+      "value": ["Web", "iOS", "Android", "Flutter", "React Native"],
+      "source": "docs-client-sdks",
+      "note": "Client SDKs for card capture and digital wallets, installed from a package registry whose access Stitch provisions during onboarding."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-express-pricing",
+      "note": "Stitch Express only; direct API rates are not published."
+    },
+    "status_page": {"value": "https://status.stitch.money/", "source": "status-page"},
+    "docs_url": "https://docs.stitch.money/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-express-signup",
+      "note": "Stitch Express only. The Pay by bank page says the direct API is integrated after contacting the sales team."
+    },
+    "days": {
+      "value": {"min": 0, "max": 1},
+      "source": "site-express",
+      "note": "The page says verification takes a maximum of 1 business day after the steps are completed. It says the documents asked depend on the type of business and the industry, and lists none."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "express-terms",
+      "note": "Stitch Express only: the terms describe an Express balance that Stitch holds for the merchant, withdrawn from the dashboard to the nominated bank account. For card payments, the terms say that once the merchant accepts the acquiring terms of the card acquirer, that company settles the amounts due and Stitch is out of the flow of funds."
+    },
+    "recurring_payments": {"value": true, "source": "docs-payment-products"},
+    "ecommerce_plugins": {
+      "value": ["Shopify", "WooCommerce", "Squarespace", "Webflow"],
+      "source": "site-express"
+    },
+    "payout_requirements": {
+      "value": [
+        "A float account, set up with the support team, is required for disbursements",
+        "Disbursements are available to South African customers only"
+      ],
+      "source": "docs-disbursements"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-express"},
+    {"kind": "bulk_payout", "source": "site-payouts"}
+  ]
+}

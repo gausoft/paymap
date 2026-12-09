@@ -1,0 +1,20 @@
+{
+  "licences": [
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "payment_service_provider",
+      "holder": "Stitch Money (Pty) Ltd",
+      "source": "sarb-tppp-list",
+      "note": "On the South African Reserve Bank list as of 13/10/2026 (copy read on 09/12/2026), listed as a third party payment provider on seven lines, one per sponsoring bank (Absa, Capitec, FirstRand, GoTyme, Investec, Nedbank, Standard Bank), with the registration number 2018/409288/07, the number the Express terms give for Stitch Money Proprietary Limited. The service columns of the list could not be matched with certainty to their headings."
+    },
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "other",
+      "holder": "Stitch Money (Pty) Ltd",
+      "source": "sarb-so-list",
+      "note": "On the South African Reserve Bank list as of 13/10/2026 (copy read on 09/12/2026), listed as a system operator under the trading name Stitch Money, with the registration number 2018/409288/07. The service columns of the list could not be matched with certainty to their headings."
+    }
+  ]
+}
