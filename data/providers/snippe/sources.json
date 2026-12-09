@@ -1,0 +1,38 @@
+{
+  "site-home": {
+    "url": "https://snippe.sh",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page and its FAQ: account creation, 2.5% rate, settlement answer, payment methods, verification before accepting payments."
+  },
+  "site-pricing": {
+    "url": "https://snippe.sh/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing table by payment method (collection fee, payout fee, settlement), FAQ on payouts and methods."
+  },
+  "site-terms": {
+    "url": "https://snippe.sh/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service dated October 16, 2026: oversight by the Bank of Tanzania, KYC, services, fees, refunds, prohibited activities."
+  },
+  "site-kyc": {
+    "url": "https://snippe.sh/kyc-requirements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Verification requirements by business type, review delay, and the one-time access fee for full developer API access."
+  },
+  "docs": {
+    "url": "https://docs.snippe.sh/llms-full.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Full text of the public developer documentation, API version 2026-01-25: currency, networks, payouts, webhooks, SDKs, plugins."
+  },
+  "status-page": {
+    "url": "https://snippe-status.instatus.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Status page linked from the documentation header."
+  }
+}
