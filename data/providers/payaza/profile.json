@@ -1,0 +1,42 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-index"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-getting-started",
+      "note": "Test requests can be made while the business verification (KYB) is under review; live requests need it completed."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["Node.js", "Java", "Web", "Flutter", "iOS (Swift)", "React Native"],
+      "source": "docs-index"
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.payaza.africa"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-getting-started",
+      "note": "The account is opened from the business dashboard; the documentation lists no KYB documents. Outside Nigeria, activation is on request; the sign-up page, opened directly, shows a login screen."
+    }
+  },
+  "operations": {
+    "recurring_payments": {"value": true, "source": "docs-subscriptions"},
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-wordpress"
+    },
+    "payout_requirements": {
+      "value": [
+        "A transaction PIN set on the dashboard, required for every payout",
+        "The server IP address allowlisted on the dashboard, required for live payout requests"
+      ],
+      "source": "docs-transfers"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs-transfers"},
+    {"kind": "refund", "source": "docs-refunds"}
+  ]
+}

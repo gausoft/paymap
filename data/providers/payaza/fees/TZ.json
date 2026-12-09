@@ -1,0 +1,68 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "The page names Tigopesa, shown under the Mixx by Yas brand (former name Tigo Pesa), a match the page does not state.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 3200, "currency": "TZS"},
+    "note": "The page lists 3,200 TZS for the bank and 1,200 TZS for mobile money.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 1200, "currency": "TZS"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 1200, "currency": "TZS"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "fixed": {"amount": 1200, "currency": "TZS"},
+    "note": "The page names Tigopesa, shown under the Mixx by Yas brand (former name Tigo Pesa), a match the page does not state.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money", "brand": "halopesa"},
+    "direction": "payout",
+    "fixed": {"amount": 1200, "currency": "TZS"},
+    "source": "site-pricing"
+  }
+]

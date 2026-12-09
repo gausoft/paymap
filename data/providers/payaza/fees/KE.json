@@ -1,0 +1,72 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.9,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.9,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "note": "The page names the bank as a payout destination but no scheme or bank brand.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "source": "site-pricing"
+  }
+]
