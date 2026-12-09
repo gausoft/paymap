@@ -1,0 +1,44 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "note": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "note": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+    "source": "site-pricing"
+  }
+]
