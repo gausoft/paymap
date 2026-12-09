@@ -1,9 +1,0 @@
-{
-  "slug": "peach-payments",
-  "name": "Peach Payments",
-  "status": "draft",
-  "families": ["aggregator", "orchestrator"],
-  "website": "https://www.peachpayments.com",
-  "summary": "Payment provider and orchestration platform for online and in-person payments in Africa.",
-  "sources": {}
-}

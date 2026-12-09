@@ -1,0 +1,62 @@
+{
+  "site-fees": {
+    "url": "https://www.peachpayments.com/fees/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Fees page: South Africa rates for the Growth plan (amounts excluding VAT), custom rates for Enterprise, Kenya and Mauritius, plan FAQ, footer address."
+  },
+  "site-get-started": {
+    "url": "https://www.peachpayments.com/get-started/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up page: a form, then an e-mail with access to the dashboard."
+  },
+  "docs-index": {
+    "url": "https://developer.peachpayments.com/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Index of the developer documentation: products, recurring payments, payment extensions, mobile SDKs and webhooks."
+  },
+  "docs-methods": {
+    "url": "https://developer.peachpayments.com/docs/pp-payment-methods",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payment methods by country (South Africa, Kenya, Mauritius), currencies and refunds. Page dated 2026-11-23."
+  },
+  "docs-payouts": {
+    "url": "https://developer.peachpayments.com/docs/peach-payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payouts: countries, currencies, banks, mobile money operators and set-up steps. Page dated 2026-12-03."
+  },
+  "docs-sandbox": {
+    "url": "https://developer.peachpayments.com/docs/dashboard-sandbox",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox dashboard, available after sign-up, and its limits. Page dated 2026-03-03."
+  },
+  "docs-onboarding": {
+    "url": "https://developer.peachpayments.com/docs/dashboard-onboarding",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Onboarding of South African small and medium businesses: steps, documents, risk check. Page dated 2026-12-03."
+  },
+  "msa": {
+    "url": "https://www.peachpayments.com/wp-content/uploads/2025/12/Peach-MSA-Automated-Onboarding-Updated-on-22-July-2025.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Merchant service agreement updated 2025-07-22, fee schedule in rand excluding VAT. The PDF was read on 2026-12-08; on 2026-12-09 only the page of legal links was read again, and the official link was still listed."
+  },
+  "status-page": {
+    "url": "https://status.peachpayments.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Public status page of the provider."
+  },
+  "sarb-tppp-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-tppp-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "South African Reserve Bank, third party payment providers public register for October 2026, list of 2026-10-13."
+  }
+}
