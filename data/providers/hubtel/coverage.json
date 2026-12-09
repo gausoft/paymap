@@ -38,8 +38,8 @@
       {"kind": "wallet", "brand": "g-money"}
     ],
     "currencies": ["GHS"],
-    "note": "Listed as 'G-money' in the receive tables; the page does not say who operates it.",
-    "source": "site-fees"
+    "note": "Listed as 'Wallet (Hubtel, G-Money)' among the ways to pay in the Online Checkout guide, which is why it is entered as a wallet. The fees page lists 'G-money' in its receive tables and does not say who operates it.",
+    "source": "docs-online-checkout"
   },
   {
     "country": "GH",

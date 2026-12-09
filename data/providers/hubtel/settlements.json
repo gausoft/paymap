@@ -7,14 +7,5 @@
     "unit": "days",
     "note": "The terms say proceeds are settled to a verified bank account or mobile number on a schedule ranging between 1 and 90 days depending on the merchant's choice. They also say Hubtel automatically initiates a settlement at the end of each business day before 5 p.m. (GMT), grouped by the merchant's custom close of day if set; they do not say when the money reaches the account.",
     "source": "terms"
-  },
-  {
-    "conditional": true,
-    "destination": "any",
-    "min": 0,
-    "max": 0,
-    "unit": "minutes",
-    "note": "A section headed 'Instant Settlement' on the developer site home page; its text speaks of swift transfers to mobile money networks and banks and gives no delay. The General Terms of Service give a schedule of 1 to 90 days.",
-    "source": "dev-home"
   }
 ]

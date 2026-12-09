@@ -3,13 +3,13 @@
     "url": "https://explore.hubtel.com/legal/service-fees/",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "Service fees page, read on the rendered page on 2026-12-09: no set-up or monthly fee, a general 1.95% per transaction value, and fee tables in GHS for sending money and for receiving money (consumer pays and business pays). It also lists a bulk-send loading fee (0.5% from 1 to 500 GHS, capped at GHS 5 from 501, no method named) and monthly rebates for businesses above GHS 20,000,000 of turnover, which are not entered as fee rows. The General Terms of Service, a separate source, say all fees are exclusive of taxes; this page does not mention taxes. The developer site pricing page (developers.hubtel.com/pricing) says its figures are placeholders and not Hubtel's actual rates; it is not used."
+    "note": "Service fees page, read on the rendered page on 2026-12-09: no set-up or monthly fee, a general 1.95% per transaction value, and fee tables in GHS for sending money and for receiving money (consumer pays and business pays). It also lists a bulk-send loading fee (0.5% from 1 to 500 GHS, capped at GHS 5 from 501, no method named) and monthly rebates for businesses above GHS 20,000,000 of turnover, which are not entered as fee rows. The page is internally inconsistent: the headline says 'Simple transparent transaction fee of 1.95% per transaction value', while the detailed tables give other rates (2.5% for AT Money, bands of 1% on the consumer-pays side); both are kept and the tables are used for the fee rows. The General Terms of Service, a separate source, say all fees are exclusive of taxes; this page does not mention taxes. The developer site pricing page (developers.hubtel.com/pricing) says its figures are placeholders and not Hubtel's actual rates; it is not used."
   },
   "terms": {
     "url": "https://explore.hubtel.com/legal/terms/",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "General Terms of Service: the company is a private company in Ghana with its principal place of business in Accra; the merchant account is an electronic money account in Ghana cedis; settlement schedule of 1 to 90 days and automatic initiation at the end of each business day."
+    "note": "General Terms of Service: the company is a private company in Ghana with its principal place of business in Accra; the merchant account is an electronic money account in Ghana cedis; settlement schedule of 1 to 90 days and automatic initiation at the end of each business day. The developer site home page has a section headed 'Instant Settlement' whose text speaks of swift transfers to mobile money networks and banks and gives no delay, so no settlement row is entered from it."
   },
   "aml": {
     "url": "https://explore.hubtel.com/legal/anti-money-laundering-policy/",
@@ -75,12 +75,12 @@
     "url": "https://developers.hubtel.com/docs/api-documentation/complementary-apis/refund-api",
     "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "Refund API guide: mobile money transactions of the last 45 days; older ones by e-mail to the business address."
+    "note": "Refund API guide: the 45-day window applies to mobile money transactions only (the guide says it focuses on mobile money refunds and describes no other method). Mobile money transactions of the last 45 days; older ones by e-mail to the business address."
   },
-  "dev-home": {
-    "url": "https://developers.hubtel.com/",
-    "kind": "official_page",
+  "docs-online-checkout": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/payment-apis/online-checkout",
+    "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "Developer site home page: a section headed 'Instant Settlement'."
+    "note": "Online Checkout guide: accepts mobile money, bank card, wallet (Hubtel, G-Money), GhQR and cash or cheque."
   }
 }
