@@ -1,0 +1,76 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-index"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": "The documentation says sandbox mode is on by default when a business signs up; the sign-up itself was not tried."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 with a signing secret, checked \"if signing is on in the dashboard\": signing is an option the merchant turns on."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://wallet.wearemarz.com/documentation"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-register",
+      "note": "The sign-up form offers account types and a country field limited to Uganda and Kenya; the form was not submitted. The quickstart says other markets are enabled by subscribing to services in the dashboard marketplace."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["UG"],
+      "source": "site-register",
+      "note": "The form says individual accounts are only available in Uganda, and asks for a business account elsewhere."
+    },
+    "documents": {
+      "value": [
+        "Business account: proof of address",
+        "Business account: certificate of incorporation",
+        "Business account: memorandum of association",
+        "Business account: shareholding structure or register",
+        "Business account: copy of national ID or passport of the directors",
+        "Business account, optional: regulatory or operating licence",
+        "Business account, optional: tax identification document",
+        "Individual account: copy of national ID or passport, front and back",
+        "Individual account: proof of address"
+      ],
+      "source": "site-register"
+    },
+    "days": {
+      "value": {"min": 1, "max": 3},
+      "source": "docs-getting-started",
+      "note": "The quickstart says most reviews finish in one to three business days."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-collections",
+      "note": "Mobile money collections are credited to the main wallet; card collections go to a separate card wallet."
+    },
+    "payout_requirements": {
+      "value": [
+        "The server IP address on the API allowlist of the business",
+        "An active subscription to the disbursement service of the market, taken in the dashboard marketplace"
+      ],
+      "source": "docs-getting-started"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Fraud",
+        "Terrorist financing",
+        "Gambling without a licence",
+        "Anything that breaches Ugandan or international law"
+      ],
+      "source": "terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "site-services"},
+    {"kind": "refund", "source": "docs-faq"}
+  ]
+}

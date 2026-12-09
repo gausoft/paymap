@@ -1,0 +1,57 @@
+[
+  {
+    "conditional": true,
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The terms say collections, send-money and bank transfers settle to the relevant wallet instantly upon completion. The card guide says card collections are credited to the card wallet and held first (see the card entries).",
+    "source": "terms"
+  },
+  {
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 1,
+    "unit": "minutes",
+    "note": "Target of MarzPay's own systems, not a guarantee: wallet credit and webhook within 60 seconds after cleared funds are received from the partner provider. The commitment document says the time taken by partner providers, banks and payers is outside the target.",
+    "source": "service-availability"
+  },
+  {
+    "conditional": true,
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 7,
+    "max": 7,
+    "unit": "days",
+    "note": "Card collections only. The net amount is credited to the card wallet at once, then held for the settlement hold, 7 days by default for businesses, and becomes available on the card wallet after it. Held funds cannot be transferred, sent or banked until they mature. The home page of the provider promises instant settlement for cards; the card guide gives this hold.",
+    "source": "docs-card-payments"
+  },
+  {
+    "conditional": true,
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 30,
+    "max": 30,
+    "unit": "days",
+    "note": "Card collections only. Same hold as above, 30 days by default for individual accounts.",
+    "source": "docs-card-payments"
+  },
+  {
+    "destination": "mobile_money",
+    "min": 1,
+    "max": 5,
+    "unit": "minutes",
+    "note": "Payouts from the wallet to a mobile money account: the FAQ says typically 1 to 5 minutes.",
+    "source": "docs-faq"
+  },
+  {
+    "destination": "bank_account",
+    "min": 1,
+    "max": 3,
+    "unit": "business_days",
+    "note": "Bank transfers from the wallet: the FAQ says they take 1 to 3 business days.",
+    "source": "docs-faq"
+  }
+]
