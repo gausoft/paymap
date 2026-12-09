@@ -1,9 +1,0 @@
-{
-  "slug": "youcan-pay",
-  "name": "YouCan Pay",
-  "status": "draft",
-  "families": ["aggregator"],
-  "website": "https://youcanpay.com",
-  "summary": "Online payment gateway for e-commerce, accepting local and international cards.",
-  "sources": {}
-}

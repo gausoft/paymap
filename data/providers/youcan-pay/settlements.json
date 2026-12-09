@@ -1,0 +1,32 @@
+[
+  {
+    "country": "MA",
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 4,
+    "max": 10,
+    "unit": "business_days",
+    "note": "Wire transfer to a bank account after a withdrawal request, depending on the bank's policy; the FAQ says it can be requested once the balance is above 500 MAD. A withdrawal at a CashPlus agency is said to be collectable the moment it is requested. The page says an identity check comes first.",
+    "source": "site-how-to-use"
+  },
+  {
+    "conditional": true,
+    "country": "MA",
+    "destination": "balance",
+    "min": 28,
+    "max": 28,
+    "unit": "days",
+    "note": "The page says 30% of every transaction is held by default for 28 days, to be released afterwards, as a fraud prevention measure. It does not state when the other 70% can be withdrawn. The pricing page and the FAQ say 30 days for the amount held during a week.",
+    "source": "site-how-to-use"
+  },
+  {
+    "conditional": true,
+    "country": "MA",
+    "destination": "balance",
+    "min": 30,
+    "max": 30,
+    "unit": "days",
+    "note": "The page says 30% of the volume collected is retained for fraud, chargebacks and refunds, and the amount retained in one week is returned after 30 days. The how-it-works page says 28 days.",
+    "source": "site-pricing"
+  }
+]

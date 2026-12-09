@@ -1,0 +1,59 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-webhooks"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["PHP"],
+      "source": "docs-sdks",
+      "note": "The documentation lists a PHP SDK only. The GitHub organization of YouCan also holds YouCan Pay repositories for Flutter, Android and iOS, last updated on 2024-06-17, 2022-11-30 and 2022-11-30."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "The pricing page lists the rate for Moroccan cards; the rate for international cards is on the FAQ page."
+    },
+    "docs_url": "https://docs.youcan.shop/youcan-pay/introduction"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-about"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "site-about",
+      "note": "The page says anyone can register without any document and that an individual can use YouCan Pay as a wallet. The how-it-works page says a withdrawal first requires an identity check."
+    }
+  },
+  "operations": {
+    "merchant_balance": {"value": true, "source": "site-how-to-use"},
+    "transaction_limits": {
+      "value": [
+        {
+          "minimum": {"amount": 1, "currency": "USD"}
+        }
+      ],
+      "source": "site-pricing",
+      "note": "Minimum per transaction. The FAQ says YouCan Pay appears at checkout only for a price above 1 USD (10 MAD). The page also sets a cap on sales through YouCan Pay of 5,000 MAD per day or 35,000 MAD per week (first of five tiers), with tiers up to 100,000 MAD per day available on request to support."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Magento", "PrestaShop", "Joomla"],
+      "source": "site-home",
+      "note": "Named as integrations by the home page. The FAQ adds that the service can be integrated from the WordPress plugins space."
+    },
+    "prohibited_activities": {
+      "value": [
+        "Narcotics, steroids, certain controlled substances or other products that present a risk to consumer safety",
+        "Drug paraphernalia, cigarettes",
+        "Stolen goods including digital and virtual goods",
+        "Items that are considered obscene",
+        "Certain sexually oriented materials or services",
+        "Ammunition, firearms, or certain firearm parts or accessories, or certain weapons or knives regulated under applicable law",
+        "Items that infringe or violate any copyright, trademark, right of publicity or privacy or any other proprietary right under the laws of any jurisdiction",
+        "Media streaming devices that allows the access to unauthorized content, including IPTV boxes and similar services"
+      ],
+      "source": "site-aup",
+      "note": "Selection of the transactions listed by the policy as restricted, in its own words."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refunds"}
+  ]
+}
