@@ -109,7 +109,7 @@
   {"provider": "seerbit", "variant": "mark", "file": "logos/seerbit-mark.png", "url": "https://cdn.prod.website-files.com/62dfec98e4b6b27e806c97cc/6322caa792a78ed7a29e7ce5_256%20x%20256.png", "observed_at": "2026-12-09"},
   {"provider": "selar", "variant": "mark", "file": "logos/selar-mark.png", "url": "https://files.selar.co/website-assets/images/favicon-retina-ipad.png", "observed_at": "2026-11-19"},
   {"provider": "semoa", "variant": "wordmark", "file": "logos/semoa-wordmark.png", "url": "https://www.semoa-group.com/assets/semoa-logo-BTnHkkDF.png", "observed_at": "2026-11-19"},
-  {"provider": "slick-pay", "variant": "mark", "file": "logos/slick-pay-mark.svg", "url": "https://slick-pay.com/icon.svg?icon.0agb3re3s_18t.svg", "observed_at": "2026-11-19"},
+  {"provider": "slickpay", "variant": "mark", "file": "logos/slickpay-mark.svg", "url": "https://slick-pay.com/icon.svg?icon.0agb3re3s_18t.svg", "observed_at": "2026-12-09"},
   {"provider": "snippe", "variant": "mark", "file": "logos/snippe-mark.svg", "url": "https://docs.snippe.sh/icon.svg?icon.465e65ec.svg", "observed_at": "2026-12-09"},
   {"provider": "squad", "variant": "mark", "file": "logos/squad-mark.png", "url": "https://squadco.com/favicon.ico", "observed_at": "2026-11-19"},
   {"provider": "stitch", "variant": "mark", "file": "logos/stitch-mark.png", "url": "https://cdn.prod.website-files.com/670a67727905d0e6bd612d79/67120abe7300592d76846078_webclip.png", "observed_at": "2026-11-19"},

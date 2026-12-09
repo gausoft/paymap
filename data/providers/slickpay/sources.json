@@ -1,0 +1,62 @@
+{
+  "site-pricing": {
+    "url": "https://slick-pay.com/en/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Five business payout plans with one rate per transaction (Auto 2%, Daily 1.9%, Weekly 1.6%, Bi-weekly 1.5%, Monthly 1.4%) and their payout schedule, an enterprise plan on request, a worked example in DZD, and the line that no subscription is charged. The same page has a table of transaction fees in DZD, in tabs, whose values are in the page script: wallet top-up 1%, withdraw 1%, transfers 1% (card transfer 0%), payment links 1%, API payment 0%, recurring payment 1%, bills and top-ups 0%. The page does not say which type of account that table applies to, and its values differ from the plan rates, so it is not entered as fee rows. The older pricing page https://slick-pay.com/pricing, read the same day, has a calculator whose script gives flat amounts of 55 to 62 DZD for small payments before the plan percentage applies; the current page states none. The text of the page also contains unfinished draft markers in square brackets (\"[Confirm frequency.]\", a placeholder line asking to confirm every personal fee, and a \"[fee]\" label); the values they stand next to are not entered."
+  },
+  "site-business": {
+    "url": "https://slick-pay.com/en/business",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Business offer: payment links, invoices, QR code and API, payouts from instant to monthly, and the sign-up call to open a business account in minutes. The FAQ says a verified identity and business details are needed to open a business account."
+  },
+  "site-payment-links": {
+    "url": "https://slick-pay.com/en/payment-links",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payment links (quick link, course, event, shop): buyers pay by card with no account, and the FAQ names CIB and Edahabia. The merchant chooses to pass 0% to 100% of the commission to the buyer. The page has a worked example: course price 5 000 DZD, SlickPay commission 150 DZD (3%), 75 DZD added to the buyer's price at 50% passed on, merchant receives 4 925 DZD. The 3% is higher than every rate of the plans on the pricing page (1.4% to 2%); the page does not say which plan the example uses, and both are kept."
+  },
+  "site-invoices": {
+    "url": "https://slick-pay.com/en/invoices",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Invoices sent by link, paid by card by the client; the page names no card network. The page text contains a draft marker in square brackets (\"[Confirm.]\" next to the fee line, \"[Confirm reminder behaviour.]\"); the values next to it are not entered."
+  },
+  "site-scan-pay": {
+    "url": "https://slick-pay.com/en/scan-pay",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Scan and pay QR code: customers pay from the SlickPay app with their PIN, the payment lands in the merchant's SlickPay wallet and can be withdrawn to a bank. The page text contains draft markers in square brackets (\"[Confirm.]\", \"[Confirm multiple counters.]\"); the values next to them are not entered."
+  },
+  "site-developers": {
+    "url": "https://slick-pay.com/en/developers",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Developer page: REST API with a free sandbox, keys generated in the developer settings, test cards, realtime events. The FAQ says CIB and Edahabia through SATIM, plus SlickPay wallets. The text of the page also contains a draft marker in square brackets (\"[Confirm webhooks.]\" after the line on realtime events); the value is not entered."
+  },
+  "site-company": {
+    "url": "https://slick-pay.com/en/company",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "About page: team in Algiers, address in Dely Ibrahim, founded in 2022 according to the timeline."
+  },
+  "site-terms": {
+    "url": "https://slick-pay.com/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "This is the terms document of the previous version of the website (revised on 2025-02-05, footer \"© 2025\"); the footer of the current site links \"Terms\" to https://slick-pay.com/en/help instead, and this document is not linked from the pages read. Terms of use last revised on 2025-02-05: card payments (CIB and Edahabia) go through the SATIM platform, merchants need a commercial register and a business bank account and an authorization request on the interbank site, KYC by commercial register, refund requests received by the merchant, fundraising prohibited except for authorized associations. The refund time limit is left as a template placeholder in the text."
+  },
+  "docs": {
+    "url": "https://developers.slick-pay.com",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public developer documentation (a web app): accounts, contacts, transfers, invoices and aggregations endpoints, a web payment iframe with a production and a test mode, and invoice parameters for a webhook URL and a webhook signature whose use is not described."
+  },
+  "github-sdk": {
+    "url": "https://github.com/Slick-Pay-Algeria",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "GitHub organisation whose READMEs link to slick-pay.com; the site pages read do not link to it. Node.js module (last push 2026-01-07), Laravel package (2026-02-12), WooCommerce plugin (2025-03-27) and WHMCS module (2024-03-06)."
+  }
+}

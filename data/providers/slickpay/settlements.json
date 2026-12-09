@@ -1,0 +1,13 @@
+[
+  {
+    "conditional": true,
+    "country": "DZ",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "Auto plan: payout instantly, once SATIM confirms. The page does not say where the payout goes. The other plans pay daily (the next morning), weekly (every Sunday), bi-weekly (every second Sunday) or monthly (at the start of each month), with no delay in numbers.",
+    "source": "site-pricing"
+  }
+]
