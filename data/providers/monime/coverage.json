@@ -1,0 +1,74 @@
+[
+  {
+    "country": "SL",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["SLE"],
+    "note": "Registration takes a Sierra Leonean phone number or an e-mail address. No other country is named by the public pages. The footer of every page says Monime is licensed by the Bank of Sierra Leone; no licence number is published and no register was found to check it. The documentation names SLE and USD as supported amounts.",
+    "source": "docs-signup"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "afrimoney"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The page names Orange Money and Afrimoney. The API reference calls the second one Africell Money, which the reference list files as the former name of Afrimoney. The plugin pages also list QMoney in a provider table; the API lists only Orange Money and Africell Money, so QMoney is not shown here. The currency comes from the documentation, not from this page.",
+    "source": "docs-how-it-works"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["SLE", "USD"],
+    "note": "The pricing page says cards are charged and settled in local currency; it lists Visa and Mastercard under international transactions. The documentation names SLE and USD as supported amounts, so both are shown; no page says which currency applies to which payment.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"}
+    ],
+    "currencies": ["SLE", "USD"],
+    "note": "The page says international customers pay with Visa, Mastercard, Apple Pay or Google Pay and speaks of local currency. The currencies come from the documentation, which names SLE and USD as supported amounts; no page says which currency applies to which payment.",
+    "source": "docs-how-it-works"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The pricing page lists bank account and bank transfer payments. The documentation names Sierra Leone Commercial Bank among the banks; its lists of banks differ from page to page (three identifiers in the checkout settings, five in the plugin tables), so no bank is named here. Digital wallets are also listed (two names on one page, another in the API reference) and are not shown here. The currency comes from the documentation, not from this page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "ussd"}
+    ],
+    "currencies": ["SLE"],
+    "note": "A single USSD code accepts payments on all mobile money networks, with no internet needed by the customer. The currency comes from the documentation, not from this page.",
+    "source": "site-payment-codes"
+  },
+  {
+    "country": "SL",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The page says payouts go to banks, mobile money and digital wallets. The documentation example sends a payout to an Orange Money number; no page lists which other wallets receive payouts. The currency comes from the documentation, not from this page.",
+    "source": "site-payouts"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "site-pricing": {
+    "url": "https://monime.io/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Rate for local payments, rate for Visa and Mastercard, GST line, no setup fee. The page carries no date. The answers of its frequently asked questions are loaded by the page script, read there."
+  },
+  "site-home": {
+    "url": "https://monime.io/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page: settlement statements, no setup fee, payment methods. Its frequently asked questions are loaded by the script of the home page (a four-question list, read there). The footer of every page says Monime is licensed by the Bank of Sierra Leone."
+  },
+  "site-payment-codes": {
+    "url": "https://monime.io/products/payment-codes",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "USSD payment codes that work on any phone."
+  },
+  "site-payouts": {
+    "url": "https://monime.io/products/send-money",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payouts to banks and mobile money wallets, refunds to the account used for the payment."
+  },
+  "site-terms": {
+    "url": "https://monime.io/privacy/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service updated in August 2025: services for individuals and businesses, Sierra Leone law."
+  },
+  "docs-how-it-works": {
+    "url": "https://docs.monime.io/docs/get-started/how-it-works",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Channels behind the API: Orange Money, Afrimoney, Visa, Mastercard, Apple Pay, Google Pay, local banks and digital wallets."
+  },
+  "docs-llms-full": {
+    "url": "https://docs.monime.io/llms-full.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Full text of the public documentation: supported currencies (SLE, USD), provider identifiers, payout examples, rate limits. The API changelog lists 2025-08-23 as its latest release."
+  },
+  "docs-signup": {
+    "url": "https://docs.monime.io/docs/dashboard-guide/setting-up-your-account",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Online registration with a Sierra Leonean phone number or an e-mail address, then a business Space."
+  },
+  "docs-environment": {
+    "url": "https://docs.monime.io/docs/developer-resources/api-basics/environment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Separate test and live environments chosen by the access token."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.monime.io/docs/developer-resources/guides/webhook/hmac-verification",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Every delivery is signed, with HMAC-SHA256 or ECDSA P-256."
+  },
+  "github-monimesl": {
+    "url": "https://github.com/monimesl",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "GitHub organisation linked from the official documentation (\"Build in the open\") and pointing to monime.io in its profile, read through the public API without credentials on 2026-12-09. Last push seen: 2026-11-22 (agent skills repository). WordPress plugin last pushed 2026-06-10, Odoo addon 2026-10-07. The documentation also describes WooCommerce and GiveWP plugins at https://docs.monime.io/docs/developer-resources/integrations."
+  }
+}
