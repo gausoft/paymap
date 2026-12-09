@@ -1,9 +1,0 @@
-{
-  "slug": "hubtel",
-  "name": "Hubtel",
-  "status": "draft",
-  "families": ["aggregator"],
-  "website": "https://hubtel.com",
-  "summary": "Commerce and payments platform letting businesses accept payments, manage operations and track transactions.",
-  "sources": {}
-}

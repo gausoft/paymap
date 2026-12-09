@@ -1,0 +1,10 @@
+{
+  "slug": "hubtel",
+  "name": "Hubtel",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://hubtel.com",
+  "headquarters": {"value": "GH", "source": "terms"},
+  "summary": "Payment platform based in Ghana. Collects mobile money, card, QR and wallet payments and pays out to mobile money and bank accounts, with an API. Rates are published."
+}

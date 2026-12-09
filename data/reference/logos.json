@@ -37,6 +37,7 @@
   {"provider": "gimac", "variant": "mark", "file": "logos/gimac-mark.png", "url": "https://gimac-afr.com/wp-content/uploads/2025/10/favicon.png", "observed_at": "2026-11-19"},
   {"provider": "gumroad", "variant": "mark", "file": "logos/gumroad-mark.png", "url": "https://assets.gumroad.com/images/pink-icon.png", "observed_at": "2026-11-19"},
   {"provider": "hub2", "variant": "mark", "file": "logos/hub2-mark.png", "url": "https://www.hub2.io/assets/images/favicon-192x192.png", "observed_at": "2026-11-19"},
+  {"provider": "hubtel", "variant": "mark", "file": "logos/hubtel-mark.png", "url": "https://explore.hubtel.com/wp-content/uploads/2026/06/android-chrome-512x512-1-300x300.png", "observed_at": "2026-12-09"},
   {"provider": "hubtel", "variant": "wordmark", "file": "logos/hubtel-wordmark.svg", "url": "https://hubtel.com/_nuxt/hubtel-primary-logo.DE_lS_hk.svg", "observed_at": "2026-11-19"},
   {"provider": "ikhokha", "variant": "mark", "file": "logos/ikhokha-mark.png", "url": "https://www.ikhokha.com/favicon.ico", "observed_at": "2026-11-19"},
   {"provider": "intasend", "variant": "mark", "file": "logos/intasend-mark.png", "url": "https://intasend.com/images/1AICdHASa2TetBCzesDxXdDmqk.png", "observed_at": "2026-11-19"},

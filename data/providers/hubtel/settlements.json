@@ -1,0 +1,11 @@
+[
+  {
+    "country": "GH",
+    "destination": "any",
+    "min": 1,
+    "max": 90,
+    "unit": "days",
+    "note": "The terms say proceeds are settled to a verified bank account or mobile number on a schedule ranging between 1 and 90 days depending on the merchant's choice. They also say Hubtel automatically initiates a settlement at the end of each business day before 5 p.m. (GMT), grouped by the merchant's custom close of day if set; they do not say when the money reaches the account.",
+    "source": "terms"
+  }
+]
