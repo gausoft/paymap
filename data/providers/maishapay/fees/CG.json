@@ -1,0 +1,50 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "The home page gives 4%.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "The home page gives 4%.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "The home page gives 3.7%.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": "The home page gives 3.7%.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "unionpay"},
+    "direction": "collection",
+    "percent": 3.7,
+    "note": "Given by the home page only; the country and pricing pages do not list UnionPay for Congo-Brazzaville.",
+    "source": "site-home"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "Given on the country page and the home page; the pricing page does not list it.",
+    "source": "site-cg"
+  }
+]

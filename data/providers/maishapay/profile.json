@@ -1,0 +1,62 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "site-faq",
+      "note": "The FAQ says a new account opens on the test environment at once; going live needs a successful test transaction and the identity checks."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "site-faq",
+      "note": "The FAQ describes an HMAC-SHA256 signature in a header. The documentation page on webhooks is marked as under construction."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.maishapay.net/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-faq"},
+    "documents": {
+      "value": [
+        "Valid identity document of the manager or legal representative",
+        "Trade and personal property credit register extract (RCCM)",
+        "National identification number (Id. Nat) or tax number (NIF)",
+        "Proof of company address or commercial lease",
+        "Bank details (RIB) for settlements"
+      ],
+      "source": "site-faq",
+      "note": "Required to switch the account to production and receive settlements."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-faq",
+      "note": "Transactions are credited to a merchant balance, withdrawn to a bank account or a mobile money wallet."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "wordpress-plugin",
+      "note": "The documentation also names PrestaShop and Magento plugins, and a Shopify one marked as coming soon."
+    },
+    "payout_requirements": {
+      "value": [
+        "Activation of the payout option by the account manager",
+        "Fixed server IP addresses on an allowlist"
+      ],
+      "source": "site-faq"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Fraudulent transactions",
+        "Selling illegal products or prohibited services",
+        "Infringing the rights of third parties"
+      ],
+      "source": "site-terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs"},
+    {"kind": "refund", "source": "site-faq"}
+  ]
+}
