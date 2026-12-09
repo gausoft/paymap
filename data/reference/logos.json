@@ -65,6 +65,7 @@
   {"provider": "mpesa-daraja", "variant": "mark", "file": "logos/mpesa-daraja-mark.png", "url": "https://developer.safaricom.co.ke/favicon.ico", "observed_at": "2026-11-19"},
   {"provider": "mtn-momo-api", "variant": "mark", "file": "logos/mtn-momo-api-mark.png", "url": "https://momodeveloper.mtn.com/content/mtnmomoLogo.svg", "observed_at": "2026-11-19"},
   {"provider": "mycoolpay", "variant": "mark", "file": "logos/mycoolpay-mark.png", "url": "https://my-coolpay.com/sources/images/logos/My-CoolPay_home_logos.png?v2.43.2", "observed_at": "2026-11-19"},
+  {"provider": "naboopay", "variant": "mark", "file": "logos/naboopay-mark.svg", "url": "https://naboopay.com/NabooPay-Light-Mode.svg", "observed_at": "2026-12-09", "shape": "round"},
   {"provider": "nibss", "variant": "mark", "file": "logos/nibss-mark.png", "url": "https://nibss-plc.com.ng/wp-content/uploads/2022/10/cropped-nibss-logo-e1665687298486-192x192.png", "observed_at": "2026-11-19"},
   {"provider": "njiapay", "variant": "wordmark", "file": "logos/njiapay-wordmark.svg", "url": "https://njiapay.com/_ipx/_/logo-horizontal-dark-plum.svg", "observed_at": "2026-11-19"},
   {"provider": "notchpay", "variant": "mark", "file": "logos/notchpay-mark.png", "url": "https://notchpay.co/android-chrome-512x512.png", "observed_at": "2026-11-19"},

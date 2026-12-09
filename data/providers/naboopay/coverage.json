@@ -1,0 +1,15 @@
+[
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "No page lists the countries served; Senegal is the only country the pages tie to the service (head office, +221 examples). The sign-up form offers 13 countries and 'Other' for the account holder's country, and no page says they are served. Wave and Orange Money are the two methods named in the API documentation, which also limits refunds and payouts to them. Visa and Mastercard are announced on the home page and in the terms but do not appear in the API reference pages. Amounts are in XOF only.",
+    "source": "site-home"
+  }
+]
