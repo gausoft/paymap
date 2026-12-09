@@ -1,0 +1,13 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "bank",
+      "holder": "Wema Bank Plc",
+      "partner": true,
+      "source": "cbn-commercial-banks",
+      "note": "Listed on the commercial banks page read on 2026-12-09, which gives no licence number or date. The ALATPay site says 'Licensed by the CBN' and its documentation says 'Powered by WEMA Bank'; no page of the register names ALATPay."
+    }
+  ]
+}

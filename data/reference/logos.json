@@ -1,6 +1,7 @@
 [
   {"provider": "airtel-money-api", "variant": "mark", "file": "logos/airtel-money-api-mark.svg", "url": "https://www.airtel.in/", "observed_at": "2026-11-19"},
   {"provider": "airtel-money-api", "variant": "wordmark", "file": "logos/airtel-money-api-wordmark.png", "url": "https://www.airtel.africa/sites/default/files/airtel-logo_0.png", "observed_at": "2026-11-19"},
+  {"provider": "alatpay", "variant": "mark", "file": "logos/alatpay-mark.png", "url": "https://alatpay.ng/favicon.png", "observed_at": "2026-12-09"},
   {"provider": "arifpay", "variant": "mark", "file": "logos/arifpay-mark.jpg", "url": "https://arifpay.net/Arif.jpg", "observed_at": "2026-11-19"},
   {"provider": "bictorys", "variant": "mark", "file": "logos/bictorys-mark.svg", "url": "https://bictorys.com/logo_n.svg", "observed_at": "2026-11-19"},
   {"provider": "campay", "variant": "mark", "file": "logos/campay-mark.svg", "url": "https://campay.net/static/v2/custom_assets/images/icons/logo-min.svg", "observed_at": "2026-11-19"},

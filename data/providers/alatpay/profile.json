@@ -1,0 +1,24 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhook-validation"},
+    "official_sdks": {
+      "value": [".NET", "Flutter", "React", "Kotlin"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.alatpay.ng"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-get-started"}
+  },
+  "operations": {
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-woo-commerce"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-terms"}
+  ]
+}
