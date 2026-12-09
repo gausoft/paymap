@@ -1,0 +1,93 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-mode",
+      "note": "Every account starts in test mode with its own keys; test mode needs no KYC."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA512 of the raw request body, in the x-modem-signature header."
+    },
+    "official_sdks": {
+      "value": ["Node.js", "Python", "PHP", "Laravel"],
+      "source": "docs-intro"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Reseller and enterprise pricing are quoted by sales; payout fees are returned by an API call."
+    },
+    "docs_url": "https://docs.modempay.com/documentation/introduction"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-home"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "site-terms",
+      "note": "The terms say accounts are for business use only; the business must be registered or otherwise legally recognised in The Gambia or in a country Modem Pay has approved."
+    },
+    "documents": {
+      "value": [
+        "Registration documents",
+        "Tax identification",
+        "Identity documents",
+        "Selfie holding an identity document",
+        "Proof of address",
+        "Bank details"
+      ],
+      "source": "site-terms",
+      "note": "The terms say Modem Pay may ask for these and any other information it considers necessary. No verification delay is published."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-balances",
+      "note": "Settled money sits in a payout balance from which payouts and refunds are taken."
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "country": "GM",
+          "minimum": {"amount": 10, "currency": "GMD"}
+        }
+      ],
+      "source": "docs-payments",
+      "note": "Minimum payment amount in the documentation. No maximum is published; the terms say limits are set per account."
+    },
+    "recurring_payments": {"value": true, "source": "site-card-payments"},
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "WordPress payment form"],
+      "source": "docs-intro",
+      "note": "Both are installed from a ZIP file. The WooCommerce page describes mobile money payments and marks the WordPress directory listing as coming soon."
+    },
+    "payout_requirements": {
+      "value": [
+        "A payout balance that covers the amount plus the fee",
+        "The beneficiary name and the wallet number"
+      ],
+      "source": "docs-payouts"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Online dating and adult services",
+        "Gambling operators without a licence for every country served",
+        "Forex, lending, investment schemes and crypto services without a licence",
+        "Illegal, dangerous and regulated goods",
+        "Counterfeit goods, fake documents and fraud",
+        "Hacking tools and the sale of personal data",
+        "Political parties, election campaigns and political fundraising"
+      ],
+      "source": "site-prohibited",
+      "note": "Shortened from the provider's list, which also names higher-risk businesses accepted under a licence and approval, and businesses that need a separate written agreement."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "within_days": 2, "source": "docs-refund"},
+    {"kind": "bulk_payout", "source": "docs-bulk-payout"},
+    {"kind": "payout_reversal", "within_days": 3, "source": "docs-reversals"}
+  ]
+}

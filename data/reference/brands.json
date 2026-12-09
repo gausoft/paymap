@@ -89,5 +89,8 @@
   {"id": "innbucks", "name": "InnBucks", "kind": "wallet", "countries": ["ZW"]},
   {"id": "omari", "name": "Omari", "kind": "mobile_money", "countries": ["ZW"]},
   {"id": "paygo", "name": "PayGo", "kind": "wallet", "countries": ["ZW"]},
-  {"id": "zimswitch", "name": "Zimswitch", "kind": "card_scheme", "countries": ["ZW"]}
+  {"id": "zimswitch", "name": "Zimswitch", "kind": "card_scheme", "countries": ["ZW"]},
+  {"id": "qmoney", "name": "QMoney", "kind": "mobile_money", "countries": ["GM"]},
+  {"id": "aps", "name": "APS", "kind": "mobile_money", "countries": ["GM"]},
+  {"id": "yonna", "name": "Yonna", "kind": "mobile_money", "countries": ["GM"]}
 ]

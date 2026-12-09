@@ -54,5 +54,6 @@
   {"brand": "seven", "variant": "wordmark", "file": "logos/brands/seven-wordmark.svg", "url": "https://seven.eg/_nuxt/seven_logo.Dvix4nT5.svg", "observed_at": "2026-12-08"},
   {"brand": "float", "variant": "mark", "file": "logos/brands/float-mark.png", "url": "https://www.float.co.za/wp-content/uploads/2025/05/cropped-float-icon-192x192.png", "observed_at": "2026-12-09"},
   {"brand": "payjustnow", "variant": "mark", "file": "logos/brands/payjustnow-mark.png", "url": "https://payjustnow.com/wp-content/uploads/2023/10/cropped-Frame-427319598-1-192x192.png", "observed_at": "2026-12-09"},
-  {"brand": "samsung-pay", "variant": "wordmark", "file": "logos/brands/samsung-pay-wordmark.png", "url": "https://d3unf4s5rp9dfh.cloudfront.net/SAMSUNGWALLET/sticker01-black01.png", "observed_at": "2026-12-09"}
+  {"brand": "samsung-pay", "variant": "wordmark", "file": "logos/brands/samsung-pay-wordmark.png", "url": "https://d3unf4s5rp9dfh.cloudfront.net/SAMSUNGWALLET/sticker01-black01.png", "observed_at": "2026-12-09"},
+  {"brand": "qmoney", "variant": "mark", "file": "logos/brands/qmoney-mark.svg", "url": "https://qmoney.gm/wp-content/uploads/2022/12/Qmoney-logo.svg", "observed_at": "2026-12-09"}
 ]

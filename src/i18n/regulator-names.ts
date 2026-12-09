@@ -18,6 +18,7 @@ const REGULATORS_FR: Readonly<Record<string, string>> = {
   'Central Bank of the Congo': 'Banque centrale du Congo',
   'Directorate General of the Treasury, Financial and Monetary Cooperation (Cameroon)': 'Direction générale du Trésor et de la Coopération financière et monétaire (Cameroun)',
   'Bank of Algeria': 'Banque d’Algérie',
+  'Central Bank of The Gambia': 'Banque centrale de Gambie',
 };
 
 /** A regulator's name in the page language: the reference data holds the English one. */
