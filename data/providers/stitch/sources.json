@@ -1,0 +1,123 @@
+{
+  "site-express-pricing": {
+    "url": "https://stitch.money/express/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Stitch Express rates only (online, in store, payouts), all excluding VAT, with custom pricing offered above R200,000 a month. No date of effect is shown. The page does not publish rates for the direct API. Footer address: Cape Town, South Africa."
+  },
+  "site-express": {
+    "url": "https://stitch.money/express",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Stitch Express page: methods, sign-up steps, verification delay, refunds, plug-ins, currency FAQ. It says Pay Later merchants are settled within 24 hours and that withdrawals are set up from the dashboard; it gives no settlement time for the other methods."
+  },
+  "site-express-signup": {
+    "url": "https://express.stitch.money/signup",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Online sign-up form for a Stitch Express account, with links to the Express terms, the privacy policy and the acquiring terms. Nothing was submitted."
+  },
+  "site-payment-methods": {
+    "url": "https://stitch.money/payment-methods",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payment methods offered through the Stitch API. The introduction says Visa and Mastercard; one comparison table on the page adds American Express."
+  },
+  "site-pay-by-bank": {
+    "url": "https://stitch.money/payment-methods/pay-by-bank",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Banks supported for pay by bank, and the way each option is approved. The FAQ says the API is integrated after contacting the sales team."
+  },
+  "site-capitec-pay": {
+    "url": "https://stitch.money/payment-methods/capitec-pay",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Says the merchant receives confirmation immediately, with no pending status and no settlement delay of the kind associated with manual EFT. It gives no figure for the time until the money reaches the merchant."
+  },
+  "site-bnpl": {
+    "url": "https://stitch.money/payment-methods/buy-now-pay-later",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Stitch Pay Later: the merchant is paid the full order value, minus fees, within 24 hours of the customer's confirmation, and Stitch takes the credit risk."
+  },
+  "site-payshap-request": {
+    "url": "https://stitch.money/payment-methods/payshap-request",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "PayShap Request: the page says funds are confirmed and settled instantly."
+  },
+  "site-manual-eft": {
+    "url": "https://stitch.money/payment-methods/manual-eft",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Manual EFT page. Two delays on the same page: typically 1 to 3 days to clear, and settlement that can take 2 to 3 days.",
+    "confidence": "medium"
+  },
+  "site-in-person": {
+    "url": "https://stitch.money/in-person-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "In-person payments for enterprise retailers. Lists nine countries where card-present processing is offered; no rate, method or currency is given for them."
+  },
+  "site-payouts": {
+    "url": "https://stitch.money/payouts",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payouts to South African bank accounts over several rails, and to cards for refunds and withdrawals. The FAQ gives instant or same-day (T+1) settlement for payouts and says payouts can be sent one-off or in bulk."
+  },
+  "docs-home": {
+    "url": "https://docs.stitch.money/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public developer documentation (GraphQL API, products, webhooks, sandbox, API reference)."
+  },
+  "docs-payment-products": {
+    "url": "https://docs.stitch.money/payment-products/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Product index: pay by bank, card, in-person, manual EFT, cash, crypto, wallets, payouts, DebiCheck (recurring collections)."
+  },
+  "docs-disbursements": {
+    "url": "https://docs.stitch.money/payment-products/payouts/disbursements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Disbursements are available to South African customers only and need a float account; the default rail is same-day, instant is optional."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.stitch.money/webhooks/using_webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks are delivered through a third-party service and signed; the page gives the HMAC-SHA256 check with the subscription's signing secret."
+  },
+  "docs-client-sdks": {
+    "url": "https://docs.stitch.money/client-sdks/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Client SDKs for Web, iOS, Android, Flutter and React Native, distributed through a package registry whose access Stitch provisions during onboarding."
+  },
+  "express-terms": {
+    "url": "https://stitch.money/express-legal/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Stitch Express terms: the Express balance held by Stitch, withdrawals from the dashboard, refunds, service fees, and the role of the card acquirer once the acquiring terms are accepted."
+  },
+  "status-page": {
+    "url": "https://status.stitch.money/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Public status page with components for the API, dashboard, webhooks, cards, bank payments and payouts."
+  },
+  "sarb-tppp-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-tppp-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "South African Reserve Bank public list of third party payment providers, October 2026 (dated 2026-10-13 in the file name): Stitch Money (Pty) Ltd appears on seven lines, one per sponsoring bank."
+  },
+  "sarb-so-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-so-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "South African Reserve Bank public list of system operators, October 2026 (dated 2026-10-13 in the file name): Stitch Money appears on one line, under the registered entity name Stitch Money (Pty) Ltd."
+  }
+}

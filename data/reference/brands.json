@@ -84,5 +84,6 @@
   {"id": "rcs", "name": "RCS", "kind": "wallet", "countries": ["ZA"]},
   {"id": "moneybadger", "name": "MoneyBadger", "kind": "wallet", "countries": ["ZA"]},
   {"id": "blink-by-emtel", "name": "blink by Emtel", "kind": "wallet", "countries": ["MU"]},
-  {"id": "mcb-juice", "name": "MCB Juice", "kind": "wallet", "countries": ["MU"]}
+  {"id": "mcb-juice", "name": "MCB Juice", "kind": "wallet", "countries": ["MU"]},
+  {"id": "stitch-pay-later", "name": "Stitch Pay Later", "kind": "wallet", "countries": ["ZA"]}
 ]

@@ -1,0 +1,94 @@
+[
+  {
+    "country": "ZA",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"},
+      {"kind": "wallet", "brand": "stitch-pay-later"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Stitch Express, open to sign-up online. The page lists local and international cards, Apple Pay, Google Pay, Capitec Pay and Pay Later, online and in store. Capitec Pay is shown as a bank transfer, a match the page does not state. The page names no card network. Its FAQ says customers see and pay the rand price only; the Shopify plug-in page says payments can be accepted in several currencies.",
+    "source": "site-express"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "wallet", "brand": "samsung-pay"},
+      {"kind": "bank_transfer"},
+      {"kind": "direct_debit"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Methods offered through the Stitch API, sold through the sales team. The page names Samsung Wallet and Samsung Pay; the reference list files it as Samsung Pay. Bank payments are pay by bank, Capitec Pay, Absa Pay, Nedbank Direct EFT and PayShap Request, shown as bank transfers, a match the page does not state. DebiCheck is shown as a direct debit, a match the page does not state. The introduction says Visa and Mastercard; one table on the page adds American Express, which is not entered here. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-payment-methods"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Pay by bank through FNB, Standard Bank, Nedbank, Absa, TymeBank, Discovery Bank and Investec, approved with online banking details and an OTP; Capitec through Capitec Pay; Absa Pay and Nedbank Direct EFT approved in the bank's app; PayShap Request to any PayShap-enabled bank. Shown as bank transfers, a match the page does not state. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-pay-by-bank"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Capitec Pay: the page says Stitch is a certified payment provider for it. Shown as a bank transfer, a match the page does not state. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-capitec-pay"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "stitch-pay-later"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Pay Later: customers approved for a spend limit pay in monthly instalments. The reference list files it as a wallet, a match the page does not state. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-bnpl"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "cash"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "The product index lists manual EFT and cash payments made at an ATM. It also lists payments in cryptocurrency, left out because the reference list has no matching method. No page states a currency for this country; the local currency is assumed.",
+    "source": "docs-payment-products"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "In-person payments at the till for enterprise retailers: card (no network named), Apple Pay and Google Pay, with any acquiring bank. The page also says card-present processing is offered in Zimbabwe, Uganda, Tanzania, Senegal, Mauritius, Kenya, Ghana and Botswana; it gives no rate, method or currency for them, so they are not entered. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-in-person"
+  },
+  {
+    "country": "ZA",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Payouts to South African bank accounts, 24 hours a day, over SDV, RTC or RPP rails. Refunds and withdrawals can also go to a card, not entered because no network is named. No page states a currency for this country; the local currency is assumed.",
+    "source": "site-payouts"
+  }
+]

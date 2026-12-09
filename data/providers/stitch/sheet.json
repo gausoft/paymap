@@ -1,0 +1,10 @@
+{
+  "slug": "stitch",
+  "name": "Stitch",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://stitch.money",
+  "headquarters": {"value": "ZA", "source": "site-express-pricing"},
+  "summary": "Payments platform for businesses in South Africa. Collects cards, wallets and bank payments online and in store, and sends payouts. Stitch Express is the self-serve offer; the direct API is sold through the sales team."
+}
