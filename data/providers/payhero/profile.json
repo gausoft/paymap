@@ -1,0 +1,59 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-intro",
+      "note": "The page says new developer accounts can request up to 300 KES in test service credits for free, through WhatsApp. It describes no test environment."
+    },
+    "official_sdks": {
+      "value": ["PHP"],
+      "source": "docs-intro",
+      "note": "The same page lists a Node.js package credited to an individual, not to Pay Hero."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "app-pricing",
+      "note": "The page lists fees by payment amount in Kenyan shillings and the cost of SMS and WhatsApp notifications."
+    },
+    "status_page": {
+      "value": "https://status.payhero.co.ke/",
+      "source": "status",
+      "note": "The page tracks the merchant web application, the website and two other services; the payment API is not among them."
+    },
+    "docs_url": "https://docs.payhero.co.ke"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"},
+    "individuals_allowed": {"value": true, "source": "docs-intro"},
+    "documents": {
+      "value": [
+        "National ID or passport copies of beneficial owners and directors",
+        "Certificate of incorporation or business registration",
+        "KRA PIN certificates (company and directors)",
+        "Utility bills or proof of physical business address",
+        "Business licences or permits relevant to the trade"
+      ],
+      "source": "site-terms",
+      "note": "The terms say the documents requested include, but are not limited to, these."
+    }
+  },
+  "operations": {
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "WordPress donations"],
+      "source": "downloads",
+      "note": "The page offers both plugins as downloads."
+    },
+    "prohibited_activities": {
+      "value": [
+        "Illegal gambling, unlicensed betting, or prohibited lotteries",
+        "Sale of illegal drugs, controlled substances, or unapproved pharmaceuticals",
+        "Counterfeit goods, pirated software, or intellectual property infringement",
+        "Ponzi schemes, pyramid structures, multi-level marketing without regulatory clearance, or get-rich-quick opportunities",
+        "Human trafficking, weapons, firearms, explosives, or ammunition",
+        "Money laundering, terrorist financing, or sanctions evasion",
+        "Deceptive marketing, fake storefronts, or unauthorized merchant aggregation"
+      ],
+      "source": "site-terms"
+    }
+  }
+}
