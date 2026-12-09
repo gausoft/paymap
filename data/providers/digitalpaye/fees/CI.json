@@ -1,0 +1,95 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "Listed under Mobile Money on the page.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "The page names this method \"Moov Flooz\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "The page names this method \"Wave Money\"; matched to Wave, a match the page does not state.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": "A fixed amount per payout; the page gives no percentage for this method. The page names this method \"Moov Flooz\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": "A fixed amount per payout; the page gives no percentage for this method.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": "A fixed amount per payout; the page gives no percentage for this method.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "note": "The page names this method \"Wave Money\"; matched to Wave, a match the page does not state.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4,
+    "note": "The page names this method \"Carte bancaire\" without a network; Visa and Mastercard come from the documentation page on countries and operators, which describes the card as a Visa / Mastercard card, a match the pricing page does not state. Payout by card is shown as not available.",
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4,
+    "note": "Same rate as the Visa row, with the same reading of the page.",
+    "source": "pricing-ci"
+  }
+]

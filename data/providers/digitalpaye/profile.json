@@ -1,0 +1,50 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-concepts",
+      "note": "The documentation says the sandbox is available at once, without verification; real money needs the business verification (KYB). Not tried."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 of the raw body, with a timestamped version (version 2) and an older signature kept for compatibility."
+    },
+    "official_sdks": {
+      "value": ["Node.js", "PHP", "Flutter", "JavaScript", "React", "Android"],
+      "source": "github-org",
+      "note": "Libraries in the GitHub organisation linked from the site, last pushed on 2026-07-08. The documentation pages of the Node.js, PHP and Flutter libraries say that the generic operator code and the country, introduced by the December 2026 changelog, must be sent, and tell the reader to check that the installed version sends them. The documentation describes the Node.js, PHP, Flutter and React / JavaScript libraries; the Android one appears only on GitHub. A Swift repository also exists with the description of the Android one; it is not listed."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://digitalpaye.gitbook.io/docs"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "signup",
+      "note": "The page offers account creation online, starting with an e-mail address; not submitted. The documentation says that real money needs the business verification (KYB)."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-concepts",
+      "note": "Successful collections credit a balance per currency; withdrawals to an account of the merchant are made from the dashboard. No delay is stated."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "PrestaShop", "WordPress Donate", "PrestaShop Donate"],
+      "source": "github-org",
+      "note": "Repositories of the organisation, last pushed on 2026-07-08; the documentation describes the WooCommerce plugin and the WordPress donation plugin. The PrestaShop Donate repository is described as a module to accept donations."
+    },
+    "payout_requirements": {
+      "value": [
+        "A balance that covers the amount and the fees, which are debited when the payout is requested"
+      ],
+      "source": "docs-payouts"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs-bulk"}
+  ]
+}

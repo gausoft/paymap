@@ -1,0 +1,62 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "The page names this method \"Flooz money\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": "The page names this method \"Flooz money\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4,
+    "note": "The page names this method \"Carte bancaire\" without a network; Visa and Mastercard come from the documentation page on countries and operators, which describes the card as a Visa / Mastercard card, a match the pricing page does not state. Payout by card is shown as not available.",
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4,
+    "note": "Same rate as the Visa row, with the same reading of the page.",
+    "source": "pricing-bj"
+  }
+]

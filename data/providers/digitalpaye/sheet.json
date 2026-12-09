@@ -1,0 +1,9 @@
+{
+  "slug": "digitalpaye",
+  "name": "DigitalPaye",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://digitalpaye.com",
+  "summary": "Payment gateway that collects mobile money and card payments and sends payouts to mobile money wallets, with an API, official libraries and e-commerce plugins. Rates are published per country and method."
+}
