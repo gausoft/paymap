@@ -1,0 +1,12 @@
+[
+  {
+    "country": "ZA",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Free, automated daily settlement, the next business day. On the Growth plan the page says daily settlement starts after two weeks of trading.",
+    "source": "site-fees"
+  }
+]

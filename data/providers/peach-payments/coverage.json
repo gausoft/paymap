@@ -1,0 +1,160 @@
+[
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "diners-club"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "wallet", "brand": "samsung-pay"},
+      {"kind": "wallet", "brand": "paypal"},
+      {"kind": "bank_transfer"},
+      {"kind": "qr"},
+      {"kind": "wallet", "brand": "payflex"},
+      {"kind": "wallet", "brand": "zeropay"},
+      {"kind": "wallet", "brand": "float"},
+      {"kind": "wallet", "brand": "happy-pay"},
+      {"kind": "wallet", "brand": "mobicred"},
+      {"kind": "wallet", "brand": "rcs"},
+      {"kind": "wallet", "brand": "moneybadger"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Bank transfer covers PayShap, Pay by Bank, Capitec Pay, Absa Pay and Peach EFT; QR is Scan to Pay. The page also lists 1Voucher and A+ store cards. Apple Pay and Google Pay need a merchant account at certain banks. The currency list holds the settlement currency only, while multi-currency methods exist: PayPal is in USD, GBP and EUR, and cards can be multi-currency through Absa Planet Payments.",
+    "source": "docs-methods"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "payjustnow"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "The documentation limits PayJustNow to in-store payments and says online shops are not yet supported; the fees page shows a rate without this limit.",
+    "source": "docs-methods"
+  },
+  {
+    "country": "ZA",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "Real-time EFT payouts to South African banks, with bank account verification between 03:00 and 23:00. A payout cannot be reversed, and failed payouts are billed.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES", "EUR", "USD"],
+    "note": "American Express is accepted through Equity Bank only. Cards are in shillings, and in euros and dollars depending on the acquirer. The fees page names PayPal in the Kenya Growth plan, which the documentation does not list for Kenya.",
+    "source": "docs-methods"
+  },
+  {
+    "country": "MU",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "diners-club"},
+      {"kind": "apple_pay"},
+      {"kind": "wallet", "brand": "blink-by-emtel"},
+      {"kind": "wallet", "brand": "mcb-juice"},
+      {"kind": "wallet", "brand": "paypal"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["MUR", "EUR", "USD"],
+    "note": "QR is MauCAS. Cards are in rupees, and in euros and dollars depending on the acquirer; Apple Pay is in rupees and dollars, and PayPal in dollars, pounds and euros; the currency list does not include every currency of these multi-currency methods, pounds for example.",
+    "source": "docs-methods"
+  },
+  {
+    "country": "BJ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "BF",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "CM",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. The page calls the currency the Central African CFA franc but asks for the code XOF and rejects XAF. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "CI",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "ML",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "SN",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "expresso"},
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "TG",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page names T-Money, shown here under the Mixx by Yas brand of the reference list, which gives T-Money as a former name; the page does not state this match. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "source": "docs-payouts"
+  }
+]

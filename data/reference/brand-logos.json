@@ -51,5 +51,7 @@
   {"brand": "halan", "variant": "mark", "file": "logos/brands/halan-mark.png", "url": "https://halan.com/wp-content/uploads/2022/07/favicon.png", "observed_at": "2026-12-08"},
   {"brand": "klivvr", "variant": "mark", "file": "logos/brands/klivvr-mark.png", "url": "https://klivvr.com/_next/static/media/klivvrLogo.29c210f2.png", "observed_at": "2026-12-08"},
   {"brand": "mogo", "variant": "wordmark", "file": "logos/brands/mogo-wordmark.svg", "url": "https://mogo-eg.com/_next/static/media/Logo.c0bc6811.svg", "observed_at": "2026-12-08"},
-  {"brand": "seven", "variant": "wordmark", "file": "logos/brands/seven-wordmark.svg", "url": "https://seven.eg/_nuxt/seven_logo.Dvix4nT5.svg", "observed_at": "2026-12-08"}
+  {"brand": "seven", "variant": "wordmark", "file": "logos/brands/seven-wordmark.svg", "url": "https://seven.eg/_nuxt/seven_logo.Dvix4nT5.svg", "observed_at": "2026-12-08"},
+  {"brand": "float", "variant": "mark", "file": "logos/brands/float-mark.png", "url": "https://www.float.co.za/wp-content/uploads/2025/05/cropped-float-icon-192x192.png", "observed_at": "2026-12-09"},
+  {"brand": "payjustnow", "variant": "mark", "file": "logos/brands/payjustnow-mark.png", "url": "https://payjustnow.com/wp-content/uploads/2023/10/cropped-Frame-427319598-1-192x192.png", "observed_at": "2026-12-09"}
 ]

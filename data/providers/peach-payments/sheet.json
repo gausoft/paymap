@@ -1,0 +1,10 @@
+{
+  "slug": "peach-payments",
+  "name": "Peach Payments",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator", "orchestrator"],
+  "website": "https://www.peachpayments.com",
+  "headquarters": {"value": "ZA", "source": "site-fees"},
+  "summary": "Payment gateway and orchestration platform for online payments, with payouts to bank accounts and mobile money wallets."
+}
