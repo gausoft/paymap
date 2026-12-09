@@ -1,0 +1,20 @@
+[
+  {
+    "country": "ZA",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"},
+      {"kind": "wallet", "brand": "happy-pay"},
+      {"kind": "wallet", "brand": "moneybadger"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "The pricing page lists Pay By Bank, Capitec Pay, Capitec Pay Variable Recurring Payments, Nedbank Direct EFT, Absa Pay and PayShap Request on separate lines, shown here as one bank transfer method. It names no card network: Visa and Mastercard come from the documentation, a match the pricing page does not state. Apple Pay and Google Pay are listed as included in Card Payments. Happy Pay (buy now, pay later) and MoneyBadger (named by the documentation as the crypto payments partner) are filed as wallets in the reference list, a match no page states. Voucher Redemption (1Voucher) and payment requests by WhatsApp have prices on the pricing page but no matching method kind, and are not shown. The documentation says card, PayShap Request, crypto, voucher and buy now pay later are enabled on request, and payouts need approval. The page lists the rates below the two packages and does not say which package they belong to; the Enterprise package is priced on request. The page writes amounts with the symbol R and the documentation says merchants are paid in rand.",
+    "source": "site-pricing"
+  }
+]

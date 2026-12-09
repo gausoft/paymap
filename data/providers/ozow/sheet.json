@@ -1,0 +1,10 @@
+{
+  "slug": "ozow",
+  "name": "Ozow",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://ozow.com",
+  "headquarters": {"value": "ZA", "source": "site-contact"},
+  "summary": "Payment provider in South Africa built around pay-by-bank (instant EFT) payments. Also collects cards, PayShap Request, buy now pay later and crypto, and sends payouts and refunds."
+}

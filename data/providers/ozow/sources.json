@@ -1,0 +1,56 @@
+{
+  "site-pricing": {
+    "url": "https://ozow.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Two packages (Standard, Enterprise from R1.5 million a month), rates by method, payouts, refunds, account verification, WhatsApp message fee, 'Next-day settlements' line, 'No subscription, No set up fees' in the page title. The page /pricing-archived returned the same text."
+  },
+  "site-faq": {
+    "url": "https://ozow.com/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Account creation delay, informal merchants, banks listed, funds reflecting in the nominated bank account, fees statement."
+  },
+  "site-become-a-merchant": {
+    "url": "https://ozow.com/become-a-merchant",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Documents for a formal and an informal merchant, merchant benefits, banner on online onboarding."
+  },
+  "site-contact": {
+    "url": "https://ozow.com/contact",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Cape Town office address and contact details."
+  },
+  "site-terms": {
+    "url": "https://ozow.com/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms for merchants of PayShap, API integrations and crypto payments: account verification service and its fee."
+  },
+  "docs": {
+    "url": "https://hub.ozow.com/llms-full.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Full text of the public developer documentation: onboarding, environments, payment methods, settlements, float, refunds, payouts, recurring payments, plugins, webhook signature, bank API eligibility."
+  },
+  "status-page": {
+    "url": "https://status.ozow.com",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Hosted status page titled 'Ozow', described as real-time and historical system health. The page content is loaded by script and was not read."
+  },
+  "sarb-tppp-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-tppp-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "South African Reserve Bank public list of third party payment providers, dated 2026-10-13: Ozow (Pty) Ltd appears on seven lines, one per sponsor bank."
+  },
+  "sarb-so-list": {
+    "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-so-13-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "South African Reserve Bank public list of system operators, dated 2026-10-13: Ozow (Pty) Ltd appears on one line."
+  }
+}
