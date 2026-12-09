@@ -1,0 +1,50 @@
+{
+  "site-faq": {
+    "url": "https://tranzak.net/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "FAQ: company name, Douala address, partners, payment timing for local payments."
+  },
+  "site-pricing": {
+    "url": "https://tranzak.net/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page: 3% for collections, with links to the partner pricing agreement and the partner fee spreadsheets."
+  },
+  "pricing-agreement": {
+    "url": "https://cdn.tranzak.app/documents/Partner_Pricing_Agreement__1_-c3V4dXM1YXo2eWE2MWt0dw-1789577-c3V4dXM1YXo2eWE2MWt0dw-1793289823841-24c23e14.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Partner pricing agreement linked from the pricing page, file dated 2026-10-29: collection, disbursement and settlement fees excluding tax, supported currency, settlement windows."
+  },
+  "terms": {
+    "url": "https://tranzak.net/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service: settlement period of the seller."
+  },
+  "partner-agreement": {
+    "url": "https://cdn.tranzak.app/files/xyby1d5brgpqmuuq_undefined108271.1965844298Tranzak-Partner-Service-Agreement_leg.pdf",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Partner service agreement linked from the pricing page, file dated 2022-09-07: rolling reserve and security clauses."
+  },
+  "docs": {
+    "url": "https://docs.developer.tranzak.me/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public API reference: sandbox, payment requests, transfers, refunds, bulk payments, IP whitelisting for payouts."
+  },
+  "biz-signup": {
+    "url": "https://biz.tranzak.net/sign-up-info",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Business portal sign-up page: asks to contact the support team by e-mail or WhatsApp; registered businesses only."
+  },
+  "treasury-register": {
+    "url": "https://dgtcfm.cm/en/approved-payment-institutions/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Approved payment institutions page of the Cameroonian Treasury: it names Orange Money Cameroun and Mobile Money Corporation. The page may be out of date. No list of the banking regulator (COBAC) could be found online, so no check against it was made."
+  }
+}

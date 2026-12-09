@@ -1,0 +1,36 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "after_kyc",
+      "source": "docs",
+      "note": "The documentation says the developer portal account, with sandbox and production keys, is given once the organization has been onboarded. Not tried."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.developer.tranzak.me/"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "biz-signup",
+      "note": "The page asks businesses to contact the support team by e-mail or WhatsApp, and says the portal is for registered businesses only."
+    },
+    "security_deposit": {
+      "value": true,
+      "source": "partner-agreement",
+      "note": "From the partner service agreement, a contract dated 2022. Clause 12.1 provides a 180-day rolling reserve \"where applicable\", linked to the accumulation of the Risk Deposit Amount; clause 12.2 sets it at \"10% of all the transactions from the Partner's Customers during the calendar month\". Clause 6.1 point 26 describes a 10% rolling reserve from daily settlement for 180 days without that condition. Clause 13.1 says that, where applicable, Tranzak may require a deposit, rolling reserve, guarantee or indemnity and may unilaterally increase the level held. The texts do not establish that every partner is subject to a systematic withholding."
+    }
+  },
+  "operations": {
+    "payout_requirements": {
+      "value": [
+        "Server IP addresses whitelisted on the account before payouts through the transfer API"
+      ],
+      "source": "docs"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs"},
+    {"kind": "refund", "source": "docs"}
+  ]
+}

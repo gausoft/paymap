@@ -1,0 +1,10 @@
+{
+  "slug": "tranzak",
+  "name": "Tranzak",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://tranzak.net",
+  "headquarters": {"value": "CM", "source": "site-faq"},
+  "summary": "Payment company based in Cameroon. Collects mobile money and card payments and pays out to mobile money and bank accounts, with an API and a business portal. Rates are published."
+}

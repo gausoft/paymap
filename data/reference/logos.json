@@ -116,5 +116,6 @@
   {"provider": "pesapal", "variant": "mark", "file": "logos/pesapal-mark.png", "url": "https://twitter.com/PesaPal", "observed_at": "2026-12-08"},
   {"provider": "clickpesa", "variant": "mark", "file": "logos/clickpesa-mark.jpg", "url": "https://clickpesa.com/wp-content/uploads/2024/06/cropped-favicon-180x180.jpg", "observed_at": "2026-12-08"},
   {"provider": "fapshi", "variant": "mark", "file": "logos/fapshi-mark.png", "url": "https://fapshi.com/favicon.ico", "observed_at": "2026-12-08"},
-  {"provider": "genuka-pay", "variant": "mark", "file": "logos/genuka-pay-mark.png", "url": "https://pay.genuka.com/apple-icon.png", "observed_at": "2026-12-08"}
+  {"provider": "genuka-pay", "variant": "mark", "file": "logos/genuka-pay-mark.png", "url": "https://pay.genuka.com/apple-icon.png", "observed_at": "2026-12-08"},
+  {"provider": "tranzak", "variant": "mark", "file": "logos/tranzak-mark.png", "url": "https://tranzak.net/assets/img/logo-mobile.png", "observed_at": "2026-12-09", "shape": "round"}
 ]
