@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "switch",
+      "holder": "Interswitch Limited",
+      "source": "cbn-psp-register",
+      "note": "Listed under the Switching and Processing Licence category of the register page read on 2026-12-09. The register lists the company Interswitch Limited, not the Quickteller Business product. The product pages tie the two: their footer gives the address of Interswitch Limited and states 'Interswitch is regulated by the Central Bank of Nigeria'. The page gives no licence number or date."
+    }
+  ]
+}
