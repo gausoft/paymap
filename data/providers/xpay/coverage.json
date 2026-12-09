@@ -1,0 +1,43 @@
+[
+  {
+    "country": "EG",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["EGP"],
+    "note": "The documentation says XPay accepts companies registered in Egypt and Egyptian individuals with a national ID; a company registered abroad, or an individual who is not Egyptian, cannot apply. Payouts are in Egyptian pounds only.",
+    "source": "docs-onboarding"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "meeza"}
+    ],
+    "currencies": ["EGP", "USD", "EUR", "GBP", "LYD", "CNY"],
+    "note": "The FAQ names Visa, Mastercard and Meeza cards and lists 15 currencies, of which SAR, AED, QAR, KWD, JOD, OMR, BHD, AUD and CAD are not in the reference list and are left out of the currency field; customers pay in their currency and the merchant is settled in Egyptian pounds at a variable rate based on the official bank rate. The documentation names Visa and Mastercard and does not name Meeza. The security page states that XPay is licensed and supervised by the Central Bank of Egypt; no licence number is published and the central bank register was not read, because its site rejected the automated request on 2026-12-09.",
+    "source": "site-faq"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "valu"},
+      {"kind": "cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The FAQ names \"ValU (buy now, pay later)\" and \"Fawry (cash at thousands of outlets)\". The reference list files valU as a wallet, a match the page does not state. No page states a currency for these two methods; the local currency is assumed. The home page FAQ also mentions digital wallets, bank transfers and mobile payments without naming them, and a blog article names mobile wallets and InstaPay; none is listed here for lack of a method named on a pricing, features, FAQ or documentation page.",
+    "source": "site-faq"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Apple Pay is turned on by support for registered companies only, not for individuals. No page states a currency for this method; the local currency is assumed.",
+    "source": "docs-apple-pay"
+  }
+]

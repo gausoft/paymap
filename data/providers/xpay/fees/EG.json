@@ -1,0 +1,22 @@
+[
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "note": "Per successful transaction, for cards issued by an Egyptian bank; the rate is applied from the card's issuing country. The page names no card network for this rate. It says there are no setup or monthly fees and that custom rates are available above 1 million EGP of monthly volume. It does not say whether tax is included. A blog article dated 2026-06-14 describes XPay's pricing as negotiable rather than published as a flat rate.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.75,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "note": "Per successful transaction, for cards issued outside Egypt. The page names no card network for this rate. It does not say whether tax is included. Fawry, valU and Apple Pay have no rate on the pricing page.",
+    "source": "site-pricing"
+  }
+]

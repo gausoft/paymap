@@ -1,0 +1,66 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-sdk"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-mode",
+      "note": "New accounts start in test mode with their own test keys, before any approval."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["JavaScript", "React"],
+      "source": "docs-sdk",
+      "note": "The page says native iOS, Android and React Native SDKs are not yet shipped."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Only the card rates are published. Fawry, valU and Apple Pay have no rate on the page."
+    },
+    "status_page": {
+      "value": "https://stats.uptimerobot.com/7aPuncLg5g",
+      "source": "site-security",
+      "note": "The security page links to it as a public record. Its figures load by script and were not read."
+    },
+    "docs_url": "https://docs.xpay.app/en"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-quickstart"},
+    "individuals_allowed": {
+      "value": true,
+      "countries": ["EG"],
+      "source": "docs-onboarding",
+      "note": "Egyptian individuals with a national ID can apply; an individual who is not Egyptian cannot."
+    },
+    "documents": {
+      "value": ["National ID", "Proof of address", "Commercial registry extract", "Tax card"],
+      "source": "docs-onboarding",
+      "note": "Individuals give a national ID, a recent utility bill or equivalent, and a rental contract, ownership deed or handover record. Companies give the applicant's ID, a commercial registry extract from the last 3 months and a tax card or tax authority letter, plus company papers when there are partners. Some business types need further documents."
+    },
+    "days": {
+      "value": {"min": 5, "max": 7},
+      "source": "site-faq",
+      "note": "The FAQ says account review and activation can take 5 to 7 business days. The documentation says the application review usually takes a few business days, followed by a contract and a bank decision with no delay given."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-payouts",
+      "note": "Collected money is held in a balance and paid out to the merchant's bank account or wallet on the schedule described in the source note."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Odoo", "Magento"],
+      "source": "docs-plugins",
+      "note": "The FAQ and the SME page of the website say that no native plugins exist or that they are on the roadmap."
+    },
+    "prohibited_activities": {
+      "value": ["Crypto", "Forex", "Top-ups and wallet cash-in", "Gambling", "Adult content"],
+      "source": "docs-onboarding",
+      "note": "The page says some types of business cannot be accepted, \"such as\" these; the list is not stated as complete."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refunds"}
+  ]
+}
