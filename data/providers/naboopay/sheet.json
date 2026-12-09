@@ -1,0 +1,14 @@
+{
+  "slug": "naboopay",
+  "name": "NabooPay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://naboopay.com",
+  "headquarters": {
+    "value": "SN",
+    "source": "site-terms",
+    "note": "The terms give the head office in Saly; the home page gives the address Dakar."
+  },
+  "summary": "Payment gateway in Senegal with a REST API. Collects Wave and Orange Money in XOF and announces Visa and Mastercard. Rates are published. Says in its terms that it operates as an agent of a licensed institution."
+}
