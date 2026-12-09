@@ -1,0 +1,88 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-llms"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test",
+      "note": "Test API keys are in the dashboard once an account exists; the help center says a new account stays in test mode until verification. Not tried."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["JavaScript", "Flutter", "Python"],
+      "source": "site-sdks",
+      "note": "The page calls them official. The JavaScript SDK links to an npm package; the Flutter and Python ones link to repositories of a personal GitHub account."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Collection rates are on the pricing page and payout rates on the payouts page. The page says fees can be negotiated once volumes have grown, and offers custom pricing to large businesses."
+    },
+    "docs_url": "https://developer.paychangu.com/docs/welcome"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "help-getting-started"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "help-onboarding",
+      "note": "The unregistered business account is for individuals or small businesses not formally registered; it asks for a name, e-mail address, phone number and a valid identity document."
+    },
+    "documents": {
+      "value": [
+        "National ID (front and back) or passport",
+        "Certificate of incorporation or business registration certificate",
+        "Articles and Memorandum of Association",
+        "Shareholding structure and contact details",
+        "Tax identification"
+      ],
+      "source": "help-onboarding",
+      "note": "Documents of a registered business account. The articles are asked of limited companies, and tax identification where applicable."
+    },
+    "days": {
+      "value": {"min": 1, "max": 2},
+      "source": "help-getting-started",
+      "note": "This article says most accounts are reviewed within 48 hours. The onboarding article says review typically occurs within 24 hours and may exceed it; the verification statuses article says less than 24 hours."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "help-balances",
+      "note": "Collected money lands in a collection balance, then moves to a main balance; only the main balance can be withdrawn."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "GiveWP", "WHMCS"],
+      "source": "docs-llms"
+    },
+    "payout_requirements": {
+      "value": [
+        "Completed KYC and an approved account",
+        "Activation of the feature requested from PayChangu by e-mail or support form"
+      ],
+      "source": "docs-bank-payout",
+      "note": "Stated on the bank payout page; the mobile money payout page states no prerequisite."
+    },
+    "prohibited_activities": {
+      "value": [
+        "Deceptive or prohibited activity by Card Brands",
+        "Violation of any law, statute or regulation",
+        "Infringement on intellectual property (counterfeit goods)",
+        "Adult entertainment and explicit content",
+        "Escort Services and Reputational Damaging activities",
+        "Digital Wallet, Cryptocurrency or Prepaid Companies",
+        "Drug Paraphernalia, Firearms and Weapons",
+        "Internet/Mail Order Pharmacies",
+        "Investment or 'get rich quick' programs",
+        "Multi-Level Marketing (MLM) Businesses",
+        "Marijuana dispensaries and related products",
+        "Pawn Shops and Quasi-Cash stored value",
+        "Stolen property, lottery tickets, and recalled items"
+      ],
+      "source": "site-terms",
+      "note": "The terms refuse these categories unless specifically approved by PayChangu."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "help-refund"},
+    {"kind": "bulk_payout", "source": "site-payouts"}
+  ]
+}

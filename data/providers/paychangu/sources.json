@@ -1,0 +1,146 @@
+{
+  "site-pricing": {
+    "url": "https://paychangu.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Collection rates: 3% for mobile money (Airtel and Mpamba logos), 3% for local and international transactions (Visa and Mastercard logos), 2% for bank transfer. Disbursement fees are left to the payouts page. The page is rendered in JavaScript and was read in a browser."
+  },
+  "site-payouts": {
+    "url": "https://paychangu.com/transfer-payouts",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Disbursement fees via API, bulk transfers, and the line saying pricing excludes VAT and other local taxes."
+  },
+  "site-gateway": {
+    "url": "https://paychangu.com/payment-gateway",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Gateway page. The FAQ answers (settlement instant, and the usual minimum payment) are read in the JavaScript code of the site (bundle), where the FAQ is shared by seven pages; their attribution to this page is not established."
+  },
+  "site-payment-link": {
+    "url": "https://paychangu.com/payment-link",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payment link page. The FAQ answer (settlement within 1 to 2 business days) is read in the JavaScript code of the site (bundle), where the FAQ is shared by seven pages; its attribution to this page is not established."
+  },
+  "site-sdks": {
+    "url": "https://paychangu.com/developers/sdks",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Lists JavaScript, Flutter and Python SDKs as official. The JavaScript one links to an npm package, the Flutter and Python ones to repositories of a personal GitHub account. Two community SDKs (JavaScript, Go) are listed apart."
+  },
+  "site-privacy": {
+    "url": "https://paychangu.com/privacy-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Gives an address in Lilongwe under location and contact."
+  },
+  "site-terms": {
+    "url": "https://paychangu.com/terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Version 1.0.0 of 2025-04-11. Says PayChangu is a payment service provider regulated by the Reserve Bank of Malawi, under Malawian law; no licence number is given. Each page footer shows the bank's logo under \"Licensed by\". The virtual cards page mentions \"our banking license\". Lists the businesses that are refused unless approved."
+  },
+  "help-fees": {
+    "url": "https://support.paychangu.com/hc/articles/13/transaction-fees-breakdown",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: 3% mobile money (Airtel Money, TNM Mpamba), 2% bank transfers, 3% cards (local and international); no setup or monthly fee; fees can be reviewed after onboarding."
+  },
+  "help-payout-fees": {
+    "url": "https://support.paychangu.com/hc/articles/15/pricing-for-payouts-disbursments",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: API payout fees by operator and for banks, and the MK700 dashboard withdrawal fee. Its figures differ from the payouts page for TNM Mpamba and for bank payouts."
+  },
+  "help-settlement": {
+    "url": "https://support.paychangu.com/hc/articles/17/how-do-settlements-work-t-1-explained",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article on the T+1 settlement cycle."
+  },
+  "help-settlement-method": {
+    "url": "https://support.paychangu.com/hc/articles/22/choosing-settlement-methods",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: settle into the main balance (default) or automatically into a bank account."
+  },
+  "help-balances": {
+    "url": "https://support.paychangu.com/hc/articles/16/collection-balance-vs-main-balance",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: payments land in a collection balance, then move to a main balance that can be withdrawn."
+  },
+  "help-methods": {
+    "url": "https://support.paychangu.com/hc/articles/24/supported-payment-methods",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article naming Airtel Money, TNM Mpamba, Visa, Mastercard and bank transfers; international customers can only pay by card."
+  },
+  "help-limits": {
+    "url": "https://support.paychangu.com/hc/articles/2/paychangu-transaction-limits",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Standard limits, called daily and given per transaction: MK1,000,000 for Airtel Money and TNM Mpamba, MK6,000,000 for cards, MK500,000,000 for bank transfers."
+  },
+  "help-usd": {
+    "url": "https://support.paychangu.com/hc/articles/20/how-paychangu-processes-transactions-in-usd",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: USD payments by Visa and Mastercard cards or US virtual bank accounts, settled to a USD wallet on T+1."
+  },
+  "help-onboarding": {
+    "url": "https://support.paychangu.com/hc/articles/8/onboarding-compliance-requirements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: unregistered and registered business accounts and their documents; review within 24 hours."
+  },
+  "help-getting-started": {
+    "url": "https://support.paychangu.com/hc/articles/3/getting-started-with-paychangu",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: free online sign-up and review within 48 hours."
+  },
+  "help-refund": {
+    "url": "https://support.paychangu.com/hc/articles/45/how-to-refund-customers-in-paychangu",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Help center article: full or partial refunds from the dashboard."
+  },
+  "docs-llms": {
+    "url": "https://developer.paychangu.com/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Index of the public developer documentation, including the WooCommerce, GiveWP and WHMCS plugin pages."
+  },
+  "docs-test": {
+    "url": "https://developer.paychangu.com/docs/test",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Test mode with test API keys, test cards and mobile money test numbers."
+  },
+  "docs-webhooks": {
+    "url": "https://developer.paychangu.com/docs/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhook signature header, SHA-256 HMAC."
+  },
+  "docs-bank-transfer": {
+    "url": "https://developer.paychangu.com/docs/bank-transfer",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Direct charge by bank transfer, supported for MWK only."
+  },
+  "docs-payouts": {
+    "url": "https://developer.paychangu.com/docs/introduction-2",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Transfers from the PayChangu balance to Airtel Money, TNM Mpamba and Malawian banks, one by one or in bulk."
+  },
+  "docs-bank-payout": {
+    "url": "https://developer.paychangu.com/docs/bank-account",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Bank payout prerequisites: completed KYC and activation on request."
+  }
+}

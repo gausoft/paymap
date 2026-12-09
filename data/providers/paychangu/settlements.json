@@ -1,0 +1,51 @@
+[
+  {
+    "country": "MW",
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "T+1: payments land in a collection balance, are bundled at midnight and move in the morning to the main balance or the linked bank account. The article says all payment methods follow the same cycle. The USD article calls T+1 one business day.",
+    "source": "help-settlement"
+  },
+  {
+    "country": "MW",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "The article says that in the morning the funds move to the Main Balance or the linked bank account. The USD article calls T+1 one business day.",
+    "source": "help-settlement"
+  },
+  {
+    "country": "MW",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Funds can be settled automatically into an added bank account instead of the main balance, which is the default. The article does not restate the delay; the T+1 cycle is described in the settlement article.",
+    "source": "help-settlement-method"
+  },
+  {
+    "country": "MW",
+    "destination": "bank_account",
+    "min": 1,
+    "max": 2,
+    "unit": "business_days",
+    "note": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds are typically settled into the linked bank account within 1 to 2 business days. It differs from the T+1 cycle of the help center.",
+    "source": "site-payment-link"
+  },
+  {
+    "conditional": true,
+    "country": "MW",
+    "destination": "any",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds from sales are typically settled instantly, and that this can vary with the bank and the time of the transaction. It differs from the T+1 cycle of the help center.",
+    "source": "site-gateway"
+  }
+]
