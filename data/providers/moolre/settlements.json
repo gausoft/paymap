@@ -1,0 +1,12 @@
+[
+  {
+    "conditional": true,
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": "The FAQ says collections settle automatically every day to a mobile money or bank account, and that unused balances may be settled to the settlement account within 24 hours, which it attributes to the account terms. The terms page read the same day does not state this delay.",
+    "source": "site-faq"
+  }
+]
