@@ -8,7 +8,7 @@
       "to": {"amount": 10, "currency": "KES"}
     },
     "fixed": {"amount": 0, "currency": "KES"},
-    "note": "Charged per successful payment. The pricing page names no payment method; the documentation describes its public fee endpoint as the pricing for M-Pesa to bank, paybill or till, which is why the rows are listed under M-Pesa. SMS and WhatsApp notifications are optional and cost KES 1.45 per message; the page says these charges apply only when they are enabled. The example callback in the documentation shows a fee of 0.9 for a payment of 2.",
+    "note": "Charged per successful payment. The fee grid names no payment method; only the page's opening line mentions M-Pesa (\"Create a free merchant account and start collecting M-Pesa payments.\"). The documentation index describes its public fee endpoint as \"Get pricing for MPESA to Bank, Paybill, or Till number\", which is why the rows are listed under M-Pesa. SMS and WhatsApp notifications are optional and cost KES 1.45 per message; the page says these charges apply only when they are enabled. The example callback of a completed payment in the documentation shows a fee of 0.9 for a payment of 2.",
     "source": "app-pricing"
   },
   {
@@ -42,7 +42,7 @@
       "to": {"amount": 999, "currency": "KES"}
     },
     "fixed": {"amount": 10, "currency": "KES"},
-    "note": "The example callback in the documentation shows a fee of 10.9 for a payment of 500.",
+    "note": "The example callback of a failed payment in the documentation shows a fee of 10.9 for a payment of 500.",
     "source": "app-pricing"
   },
   {

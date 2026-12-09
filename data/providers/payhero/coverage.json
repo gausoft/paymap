@@ -21,6 +21,26 @@
     "country": "KE",
     "collection": true,
     "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "The documentation index lists the public fee endpoint as \"Get pricing for MPESA to Bank, Paybill, or Till number\". This page states no currency; the pricing page states fees in Kenyan shillings.",
+    "source": "docs-llms"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "The callback examples for a completed payment and for a payment that does not complete both show the payment method MPESA. This page states no currency; the pricing page states fees in Kenyan shillings.",
+    "source": "docs-callback"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["KES"],

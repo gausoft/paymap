@@ -6,5 +6,5 @@
   "families": ["aggregator", "orchestrator"],
   "website": "https://payherokenya.com",
   "headquarters": {"value": "KE", "source": "site-contact"},
-  "summary": "Kenyan service that links a business's existing M-Pesa till, paybill or bank account to an API, payment links and plugins. Collections start with a payment prompt on the customer's phone."
+  "summary": "Kenyan service that links a business's existing M-Pesa till, paybill or bank account to an API and plugins. Collections start with a payment prompt on the customer's phone."
 }

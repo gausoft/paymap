@@ -52,5 +52,17 @@
     "kind": "official_page",
     "observed_at": "2026-12-09",
     "note": "Status page of the web application, the website and two other services."
+  },
+  "docs-callback": {
+    "url": "https://docs.payhero.co.ke/docs/payment-callback",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Callback body for a completed payment and for a payment that does not complete, each with a fee field."
+  },
+  "docs-llms": {
+    "url": "https://docs.payhero.co.ke/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Index of the documentation; its entry for the public fee endpoint reads \"Get pricing for MPESA to Bank, Paybill, or Till number\"."
   }
 }
