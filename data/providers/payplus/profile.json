@@ -5,11 +5,6 @@
       "source": "docs",
       "note": "The documentation pages are dated 1 June 2019."
     },
-    "sandbox": {
-      "value": "self_serve",
-      "source": "docs",
-      "note": "The documentation describes a test platform with 100,000 FCFA of test credit. Its address did not answer on 9 December 2026."
-    },
     "public_pricing": {"value": true, "source": "site-home"},
     "docs_url": "https://developers.payplus.africa"
   },

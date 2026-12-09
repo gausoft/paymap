@@ -9,13 +9,13 @@
     "url": "https://developers.payplus.africa/",
     "kind": "official_docs",
     "observed_at": "2026-12-09",
-    "note": "Nine pages dated 2019-06-01: test platform, applications, PHP, PrestaShop, WooCommerce, Android and HTTP integration."
+    "note": "Nine pages dated 2019-06-01: test platform, applications, PHP, PrestaShop, WooCommerce, Android and HTTP integration. The WooCommerce, PrestaShop 1.7, PHP and Android download links returned HTTP 404."
   },
   "portal-check": {
     "url": "https://client.payplus.africa/registration",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "Connection refused on client, app and clienttest subdomains of payplus.africa, tested from one network."
+    "note": "Maintainer check: connection refused on client.payplus.africa (sign-up), clienttest.payplus.africa (test platform) and app.payplus.africa (payment API of the documentation), from one network."
   },
   "umoa-ep-register-2026-08": {
     "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",

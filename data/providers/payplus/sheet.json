@@ -6,9 +6,9 @@
   "families": ["aggregator"],
   "website": "https://payplus.africa",
   "headquarters": {"value": "BJ", "source": "site-home"},
-  "summary": "Payment gateway based in Cotonou. Collects mobile money and card payments through an API and payment links.",
+  "summary": "Payment gateway based in Benin. Collects mobile money and card payments through an API.",
   "notice": {
-    "value": "On 9 December 2026, PayPlus sign-up and payment server did not answer. Check that you can open an account before you integrate.",
+    "value": "On 9 December 2026, PayPlus sign-up, test and payment addresses refused connections, in a test from one network.",
     "source": "portal-check"
   }
 }
