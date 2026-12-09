@@ -1,0 +1,14 @@
+[
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The FAQ says Yabetoo operates in Congo-Brazzaville with these two networks, and that the franc CFA (XAF) is the supported currency. The pricing page (https://yabetoo.com/tarifs) says cards are not accepted today, while the terms of use list cards and bank transfers among the services; no card or bank method is entered. The documentation says the disbursement API is open to partner accounts only.",
+    "source": "docs-faq"
+  }
+]

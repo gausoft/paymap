@@ -114,6 +114,7 @@
   {"provider": "stitch", "variant": "mark", "file": "logos/stitch-mark.png", "url": "https://cdn.prod.website-files.com/670a67727905d0e6bd612d79/67120abe7300592d76846078_webclip.png", "observed_at": "2026-11-19"},
   {"provider": "stripe", "variant": "mark", "file": "logos/stripe-mark.svg", "url": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg", "observed_at": "2026-11-19"},
   {"provider": "wave", "variant": "mark", "file": "logos/wave-mark.png", "url": "https://www.wave.com/img/favicon.png", "observed_at": "2026-11-19"},
+  {"provider": "yabetoo", "variant": "mark", "file": "logos/yabetoo-mark.svg", "url": "https://yabetoo.com/favicon.svg", "observed_at": "2026-12-09"},
   {"provider": "yoco", "variant": "mark", "file": "logos/yoco-mark.png", "url": "https://www.yoco.com/icons/icon-192x192.png?v=dbf952510fd25cdd51080a06cb2d96b6", "observed_at": "2026-12-08"},
   {"provider": "youcan-pay", "variant": "mark", "file": "logos/youcan-pay-mark.png", "url": "https://youcanpay.com/build/assets/favicon-BGdoIH6J.ico", "observed_at": "2026-11-19"},
   {"provider": "novasend", "variant": "wordmark", "file": "logos/novasend-wordmark.png", "url": "https://novasend.app/assets/logo/novasend.png", "observed_at": "2026-12-02"},

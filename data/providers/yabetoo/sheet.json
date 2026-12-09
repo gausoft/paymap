@@ -1,0 +1,9 @@
+{
+  "slug": "yabetoo",
+  "name": "Yabetoo",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://yabetoo.com",
+  "summary": "Payment platform. Collects mobile money payments through a hosted checkout page, payment links and an API, and sends payouts."
+}
