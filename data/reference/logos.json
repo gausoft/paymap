@@ -73,6 +73,8 @@
   {"provider": "notchpay", "variant": "mark", "file": "logos/notchpay-mark.png", "url": "https://notchpay.co/android-chrome-512x512.png", "observed_at": "2026-11-19"},
   {"provider": "nyole", "variant": "mark", "file": "logos/nyole-mark.svg", "url": "https://nyole.com/images/shared/logo.svg", "observed_at": "2026-11-28"},
   {"provider": "onafriq", "variant": "mark", "file": "logos/onafriq-mark.png", "url": "https://onafriq.com/assets/images/favicons/android-chrome-512x512.png", "observed_at": "2026-11-19"},
+  {"provider": "onekhusa", "variant": "mark", "file": "logos/onekhusa-mark.png", "url": "https://onekhusa.com/themes/onekhusa/assets/images/favicon/apple-touch-icon.png", "observed_at": "2026-12-09"},
+  {"provider": "onekhusa", "variant": "wordmark", "file": "logos/onekhusa-wordmark.svg", "url": "https://onekhusa.com/themes/onekhusa/assets/images/onekhusa-logo.svg", "observed_at": "2026-12-09"},
   {"provider": "opay", "variant": "mark", "file": "logos/opay-mark.png", "url": "https://www.opayweb.com/favicon.png", "observed_at": "2026-11-19"},
   {"provider": "orange-money-api", "variant": "mark", "file": "logos/orange-money-api-mark.png", "url": "https://developer.orange.com/od-uploads/Small_Logo_RGB_400_k34fahqx-300x300.png", "observed_at": "2026-11-19"},
   {"provider": "ozow", "variant": "mark", "file": "logos/ozow-mark.png", "url": "https://cdn.prod.website-files.com/6282d4840afd19e1afa62e70/6282d4840afd19228fa62eba_mobile-icon.png", "observed_at": "2026-11-19"},

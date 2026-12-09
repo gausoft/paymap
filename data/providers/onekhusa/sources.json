@@ -1,0 +1,80 @@
+{
+  "site-home": {
+    "url": "https://onekhusa.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Features, rail rates, early adopter offer, Lilongwe address in the footer, and the Rwanda and Mozambique names, shown with no fees or page of their own."
+  },
+  "site-about": {
+    "url": "https://onekhusa.com/about",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Says OneKhusa is licensed as a payment system operator by the Reserve Bank of Malawi and is a participating member of the national switch; no licence number is given. Registration link."
+  },
+  "site-pricing": {
+    "url": "https://onekhusa.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Rate and fees of the three payment rails, VAT and levy on payouts, availability 24/7."
+  },
+  "site-pricing-data": {
+    "url": "https://onekhusa.com/themes/onekhusa/assets/data/pricing-data.json",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Data file the fee calculator of the pricing page reads: rate and fixed fee per rail, VAT and levy rules."
+  },
+  "site-how-to-pay": {
+    "url": "https://onekhusa.com/how-to/pay-by-channel",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payment steps per bank and mobile wallet, which name Airtel Money and TNM Mpamba."
+  },
+  "site-kyc": {
+    "url": "https://onekhusa.com/kyc",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Documents required to go live, per type of business, and uses the platform refuses."
+  },
+  "docs-api-intro": {
+    "url": "https://docs.onekhusa.com/api-reference/get-started/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox and production addresses, sign-up to the sandbox, KYC to go live."
+  },
+  "docs-collections": {
+    "url": "https://docs.onekhusa.com/api-reference/collections/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Collection pathways. Names American Express and Discovery next to Visa and Mastercard."
+  },
+  "docs-direct-push": {
+    "url": "https://docs.onekhusa.com/api-reference/collections/direct-push-payment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Push payment request to a mobile money connector, for which it gives TNM Mpamba and Airtel Money as examples."
+  },
+  "docs-payout-webhook": {
+    "url": "https://docs.onekhusa.com/api-reference/webhooks/single-disbursement-webhook-payout",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payouts credit mobile wallets (Airtel Money and TNM Mpamba as examples) or commercial bank accounts."
+  },
+  "docs-verify-webhook": {
+    "url": "https://docs.onekhusa.com/api-reference/webhooks/verify-webhook",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhook signature header checked with an HMAC-SHA512 of the raw body."
+  },
+  "docs-settlement": {
+    "url": "https://docs.onekhusa.com/getting-started/settlement-of-funds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Settlement delay by payment method, funds credited to the merchant account."
+  },
+  "docs-sdk": {
+    "url": "https://docs.onekhusa.com/sdk/csharp-sdk/installation",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "C# SDK installed from NuGet, for .NET 9 or above."
+  }
+}
