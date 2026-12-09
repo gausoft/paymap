@@ -1,10 +1,11 @@
 import type { Provider } from '../schema/provider';
 
-/** Free text of a provider that its sheet shows as is: summary, coverage notes, fee plans and notes, settlement notes, fact notes, onboarding documents, payout requirements and refused activities. */
+/** Free text of a provider that its sheet shows as is: summary, notice, coverage notes, fee plans and notes, settlement notes, fact notes, onboarding documents, payout requirements and refused activities. */
 export function displayedTexts(provider: Provider): string[] {
   const texts: string[] = [];
 
   pushDefined(texts, provider.summary);
+  pushDefined(texts, provider.notice?.value);
 
   for (const entry of provider.coverage) {
     pushDefined(texts, entry.note);

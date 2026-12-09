@@ -118,6 +118,15 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
       </div>
     </header>
 
+    {
+      provider.notice !== undefined && (
+        <p class="notice" role="note">
+          {dataText(locale, provider.notice.value)}
+          <SourceRef locale={locale} provider={provider} source={provider.notice.source} />
+        </p>
+      )
+    }
+
     <nav class="toc" data-section-tabs aria-label={strings.sectionsLabel}>{sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.title}</a>)}</nav>
 
     <section id="coverage" class="card">
@@ -225,6 +234,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
   }
   .toc .chip:hover { background: var(--lagune-50); color: var(--lagune); }
   .toc .chip[aria-current] { background: var(--lagune); color: var(--on-dark); }
+  .notice { margin: var(--space-4) 0 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: var(--safran-50); color: var(--safran-text); font-weight: 600; }
   section.card { margin-top: var(--space-4); scroll-margin-top: 88px; }
   section.card h2 { font-size: var(--text-3xl); margin-bottom: var(--space-2); }
   .section-sub { margin: 0 0 var(--space-2); }

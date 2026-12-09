@@ -1,0 +1,34 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "slug": "payplus",
+  "name": "PayPlus",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://payplus.africa",
+  "headquarters": {"value": "BJ", "source": "site-home"},
+  "summary": "Payment gateway based in Benin. Collects mobile money and card payments through an API.",
+  "notice": {
+    "value": "On 9 December 2026, PayPlus sign-up, test and payment addresses refused connections, in a test from one network.",
+    "source": "portal-check"
+  }
+}

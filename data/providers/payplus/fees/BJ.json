@@ -1,0 +1,42 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "percent": 5,
+    "payer": "configurable",
+    "source": "site-home"
+  }
+]

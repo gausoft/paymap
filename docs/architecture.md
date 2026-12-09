@@ -67,7 +67,8 @@ A provider belongs to one or more families:
 ## Data model
 
 - **provider**: identity, families, website, headquarters, lifecycle (omitted
-  when active), parent company, editorial summary.
+  when active), parent company, editorial summary, dated
+  notice (a sourced warning at the top of the sheet).
 - **sources**: a map of named sources (URL, kind, observation date, optional
   archive and confidence). Every claim points to one by its key.
 - **coverage**: per country, whether a local merchant can open an account,
