@@ -1,0 +1,54 @@
+[
+  {
+    "conditional": true,
+    "country": "CM",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 1,
+    "unit": "days",
+    "note": "Local mobile money funds only. The agreement grid says same day, or the next day if the transaction is made after the cut-off. The cut-off for mobile money is 09:59 in the pricing agreement but 14:59 in the linked fee spreadsheets (cards: 09:59 in both), so the time is not settled.",
+    "source": "pricing-agreement"
+  },
+  {
+    "conditional": true,
+    "country": "CM",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Local bank debit card funds only. The agreement grid says the next business day.",
+    "source": "pricing-agreement"
+  },
+  {
+    "conditional": true,
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 72,
+    "max": 72,
+    "unit": "hours",
+    "note": "Local credit cards and all cross-border funds only, so no single country is set. The agreement grid says 72 hours excluding weekends and public holidays; whether the hours are counted as three business days is an interpretation not stated in the grid.",
+    "source": "pricing-agreement"
+  },
+  {
+    "conditional": true,
+    "country": "CM",
+    "destination": "any",
+    "min": 1,
+    "max": 1,
+    "unit": "days",
+    "note": "Local payments. The FAQ says the money is received the next day; the agreement grid gives other windows by payment type.",
+    "source": "site-faq"
+  },
+  {
+    "conditional": true,
+    "country": "CM",
+    "destination": "any",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "note": "The terms of service say Tranzak will endeavour to instruct the transfer within three bank working days of the transaction, after reconciliation of the payments.",
+    "source": "terms"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The agreement grid says \"Cards\" without naming a network; Visa and Mastercard come from the fee spreadsheets and the merchant brochure of the same site, a match the grid does not state. Express Union Money appears only in the agreement grid and is not listed here.",
+    "source": "pricing-agreement"
+  }
+]
