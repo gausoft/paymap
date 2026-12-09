@@ -1,0 +1,44 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-llms-full"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-environment",
+      "note": "Test access tokens give a simulated environment next to the live one."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "The documentation offers two methods, HMAC-SHA256 and ECDSA P-256."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Rates for local payments and for Visa and Mastercard are published; no rate is published for payouts. The page says discounts apply to larger volumes."
+    },
+    "docs_url": "https://docs.monime.io/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-signup"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "site-terms",
+      "note": "The terms describe services for individuals and businesses. The account creation guide lets a venture that is not formally registered create a Space."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-home",
+      "note": "The page speaks of settling funds from the Monime account to the merchant's bank account."
+    },
+    "ecommerce_plugins": {
+      "value": ["WordPress", "Odoo"],
+      "source": "github-monimesl",
+      "note": "A WordPress payment gateway plugin (last pushed 2026-06-10) and an Odoo payment gateway addon (last pushed 2026-10-07) are in the official GitHub organisation. The documentation describes the WordPress plugins as WooCommerce and GiveWP and a base for custom plugins."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-payouts"}
+  ]
+}

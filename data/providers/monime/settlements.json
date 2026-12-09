@@ -1,0 +1,20 @@
+[
+  {
+    "destination": "any",
+    "trigger": "on_request",
+    "min": 24,
+    "max": 48,
+    "unit": "hours",
+    "note": "The home page frequently asked questions say payouts are typically processed within 24 to 48 hours after the request. The page names no country and no destination. The answer is loaded by the script of the home page, read there; the pricing page does not carry this question.",
+    "source": "site-home"
+  },
+  {
+    "conditional": true,
+    "destination": "bank_account",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The home page describes settlements via linking as instant and cost-free, with no duration stated; the schema needs a number, so 0 minutes stands for \"instant\" and is not a duration given by the site. The same home page gives 24 to 48 hours in its frequently asked questions. The payouts page says funds sent out reach recipients \"instantly 24/7/365\"; that sentence concerns payments sent from the account, not settlement.",
+    "source": "site-home"
+  }
+]

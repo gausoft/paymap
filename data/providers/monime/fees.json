@@ -1,0 +1,53 @@
+[
+  {
+    "country": "SL",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": false,
+    "note": "The page gives 1.5% per transaction for local transactions, which it says include mobile money, banks and wallets, and adds that transaction fees are subject to 15% GST. The brand match comes from the documentation, not from the pricing page. No setup fee. The page carries no date.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": false,
+    "note": "Same local rate and GST line as Orange Money.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": false,
+    "note": "Same local rate and GST line; the page lists banks among local payment methods.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.8,
+    "note": "The page gives 2.8% per transaction for international transactions, which it says include Visa and Mastercard payments. The GST line is written under the local rate; the page does not say whether it applies here.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.8,
+    "note": "Same rate and reading as Visa.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "note": "The home page says there are no charges when settling funds from the Monime account to a linked bank account. This covers settlement to a linked bank account only. No fee is published for payouts sent from the account.",
+    "source": "site-home"
+  }
+]
