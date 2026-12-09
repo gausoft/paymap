@@ -1,0 +1,47 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-intro",
+      "note": "A new account starts in test mode; live mode comes after the KYC review and approval by Interswitch."
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": ["Android", "iOS", "React Native", "Flutter"],
+      "source": "docs-mobile-sdk"
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.interswitchgroup.com/docs/quickteller-business"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-intro",
+      "note": "The sign-up page of the site is a JavaScript application that stays empty when read, so the form was not seen; the documentation describes it."
+    },
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-kyc",
+      "countries": ["NG"],
+      "note": "An Individual Business account type exists, verified with a BVN. An individual business is settled up to 500k; the page gives no currency for that amount."
+    },
+    "documents": {
+      "value": [
+        "BVN and an identification document (individual business)",
+        "Business registration documents and Tax Identification Number (registered business)"
+      ],
+      "source": "docs-kyc"
+    }
+  },
+  "operations": {
+    "recurring_payments": {"value": true, "source": "docs-recurring"},
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Magento"],
+      "source": "docs-plugins"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "docs-refunds"}
+  ]
+}

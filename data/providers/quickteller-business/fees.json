@@ -1,0 +1,55 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "verve"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "vat_included": false,
+    "plan": "Integrated",
+    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "vat_included": false,
+    "plan": "Integrated",
+    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "vat_included": false,
+    "plan": "Integrated",
+    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "vat_included": false,
+    "note": "Listed as 'QR Payments'. The page writes the cap NGN 2.000, read as 2,000 like the cap stated elsewhere on the page. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "vat_included": false,
+    "note": "Listed as 'USSD Payments'. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+    "source": "site-pricing"
+  }
+]

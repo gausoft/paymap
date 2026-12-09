@@ -1,0 +1,21 @@
+[
+  {
+    "country": "NG",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "verve"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "bank_transfer"},
+      {"kind": "virtual_account"},
+      {"kind": "ussd"},
+      {"kind": "qr"},
+      {"kind": "wallet", "brand": "opay"},
+      {"kind": "wallet", "brand": "palmpay"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The pricing page, which states the NGN amounts, names QR and USSD and says 'local payments' without naming a method. Verve, Visa and Mastercard come from the documentation of recurring payments, which names them. Bank transfer, static transfer accounts (shown as virtual account), USSD, QR, OPay and PalmPay come from the documentation of non-card payments, which also names MOMO and Pocket wallets: no operator or brand is stated for them, so they are not shown. Google Pay is described in a documentation page that names no country, so it is not shown for Nigeria. The home page lists mobile money without naming an operator. The documentation also has pages for Kenya and the DRC and lists other currency codes; no page publishes rates for them.",
+    "source": "docs-non-card"
+  }
+]
