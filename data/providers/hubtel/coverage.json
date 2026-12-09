@@ -1,0 +1,75 @@
+[
+  {
+    "country": "GH",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["GHS"],
+    "note": "The guide asks businesses to register at the business sign-up address, with the business registration documents ready; the home page addresses businesses in Ghana. Sign-up not tried.",
+    "source": "docs-go-live"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": "The page lists 'MTN Mobile Money', 'Telecel Cash' and 'AT Money' in both its receive and its send tables, all in GHS; the MTN network is shown under the MTN MoMo brand.",
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Listed as 'Card-not-present (Visa)' and 'Card-not-present (Mastercard)'; 'Card Present (Visa)' is also listed, and no card present line for Mastercard.",
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "g-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Listed as 'G-money' in the receive tables; the page does not say who operates it.",
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "qr"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Listed as 'GHQR' in the receive tables, entered as QR.",
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Collection: a line named 'BankPay' in the receive (consumer pays) table, which the page does not describe; entered as bank transfer, a match the page does not state. Payout: the 'Send to Bank' column of the send table.",
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "direct_debit"}
+    ],
+    "currencies": ["GHS"],
+    "note": "The guide lists channels for MTN Ghana and Telecel Ghana wallets only, and names no currency; the conventions page of the documentation says amounts are in Ghana cedis (GHS). A customer approves the debits first.",
+    "source": "docs-direct-debit"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-home"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-signup",
+      "note": "The page lets anyone create a developer account with a mobile number and a security check, and says no real payments or messages are sent. Account creation not tried."
+    },
+    "webhook_signature": {
+      "value": "ip_allowlist",
+      "source": "docs-webhooks",
+      "note": "The guide says the published v1 contract defines no callback signature to verify and tells merchants to allow the published Hubtel callback addresses, then confirm the status through the status check. The sandbox adds a signature header the guide says not to rely on in production."
+    },
+    "official_sdks": {
+      "value": ["Android", "iOS", "Flutter", "JavaScript"],
+      "source": "docs-checkout-sdk"
+    },
+    "public_pricing": {"value": true, "source": "site-fees"},
+    "docs_url": "https://developers.hubtel.com/docs"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "docs-go-live",
+      "note": "The guide says to register the business at the business sign-up address with the business registration documents ready, and that an account manager then contacts the business to finish the setup. The sign-up page, opened without logging in, shows a login button only. Not tried."
+    },
+    "documents": {
+      "value": [
+        "Identification of the owner(s) of the business, for example a passport, tax identification number or driver's licence",
+        "A licence from the regulatory authority for specialised activities such as betting and lottery"
+      ],
+      "source": "aml",
+      "note": "From the general requirements for merchants. The go-live guide of the developer documentation also asks for the business registration documents."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "terms",
+      "note": "The terms describe the merchant account as an electronic money account in Ghana cedis and say the merchant may withdraw funds at any time, after an identity check where required."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-recurring-invoice",
+      "note": "Mobile money only, for MTN Ghana and Telecel Ghana wallets; the subtitle of the guide also says card payments."
+    },
+    "payout_requirements": {
+      "value": [
+        "Server IPv4 addresses allowlisted by Hubtel, up to 4 per service; requests from other addresses get 403 Forbidden or time out"
+      ],
+      "source": "docs-networking"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "site-fees"},
+    {"kind": "refund", "within_days": 45, "source": "docs-refund"}
+  ]
+}

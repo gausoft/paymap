@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "GH",
+      "regulator": "bog",
+      "type": "payment_service_provider",
+      "holder": "Hubtel LTD",
+      "source": "bog-psp-register",
+      "note": "Listed as PSP Enhanced, number 30 of the list read on 2026-12-09. The page gives no licence number or date, and the list carries no update date, so 2026-12-09 is the date of reading."
+    }
+  ]
+}
