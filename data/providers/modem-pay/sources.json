@@ -1,0 +1,110 @@
+{
+  "site-pricing": {
+    "url": "https://modempay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Rates and minimum fees by method, settlement time by method, no setup or monthly fee, Serekunda address in the footer, and the statement that the company is licensed by the Central Bank of The Gambia as a Payment Aggregator, with its company registration number. The page has no update date. The header reads \"From 1.25%\"; the table gives exact rates. The table also lists Modem Pay to Modem Pay as free and instant; the page does not say what that covers, so it is not entered as a fee."
+  },
+  "site-home": {
+    "url": "https://modempay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up route, test mode before verification, licence statement in the footer."
+  },
+  "site-terms": {
+    "url": "https://modempay.com/legal/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of Service, version 3.0 of 2026-11-17: eligibility, verification documents, fees exclusive of VAT, settlement to the merchant balance, reserves and holds."
+  },
+  "site-prohibited": {
+    "url": "https://modempay.com/legal/prohibited-businesses",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Prohibited and restricted businesses list, last updated 2026-11-17."
+  },
+  "site-card-payments": {
+    "url": "https://modempay.com/products/card-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Visa and Mastercard with 3D Secure, cards issued anywhere in the world, settlement in 2 to 3 business days, saved cards and recurring billing."
+  },
+  "blog-whats-new": {
+    "url": "https://blog.modempay.com/what-s-new-at-modem-pay-bank-payouts-aps-and-yonna-storefront-2-0-and-more",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "The provider's own blog, post updated 2026-11-22: bank payouts, APS and Yonna, cards."
+  },
+  "docs-intro": {
+    "url": "https://docs.modempay.com/documentation/introduction.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Developer documentation home: payment methods, test and live keys, libraries (Node.js, Python, PHP, Laravel, WordPress, CLI), recurring charges."
+  },
+  "docs-test-mode": {
+    "url": "https://docs.modempay.com/documentation/test-mode.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Test mode with its own keys, no KYC needed; KYC needed for live payments."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.modempay.com/documentation/core/webhooks.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhook events and the HMAC-SHA512 signature header."
+  },
+  "docs-payments": {
+    "url": "https://docs.modempay.com/documentation/payments/overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payment methods table and the minimum amount of 10 GMD. The table lists Wave, Afrimoney, QMoney, APS, Yonna and card, not bank transfer. The direct charge page also names NAFA, which the pricing page does not."
+  },
+  "docs-payouts": {
+    "url": "https://docs.modempay.com/documentation/payouts/overview.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payouts to Wave and Afrimoney wallets from the payout balance; the amount and the fee must be covered by the balance. The payout fee depends on the network and the amount and is returned by an API call; the example on the fees page (5 GMD on 1,000 GMD to Afrimoney) is an example, not a published rate."
+  },
+  "docs-bulk-payout": {
+    "url": "https://docs.modempay.com/documentation/payouts/bulk-payout.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Up to 1,000 payouts in one request; the site's payouts page says 10,000."
+  },
+  "docs-reversals": {
+    "url": "https://docs.modempay.com/documentation/payouts/reversals.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "A completed Wave payout can be reversed within 3 days if Wave agrees; Afrimoney payouts cannot be reversed through the API."
+  },
+  "docs-refund": {
+    "url": "https://docs.modempay.com/documentation/payment-intents/refund.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Refund of a completed payment within 48 hours, in full or in part."
+  },
+  "docs-balances": {
+    "url": "https://docs.modempay.com/documentation/core/balances.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Available balance waiting to settle and payout balance holding settled money."
+  },
+  "cbg-fintech": {
+    "url": "https://www.cbg.gm/fintech",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of The Gambia Fintech page: a table headed Payment Service Providers with institution, office address and contact. It gives no licence type, number or date."
+  },
+  "site-transfers": {
+    "url": "https://modempay.com/use-cases/transfers",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Transfers product page: states that money can be sent to Wave, Afrimoney, APS, QMoney or any Gambian bank through one API call."
+  },
+  "docs-payouts-bank": {
+    "url": "https://docs.modempay.com/documentation/payouts/bank.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Bank payout documentation: GMD only, minimum 10; channel list loaded from the API, with a sample of four banks (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank); warns that bank channels may appear in the list before bank payouts are fully open."
+  }
+}

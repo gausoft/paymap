@@ -1,0 +1,10 @@
+{
+  "slug": "modem-pay",
+  "name": "Modem Pay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://modempay.com",
+  "headquarters": {"value": "GM", "source": "site-pricing"},
+  "summary": "Payment gateway and API for businesses in The Gambia. Collects mobile money, cards and bank transfers through payment links, a hosted checkout and an API, and sends payouts."
+}

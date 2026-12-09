@@ -1,0 +1,86 @@
+[
+  {
+    "country": "GM",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["GMD"],
+    "note": "The terms say a business registered or otherwise legally recognised in The Gambia, or in another country Modem Pay has approved, can open an account. The terms state no currency; GMD is taken from the pricing and documentation pages, which give fees and minimum amounts in dalasi. The site names only The Gambia. Modem Pay states that it is licensed by the Central Bank of The Gambia as a Payment Aggregator (company registration no. 2025/C25067, which is not a licence number); that is the provider's own statement. The central bank's Fintech page, read on 2026-12-09, lists Modem Pay in a table of Payment Service Providers without a licence type, number or date.",
+    "source": "site-terms"
+  },
+  {
+    "country": "GM",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "afrimoney"},
+      {"kind": "mobile_money", "brand": "qmoney"},
+      {"kind": "mobile_money", "brand": "aps"},
+      {"kind": "mobile_money", "brand": "yonna"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The page names these five networks under mobile money; the reference list files Wave as a wallet, a match the page does not state. The documentation also names NAFA for direct charges; the pricing page does not, so it is left out. The documentation says the methods shown depend on the account.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The page says cards issued anywhere in the world are accepted, with 3D Secure when the bank requires it. No page states the currency of card payments; the documentation gives payment amounts in GMD, so GMD is entered.",
+    "source": "site-card-payments"
+  },
+  {
+    "country": "GM",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The pricing page lists bank transfer with a rate and a settlement time but does not say which banks or how the customer pays. The documentation table of payment methods does not list it.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "afrimoney"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The documentation says payouts go to Wave and Afrimoney wallets. The site's transfers page names Wave, Afrimoney, APS, QMoney and any Gambian bank; the documentation names only the first two. The reference list files Wave as a wallet, a match the page does not state.",
+    "source": "docs-payouts"
+  },
+  {
+    "country": "GM",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The documentation page on bank payouts, the site's transfers page and the provider's blog all mention banks; the blog names nine and the documentation lists a sample of four (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank) while saying the live list comes from the API. The documentation warns that bank channels may appear in its list before bank payouts are fully open, and its payout overview names only Wave and Afrimoney as destinations.",
+    "source": "docs-payouts-bank"
+  },
+  {
+    "country": "GM",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The site's transfers page says money can be sent to Wave, Afrimoney, APS, QMoney or any Gambian bank through one API call. It names no bank.",
+    "source": "site-transfers"
+  },
+  {
+    "country": "GM",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["GMD"],
+    "note": "The provider's blog names nine banks in The Gambia that payouts can reach: Ecobank, GTBank, Access Bank, Trust Bank, AGIB, Standard Chartered, BloomBank, Vista Bank and Mega Bank.",
+    "source": "blog-whats-new"
+  }
+]

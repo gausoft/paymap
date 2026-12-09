@@ -1,0 +1,20 @@
+{
+  "licences": [
+    {
+      "country": "GM",
+      "regulator": "cbg",
+      "type": "other",
+      "holder": "Modem Pay Limited",
+      "source": "site-terms",
+      "note": "Declared by the provider, not confirmed by a licence document: the terms say Modem Pay Limited is licensed by the Central Bank of The Gambia as a Payment Aggregator, company registration no. 2025/C25067. That number is a company number; no licence number or date is published. This is the same entity as the other line, seen in two sources; the first is the provider's own statement."
+    },
+    {
+      "country": "GM",
+      "regulator": "cbg",
+      "type": "payment_service_provider",
+      "holder": "Modem Pay",
+      "source": "cbg-fintech",
+      "note": "Listed by name in the table under the heading Payment Service Providers on the central bank's Fintech page read on 2026-12-09. The heading is the page's wording, not a licence type; the page gives no licence type, number or date. This is the same entity as the other line, seen in two sources; the first is the provider's own statement."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "country": "GM",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "qmoney"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "aps"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "yonna"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 10, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 7.5,
+    "minimum": {"amount": 7, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The page gives one rate for Visa and Mastercard and does not distinguish local from international cards. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 7.5,
+    "minimum": {"amount": 7, "currency": "GMD"},
+    "note": "Per successful payment; nothing is charged on failed payments. The page gives one rate for Visa and Mastercard and does not distinguish local from international cards. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+    "source": "site-pricing"
+  }
+]

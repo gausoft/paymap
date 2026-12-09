@@ -127,5 +127,6 @@
   {"provider": "genuka-pay", "variant": "mark", "file": "logos/genuka-pay-mark.png", "url": "https://pay.genuka.com/apple-icon.png", "observed_at": "2026-12-08"},
   {"provider": "tranzak", "variant": "mark", "file": "logos/tranzak-mark.png", "url": "https://tranzak.net/assets/img/logo-mobile.png", "observed_at": "2026-12-09", "shape": "round"},
   {"provider": "paychangu", "variant": "mark", "file": "logos/paychangu-mark.png", "url": "https://paychangu.com/PayChangu%20blue.png", "observed_at": "2026-12-09"},
-  {"provider": "monime", "variant": "mark", "file": "logos/monime-mark.png", "url": "https://monime.io/apple-touch-icon.png", "observed_at": "2026-12-09"}
+  {"provider": "monime", "variant": "mark", "file": "logos/monime-mark.png", "url": "https://monime.io/apple-touch-icon.png", "observed_at": "2026-12-09"},
+  {"provider": "modem-pay", "variant": "mark", "file": "logos/modem-pay-mark.png", "url": "https://modempay.com/android-chrome-192x192.png", "observed_at": "2026-12-09"}
 ]
