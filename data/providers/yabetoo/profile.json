@@ -1,0 +1,80 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-intro"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "site-start",
+      "note": "The page says the test environment needs no verified account, and that a verified account is needed to collect real payments."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "The documentation describes an HMAC-SHA256 signature in a header, with a timestamp against replays."
+    },
+    "official_sdks": {
+      "value": ["JavaScript", "PHP", "Python"],
+      "source": "site-pricing",
+      "note": "The pricing page names JavaScript, PHP and Python. The documentation also has a Java library page, and the Java SDK page of the website (https://yabetoo.com/developpeurs/sdk/java) says no Java SDK is published."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Collection and payout rates are published. Withdrawal to a bank account, payout to a wallet, recurring payments and the Connect surcharge are shown as 'on quote'."
+    },
+    "status_page": {"value": "https://status.yabetoo.com", "source": "site-status"},
+    "docs_url": "https://docs.yabetoopay.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-account"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "site-terms",
+      "note": "The terms say access to the services is reserved to professionals and companies; they do not say whether a self-employed person counts as a professional. The activation guide asks for a business type, without listing the types."
+    },
+    "documents": {
+      "value": [
+        "Identity document, front and back (identity card, driving licence or passport)",
+        "Company registration documents (up to 4 files of 4 MB each)"
+      ],
+      "source": "docs-activate"
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-withdrawals",
+      "note": "Collected money sits in a wallet and is withdrawn to a Mobile Money number on request, with a confirmation code."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "site-subscriptions",
+      "note": "Each due date is a Mobile Money payment that the customer validates: the page says there is no bank-style automatic debit. Pricing for recurring payments is 'on quote'."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-wordpress",
+      "note": "The developers page of the website (https://yabetoo.com/developpeurs/plugins) says there is no WooCommerce, PrestaShop, Shopify or Odoo module, and lists a payment module for the Dolibarr ERP."
+    },
+    "payout_requirements": {
+      "value": [
+        "Partner account: the disbursement API is available only to partner accounts, on request"
+      ],
+      "source": "docs-disbursement"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Illegal, fraudulent or deceptive activity",
+        "Money laundering, terrorist financing or sanctions evasion",
+        "Sale of illicit goods or services (narcotics, weapons, counterfeits, protected species)",
+        "Pyramid or Ponzi schemes and promises of unrealistic gains",
+        "Content infringing the rights of others or human dignity",
+        "Identity theft, phishing or deceptive data collection"
+      ],
+      "source": "site-acceptable-use",
+      "note": "The policy also lists activities that need prior authorisation, such as gambling, financial services and exchange, regulated goods, fundraising and marketplaces that redistribute funds."
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-refunds"}
+  ]
+}

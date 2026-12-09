@@ -1,0 +1,11 @@
+[
+  {
+    "destination": "any",
+    "trigger": "on_request",
+    "min": 1,
+    "max": 1,
+    "unit": "days",
+    "note": "The pricing page, under wallet and withdrawals, says a withdrawal leaves on the merchant's decision and arrives the next day (J+1), without naming a destination. The withdrawals page (https://yabetoo.com/produits/retraits) says withdrawals go to a Mobile Money number, that no instant withdrawal is guaranteed and that the delay depends on the operator; the pricing page also lists a withdrawal to a bank account 'on quote', while the withdrawals page says there is no bank transfer. The documentation FAQ says payouts follow the merchant's settlement schedule, without a figure.",
+    "source": "site-pricing"
+  }
+]

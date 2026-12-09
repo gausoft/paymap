@@ -1,0 +1,38 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "payer": "merchant",
+    "note": "The pricing page gives one rate for 'MTN and Airtel' Mobile Money: 3.5% plus 25 F per successful transaction, taken from the amount collected. It writes the fixed part as 25 F; XAF is the currency the documentation gives as the only one supported. It says a failed transaction and a refund cost nothing, and that the commission of the original payment is not returned on a refund. The documentation FAQ says fees vary with volume and transaction type, and the page says rates can be negotiated.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "payer": "merchant",
+    "note": "Same rate as the MTN MoMo row: the pricing page names both networks under one rate.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": "The payouts page gives 1.5% of the amount paid, per beneficiary and per successful transaction, and says payouts go to MTN or Airtel numbers in Congo, one number per call, with no file upload and no batch payout. The pricing page (https://yabetoo.com/tarifs), in its disbursement section, says 'one call per beneficiary, or a grouped submission', and the roadmap page (https://yabetoo.com/feuille-de-route) lists batch payouts as planned. The documentation says the disbursement API is available only to partner accounts, on request.",
+    "source": "site-disbursements"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": "Same rate as the MTN MoMo row: the payouts page names both networks under one rate.",
+    "source": "site-disbursements"
+  }
+]

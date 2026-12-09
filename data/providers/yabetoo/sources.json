@@ -1,0 +1,98 @@
+{
+  "site-pricing": {
+    "url": "https://yabetoo.com/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page: collection rate, wallet and withdrawals, disbursement and remittance lines. Several lines are shown as 'Sur devis' (on quote), and lines marked 'Bientôt' (soon) on 2026-12-09 are not entered."
+  },
+  "site-disbursements": {
+    "url": "https://yabetoo.com/produits/reversements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payouts page: payout rate, destinations (MTN or Airtel numbers in Congo), one number per call."
+  },
+  "site-withdrawals": {
+    "url": "https://yabetoo.com/produits/retraits",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Withdrawals page: how the wallet balance is withdrawn, to a Mobile Money number, with a confirmation code."
+  },
+  "site-refunds": {
+    "url": "https://yabetoo.com/produits/remboursements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Refunds page: full or partial refunds from the dashboard or by API. The documentation FAQ says to contact support to process refunds, and the roadmap page (https://yabetoo.com/feuille-de-route) says refunds from the dashboard are available on only some operators."
+  },
+  "site-subscriptions": {
+    "url": "https://yabetoo.com/produits/abonnements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Subscriptions page: renewal cycle, retries, what it does not do."
+  },
+  "site-start": {
+    "url": "https://yabetoo.com/developpeurs/demarrage",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Getting started page: test key, first call, what is needed before collecting real payments."
+  },
+  "site-terms": {
+    "url": "https://yabetoo.com/legal/conditions-generales",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of use, last updated 2026-06-23: eligibility, services, fees. The terms list cards and bank transfers among the services, while the pricing page says card payments are not accepted today."
+  },
+  "site-acceptable-use": {
+    "url": "https://yabetoo.com/legal/utilisation-acceptable",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Acceptable use policy, last updated 2026-06-23: forbidden activities, and activities that need prior authorisation."
+  },
+  "site-status": {
+    "url": "https://status.yabetoo.com",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Status page of the services."
+  },
+  "docs-intro": {
+    "url": "https://docs.yabetoopay.com/fr/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public API documentation (French and English), with an index file for tools."
+  },
+  "docs-faq": {
+    "url": "https://docs.yabetoopay.com/fr/guides/faq",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Documentation FAQ: country, networks and currency supported, refunds, payouts, fees. It says Yabetoo operates in Congo-Brazzaville and supports MTN Mobile Money and Airtel Money."
+  },
+  "docs-account": {
+    "url": "https://docs.yabetoopay.com/fr/account/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Account creation guide: online sign-up, organisation and shop, test environment available at once; the location field is available for Congo only."
+  },
+  "docs-activate": {
+    "url": "https://docs.yabetoopay.com/fr/account/activate",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Guide to switch an account to production: company details, identity and company documents."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.yabetoopay.com/fr/developer-tools/webhook/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhook guide: signature header (HMAC-SHA256) and timestamp."
+  },
+  "docs-disbursement": {
+    "url": "https://docs.yabetoopay.com/fr/payments/disbursement/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Disbursement guide: the API is available only to partner accounts, on request. The pricing page lists a disbursement rate without this condition."
+  },
+  "docs-wordpress": {
+    "url": "https://docs.yabetoopay.com/fr/developer-tools/plugins/wordpress",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "WooCommerce plugin page: manual install from a downloaded file, not published in the WordPress directory. Another documentation page (https://docs.yabetoopay.com/fr/platforms/wordpress) offers a directory install and lists networks in countries other than Congo."
+  }
+}
