@@ -1,0 +1,10 @@
+{
+  "slug": "onekhusa",
+  "name": "OneKhusa",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://onekhusa.com",
+  "headquarters": {"value": "MW", "source": "site-home"},
+  "summary": "Payment gateway for businesses in Malawi. Collects bank transfers, mobile money and international cards, and sends payouts to banks and mobile wallets through an API."
+}
