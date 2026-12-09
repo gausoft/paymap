@@ -1,0 +1,14 @@
+{
+  "slug": "slickpay",
+  "name": "SlickPay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["wallet", "aggregator"],
+  "website": "https://slick-pay.com",
+  "headquarters": {
+    "value": "DZ",
+    "source": "site-company",
+    "note": "The page gives an address in Dely Ibrahim, Algiers."
+  },
+  "summary": "Wallet and payment gateway in Algeria. Businesses collect CIB and Edahabia card payments through payment links, invoices, QR codes and an API, in Algerian dinars, with payout plans from 1.4% to 2%."
+}

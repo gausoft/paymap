@@ -1,0 +1,53 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "site-developers",
+      "note": "The page says sandbox keys are available in minutes and generated in the developer settings, and that the sandbox is free. Not tried."
+    },
+    "official_sdks": {
+      "value": ["Node.js", "PHP (Laravel)"],
+      "source": "github-sdk",
+      "note": "A Node.js module and a Laravel package. The Python and Flutter repositories of the organisation have no usable README and are left out."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Five business plans are published; the enterprise plan is on request."
+    },
+    "docs_url": "https://developers.slick-pay.com"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-business",
+      "note": "The page says a business account opens in minutes. The terms add that card payment through the gateway needs an authorization request on the interbank site and an agreement with the merchant's bank."
+    },
+    "documents": {
+      "value": ["Commercial register"],
+      "source": "site-terms",
+      "note": "The terms say merchants using the SlickPay collection contract complete the KYC by uploading the commercial register and filling in the required information. The business page says a verified identity and business details are needed and gives no list."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-scan-pay",
+      "note": "The page says payments from the QR code land in the merchant's SlickPay wallet and can be withdrawn to a bank."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "WHMCS"],
+      "source": "github-sdk"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Fundraising operations, except for associations holding the Fundraising Authorization issued by competent authorities"
+      ],
+      "source": "site-terms"
+    }
+  },
+  "capabilities": [
+    {"kind": "refund", "source": "site-terms"}
+  ]
+}

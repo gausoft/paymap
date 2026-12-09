@@ -1,0 +1,63 @@
+[
+  {
+    "country": "DZ",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [],
+    "currencies": ["DZD"],
+    "note": "Businesses pay one fee per transaction. The page names no payment method; fees and a worked example are in DZD.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"}
+    ],
+    "currencies": ["DZD"],
+    "note": "Buyers pay by card on a secure page with no account, through a payment link; the FAQ names CIB and Edahabia. The page states no currency; the pricing page quotes fees in Algerian dinars (DZD).",
+    "source": "site-payment-links"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [],
+    "currencies": ["DZD"],
+    "note": "Clients pay an invoice by card from its link; the page names no card network. The page states no currency; the pricing page quotes fees in Algerian dinars (DZD).",
+    "source": "site-invoices"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "qr"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The customer scans the code with the SlickPay app and confirms with a PIN, so the payer needs a SlickPay account. The page states no currency; the pricing page quotes fees in Algerian dinars (DZD).",
+    "source": "site-scan-pay"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"},
+      {"kind": "wallet"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The FAQ answers the question on supported payment methods with CIB and Edahabia through SATIM, plus SlickPay wallets. The page states no currency; the pricing page quotes fees in Algerian dinars (DZD).",
+    "source": "site-developers"
+  },
+  {
+    "country": "DZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "cib"},
+      {"kind": "card", "brand": "edahabia"}
+    ],
+    "currencies": ["DZD"],
+    "note": "The terms say customers are redirected to the SATIM platform at payment and that card data is held by SATIM. They say a merchant needs a commercial register, a business bank account and an authorization requested from SATIM and GIE Monétique. The page states no currency; the pricing page quotes fees in Algerian dinars (DZD).",
+    "source": "site-terms"
+  }
+]
