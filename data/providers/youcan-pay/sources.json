@@ -1,0 +1,62 @@
+{
+  "site-home": {
+    "url": "https://youcanpay.com",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Cash payments through CashPlus agencies, QR code payments, national and international cards, e-commerce integrations named."
+  },
+  "site-pricing": {
+    "url": "https://youcanpay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Rate for Moroccan cards, daily and weekly sales caps, withholding of 30% for 30 days, minimum of 1 USD per transaction. The French version of the page was read as well."
+  },
+  "site-faq": {
+    "url": "https://youcanpay.com/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Card networks named, rates for Moroccan and international cards with examples in MAD, who may use the service, withdrawal by wire transfer. The French version of the page was read as well. Withdrawal by wire transfer can be requested once the balance is above 500 MAD."
+  },
+  "site-about": {
+    "url": "https://youcanpay.com/about-us",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Wallet and payment gateway usable by registering without any document, available in Morocco."
+  },
+  "site-how-to-use": {
+    "url": "https://youcanpay.com/how-to-use",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Balance, withholding of 30% for 28 days, identity check before a withdrawal, wire transfer in 4 to 10 business days, CashPlus withdrawal."
+  },
+  "site-terms": {
+    "url": "https://youcanpay.com/conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of use dated 2 July 2025: publisher YOUCANSHOP MAROC S.A.R.L, head office in Agdal, Rabat. No licence or regulator is named."
+  },
+  "site-aup": {
+    "url": "https://youcanpay.com/acceptable-use-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "List of restricted activities. The page is dated 01 June 2022."
+  },
+  "docs-sdks": {
+    "url": "https://docs.youcan.shop/youcan-pay/integrations.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "SDK page of the developer documentation: lists a PHP SDK only."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.youcan.shop/youcan-pay/webhooks.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Notifications signed with an HMAC-SHA256 digest."
+  },
+  "docs-refunds": {
+    "url": "https://docs.youcan.shop/youcan-pay/refunds/create.md",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Refund endpoint, full or partial."
+  }
+}

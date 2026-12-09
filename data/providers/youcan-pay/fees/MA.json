@@ -1,0 +1,42 @@
+[
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": "Moroccan cards, per successful card transaction. The page names no card network; Visa and Mastercard are the networks the FAQ names, a match the pages do not state for this rate. The page adds volume discounts for local brands and for sellers above 50,000 USD of monthly sales. The documentation shows an account example at 1.9% + 2 MAD; the pages do not say which accounts have it.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": "Moroccan cards, per successful card transaction. The page names no card network; Visa and Mastercard are the networks the FAQ names, a match the pages do not state for this rate. The page adds volume discounts for local brands and for sellers above 50,000 USD of monthly sales. The documentation shows an account example at 1.9% + 2 MAD; the pages do not say which accounts have it.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": "Stated by the FAQ with an example of 26.5 MAD on a 500 MAD sale. The pricing page lists only the rate for Moroccan cards. Visa and Mastercard are the networks the FAQ names, a match the FAQ does not state for this rate. The documentation shows an account example at 2.9% + 2 MAD; the pages do not say which accounts have it.",
+    "source": "site-faq"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": "Stated by the FAQ with an example of 26.5 MAD on a 500 MAD sale. The pricing page lists only the rate for Moroccan cards. Visa and Mastercard are the networks the FAQ names, a match the FAQ does not state for this rate. The documentation shows an account example at 2.9% + 2 MAD; the pages do not say which accounts have it.",
+    "source": "site-faq"
+  }
+]
