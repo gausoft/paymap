@@ -1,0 +1,60 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": "The sandbox runs on sandbox.moolre.com and the quickstart creates a test wallet through the API with the account username; keys are optional there. The page does not say whether identity verification is needed first. The FAQ says one API key serves both environments, while the documentation says sandbox and live keys are separate."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 of the timestamp and the raw body, keyed with the wallet secret, sent in the X-Moolre-Signature header."
+    },
+    "official_sdks": {
+      "value": ["Node.js", "Python", "PHP", "iOS"],
+      "source": "docs-plugins",
+      "note": "The page names the Node.js, Python and PHP SDKs official server SDKs; the iOS SDK page calls itself the official iOS SDK. React Native, Flutter and JavaScript packages are listed too, without the word official."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.moolre.com"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-faq"},
+    "documents": {
+      "value": [
+        "Business registration documents",
+        "Business operational permits",
+        "Address of the company",
+        "Board of directors",
+        "Bank statements"
+      ],
+      "source": "site-faq",
+      "note": "The FAQ says Moolre may ask for these, for example after a change in transaction patterns or to set up some services; it is not given as a fixed list for every account. A profile stays limited until the owner's identity is verified."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-terms",
+      "note": "Funds sit in a Moolre account denominated in GHS, held in pooled accounts with partner banks, and can be withdrawn at any time."
+    },
+    "recurring_payments": {
+      "value": true,
+      "source": "docs-autodebit",
+      "note": "Auto Debit: the customer approves once, later collections need no PIN within the approved caps. MTN is the only channel supported for now."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "docs-wordpress",
+      "note": "A second WooCommerce plugin sends SMS notifications."
+    },
+    "payout_requirements": {
+      "value": ["Server IP addresses on the disbursement allowlist of the API service"],
+      "source": "docs-ip"
+    }
+  },
+  "capabilities": [
+    {"kind": "bulk_payout", "source": "docs-bulk"}
+  ]
+}

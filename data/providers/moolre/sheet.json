@@ -1,0 +1,10 @@
+{
+  "slug": "moolre",
+  "name": "Moolre",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://moolre.com",
+  "headquarters": {"value": "GH", "source": "site-about"},
+  "summary": "Payment platform based in Ghana. Collects mobile money and sends payouts to mobile money and bank accounts, one by one or in bulk, through an API, payment links and USSD. Rates are published on a pricing page."
+}

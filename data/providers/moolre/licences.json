@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "GH",
+      "regulator": "bog",
+      "type": "payment_service_provider",
+      "holder": "Moolre LTD",
+      "source": "bog-psp-register",
+      "note": "Listed as PSP Enhanced on the list of licensed payment service providers read on 2026-12-09. The list carries no update date, licence number or licence date; 2026-12-09 is the date it was read. The provider's own about page says it is licensed by the Bank of Ghana as an Enhanced Payment Service Provider (provider's statement, not a register entry)."
+    }
+  ]
+}
