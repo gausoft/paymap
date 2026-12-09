@@ -1,0 +1,32 @@
+[
+  {
+    "country": "NG",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": "Schedule T1, daily, described as 'transaction plus one working day'. The merchant sets one or several destination bank accounts with a percentage each, and a Zainbox has one type of settlement at a time. The FAQ also says the merchant can transfer the money manually. The home page says 'Instant Settlement' with no figure or condition.",
+    "source": "docs-settlements"
+  },
+  {
+    "country": "NG",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 7,
+    "max": 7,
+    "unit": "days",
+    "note": "Schedule T7, weekly, described as 'transaction plus 7 days', on the day of the week the merchant chooses. A Zainbox has one type of settlement at a time.",
+    "source": "docs-settlements"
+  },
+  {
+    "country": "NG",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 30,
+    "max": 30,
+    "unit": "days",
+    "note": "Schedule T30, monthly, described as 'transaction plus 30 days', on a day from 1 to 31 or the last day of the month. A Zainbox has one type of settlement at a time.",
+    "source": "docs-settlements"
+  }
+]

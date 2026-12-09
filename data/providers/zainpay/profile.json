@@ -1,0 +1,50 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-index"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": "Test keys are available right after sign-up; live keys are issued after the KYC is approved."
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": "HMAC-SHA256 of the payload in the Zainpay-Signature header. The page says it is signed with the secret key; the go-live checklist says the private key, and a note on the page asks to confirm the encoding and the key with the Zainpay team."
+    },
+    "official_sdks": {
+      "value": ["PHP", "Flutter", "Android", "Node.js"],
+      "source": "docs-sdks",
+      "note": "The page also links a WordPress plugin. The publisher's GitHub account holds React Native and InlineJs repositories that the page does not list."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://docs.zainpay.ng"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-signup",
+      "note": "The form asks for company details and was not submitted. The FAQ says individuals and companies can use Zainpay to make or collect payments."
+    },
+    "documents": {
+      "value": [
+        "A valid ID card of a company representative",
+        "ID cards of the company director(s)",
+        "CAC documents"
+      ],
+      "source": "site-faq"
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "docs-index",
+      "note": "The overview says the funds are made available in the Zainbox wallet; the FAQ says the merchant can transfer them manually to a bank account or choose a settlement schedule."
+    },
+    "recurring_payments": {"value": true, "source": "docs-tokenization"},
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "github-zainpay",
+      "note": "The SDK page of the documentation links a WordPress plugin; the README of its repository describes a WooCommerce payment plugin. The repository was last pushed on 2025-04-08."
+    }
+  }
+}

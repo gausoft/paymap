@@ -1,0 +1,28 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "payment_service_provider",
+      "holder": "Betastack Technology Limited",
+      "source": "cbn-psp-register",
+      "note": "Payment solution service provider authorisation. The register lists the company named as publisher in the footer of the Zainpay site, not the Zainpay brand. The page gives no licence number or date."
+    },
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "payment_service_provider",
+      "holder": "Betastack Technology Limited",
+      "source": "cbn-psp-register",
+      "note": "Payment terminal services provider authorisation. The page gives no licence number or date."
+    },
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "other",
+      "holder": "Betastack Technology Limited",
+      "source": "cbn-psp-register",
+      "note": "Super-agent authorisation. The page gives no licence number or date."
+    }
+  ]
+}

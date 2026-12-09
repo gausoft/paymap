@@ -1,0 +1,55 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The pricing page lists NGN card payments without naming a network; Visa, Mastercard and Verve are the networks the FAQ lists for Zainpay card payment, a match the pricing page does not state.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD", "EUR", "GBP"],
+    "note": "The pricing page lists USD, EUR and GBP card payments for customers paying globally, and says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the pricing page does not state. The card guide of the documentation names no currency other than the NGN default.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "virtual_account"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Static (permanent) accounts tied to a verified person and dynamic (temporary) accounts for one payment, valid from 5 minutes to 72 hours. The guide names FCMB, Fidelity Bank and GT Bank for creating accounts; its reconciliation page names Moniepoint, Fidelity Bank and GT Bank. The guide states amounts in kobo and the pricing page prices virtual accounts in NGN.",
+    "source": "docs-virtual-accounts"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "On the hosted checkout page the customer can pay by card or by bank transfer, depending on the channels the merchant enables. The guide gives no rate for the bank transfer channel. The currency is the default of the payment request, NGN.",
+    "source": "docs-cards"
+  },
+  {
+    "country": "NG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Transfers from the Zainbox wallet to any Nigerian bank account, with a minimum of NGN 5.00 per transfer. The guide names no currency code: amounts are in kobo and the pricing page prices transfers in NGN.",
+    "source": "docs-transfers"
+  }
+]
