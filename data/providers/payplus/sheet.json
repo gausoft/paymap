@@ -1,0 +1,14 @@
+{
+  "slug": "payplus",
+  "name": "PayPlus",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://payplus.africa",
+  "headquarters": {"value": "BJ", "source": "site-home"},
+  "summary": "Payment gateway based in Cotonou. Collects mobile money and card payments through an API and payment links.",
+  "notice": {
+    "value": "On 9 December 2026, PayPlus sign-up and payment server did not answer. Check that you can open an account before you integrate.",
+    "source": "portal-check"
+  }
+}

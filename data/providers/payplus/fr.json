@@ -1,0 +1,13 @@
+{
+  "Payment gateway based in Cotonou. Collects mobile money and card payments through an API and payment links.": "Passerelle de paiement basée à Cotonou. Encaisse le mobile money et les cartes par API et par liens de paiement.",
+  "The page lists card payments apart from the countries and names no country for them.": "La page présente les cartes à part des pays et n'en nomme aucun pour elles.",
+  "Mobile money funds only. The FAQ says withdrawal requests are processed every 30 minutes.": "Fonds mobile money uniquement. La FAQ dit que les demandes de retrait sont traitées toutes les 30 minutes.",
+  "Card funds only. The FAQ says card payments are paid out monthly.": "Fonds collectés par carte uniquement. La FAQ dit que PayPlus les reverse chaque mois.",
+  "The documentation pages are dated 1 June 2019.": "Les pages de la documentation sont datées du 1er juin 2019.",
+  "The documentation describes a test platform with 100,000 FCFA of test credit. Its address did not answer on 9 December 2026.": "La documentation décrit une plateforme de test créditée de 100 000 FCFA. Son adresse ne répondait pas le 9 décembre 2026.",
+  "The sign-up address did not answer on 9 December 2026.": "L'adresse d'inscription ne répondait pas le 9 décembre 2026.",
+  "Collected money is withdrawn with a request form.": "L'argent encaissé se retire par un formulaire de demande.",
+  "The documentation offers both for download. The WooCommerce and one PrestaShop file returned an error on 9 December 2026.": "La documentation propose les deux en téléchargement. Le fichier WooCommerce et l'un des fichiers PrestaShop renvoyaient une erreur le 9 décembre 2026.",
+  "On 9 December 2026, PayPlus sign-up and payment server did not answer. Check that you can open an account before you integrate.": "Le 9 décembre 2026, l'inscription et le serveur de paiement de PayPlus ne répondaient pas. Vérifiez que vous pouvez ouvrir un compte avant d'intégrer.",
+  "The page names Onatel, shown here under the Moov Money brand of the reference list, a match the page does not state.": "La page nomme Onatel, affiché ici sous la marque Moov Money de la liste de référence, un rapprochement que la page n'énonce pas."
+}

@@ -42,6 +42,8 @@ export const providerSchema = z
     parent: sourcedFact(slugSchema).optional(),
     /** Editorial. Must not assert anything absent from the sourced fields. */
     summary: z.string().min(1).max(280).optional(),
+    /** A dated warning shown at the top of the sheet. The text states its own date. */
+    notice: sourcedFact(z.string().min(1).max(280)).optional(),
     sources: z.record(sourceKeySchema, sourceSchema),
     coverage: z.array(coverageSchema).default([]),
     capabilities: z.array(capabilitySchema).default([]),

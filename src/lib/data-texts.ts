@@ -5,6 +5,7 @@ export function displayedTexts(provider: Provider): string[] {
   const texts: string[] = [];
 
   pushDefined(texts, provider.summary);
+  pushDefined(texts, provider.notice?.value);
 
   for (const entry of provider.coverage) {
     pushDefined(texts, entry.note);

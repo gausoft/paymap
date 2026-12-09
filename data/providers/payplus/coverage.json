@@ -1,0 +1,54 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page lists card payments apart from the countries and names no country for them.",
+    "source": "site-home"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XOF"],
+    "source": "site-home"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The page names Onatel, shown here under the Moov Money brand of the reference list, a match the page does not state.",
+    "source": "site-home"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XOF"],
+    "source": "site-home"
+  }
+]

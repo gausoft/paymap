@@ -11,7 +11,7 @@ export type PartLayout =
 export const PROVIDER_PARTS: Readonly<Record<string, PartLayout>> = {
   'sheet.json': {
     kind: 'keys',
-    keys: ['slug', 'name', 'short_name', 'status', 'verified_at', 'families', 'website', 'headquarters', 'summary'],
+    keys: ['slug', 'name', 'short_name', 'status', 'verified_at', 'families', 'website', 'headquarters', 'summary', 'notice'],
   },
   'sources.json': { kind: 'value', key: 'sources' },
   'coverage.json': { kind: 'value', key: 'coverage' },

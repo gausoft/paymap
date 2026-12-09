@@ -1,0 +1,35 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs",
+      "note": "The documentation pages are dated 1 June 2019."
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs",
+      "note": "The documentation describes a test platform with 100,000 FCFA of test credit. Its address did not answer on 9 December 2026."
+    },
+    "public_pricing": {"value": true, "source": "site-home"},
+    "docs_url": "https://developers.payplus.africa"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "site-home",
+      "note": "The sign-up address did not answer on 9 December 2026."
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "site-home",
+      "note": "Collected money is withdrawn with a request form."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "PrestaShop"],
+      "source": "docs",
+      "note": "The documentation offers both for download. The WooCommerce and one PrestaShop file returned an error on 9 December 2026."
+    }
+  }
+}
