@@ -24,7 +24,7 @@
     "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "percent": 1.5,
-    "note": "The payouts page gives 1.5% of the amount paid, per beneficiary and per successful transaction, and says payouts go to MTN or Airtel numbers in Congo, one number per call. The documentation says the disbursement API is available only to partner accounts, on request.",
+    "note": "The payouts page gives 1.5% of the amount paid, per beneficiary and per successful transaction, and says payouts go to MTN or Airtel numbers in Congo, one number per call, with no file upload and no batch payout. The pricing page (https://yabetoo.com/tarifs), in its disbursement section, says 'one call per beneficiary, or a grouped submission', and the roadmap page (https://yabetoo.com/feuille-de-route) lists batch payouts as planned. The documentation says the disbursement API is available only to partner accounts, on request.",
     "source": "site-disbursements"
   },
   {

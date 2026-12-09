@@ -29,7 +29,7 @@
     "individuals_allowed": {
       "value": false,
       "source": "site-terms",
-      "note": "The terms say access to the services is reserved to professionals and companies. The activation guide asks for a business type, without listing the types."
+      "note": "The terms say access to the services is reserved to professionals and companies; they do not say whether a self-employed person counts as a professional. The activation guide asks for a business type, without listing the types."
     },
     "documents": {
       "value": [

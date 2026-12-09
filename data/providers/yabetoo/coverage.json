@@ -8,7 +8,7 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The FAQ says Yabetoo operates in Congo-Brazzaville with these two networks, and that the franc CFA (XAF) is the supported currency. The pricing page (https://yabetoo.com/tarifs) says cards are not accepted today, while the terms of use list cards and bank transfers among the services; no card or bank method is entered. The documentation says the disbursement API is open to partner accounts only.",
+    "note": "The FAQ says Yabetoo operates in Congo-Brazzaville with these two networks, and that the franc CFA (XAF) is the supported currency. The pricing page (https://yabetoo.com/tarifs) says cards are not accepted today, while the terms of use list cards and bank transfers among the services; no card or bank method is entered. The documentation says the disbursement API is open to partner accounts only. Another documentation page (https://docs.yabetoopay.com/fr/platforms/wordpress) lists MTN Mobile Money for Congo, Cameroon and Ivory Coast and Orange Money for Cameroon and Ivory Coast, while the FAQ, the pricing page and the getting started page name Congo only; only Congo is entered.",
     "source": "docs-faq"
   }
 ]
