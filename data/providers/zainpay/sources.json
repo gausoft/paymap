@@ -1,0 +1,92 @@
+{
+  "site-home": {
+    "url": "https://zainpay.ng/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page, read in a rendered browser on 2026-12-09: the footer lists two offices, a Nigeria office in Kano State first and a US office in Newark, Delaware, and says the site is powered by Betastack Technology. The headquarters value NG is taken from the first office listed; the page does not name a headquarters. The page also says 'Instant Settlement' with no figure or condition."
+  },
+  "site-pricing": {
+    "url": "https://zainpay.ng/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page, read in a rendered browser on 2026-12-09: virtual accounts, NGN card payments, transfers, and USD, EUR and GBP card payments. It names no tax treatment, no network for the card rates and no settlement delay."
+  },
+  "site-faq": {
+    "url": "https://zainpay.ng/faqs",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "FAQ page, read in a rendered browser on 2026-12-09: documents for account activation, the card networks supported, who bears the charge."
+  },
+  "site-signup": {
+    "url": "https://zainpay.ng/signup",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up form, read in a rendered browser on 2026-12-09 and not submitted: it asks for a company name, a BN number, a state, a sector, an e-mail address and a mobile number."
+  },
+  "docs-index": {
+    "url": "https://docs.zainpay.ng/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Overview of the public documentation: amounts in kobo, the Zainbox wallet, sandbox and live addresses."
+  },
+  "docs-cards": {
+    "url": "https://docs.zainpay.ng/developers/card-endpoints",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Card payment guide: hosted checkout with a choice of card or bank transfer channels, InlineJS, request currency, test cards."
+  },
+  "docs-tokenization": {
+    "url": "https://docs.zainpay.ng/developers/card-tokenization",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Card tokenization guide, for recurring card payments."
+  },
+  "docs-virtual-accounts": {
+    "url": "https://docs.zainpay.ng/developers/accept-payments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Virtual account guide: static (permanent) and dynamic (temporary) accounts and the banks it names."
+  },
+  "docs-settlements": {
+    "url": "https://docs.zainpay.ng/developers/settlements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Settlement guide: T1, T7 and T30 schedules, split between bank accounts."
+  },
+  "docs-transfers": {
+    "url": "https://docs.zainpay.ng/developers/transfers",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Transfer guide: bank list, name enquiry and transfers to Nigerian bank accounts."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.zainpay.ng/developers/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Notification guide: events and the signature header. It says the signature is made with the secret key; the go-live checklist at https://docs.zainpay.ng/developers/production says the private key."
+  },
+  "docs-sandbox": {
+    "url": "https://docs.zainpay.ng/developers/testing-sandbox",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox guide: test keys given after sign-up, live keys after approval."
+  },
+  "docs-sdks": {
+    "url": "https://docs.zainpay.ng/developers/sdk-links",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "SDK page: PHP, Flutter, Android, Node.js and WordPress, each linked to a repository of the publisher's GitHub account."
+  },
+  "github-zainpay": {
+    "url": "https://github.com/zainpay",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "GitHub account linked from the SDK page of the documentation, whose profile points to zainpay.ng; read through the public API on 2026-12-09. Last pushes: PHP 2026-09-15, Flutter 2026-08-12, React Native and InlineJs 2026-08-12, WordPress 2025-04-08, Node.js 2024-02-29, Android 2023-01-03. The README of the WordPress repository reads 'Woocommerce Payment Plugin For ZainPay NG'."
+  },
+  "cbn-psp-register": {
+    "url": "https://www.cbn.gov.ng/PaymentsSystem/PSPs.html",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Nigeria page of payment service providers, read 2026-12-09: 'Betastack Technology Limited' under each of the three authorisations of category D (payment solution services). The list does not carry a date of update; 2026-12-09 is the date of reading. No licence number or date is given. The link between Betastack Technology and Zainpay rests on the footer of the Zainpay site, which names Betastack Technology as publisher."
+  }
+}

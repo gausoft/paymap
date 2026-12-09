@@ -1,0 +1,10 @@
+{
+  "slug": "zainpay",
+  "name": "Zainpay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://zainpay.ng",
+  "headquarters": {"value": "NG", "source": "site-home"},
+  "summary": "Payment platform based in Nigeria. Collects card payments and bank transfers through virtual accounts, and pays out to Nigerian bank accounts, with an API. Rates are published."
+}
