@@ -1,0 +1,42 @@
+[
+  {
+    "country": "ZW",
+    "method": {"kind": "mobile_money", "brand": "ecocash"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "The pricing page lists \"Mobile Money\" at 2% without naming a wallet. The EcoCash documentation page calls EcoCash a mobile money network, so the rate is shown for it here; this attribution comes from the documentation, not from the pricing page. No rate is shown for InnBucks and PayGo, which the documentation describes as wallets. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "mobile_money", "brand": "omari"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "The pricing page lists \"Mobile Money\" at 2% without naming a wallet. The Omari documentation page calls Omari a mobile money wallet, so the rate is shown for it here; this attribution comes from the documentation, not from the pricing page. No rate is shown for InnBucks and PayGo, which the documentation describes as wallets. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "zimswitch"},
+    "direction": "collection",
+    "percent": 2,
+    "note": "Listed on the pricing page as ZimSwitch. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available. The documentation says Visa is accepted in US dollars.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available. The documentation says Mastercard is accepted in US dollars.",
+    "source": "site-pricing"
+  }
+]
