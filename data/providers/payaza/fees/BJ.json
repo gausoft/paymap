@@ -1,0 +1,48 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 6,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 6,
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state."
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "site-pricing"
+  }
+]

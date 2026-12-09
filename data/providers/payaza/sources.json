@@ -1,0 +1,98 @@
+{
+  "site-pricing": {
+    "url": "https://www.payaza.africa/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page with a country selector, read country by country on 2026-12-09: 14 countries have a rate panel. No setup, monthly or dispute fee and no settlement delay is published."
+  },
+  "site-contact": {
+    "url": "https://www.payaza.africa/contact-us",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Contact page: office address in Lagos, Nigeria."
+  },
+  "docs-index": {
+    "url": "https://docs.payaza.africa/llms.txt",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Index of the public documentation, with the pages of the SDKs and the WordPress plugin."
+  },
+  "docs-getting-started": {
+    "url": "https://docs.payaza.africa/guides/getting-started",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Account, business verification (KYB), test and live requests, API keys."
+  },
+  "docs-momo": {
+    "url": "https://docs.payaza.africa/guides/momo-collections",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Mobile money, XOF, ZAR and SLE collections: 12 countries with their currency and networks. Collections to countries other than Nigeria are available on request only."
+  },
+  "docs-cards": {
+    "url": "https://docs.payaza.africa/guides/card-collection",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Card collections in NGN and USD."
+  },
+  "docs-virtual-accounts": {
+    "url": "https://docs.payaza.africa/guides/virtual-accounts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Virtual accounts, available for Nigeria (NGN) and Ghana (GHS) only."
+  },
+  "docs-transfers": {
+    "url": "https://docs.payaza.africa/guides/transfers",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Single and bulk transfers to bank accounts and mobile wallets: transaction PIN and allowlisted server address."
+  },
+  "docs-refunds": {
+    "url": "https://docs.payaza.africa/guides/refunds-chargebacks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Merchant-initiated refunds of completed card transactions and chargeback handling."
+  },
+  "docs-subscriptions": {
+    "url": "https://docs.payaza.africa/guides/subscriptions",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Subscriptions, plans and recurring charges."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.payaza.africa/guides/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks signed in the x-payaza-signature header with HMAC SHA512."
+  },
+  "docs-wordpress": {
+    "url": "https://docs.payaza.africa/api-reference/libraries/wordpress",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Official plugin for WooCommerce."
+  },
+  "cbn-psp-register": {
+    "url": "https://www.cbn.gov.ng/PaymentsSystem/PSPs.html",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Nigeria page of payment service providers, read 2026-12-09: 'Payaza Africa Limited' under category D, Payment Solution Services Licence, number 75 of that list. No licence number or date is given."
+  },
+  "bog-psp-register": {
+    "url": "https://www.bog.gov.gh/supervision-regulation/registered-institutions/list-of-licensed-psps/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Bank of Ghana list of licensed payment service providers, read 2026-12-09: 'Payaza Africa LTD', category PSP Enhanced, number 48 of that list. No licence number or date is given."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31: no line for Payaza. A text search for the name 'Payaza' in the PDF gave no result on 2026-12-09; the PDF is the one at the source URL."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "UMOA list of e-money institutions and payment institutions as of 2026-06-29: no line for Payaza. A text search for the name 'Payaza' in the PDF gave no result on 2026-12-09; the PDF is the one at the source URL."
+  }
+}

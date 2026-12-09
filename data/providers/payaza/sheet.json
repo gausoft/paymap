@@ -1,0 +1,10 @@
+{
+  "slug": "payaza",
+  "name": "Payaza",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://www.payaza.africa",
+  "headquarters": {"value": "NG", "source": "site-contact"},
+  "summary": "Payment gateway and payout platform based in Nigeria. Collects cards and virtual account transfers in Nigeria and Ghana and mobile money in other countries on request, with an API. Rates are published by country."
+}

@@ -1,0 +1,58 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "payment_service_provider",
+      "holder": "Payaza Africa Limited",
+      "source": "cbn-psp-register",
+      "note": "Listed under the Payment Solution Services licence category of the register page read on 2026-12-09. The page gives no licence number or date."
+    },
+    {
+      "country": "GH",
+      "regulator": "bog",
+      "type": "payment_service_provider",
+      "holder": "Payaza Africa LTD",
+      "source": "bog-psp-register",
+      "note": "Listed as PSP Enhanced on the list of licensed payment service providers read on 2026-12-09. The page gives no licence number or date."
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-09",
+      "source": "umoa-register-2026-06"
+    }
+  ]
+}

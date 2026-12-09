@@ -1,0 +1,251 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["NGN", "USD"],
+    "note": "Card collections are supported in NGN and USD; the guide names no country for USD. It describes debit and credit cards without naming a network: Visa and Mastercard come from its test cards and card brand examples, a match the guide does not state. It says collections to countries other than Nigeria are available on request only.",
+    "source": "docs-cards"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "virtual_account"}
+    ],
+    "currencies": ["NGN"],
+    "note": "Dynamic (temporary) and static (permanent) accounts, issued by three banks named in the guide for Nigeria and Ghana together.",
+    "source": "docs-virtual-accounts"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": "The pricing page lists a payment link paid by transfer or bank, and payouts. It also lists instant collection (Branches), split or bulk payment and recurring payment lines, which name no method and are not entered as fee rows.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": "The guide names MTN, Vodafone and AirtelTigo: Vodafone is shown under the Telecel Cash brand (former name Vodafone Cash) and AirtelTigo under AT Money, matches the guide does not state. The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "virtual_account"}
+    ],
+    "currencies": ["GHS"],
+    "note": "Dynamic and static accounts, issued by one Ghana bank named in the guide. A BVN is not required for a static GHS account.",
+    "source": "docs-virtual-accounts"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": "The guide names Vodacom, Airtel, Tigo and Halopesa: Vodacom is shown under the M-Pesa brand and Tigo under Mixx by Yas (former name Tigo Pesa), matches the guide does not state. The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": "The guide lists EFT (bank-to-bank redirect) and Capitec. EFT is entered as bank transfer; Capitec is not entered, no brand of the reference list matching it. The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "afrimoney"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "afrimoney"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["CDF"],
+    "note": "The guide names Airtel Money, Orange Money, Africell and Vodacom/M-Pesa: Africell is shown under the Afrimoney brand (operated by Africell), a match the guide does not state. The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "LR",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["LRD"],
+    "note": "The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["ZMW"],
+    "note": "The guide names Zamtel, MTN Zambia and Airtel, shown under the Zamtel Kwacha brand for Zamtel, a match the guide does not state. The pricing page has no rate for Zambia. The guide says collections to countries other than Nigeria are available on request only, by e-mail to the support address.",
+    "source": "docs-momo"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": "Named on the pricing page only: the collection guide lists XOF for Côte d'Ivoire and Benin. The page names Free, shown under the Free Money brand, a match the page does not state. No page names the currency; XOF is the currency of Senegal.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["SLE"],
+    "note": "The pricing page lists Wave for Sierra Leone; the collection guide lists Afrimoney and Orange Money only.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["GHS"],
+    "note": "The pricing page names no card network: Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The card guide lists NGN and USD cards only; this entry comes from the pricing page. The 2.5% rate for 'Cards' does not say whether it applies to local or international cards.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["KES"],
+    "note": "The pricing page names no card network: Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The card guide lists NGN and USD cards only; this entry comes from the pricing page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The pricing page names no card network: Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The card guide lists NGN and USD cards only; this entry comes from the pricing page.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": "The pricing page names no card network: Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The card guide lists NGN and USD cards only; this entry comes from the pricing page.",
+    "source": "site-pricing"
+  }
+]
