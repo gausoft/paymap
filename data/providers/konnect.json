@@ -1,9 +1,0 @@
-{
-  "slug": "konnect",
-  "name": "Konnect",
-  "status": "draft",
-  "families": ["aggregator"],
-  "website": "https://konnect.network",
-  "summary": "Online payment solution accepting local and international cards.",
-  "sources": {}
-}

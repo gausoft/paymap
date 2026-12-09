@@ -1,0 +1,26 @@
+{
+  "capabilities": [
+    {"kind": "refund", "source": "terms"}
+  ],
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-getting-started"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-environments",
+      "note": "The documentation publishes a sandbox dashboard with its own sign-up and test cards. Not tried."
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "status_page": {"value": "https://status.konnect.network", "source": "status-page"},
+    "docs_url": "https://docs.konnect.network"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "site-gateway"}
+  },
+  "operations": {
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "PrestaShop", "WHMCS"],
+      "source": "docs-getting-started",
+      "note": "The plugins page also names Magento and Drupal, with no documentation for them."
+    }
+  }
+}

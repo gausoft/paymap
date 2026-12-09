@@ -1,0 +1,30 @@
+[
+  {
+    "country": "TN",
+    "merchant_onboarding": true,
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "e-dinar"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TND"],
+    "note": "Licensing: payment facilitator, status announced by the company; not found in the lists of payment institutions as of 2026-12-09.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "methods": [],
+    "currencies": ["TND"],
+    "note": "The page names e-dinar as La Poste cards, shown here as a card brand of the reference list.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "methods": [],
+    "currencies": ["TND"],
+    "note": "The API documentation also lists payments in EUR and USD, converted automatically, and a Konnect wallet method that the pricing page does not name.",
+    "source": "docs-initiate-payment"
+  }
+]
