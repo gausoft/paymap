@@ -19,7 +19,7 @@ export const CATALOGUE_FR: CatalogueStrings = {
     wallet: { one: 'Portefeuille', plural: 'Portefeuilles' },
     orchestrator: { one: 'Orchestrateur', plural: 'Orchestrateurs' },
     merchant_of_record: { one: 'Merchant of record', plural: 'Merchants of record' },
-    acquirer: { one: 'Banque acquéreuse', plural: 'Banques acquéreuses' },
+    acquirer: { one: 'Acquéreur', plural: 'Acquéreurs' },
     switch: { one: 'Switch interbancaire', plural: 'Switchs interbancaires' },
   },
   sortLabel: 'Trier',
