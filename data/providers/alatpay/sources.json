@@ -1,0 +1,86 @@
+{
+  "site-home": {
+    "url": "https://alatpay.ng/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page, rendered and read on 2026-12-09: footer address in Lagos, Nigeria, and the line 'Licensed by the CBN'."
+  },
+  "site-pricing": {
+    "url": "https://alatpay.ng/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page, rendered and read on 2026-12-09: five rates for Nigeria with their caps, and one international rate. No setup, monthly or settlement fee is listed. Its text names no card network."
+  },
+  "site-terms": {
+    "url": "https://alatpay.ng/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms and conditions dated July 2026: fee table (section 40), cross-border conditions (section 41), merchant-initiated refunds (section 8). They state no settlement delay in days or hours: settlement is not made on Sundays and public holidays, and may be delayed or reserved by risk category."
+  },
+  "docs-home": {
+    "url": "https://docs.alatpay.ng/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public documentation, rendered and read on 2026-12-09. The home page ends with 'Powered by WEMA Bank.'."
+  },
+  "docs-get-started": {
+    "url": "https://docs.alatpay.ng/get-started",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up steps: a profile on the merchant portal, a business created with a bank account number from any financial institution in Nigeria (or a new Wema account), then review and approval. The site home page names a Wema or ALAT account number only. The sign-up page, opened on 2026-12-09, shows an e-mail form that was not submitted."
+  },
+  "docs-bank-transfer": {
+    "url": "https://docs.alatpay.ng/bank-transfer",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Bank transfer to a virtual account valid for 24 hours, by intra-bank or interbank transfer. The request examples use the NGN currency."
+  },
+  "docs-bank-details": {
+    "url": "https://docs.alatpay.ng/bank-details",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Pay with bank details: a direct debit request on the customer's Wema Bank account number, confirmed by a one-time password. The request examples use the NGN currency."
+  },
+  "docs-phone-number": {
+    "url": "https://docs.alatpay.ng/phone-number",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Pay with phone (USSD): a debit request confirmed by a prompt on the phone; the customer must be profiled on USSD with their bank. The request examples use the NGN currency."
+  },
+  "docs-static-wallet": {
+    "url": "https://docs.alatpay.ng/static-wallet",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Static wallets: permanent payment accounts for individuals (created with a BVN) and for collections of a business."
+  },
+  "docs-web-plugin": {
+    "url": "https://docs.alatpay.ng/web-plugin",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Web plugin: only NGN and USD are accepted for cards, and only NGN for the other payment methods."
+  },
+  "docs-woo-commerce": {
+    "url": "https://docs.alatpay.ng/woo-commerce",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "WooCommerce plugin: card, bank transfer, bank details and phone number; card networks Mastercard, Visa and Verve. The documentation says the plugin is found by searching WooCommerce."
+  },
+  "docs-webhook-validation": {
+    "url": "https://docs.alatpay.ng/webhook-validation",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks carry a signature in the x-signature header, computed with HMAC SHA-256 and the merchant's webhook secret; the page also gives one outgoing IP address and a retry schedule."
+  },
+  "docs-sdks": {
+    "url": "https://docs.alatpay.ng/SDKs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "SDK page listing .NET, Flutter, React and Kotlin. It links the NuGet package ALATPay.NET, the pub.dev package alatpay_sdk, the npm package react-alatpay and the GitHub repository ALATPay/alatpay-kotlin."
+  },
+  "cbn-commercial-banks": {
+    "url": "https://www.cbn.gov.ng/Supervision/Inst-DM.html",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Central Bank of Nigeria page of commercial banks, read on 2026-12-09 (two pages of 20 lines): 'Wema Bank Plc' is listed. The page gives no licence number or date, and no page of the register names ALATPay. The page of payment service providers (PSPs.html), read the same day, has no line for ALATPay or Wema."
+  }
+}

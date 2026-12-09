@@ -1,0 +1,129 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "verve"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.2,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-pricing",
+    "note": "The pricing page says 'International Transactions' without naming a network or a payment method; entered for cards, as it says international card transactions are processed, charged and settled in USD. Mastercard and Visa come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table gives 4.5% + 0.12 for 'Card (International)', see the terms row."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.2,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-pricing",
+    "note": "The pricing page says 'International Transactions' without naming a network or a payment method; entered for cards, as it says international card transactions are processed, charged and settled in USD. Mastercard and Visa come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table gives 4.5% + 0.12 for 'Card (International)', see the terms row."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.5,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-terms",
+    "note": "The terms fee table lists 'Card (International)' at 4.5% + 0.12 with no cap and no currency; the 0.12 is entered in USD after the pricing page, which gives 4.2% + $0.12 for international transactions. For cross-border transactions the terms also list a rolling reserve of 10% of monthly transaction value held 180 days (5% for a merchant judged low risk) and a collateral of USD 200,000 (negotiable). Mastercard and Visa come from the WooCommerce plugin page, a match the terms table does not state."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.5,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-terms",
+    "note": "The terms fee table lists 'Card (International)' at 4.5% + 0.12 with no cap and no currency; the 0.12 is entered in USD after the pricing page, which gives 4.2% + $0.12 for international transactions. For cross-border transactions the terms also list a rolling reserve of 10% of monthly transaction value held 180 days (5% for a merchant judged low risk) and a collateral of USD 200,000 (negotiable). Mastercard and Visa come from the WooCommerce plugin page, a match the terms table does not state."
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 500, "currency": "NGN"},
+    "note": "Listed as 'Bank Transfer'. The terms fee table (July 2026) gives the same rate and cap.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "direct_debit"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels; entered here for bank details, shown as direct debit after the documentation. The terms fee table (July 2026) gives 1% capped at NGN 1500 for 'Pay with Bank Details'.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels; entered here for phone, shown as USSD after the documentation. The terms fee table (July 2026) gives 1% capped at NGN 1500 for 'Pay with Phone Number'.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels. The terms fee table (July 2026) has no QR line.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": "Listed as 'Static Wallet', shown as a virtual account. The pricing page gives a cap of NGN 1500 for static wallets while the terms fee table gives NGN 500: both are kept, see the terms row.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 500, "currency": "NGN"},
+    "note": "Listed as 'Static Wallet' in the terms fee table (July 2026), shown as a virtual account. The pricing page gives the same rate with a cap of NGN 1500: both are kept.",
+    "source": "site-terms"
+  }
+]
