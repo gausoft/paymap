@@ -90,6 +90,7 @@
   {"provider": "paydunya", "variant": "mark", "file": "logos/paydunya-mark.png", "url": "https://paydunya.com/refont/images/icon_pydu/paydunya_icons/logo_paydunya.png", "observed_at": "2026-12-01", "shape": "round"},
   {"provider": "payfast", "variant": "mark", "file": "logos/payfast-mark.png", "url": "https://payfast.io/wp-content/uploads/2024/05/cropped-network_favicon-192x192.png", "observed_at": "2026-11-19"},
   {"provider": "paygate-global", "variant": "mark", "file": "logos/paygate-global-mark.png", "url": "https://paygateglobal.com/android-icon-192x192.png", "observed_at": "2026-11-19"},
+  {"provider": "payhero", "variant": "mark", "file": "logos/payhero-mark.jpg", "url": "https://payherokenya.com/wp-content/uploads/2026/02/PayHero3-1024.jpg", "observed_at": "2026-12-09"},
   {"provider": "paymob", "variant": "mark", "file": "logos/paymob-mark.png", "url": "https://paymob.com/favicon.ico", "observed_at": "2026-11-19"},
   {"provider": "payplus", "variant": "mark", "file": "logos/payplus-mark.png", "url": "https://payplus.africa/img/logo.png", "observed_at": "2026-11-19"},
   {"provider": "paystack", "variant": "mark", "file": "logos/paystack-mark.png", "url": "https://dashboard.paystack.com/static/assets/icons/apple-touch-icon.png", "observed_at": "2026-11-19"},

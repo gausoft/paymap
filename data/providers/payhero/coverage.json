@@ -1,0 +1,30 @@
+[
+  {
+    "country": "KE",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["KES"],
+    "note": "The terms say that, unless explicitly stated otherwise and operating under a specific licence from the Central Bank of Kenya, Pay Hero is not a bank, a deposit-taking microfinance institution or a licensed financial institution, and that payments are routed through licensed payment service providers, telecom operators and financial institutions. No licence number is published on the pages read. The central bank's list of authorised payment service providers could not be read on 2026-12-09: the site's firewall refused the automated request. No country other than Kenya is named on the pages read. The terms state no currency; the pricing page states fees in Kenyan shillings.",
+    "source": "site-terms"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": "The request names a payment channel registered by the merchant, and the only provider value documented is m-pesa. Payments are queued, then confirmed by a callback or a status request. This page states no currency; the pricing page states fees in Kenyan shillings.",
+    "source": "docs-stk-push"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": "The home page lists Airtel Money with M-Pesa, banks, paybills, tills and cards as channels. The API documentation names only m-pesa as a provider value and the pricing page names no network, so how Airtel Money is collected is not described. The home page also lists cards and says payouts to mobile money or bank accounts are sent where supported; no card network, mobile money operator or bank is named, so none is listed here. The home page states no currency; the pricing page states fees in Kenyan shillings.",
+    "source": "site-home"
+  }
+]
