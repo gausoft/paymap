@@ -1,0 +1,90 @@
+[
+  {
+    "country": "EG",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["EGP"],
+    "note": "The trust center says Kashier operates in Egypt and that availability in other markets is confirmed per account. Collected money is settled in Egyptian pounds. Kashier states that it is licensed by the Central Bank of Egypt; no licence number is published and the central bank register was not consulted: the central bank site rejected the automated request on 2026-12-09.",
+    "source": "site-trust"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "meeza"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The page says cards from any country are accepted in any currency and settled in Egyptian pounds. The documentation says payment sessions accept EGP, USD, GBP and EUR only.",
+    "source": "site-cards"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "vodafone-cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The page names Vodafone Cash and adds \"other mobile wallets\" without naming them. Settled in Egyptian pounds.",
+    "source": "site-wallets"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Settled in Egyptian pounds.",
+    "source": "site-apple-pay"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "valu"},
+      {"kind": "wallet", "brand": "souhoola"},
+      {"kind": "wallet", "brand": "aman-installments"},
+      {"kind": "wallet", "brand": "contact"},
+      {"kind": "wallet", "brand": "mogo"},
+      {"kind": "wallet", "brand": "forsa"},
+      {"kind": "wallet", "brand": "tru"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Installment and buy now, pay later partners named by the page, plus bank installment programs with no bank named in the text. The reference list files these partners as wallets, a match the page does not state. Settled in Egyptian pounds.",
+    "source": "site-installments"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The FAQ names InstaPay among the methods. It is shown here as a bank transfer, a match the page does not state.",
+    "source": "site-faq"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "The pricing page names \"Basata kiosk\", not cash; the cash match comes from the documentation, which lists Basata, Aman and Cash as kiosk and cash methods. Octo and Erada Finance appear on the pricing page only as logos and are left out for lack of text.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money", "brand": "vodafone-cash"}
+    ],
+    "currencies": ["EGP"],
+    "note": "Payouts go to bank accounts, to mobile wallets (the page names Vodafone Cash) and to cards in Egypt, which are not named here as no network is given. The payouts page says the money comes from the merchant's own business bank account and that there is no Kashier balance to fund; the documentation says funds are sent from the Kashier balance.",
+    "source": "site-payouts"
+  }
+]
