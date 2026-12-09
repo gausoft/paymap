@@ -1,0 +1,35 @@
+[
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "unionpay"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["USD", "CDF"],
+    "note": "The FAQ also names Africell Money among its networks, without naming a country. Payouts go to bank accounts and mobile money wallets, through the payroll product.",
+    "source": "site-cd"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "unionpay"},
+      {"kind": "card", "brand": "american-express"}
+    ],
+    "currencies": ["XAF"],
+    "note": "The UnionPay row rests on the home page only: the Congo-Brazzaville page and the pricing page do not list UnionPay. Payouts go to bank accounts and mobile money wallets, through the payroll product.",
+    "source": "site-cg"
+  }
+]

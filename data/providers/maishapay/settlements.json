@@ -1,0 +1,49 @@
+[
+  {
+    "conditional": true,
+    "destination": "any",
+    "min": 0,
+    "max": 2,
+    "unit": "days",
+    "note": "Terms of service, clause 12 (version of 2025-01-20): funds are collected into an escrow account and settled within T+2 days, or as otherwise agreed with the merchant. The clause adds that, in the event of bank delay, settlement occurs on the business day following bank receipt.",
+    "source": "site-terms"
+  },
+  {
+    "conditional": true,
+    "destination": "any",
+    "min": 0,
+    "max": 1,
+    "unit": "days",
+    "note": "The pricing page says settlement is in real time or on a T+1 schedule, depending on the rail (mobile money or international cards) and the country. Its DR Congo plan says real-time settlement and its Congo-Brazzaville plan next-day bank transfer settlement.",
+    "source": "site-pricing"
+  },
+  {
+    "conditional": true,
+    "country": "CD",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The DR Congo page, under bank cards, says instant settlement directly into the local bank account, without a stated time limit. It contradicts the longer delays given elsewhere.",
+    "source": "site-cd"
+  },
+  {
+    "conditional": true,
+    "destination": "balance",
+    "min": 0,
+    "max": 0,
+    "unit": "minutes",
+    "note": "The FAQ says mobile money, card and QR code transactions are credited instantly to the merchant balance.",
+    "source": "site-faq"
+  },
+  {
+    "conditional": true,
+    "destination": "bank_account",
+    "trigger": "on_request",
+    "min": 0,
+    "max": 24,
+    "unit": "business_hours",
+    "note": "The FAQ says local bank transfers from the balance are executed within 24 business hours, and that daily automatic transfers can be scheduled.",
+    "source": "site-faq"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "slug": "maishapay",
+  "name": "MaishaPay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://www.maishapay.net",
+  "summary": "Payment aggregator. Collects mobile money and card payments through an API, payment links and a card terminal, and sends payouts."
+}

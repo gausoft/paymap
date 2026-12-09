@@ -1,0 +1,53 @@
+[
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.7,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.7,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "unionpay"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": "The home page gives 2%.",
+    "source": "site-pricing"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "percent": 3,
+    "note": "The home page gives 2%.",
+    "source": "site-pricing"
+  }
+]
