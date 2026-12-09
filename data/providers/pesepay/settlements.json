@@ -1,0 +1,21 @@
+[
+  {
+    "country": "ZW",
+    "destination": "bank_account",
+    "min": 2,
+    "max": 2,
+    "unit": "days",
+    "note": "The pricing page describes indirect settlement: the customer's payment goes to a Pesepay trust account held by a bank, then to the merchant's bank account 2 days after the day of the transaction (T+2). The page states no condition on this delay; the documentation adds one.",
+    "source": "site-pricing"
+  },
+  {
+    "conditional": true,
+    "country": "ZW",
+    "destination": "bank_account",
+    "min": 2,
+    "max": 2,
+    "unit": "days",
+    "note": "The documentation also says T+2 days from the day the customer completes the transaction, once the minimum amount defined in the merchant agreement is reached. The amount is not published. Payout accounts are set per currency, and a change of account needs Pesepay approval.",
+    "source": "docs-onboarding"
+  }
+]

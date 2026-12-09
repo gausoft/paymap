@@ -1,0 +1,71 @@
+[
+  {
+    "country": "ZW",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["USD", "ZWG"],
+    "note": "The documentation describes the platform as a gateway for Zimbabwe and says two currencies are in use, US dollars and ZiG. Registration is as an individual or sole trader, or as a company with a Zimbabwean CR14. The documentation uses ZiG for EcoCash and PayGo and ZWG for Omari and Zimswitch; the data records ZWG for all of them. No licence number is published on the pages read. No register was consulted (the central bank page is protected by a captcha, 2026-12-09).",
+    "source": "docs-onboarding"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "ecocash"}
+    ],
+    "currencies": ["USD", "ZWG"],
+    "note": "Amount per payment: 1.00 to 500.00 in US dollars, 2.00 to 8,000.00 in ZiG. Above the ceiling the payment is collected in several parts, one prompt per part on the customer's phone, and reversed in full if one part fails. Works in the hosted checkout and in the direct flow. The documentation sends the code ZiG for the ZiG version.",
+    "source": "docs-ecocash"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "omari"}
+    ],
+    "currencies": ["USD", "ZWG"],
+    "note": "Amount per payment: 0.50 to 500.00 in US dollars, 0.10 to 100,000.00 in ZiG. The customer receives a one-time code by SMS, which completes the payment. Works in the hosted checkout and in the direct flow. The documentation sends the code ZWG for the ZiG version.",
+    "source": "docs-omari"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "innbucks"}
+    ],
+    "currencies": ["USD"],
+    "note": "Amount per payment: 1.00 to 1,000.00 in US dollars. The customer scans a QR code or enters a short code in the InnBucks app or USSD menu. Works in the hosted checkout and in the direct flow.",
+    "source": "docs-innbucks"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "paygo"}
+    ],
+    "currencies": ["ZWG"],
+    "note": "ZiG only, 1.00 to 2,400.00 per payment. The customer scans a QR code with the PayGo app. The documentation sends the code ZiG. Works in the hosted checkout and in the direct flow.",
+    "source": "docs-paygo"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "zimswitch"}
+    ],
+    "currencies": ["USD", "ZWG"],
+    "note": "Debit cards issued by local banks. Amount per payment: 0.10 to 5,000.00 in US dollars, 1.00 to 100,000.00 in ZiG. Card entry is on the Pesepay hosted page only. The documentation sends the code ZWG for the ZiG version. The pricing page writes the name as ZimSwitch.",
+    "source": "docs-zimswitch"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "US dollars only. Amount per payment: 0.10 to 10,000.00 for Visa, 0.10 to 20,000.00 for Mastercard. Card entry is on the Pesepay hosted page only. The documentation says cards issued by Zimbabwean banks go through Zimswitch, not through these two methods.",
+    "source": "docs-cards"
+  }
+]

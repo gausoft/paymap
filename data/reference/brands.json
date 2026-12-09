@@ -13,7 +13,7 @@
   {"id": "expresso", "name": "Expresso", "kind": "mobile_money", "group": "Expresso", "countries": ["SN"]},
   {"id": "at-money", "name": "AT Money", "kind": "mobile_money", "group": "AT Ghana", "countries": ["GH"], "former_names": ["AirtelTigo Money"]},
   {"id": "visa", "name": "Visa", "kind": "card_scheme", "group": "Visa Inc.", "countries": ["AO", "BF", "BJ", "BW", "CD", "CG", "CI", "CM", "CV", "DZ", "EG", "ET", "GA", "GH", "GN", "GW", "KE", "LS", "LY", "MA", "ML", "MU", "MW", "MZ", "NA", "NE", "NG", "RW", "SC", "SL", "SN", "SO", "TG", "TN", "TZ", "UG", "ZA", "ZM", "ZW"]},
-  {"id": "mastercard", "name": "Mastercard", "kind": "card_scheme", "group": "Mastercard Inc.", "countries": ["BF", "BJ", "CD", "CG", "CI", "CM", "EG", "ET", "GA", "GH", "GN", "GW", "KE", "LS", "MA", "ML", "MU", "MW", "MZ", "NE", "NG", "RW", "SL", "SN", "TG", "TZ", "UG", "ZA"]},
+  {"id": "mastercard", "name": "Mastercard", "kind": "card_scheme", "group": "Mastercard Inc.", "countries": ["BF", "BJ", "CD", "CG", "CI", "CM", "EG", "ET", "GA", "GH", "GN", "GW", "KE", "LS", "MA", "ML", "MU", "MW", "MZ", "NE", "NG", "RW", "SL", "SN", "TG", "TZ", "UG", "ZA", "ZW"]},
   {"id": "verve", "name": "Verve", "kind": "card_scheme", "group": "Interswitch", "countries": ["NG"]},
   {"id": "gim-uemoa", "name": "GIM-UEMOA", "kind": "card_scheme", "group": "GIM-UEMOA", "countries": ["BF", "BJ", "CI", "GW", "ML", "NE", "SN", "TG"]},
   {"id": "telebirr", "name": "telebirr", "kind": "mobile_money", "group": "Ethio Telecom", "countries": ["ET"]},
@@ -85,5 +85,9 @@
   {"id": "moneybadger", "name": "MoneyBadger", "kind": "wallet", "countries": ["ZA"]},
   {"id": "blink-by-emtel", "name": "blink by Emtel", "kind": "wallet", "countries": ["MU"]},
   {"id": "mcb-juice", "name": "MCB Juice", "kind": "wallet", "countries": ["MU"]},
-  {"id": "stitch-pay-later", "name": "Stitch Pay Later", "kind": "wallet", "countries": ["ZA"]}
+  {"id": "stitch-pay-later", "name": "Stitch Pay Later", "kind": "wallet", "countries": ["ZA"]},
+  {"id": "innbucks", "name": "InnBucks", "kind": "wallet", "countries": ["ZW"]},
+  {"id": "omari", "name": "Omari", "kind": "mobile_money", "countries": ["ZW"]},
+  {"id": "paygo", "name": "PayGo", "kind": "wallet", "countries": ["ZW"]},
+  {"id": "zimswitch", "name": "Zimswitch", "kind": "card_scheme", "countries": ["ZW"]}
 ]

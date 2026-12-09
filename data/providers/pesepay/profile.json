@@ -1,0 +1,70 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-onboarding",
+      "note": "The page says sandbox keys come with each application and that the sandbox can be used while the account review is pending. The sandbox covers US dollars with EcoCash, Visa and Mastercard only."
+    },
+    "webhook_signature": {"value": "none", "source": "docs-callbacks"},
+    "official_sdks": {
+      "value": ["Node.js", "Python", "PHP", "Java"],
+      "source": "docs-sdks",
+      "note": "The page's list also links a Ruby library from the same GitHub organisation, not named in its description of the official libraries. All of them call the production API only."
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "site-pricing",
+      "note": "Four rates are published: Mobile Money, ZimSwitch, Visa and Mastercard. Volume discounts are mentioned without figures."
+    },
+    "docs_url": "https://developers.pesepay.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "dashboard-register"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-onboarding",
+      "note": "The documentation offers registration as Personal (individual or sole trader) or Corporate (registered company)."
+    },
+    "documents": {
+      "value": [
+        "Proof of address",
+        "Government-issued ID of each owner",
+        "CR14 (company accounts)",
+        "Proof of bank account in the company's name"
+      ],
+      "source": "site-approvals",
+      "note": "The documentation lists them differently: ID or passport and proof of address for a personal account; CR14 or deed of trust, certificate of incorporation and directors' identification for a corporate account; bank statement uploaded per payout account. It also asks for a signed merchant agreement."
+    }
+  },
+  "operations": {
+    "recurring_payments": {
+      "value": true,
+      "source": "site-recurring",
+      "note": "The page describes recurring direct debit payments set up with partners. The API documentation lists no recurring or subscription endpoint."
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "PrestaShop", "Moodle", "WHMCS"],
+      "source": "docs-plugins"
+    },
+    "prohibited_activities": {
+      "value": [
+        "Adult Entertainment (Sexually Oriented)",
+        "Drug Paraphernalia",
+        "Currency exchange",
+        "Firearms, Ammunition, High Capacity Magazines, Weapons (Swords, Knives, etc.)",
+        "Gambling, including Lotteries, etc",
+        "Pyramid schemes (income potential oriented)",
+        "Illegal and Potentially Illegal Products/Services including products that promote or facilitate illegal activity",
+        "Branded / Trademark protected products in the absence of reseller rights",
+        "Images, logos, designs of existing protected intellectual property",
+        "Non-Accredited Certification Test Exams, Academic Degrees, or Diplomas",
+        "Pre-Adult Content- Pictures, Videos, etc. of individuals under the age of 18",
+        "Sites that promote Hatred, Racism, or Religious Persecution",
+        "Sell of malware and including, but not limited to, computer viruses, worms, trojan horses, spyware, dishonest adware, crimeware, unauthorized rootkits, and other malicious and unsolicited software"
+      ],
+      "source": "site-terms",
+      "note": "The page says the list is representative, not exhaustive, and that Pesepay may change it without notice."
+    }
+  }
+}

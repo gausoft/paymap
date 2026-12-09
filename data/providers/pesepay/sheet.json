@@ -1,0 +1,10 @@
+{
+  "slug": "pesepay",
+  "name": "Pesepay",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://pesepay.com",
+  "headquarters": {"value": "ZW", "source": "site-contact"},
+  "summary": "Payment gateway for businesses in Zimbabwe. Collects mobile money, wallets and bank cards in US dollars and Zimbabwe Gold (ZiG, code ZWG) through a hosted checkout page or an API."
+}
