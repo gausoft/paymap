@@ -3,7 +3,7 @@
     "url": "https://zainpay.ng/",
     "kind": "official_page",
     "observed_at": "2026-12-09",
-    "note": "Home page, read in a rendered browser on 2026-12-09: the footer gives a Nigeria office in Kano State and says the site is powered by Betastack Technology. The page also says 'Instant Settlement' with no figure or condition."
+    "note": "Home page, read in a rendered browser on 2026-12-09: the footer lists two offices, a Nigeria office in Kano State first and a US office in Newark, Delaware, and says the site is powered by Betastack Technology. The headquarters value NG is taken from the first office listed; the page does not name a headquarters. The page also says 'Instant Settlement' with no figure or condition."
   },
   "site-pricing": {
     "url": "https://zainpay.ng/pricing",
