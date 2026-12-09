@@ -1,0 +1,65 @@
+[
+  {
+    "country": "MW",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["MWK"],
+    "note": "Two account types are described: unregistered business accounts, for individuals or small businesses not formally registered, and registered business accounts. The article names no currency; the Malawian kwacha, used by the payment and payout pages, is shown.",
+    "source": "help-onboarding"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm-mpamba"}
+    ],
+    "currencies": ["MWK"],
+    "note": "The article gives a standard limit of MK1,000,000 per transaction for Airtel Money and TNM Mpamba payments and calls it a daily limit. It names no currency; MWK is taken from the \"MK\" mention in its limits. The supported payment methods article names the same two operators.",
+    "source": "help-limits"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["MWK"],
+    "note": "Local and international cards. The article names no currency; the kwacha is taken from the limits article, which gives MK6,000,000 per transaction for card payments. The article says international customers can only pay by card.",
+    "source": "help-methods"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": "Payments set in US dollars are settled to a USD wallet. The article also describes US virtual bank accounts for dollar payments, not listed here as no country is named for them.",
+    "source": "help-usd"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["MWK"],
+    "note": "Unique account details are generated for each payment. The documentation says bank transfer is supported for MWK only. The limits article gives MK500,000,000 per transaction.",
+    "source": "docs-bank-transfer"
+  },
+  {
+    "country": "MW",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm-mpamba"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["MWK"],
+    "note": "Transfers go to Airtel Money, TNM Mpamba and all Malawian banks, one by one or in bulk, from the PayChangu balance. The page names no currency; the kwacha is taken from the fee pages, which give amounts in kwacha.",
+    "source": "docs-payouts"
+  }
+]

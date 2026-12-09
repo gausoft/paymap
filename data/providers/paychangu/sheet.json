@@ -1,0 +1,10 @@
+{
+  "slug": "paychangu",
+  "name": "PayChangu",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://paychangu.com",
+  "headquarters": {"value": "MW", "source": "site-privacy"},
+  "summary": "Payment gateway for businesses in Malawi. Collects mobile money, card and bank transfer payments and sends payouts to mobile money and bank accounts, with an API and public documentation. Rates are published."
+}
