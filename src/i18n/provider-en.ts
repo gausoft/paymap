@@ -71,6 +71,8 @@ export const PROVIDER_EN: ProviderStrings = {
     listed: (count, name) => `${count > 1 ? `${count} countries` : '1 country'} listed by ${name}.`,
     unnamed: (kinds) => `${kinds}: networks not named`,
     notes: (count) => `Notes (${count})`,
+    noteAllCountries: 'Applies to all countries listed.',
+    noteCountries: (names) => `Applies to: ${names}.`,
     country: 'Country',
     collect: 'Collect',
     send: 'Send',
@@ -128,6 +130,8 @@ export const PROVIDER_EN: ProviderStrings = {
     startingAt: (rate) => `From ${rate}`,
     cardOrigins: { local: 'Local cards', regional: 'Regional cards', international: 'International cards' },
     payers: { merchant: 'Paid by the merchant', customer: 'Paid by the customer', configurable: 'Payer configurable' },
+    appliesTo: 'Applies to:',
+    allCountries: 'all countries listed',
   },
   settlements: {
     intro: 'How long collected money takes to become yours, as the provider states it.',
@@ -143,6 +147,8 @@ export const PROVIDER_EN: ProviderStrings = {
     contradiction: (places) => `The provider states different delays on different pages (${places}). Each statement is shown with its page.`,
     noCountry: 'no country named',
     per: (page) => `Per ${page}`,
+    noteAllRows: 'Applies to every delay listed.',
+    noteRows: (rows) => `Applies to: ${rows}.`,
   },
   licences: {
     holder: (holder) => `holder: ${holder}`,

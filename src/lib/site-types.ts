@@ -126,6 +126,14 @@ export interface CoverageView {
   showMethods: boolean;
   /** Distinct notes of the coverage entries, each shown once. */
   notes: string[];
+  /** For each note, in the same order, the countries of the entries that carry it and how many entries do. */
+  scopes: NoteScope[];
+}
+
+/** The countries a note repeated on several entries is said once for. */
+export interface NoteScope {
+  countries: string[];
+  entries: number;
 }
 
 /** The sources of one section observed on the same day. */

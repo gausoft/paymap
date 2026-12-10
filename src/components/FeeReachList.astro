@@ -1,0 +1,58 @@
+---
+import CountryFlag from './CountryFlag.astro';
+import MethodChip from './MethodChip.astro';
+import type { Locale } from '../i18n/locales';
+import type { ProviderStrings } from '../i18n/provider-types';
+import type { FeeReach } from '../lib/fee-sheet-types';
+import type { Lookups } from '../lib/site-types';
+
+/**
+ * Each method with the countries it concerns, one row per method: the method on the left, its
+ * flags on the right, wrapping on a narrow screen. A method that concerns every country says so
+ * in words, unless the flags are asked for.
+ */
+interface Props {
+  locale: Locale;
+  methods: FeeReach[];
+  lookups: Lookups;
+  strings: ProviderStrings;
+  /** Draw the flags even for a method that concerns every country. */
+  flags?: boolean;
+}
+
+const { locale, methods, lookups, strings, flags = false } = Astro.props;
+---
+
+<ul class="fee-reach" role="list">
+  {
+    methods.map((reach) => (
+      <li>
+        {reach.chip !== null && (reach.chip.kind === 'card' ? <MethodChip method={{ kind: 'card' }} label={reach.chip.label} lookups={lookups} strings={strings} size="large" /> : <MethodChip method={reach.chip.method} lookups={lookups} strings={strings} size="large" />)}
+        {
+          reach.everywhere && !flags ? (
+            <span class="fee-reach-all">{strings.fees.allCountries}</span>
+          ) : (
+            <span class="fee-reach-flags">
+              {reach.countries.map((code) => <CountryFlag locale={locale} code={code} size={22} />)}
+            </span>
+          )
+        }
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .fee-reach { display: flex; flex-direction: column; gap: var(--space-2); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
+  .fee-reach li { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: var(--space-2-5) var(--space-4); align-items: center; padding: var(--space-2-5) var(--space-3-5); border-radius: var(--radius-lg); background: var(--sable); }
+  .fee-reach li > :first-child:last-child { grid-column: 1 / -1; }
+  .fee-reach li > :global(.method-chip) { justify-self: start; }
+  .fee-reach-flags { display: flex; flex-wrap: wrap; gap: var(--space-1-5); min-width: 0; }
+  .fee-reach-all { font-size: var(--text-sm); color: var(--ink-2); }
+  /* A touch shows the name as a click would: the flag keeps the focus after the tap. */
+  .fee-reach-flags :global(.tip-host:focus > .tip) { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
+  @media (max-width: 640px) {
+    .fee-reach li { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

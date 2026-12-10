@@ -71,6 +71,8 @@ export const PROVIDER_FR: ProviderStrings = {
     listed: (count, name) => `${count > 1 ? `${count} pays annoncés` : '1 pays annoncé'} par ${name}.`,
     unnamed: (kinds) => `${kinds} : réseaux non précisés`,
     notes: (count) => `Notes (${count})`,
+    noteAllCountries: 'S’applique à tous les pays listés.',
+    noteCountries: (names) => `S’applique à : ${names}.`,
     country: 'Pays',
     collect: 'Encaisser',
     send: 'Envoyer',
@@ -128,6 +130,8 @@ export const PROVIDER_FR: ProviderStrings = {
     startingAt: (rate) => `Dès ${rate}`,
     cardOrigins: { local: 'Cartes locales', regional: 'Cartes régionales', international: 'Cartes internationales' },
     payers: { merchant: 'Payés par le marchand', customer: 'Payés par le client', configurable: 'Payeur au choix' },
+    appliesTo: 'S’applique à :',
+    allCountries: 'tous les pays listés',
   },
   settlements: {
     intro: 'Le temps que met l’argent encaissé à devenir le vôtre, tel que le service l’annonce.',
@@ -143,6 +147,8 @@ export const PROVIDER_FR: ProviderStrings = {
     contradiction: (places) => `Le service n’annonce pas le même délai d’une page à l’autre (${places}). Chaque déclaration est affichée avec sa page.`,
     noCountry: 'sans pays précisé',
     per: (page) => `Selon ${page}`,
+    noteAllRows: 'S’applique à tous les délais listés.',
+    noteRows: (rows) => `S’applique à : ${rows}.`,
   },
   licences: {
     holder: (holder) => `titulaire : ${holder}`,

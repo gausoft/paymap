@@ -111,6 +111,10 @@ export interface CoverageStrings {
   /** A country whose source names no network or card; `kinds` are the ways of paying it states. */
   readonly unnamed: (kinds: string) => string;
   readonly notes: (count: number) => string;
+  /** Closes a note found on several entries when it concerns every country listed. */
+  readonly noteAllCountries: string;
+  /** Closes a note found on several entries when it concerns only some countries. */
+  readonly noteCountries: (names: string) => string;
   readonly country: string;
   readonly collect: string;
   readonly send: string;
@@ -178,6 +182,10 @@ export interface FeeStrings {
   readonly startingAt: (rate: string) => string;
   readonly cardOrigins: Names<typeof CARD_ORIGINS>;
   readonly payers: Names<typeof FEE_PAYERS>;
+  /** Heads the methods and countries a repeated note, or a uniform rate, concerns. */
+  readonly appliesTo: string;
+  /** Stands for every country of the direction, in place of a row of flags. */
+  readonly allCountries: string;
 }
 
 /** The settlement section: how long collected money takes to become the merchant's. */
@@ -195,6 +203,10 @@ export interface SettlementStrings {
   readonly noCountry: string;
   /** The page a delay was read on, so two statements that disagree can be told apart. */
   readonly per: (page: string) => string;
+  /** Closes a note said once above the delays when every delay carries it. */
+  readonly noteAllRows: string;
+  /** Closes a note said once above the delays when only some carry it; `rows` are their labels. */
+  readonly noteRows: (rows: string) => string;
 }
 
 export interface LicenceStrings {
