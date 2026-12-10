@@ -8,7 +8,7 @@
       "en": "The documentation says only Tanzanian shillings are supported. The terms say Snippe operates under Tanzanian law, including the National Payment System Act, 2015, and is subject to oversight by the Bank of Tanzania; they give no licence number. Account verification asks for Tanzanian identity and tax documents. No page names another country.",
       "fr": "La documentation dit que seul le shilling tanzanien est pris en charge. Les conditions disent que Snippe opère selon le droit tanzanien, dont la loi de 2015 sur le système national de paiement, et qu'elle est soumise à la supervision de la Banque de Tanzanie ; elles ne donnent aucun numéro d'agrément. La vérification du compte demande des documents d'identité et fiscaux tanzaniens. Aucune page ne nomme un autre pays."
     },
-    "source": "docs"
+    "source": "docs-payments"
   },
   {
     "country": "TZ",
@@ -63,9 +63,9 @@
     ],
     "currencies": ["TZS"],
     "note": {
-      "en": "The mobile money payout page lists Airtel Money, Mixx by Yas and HaloPesa; the payouts overview adds M-Pesa, which is left out here because the payout page does not list it. Bank transfers go to the 40 Tanzanian banks listed by code in the documentation. The documentation sets a minimum payout of 5,000 shillings and says the payout and its fee are deducted from the Snippe balance.",
-      "fr": "La page des versements mobile money liste Airtel Money, Mixx by Yas et HaloPesa ; l'aperçu des versements ajoute M-Pesa, écarté ici car la page des versements ne le liste pas. Les virements bancaires vont vers les 40 banques tanzaniennes listées par code dans la documentation. La documentation fixe un versement minimum de 5 000 shillings et dit que le versement et ses frais sont prélevés sur le solde Snippe."
+      "en": "The mobile money payout page lists Airtel Money, Mixx by Yas and HaloPesa; the payouts overview adds M-Pesa, which is left out here because the payout page does not list it. Bank transfers go to the 40 Tanzanian banks listed by code in the documentation. The documentation says the payout and its fee are deducted from the Snippe balance.",
+      "fr": "La page des versements mobile money liste Airtel Money, Mixx by Yas et HaloPesa ; l'aperçu des versements ajoute M-Pesa, écarté ici car la page des versements ne le liste pas. Les virements bancaires vont vers les 40 banques tanzaniennes listées par code dans la documentation. La documentation dit que le versement et ses frais sont prélevés sur le solde Snippe."
     },
-    "source": "docs"
+    "source": "docs-disbursements"
   }
 ]
