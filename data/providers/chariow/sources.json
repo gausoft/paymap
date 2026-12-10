@@ -48,15 +48,15 @@
     "note": "Sign-up form, displayed only: first name, last name and e-mail address, no company field."
   },
   "docs-intro": {
-    "url": "https://chariow.dev/en/introduction/overview.md",
+    "url": "https://chariow.dev/en/introduction/overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-07",
+    "observed_at": "2026-12-10",
     "note": "Public developer docs: REST API at api.chariow.com/v1 with store API keys and scopes, checkout endpoint, webhook notifications called Pulses. No test or sandbox mode; SDK support is announced as coming soon."
   },
   "docs-pulses": {
-    "url": "https://chariow.dev/en/guides/pulse-security.md",
+    "url": "https://chariow.dev/en/guides/pulse-security",
     "kind": "official_docs",
-    "observed_at": "2026-12-07",
+    "observed_at": "2026-12-10",
     "note": "Each Pulse delivery is signed with HMAC-SHA256 of the raw body in the x-chariow-signature header, using a per-Pulse secret."
   },
   "status": {

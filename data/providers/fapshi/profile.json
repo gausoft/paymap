@@ -98,15 +98,11 @@
     "payout_requirements": {
       "value": [
         {
-          "en": "A whitelisted server IP address to create transactions through the API",
-          "fr": "Une adresse IP de serveur autorisée pour créer des transactions par l'API"
-        },
-        {
           "en": "A separate payout service, funded by a transfer from the collections service or by a top-up, since the API cannot move money between services",
           "fr": "Un service de paiements sortants distinct, alimenté par un transfert depuis le service d'encaissement ou par une recharge, car l'API ne peut pas déplacer d'argent entre services"
         }
       ],
-      "source": "docs-llms"
+      "source": "docs-getting-started"
     },
     "prohibited_activities": {
       "value": [
