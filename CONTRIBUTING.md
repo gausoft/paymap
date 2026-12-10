@@ -89,8 +89,11 @@ as an object with `en` first. A fee row of `fees/ci.json`:
 
 A list of texts is a list of such objects. Never write a plain string where a text is
 shown: `npm run verify` refuses it, and an object without `en` or without `fr`.
-Reword the English and the French text together, in the same object. Drafts keep
-plain text. A fee file is named after its country in lowercase (`ci.json`), and its
+A verified sheet is a folder (`data/providers/<slug>/`); a verified sheet written as one
+file is refused. Write `en` before `fr` (a convention: `npm run format:data` keeps the
+order you wrote).
+Reword the English and the French text together, in the same object. Drafts may keep
+plain text, or an object with only `en`. A fee file is named after its country in lowercase (`ci.json`), and its
 rows are for that country. See
 [docs/adr/0010-languages-in-the-row.md](docs/adr/0010-languages-in-the-row.md).
 

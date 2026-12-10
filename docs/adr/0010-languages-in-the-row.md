@@ -14,8 +14,7 @@ file matched by path or by position) added an indirection or an alignment to kee
 
 ## Decision
 
-In a verified sheet folder, every text the site shows (the fields `displayedTexts`
-returns: summary, notice, notes, fee plans, documents, refused activities) is an
+In a verified sheet folder, every text the site shows (the fields the site shows: summary, notice, notes, fee plans, documents, refused activities) is an
 object holding the text in each language, at the place where it is used:
 
 ```json
@@ -23,7 +22,9 @@ object holding the text in each language, at the place where it is used:
 ```
 
 The files keep their shape: lists of rows stay lists of objects, with no key or
-identifier added. `en` comes before `fr`, and the field stays where it was.
+identifier added. `en` before `fr` is the writing convention, not something the
+loader requires; `npm run format:data` keeps the order of keys as written
+([0006](0006-canonical-data-layout.md)), so it holds once written.
 
 The loader replaces each such object by its English text before the schema is
 applied, so the site, the open data and the schema see exactly the sheet they saw
@@ -31,10 +32,14 @@ before. The French table the pages read is derived from the two values of each o
 `src/lib/text-languages.ts` is the one place that lists the languages: a text may use
 the accepted ones, and a verified sheet must have the required ones. A key that is
 not an accepted language is refused, which catches a typo; a new language is one
-more entry in that list and one more key in the texts. Drafts keep plain text.
+more entry in that list and one more key in the texts.
+
+A verified sheet is a folder: the loader refuses a verified sheet written as one
+file, since its texts could not be checked in each language there. Drafts, single
+file or folder, keep plain text, or an object with at least `en`.
 
 The loader reports, with file and path: a plain text in a verified sheet, an object
-missing `en` or `fr`, an empty text, an unknown language. The tests check that a
+missing `en` (or, in a verified sheet, `fr`), an empty text, an unknown language. The tests check that a
 verified sheet is fully covered and that one English text never has two French
 versions.
 
@@ -49,4 +54,6 @@ rows of a file are for that country.
 - No file to pair and no position to keep aligned: adding, removing or reordering
   rows moves their texts with them.
 - A new language is one more key per text, and a tool can extract or fill that key.
-- Rows are longer. Long notes are wrapped by the formatter, one language per line.
+- Rows are longer. The formatter (0006) writes an object that does not fit in 100
+  columns one key per line, so a long note shows its English and French texts on
+  separate lines; a short pair stays on one line.

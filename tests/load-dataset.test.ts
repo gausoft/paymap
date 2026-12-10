@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -152,6 +152,40 @@ describe('loadDataset', () => {
         expect(issues[0]?.message).toContain('{ "en": "...", "fr": "..." }');
       });
 
+      it('lets a draft write an object with the English text only, but not without it', () => {
+        const draft = (note: object): { file: string; path: string; message: string }[] =>
+          issuesOf({ 'sheet.json': SHEET, 'sources.json': {}, 'settlements.json': [{ ...ROW, note }] });
+
+        expect(draft({ en: 'Paid at once' })).toEqual([]);
+        expect(draft({ fr: 'Payé tout de suite' })).toEqual([{ file: `${DIR}/settlements.json`, path: '0.note', message: 'Missing the "en" text' }]);
+      });
+
+      it('requires the French text of a verified sheet, and only there', () => {
+        const verified = issuesOf({ 'sheet.json': VERIFIED, 'sources.json': {}, 'settlements.json': [{ ...ROW, note: { en: 'Paid at once' } }] });
+
+        expect(verified).toEqual([{ file: `${DIR}/settlements.json`, path: '0.note', message: 'Missing the "fr" text' }]);
+      });
+
+      it('refuses a verified sheet written as one file', () => {
+        const root = repository({ ...REFERENCE_FILES, 'data/providers/acme-pay.json': JSON.stringify({ ...VERIFIED, sources: {} }) });
+        const { dataset, issues } = loadDataset(root);
+
+        expect(issues).toEqual([
+          { file: 'data/providers/acme-pay.json', path: 'status', message: 'A verified sheet must be a folder (data/providers/<slug>/): its texts are checked in each language there' },
+        ]);
+        expect(dataset.providers).toEqual([]);
+      });
+
+      it('accepts the fee row written as an example in CONTRIBUTING.md', () => {
+        const guide = readFileSync(new URL('../CONTRIBUTING.md', import.meta.url), 'utf8');
+        const example = /A fee row of `fees\/ci\.json`:\s+```json\n([\s\S]*?)\n```/.exec(guide)?.[1];
+        const { dataset, issues } = loadDataset(folder({ 'sheet.json': VERIFIED, 'sources.json': {}, 'fees/ci.json': [JSON.parse(example ?? 'null')] }));
+
+        expect(example).toBeDefined();
+        expect(issues).toEqual([]);
+        expect(dataset.providers[0]?.provider.fees[0]?.note).toBe("Listed as 'Mobile money'. The page states the rate without taxes.");
+      });
+
       it('lets a draft keep a plain text', () => {
         const { dataset, issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'settlements.json': [{ ...ROW, note: 'Paid at once' }] }));
 
@@ -216,6 +250,18 @@ describe('loadDataset', () => {
       const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fees/CI.json': [] }));
 
       expect(issues.map((issue) => [issue.file, issue.path])).toEqual([['data/providers/acme-pay/fees/CI.json', '']]);
+    });
+
+    it.each(['CI.json', 'Ci.json'])('reports a fee file named %s, with capital letters', (name) => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, [`fees/${name}`]: [] }));
+
+      expect(issues.map((issue) => [issue.file, issue.path])).toEqual([[`data/providers/acme-pay/fees/${name}`, '']]);
+    });
+
+    it('reports a capitalised fee file beside a lowercase one (a file system that ignores case cannot hold both with the same letters)', () => {
+      const { issues } = loadDataset(folder({ 'sheet.json': SHEET, 'sources.json': {}, 'fees/ci.json': [], 'fees/SN.json': [] }));
+
+      expect(issues.map((issue) => issue.file)).toEqual(['data/providers/acme-pay/fees/SN.json']);
     });
 
     it('reports a row of another country than the one the file is named after', () => {

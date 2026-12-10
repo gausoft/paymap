@@ -74,7 +74,8 @@ See `docs/adr/0002-every-value-is-sourced.md`.
 - **Texts carry their languages.** In a verified sheet, every text the site shows
   (summary, notes, fee plans, documents) is written where it is used as
   `{ "en": "...", "fr": "..." }`, `en` first, never as a plain string. Drafts keep
-  plain text. Fee files are named after their country in lowercase (`fees/ci.json`).
+  plain text. A verified sheet is a folder (a single-file sheet is refused). `en` first
+  is the writing convention; `npm run format:data` keeps key order. Fee files are named after their country in lowercase (`fees/ci.json`).
   `npm run verify` checks it. See `docs/adr/0010-languages-in-the-row.md`.
 - **Logos are trademarks.** A logo is added only from a domain or an official
   social media page of the provider, with its URL and date in

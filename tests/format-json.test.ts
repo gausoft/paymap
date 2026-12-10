@@ -8,6 +8,13 @@ describe('canonical JSON layout', () => {
     expect(formatJson({ a: 1, b: ['x', 'y'], c: { kind: 'card' } })).toBe('{\n  "a": 1,\n  "b": ["x", "y"],\n  "c": {"kind": "card"}\n}\n');
   });
 
+  it('keeps the order of keys of a text written in two languages, one language per line when it is long', () => {
+    const long = 'x'.repeat(120);
+
+    expect(formatJson({ note: { en: 'Paid', fr: 'Payé' } })).toBe('{\n  "note": {"en": "Paid", "fr": "Payé"}\n}\n');
+    expect(formatJson({ note: { en: long, fr: 'Payé' } })).toBe(`{\n  "note": {\n    "en": "${long}",\n    "fr": "Payé"\n  }\n}\n`);
+  });
+
   it('spreads a long entry over several lines', () => {
     const long = 'x'.repeat(150);
 

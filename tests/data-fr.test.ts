@@ -72,9 +72,11 @@ describe('texts written in several languages, in the data files', () => {
     expect([...versions].filter(([, french]) => french.size > 1).map(([english]) => english)).toEqual([]);
   });
 
-  it('merges every provider into the table the site reads', () => {
+  it('merges into the table the site reads every provider that shows at least one text', () => {
+    const showing = providers.filter((provider) => displayedTexts(provider).length > 0).map((provider) => provider.slug);
+
     expect(Object.keys(DATA_FR).length).toBeGreaterThan(0);
-    expect(Object.keys(DATA_FR_BY_PROVIDER).length).toBe(verified.length);
+    expect(Object.keys(DATA_FR_BY_PROVIDER).sort()).toEqual(verified.map((provider) => provider.slug).filter((slug) => showing.includes(slug)).sort());
   });
 
   it('pairs only own properties of a text object', () => {

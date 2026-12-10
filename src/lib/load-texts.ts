@@ -31,7 +31,7 @@ export function resolveTexts(ctx: LoadContext, part: TextPart, wrapped: Record<s
     }
 
     if (isRecord(value)) {
-      return english(value, (message) => report(path, message));
+      return english(value, part.verified, (message) => report(path, message));
     }
 
     return value;
@@ -40,13 +40,16 @@ export function resolveTexts(ctx: LoadContext, part: TextPart, wrapped: Record<s
   return ok;
 }
 
-/** The English text of a text written in several languages, once the languages are checked. */
-function english(value: Record<string, unknown>, report: (message: string) => void): unknown {
+/**
+ * The English text of a text written in several languages, once the languages are checked.
+ * A verified sheet needs every required language; a draft needs only the English text the schema reads.
+ */
+function english(value: Record<string, unknown>, verified: boolean, report: (message: string) => void): unknown {
   for (const key of Object.keys(value).filter((language) => !(TEXT_LANGUAGES as readonly string[]).includes(language))) {
     report(`Unknown language "${key}": a text holds only ${TEXT_LANGUAGES.join(', ')}`);
   }
 
-  for (const language of REQUIRED_TEXT_LANGUAGES) {
+  for (const language of verified ? REQUIRED_TEXT_LANGUAGES : [SOURCE_TEXT_LANGUAGE]) {
     if (!Object.hasOwn(value, language)) {
       report(`Missing the "${language}" text`);
     }
