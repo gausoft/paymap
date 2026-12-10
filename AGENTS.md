@@ -71,6 +71,11 @@ See `docs/adr/0002-every-value-is-sourced.md`.
   if any, are always labelled and never change a rating or an order.
 - **Facts, not opinions, in data.** Reviews are opinions and are stored
   separately, attributed, dated and backed by evidence of a real integration.
+- **Texts carry their languages.** In a verified sheet, every text the site shows
+  (summary, notes, fee plans, documents) is written where it is used as
+  `{ "en": "...", "fr": "..." }`, `en` first, never as a plain string. Drafts keep
+  plain text. Fee files are named after their country in lowercase (`fees/ci.json`).
+  `npm run verify` checks it. See `docs/adr/0010-languages-in-the-row.md`.
 - **Logos are trademarks.** A logo is added only from a domain or an official
   social media page of the provider, with its URL and date in
   `data/reference/logos.json`, and removed on request. A verified sheet needs
