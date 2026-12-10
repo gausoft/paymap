@@ -9,10 +9,10 @@
         "fr": "La documentation propose un compte de test gratuit avec des clés de test."
       }
     },
-    "webhook_signature": {"value": "hmac", "source": "docs"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["Android", "iOS", "Flutter"],
-      "source": "docs"
+      "source": "docs-mobile-sdks"
     },
     "public_pricing": {
       "value": true,
@@ -47,7 +47,7 @@
     }
   },
   "operations": {
-    "recurring_payments": {"value": true, "source": "docs"},
+    "recurring_payments": {"value": true, "source": "docs-recurring"},
     "ecommerce_plugins": {
       "value": [
         "WooCommerce",
@@ -61,7 +61,7 @@
         "WHMCS",
         "Wix"
       ],
-      "source": "docs"
+      "source": "docs-plugins"
     }
   },
   "capabilities": [
