@@ -35,11 +35,11 @@
     "observed_at": "2026-12-09",
     "note": "Channels behind the API: Orange Money, Afrimoney, Visa, Mastercard, Apple Pay, Google Pay, local banks and digital wallets."
   },
-  "docs-llms-full": {
-    "url": "https://docs.monime.io/llms-full.txt",
+  "docs-developer-resources": {
+    "url": "https://docs.monime.io/docs/developer-resources",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Full text of the public documentation: supported currencies (SLE, USD), provider identifiers, payout examples, rate limits. The API changelog lists 2025-08-23 as its latest release."
+    "observed_at": "2026-12-10",
+    "note": "Developer documentation home: API basics (environments, authentication, rate limits, webhooks), guides, integration plugins and the command-line tool."
   },
   "docs-signup": {
     "url": "https://docs.monime.io/docs/dashboard-guide/setting-up-your-account",

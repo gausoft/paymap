@@ -14,14 +14,8 @@
   "site-pricing": {
     "url": "https://onekhusa.com/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-09",
-    "note": "Rate and fees of the three payment rails, VAT and levy on payouts, availability 24/7."
-  },
-  "site-pricing-data": {
-    "url": "https://onekhusa.com/themes/onekhusa/assets/data/pricing-data.json",
-    "kind": "official_page",
-    "observed_at": "2026-12-09",
-    "note": "Data file the fee calculator of the pricing page reads: rate and fixed fee per rail, VAT and levy rules."
+    "observed_at": "2026-12-10",
+    "note": "Rate and fees of the three payment rails, VAT and levy on payouts, availability 24/7. The fee calculator of the page lists the switch pay in for banks and for mobile wallets, and applies the VAT and the levy on payouts."
   },
   "site-how-to-pay": {
     "url": "https://onekhusa.com/how-to/pay-by-channel",

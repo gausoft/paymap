@@ -36,57 +36,57 @@
     "note": "The provider's own blog, post updated 2026-11-22: bank payouts, APS and Yonna, cards."
   },
   "docs-intro": {
-    "url": "https://docs.modempay.com/documentation/introduction.md",
+    "url": "https://docs.modempay.com/documentation/introduction",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Developer documentation home: payment methods, test and live keys, libraries (Node.js, Python, PHP, Laravel, WordPress, CLI), recurring charges."
+    "observed_at": "2026-12-10",
+    "note": "Developer documentation home: payment methods, test and live keys, libraries (Node.js, Python, PHP, Laravel, WordPress, CLI)."
   },
   "docs-test-mode": {
-    "url": "https://docs.modempay.com/documentation/test-mode.md",
+    "url": "https://docs.modempay.com/documentation/test-mode",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Test mode with its own keys, no KYC needed; KYC needed for live payments."
   },
   "docs-webhooks": {
-    "url": "https://docs.modempay.com/documentation/core/webhooks.md",
+    "url": "https://docs.modempay.com/documentation/core/webhooks",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Webhook events and the HMAC-SHA512 signature header."
   },
   "docs-payments": {
-    "url": "https://docs.modempay.com/documentation/payments/overview.md",
+    "url": "https://docs.modempay.com/documentation/payments/overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Payment methods table and the minimum amount of 10 GMD. The table lists Wave, Afrimoney, QMoney, APS, Yonna and card, not bank transfer. The direct charge page also names NAFA, which the pricing page does not."
   },
   "docs-payouts": {
-    "url": "https://docs.modempay.com/documentation/payouts/overview.md",
+    "url": "https://docs.modempay.com/documentation/payouts/overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Payouts to Wave and Afrimoney wallets from the payout balance; the amount and the fee must be covered by the balance. The payout fee depends on the network and the amount and is returned by an API call; the example on the fees page (5 GMD on 1,000 GMD to Afrimoney) is an example, not a published rate."
   },
   "docs-bulk-payout": {
-    "url": "https://docs.modempay.com/documentation/payouts/bulk-payout.md",
+    "url": "https://docs.modempay.com/documentation/payouts/bulk-payout",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Up to 1,000 payouts in one request; the site's payouts page says 10,000."
+    "observed_at": "2026-12-10",
+    "note": "Bulk payouts: one list pays many recipients, taken from the payout balance. The page states no limit; the payouts overview page says up to 1,000 payouts in one request, and the site's payouts page says 10,000."
   },
   "docs-reversals": {
-    "url": "https://docs.modempay.com/documentation/payouts/reversals.md",
+    "url": "https://docs.modempay.com/documentation/payouts/reversals",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "A completed Wave payout can be reversed within 3 days if Wave agrees; Afrimoney payouts cannot be reversed through the API."
   },
   "docs-refund": {
-    "url": "https://docs.modempay.com/documentation/payment-intents/refund.md",
+    "url": "https://docs.modempay.com/documentation/payment-intents/refund",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Refund of a completed payment within 48 hours, in full or in part."
   },
   "docs-balances": {
-    "url": "https://docs.modempay.com/documentation/core/balances.md",
+    "url": "https://docs.modempay.com/documentation/core/balances",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Available balance waiting to settle and payout balance holding settled money."
   },
   "cbg-fintech": {
@@ -102,9 +102,9 @@
     "note": "Transfers product page: states that money can be sent to Wave, Afrimoney, APS, QMoney or any Gambian bank through one API call."
   },
   "docs-payouts-bank": {
-    "url": "https://docs.modempay.com/documentation/payouts/bank.md",
+    "url": "https://docs.modempay.com/documentation/payouts/bank",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Bank payout documentation: GMD only, minimum 10; channel list loaded from the API, with a sample of four banks (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank); warns that bank channels may appear in the list before bank payouts are fully open."
   }
 }

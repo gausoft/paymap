@@ -6,8 +6,8 @@
     "percent": 1,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "Pay in through the national switch. The page lists this rail at 1% for pay in and pay out. The data file of the fee calculator applies no fixed fee to pay in, while the page places the convenience fees under Natswitch Pay In · Pay Out.",
-      "fr": "Encaissement par le switch national. La page liste ce rail à 1 % en encaissement et en versement. Le fichier de données de la calculette n'applique pas de frais fixes à l'encaissement, alors que la page place les frais « convenience » sous Natswitch Pay In · Pay Out."
+      "en": "Pay in through the national switch. The page lists this rail at 1% for pay in and pay out. The fee calculator of the page applies no fixed fee to pay in, while the page places the convenience fees under Natswitch Pay In · Pay Out.",
+      "fr": "Encaissement par le switch national. La page liste ce rail à 1 % en encaissement et en versement. La calculette de la page n'applique pas de frais fixes à l'encaissement, alors que la page place les frais « convenience » sous Natswitch Pay In · Pay Out."
     },
     "source": "site-pricing"
   },
@@ -18,10 +18,10 @@
     "percent": 1,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "The data file of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
-      "fr": "Le fichier de données de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
+      "en": "The fee calculator of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
+      "fr": "La calculette de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
     },
-    "source": "site-pricing-data"
+    "source": "site-pricing"
   },
   {
     "country": "MW",
@@ -30,10 +30,10 @@
     "percent": 1,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "The data file of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
-      "fr": "Le fichier de données de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
+      "en": "The fee calculator of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
+      "fr": "La calculette de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
     },
-    "source": "site-pricing-data"
+    "source": "site-pricing"
   },
   {
     "country": "MW",
@@ -94,8 +94,8 @@
     "vat_included": false,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "National switch payout to a bank account: 1% plus a fixed fee of MWK 700. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more.",
-      "fr": "Versement par le switch national vers un compte bancaire : 1 % plus des frais fixes de 700 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus."
+      "en": "National switch payout to a bank account: 1% plus a fixed fee of MWK 700. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The fee calculator of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more.",
+      "fr": "Versement par le switch national vers un compte bancaire : 1 % plus des frais fixes de 700 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. La calculette de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus."
     },
     "source": "site-pricing"
   },
@@ -108,8 +108,8 @@
     "vat_included": false,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
-      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
+      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The fee calculator of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
+      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. La calculette de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
     },
     "source": "site-pricing"
   },
@@ -122,8 +122,8 @@
     "vat_included": false,
     "plan": {"en": "National switch", "fr": "Switch national"},
     "note": {
-      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
-      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
+      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The fee calculator of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
+      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. La calculette de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
     },
     "source": "site-pricing"
   },
