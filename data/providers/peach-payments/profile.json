@@ -11,7 +11,7 @@
     },
     "official_sdks": {
       "value": ["iOS", "Android"],
-      "source": "docs-index",
+      "source": "docs-sdks",
       "note": {
         "en": "Mobile SDK V1, with release notes for both systems.",
         "fr": "SDK mobile V1, avec notes de version pour les deux systèmes."
@@ -73,7 +73,7 @@
     }
   },
   "operations": {
-    "recurring_payments": {"value": true, "source": "docs-index"},
+    "recurring_payments": {"value": true, "source": "docs-recurring"},
     "ecommerce_plugins": {
       "value": [
         "Gravity Forms",
