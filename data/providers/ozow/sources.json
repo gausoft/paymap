@@ -30,10 +30,94 @@
     "note": "Terms for merchants of PayShap, API integrations and crypto payments: account verification service and its fee."
   },
   "docs": {
-    "url": "https://hub.ozow.com/llms-full.txt",
+    "url": "https://hub.ozow.com/",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Full text of the public developer documentation: onboarding, environments, payment methods, settlements, float, refunds, payouts, recurring payments, plugins, webhook signature, bank API eligibility."
+    "observed_at": "2026-12-10",
+    "note": "Home page of the Ozow Hub documentation: get started, payment methods, plugins, APIs and API reference."
+  },
+  "docs-getting-started": {
+    "url": "https://hub.ozow.com/getting-started/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "How Ozow works: staging credentials are issued on request through the account manager or support, money-in integrations can go straight to production, and staging with a bank other than Ozow Demo Bank moves real funds."
+  },
+  "docs-pay-by-bank": {
+    "url": "https://hub.ozow.com/payment-methods/money-in/pay-by-bank/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Pay by Bank page: settlement once a day, at 15:00 on weekdays and 08:00 on Saturdays, none on Sundays and public holidays."
+  },
+  "docs-payshap-request": {
+    "url": "https://hub.ozow.com/payment-methods/money-in/payshap-request/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "PayShap Request page: settlement typically the next day, like Pay by Bank."
+  },
+  "docs-card": {
+    "url": "https://hub.ozow.com/payment-methods/money-in/card/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Card page: settlement typically once a week after the transaction is processed."
+  },
+  "docs-buy-now-pay-later": {
+    "url": "https://hub.ozow.com/payment-methods/money-in/buy-now-pay-later/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Buy Now, Pay Later page: the full transaction amount is settled weekly."
+  },
+  "docs-crypto": {
+    "url": "https://hub.ozow.com/payment-methods/money-in/crypto/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Crypto Payments page: settlement typically the next day, like Pay by Bank, but it can take up to 3 days."
+  },
+  "docs-checkout-choice": {
+    "url": "https://hub.ozow.com/integration-methods/apis/money-in/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Choosing a checkout experience: hosted checkout, standalone buttons, embedded iframe or modal (which need the Ozow SDK and jQuery) and server to server; no native iOS or Android SDK."
+  },
+  "docs-webhook-signature": {
+    "url": "https://hub.ozow.com/integration-methods/apis/money-in/verify-a-webhook/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Verify a webhook signature: One API webhooks are delivered through Svix and signed with HMAC-SHA256."
+  },
+  "docs-payout-to-bank": {
+    "url": "https://hub.ozow.com/payment-methods/money-out/payout-to-bank/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Payout to bank: approval of the use case, mandatory staging tests and sign-off, a funded float, a verification check on every payout; the float is separate from settlements and incoming payments can flow into it only by an arrangement Ozow approves."
+  },
+  "docs-recurring-payments": {
+    "url": "https://hub.ozow.com/payment-methods/recurring-payments/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Recurring payments: limited availability and by approval only, on one bank."
+  },
+  "docs-plugins": {
+    "url": "https://hub.ozow.com/integration-methods/plugins-and-platforms/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Plugins and platforms: Shopify, WooCommerce, Magento, OpenCart, PrestaShop, nopCommerce, Drupal, VirtueMart, WHMCS and a pay-now link for Xero invoices."
+  },
+  "docs-bank-api-compliance": {
+    "url": "https://hub.ozow.com/integration-methods/apis/money-in/bank-api-compliance/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Bank API onboarding and compliance for Capitec Pay, Absa Pay, Nedbank Direct EFT and PayShap Request: who cannot use the bank APIs, and who must be a South African entity."
+  },
+  "docs-refunds": {
+    "url": "https://hub.ozow.com/payment-methods/refunds/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Refunds: by default a transaction can be refunded up to 14 days after the original payment, extendable on request."
+  },
+  "docs-bulk-payouts": {
+    "url": "https://hub.ozow.com/integration-methods/no-code/bulk-payouts/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Bulk payouts: upload a batch of payouts from the Ozow Dashboard, with an approval step."
   },
   "status-page": {
     "url": "https://status.ozow.com",

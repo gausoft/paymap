@@ -12,10 +12,22 @@
     "note": "Sign-up page: a form, then an e-mail with access to the dashboard."
   },
   "docs-index": {
-    "url": "https://developer.peachpayments.com/llms.txt",
+    "url": "https://developer.peachpayments.com/",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Index of the developer documentation: products, recurring payments, payment extensions, mobile SDKs and webhooks."
+    "observed_at": "2026-12-10",
+    "note": "Home page of the Peach Payments documentation hub: products, payment methods, payment extensions, SDKs and webhooks."
+  },
+  "docs-sdks": {
+    "url": "https://developer.peachpayments.com/docs/oppwa-integrations-mobile-sdk",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Mobile SDK V1 page, with release notes for iOS and for Android."
+  },
+  "docs-recurring": {
+    "url": "https://developer.peachpayments.com/docs/dashboard-recurring",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Recurring payments page of the documentation."
   },
   "docs-methods": {
     "url": "https://developer.peachpayments.com/docs/pp-payment-methods",

@@ -3,7 +3,7 @@
     "public_docs": {"value": true, "source": "docs"},
     "webhook_signature": {
       "value": "hmac",
-      "source": "docs",
+      "source": "docs-webhooks",
       "note": {
         "en": "Every account is assigned a signing key; the signature header is described as present if configured.",
         "fr": "Chaque compte reçoit une clé de signature ; l'en-tête de signature est décrit comme présent s'il est configuré."
@@ -11,7 +11,7 @@
     },
     "official_sdks": {
       "value": ["JavaScript", "Python", "PHP"],
-      "source": "docs"
+      "source": "docs-sdks"
     },
     "public_pricing": {
       "value": true,
@@ -61,7 +61,7 @@
     }
   },
   "operations": {
-    "merchant_balance": {"value": true, "source": "docs"},
+    "merchant_balance": {"value": true, "source": "docs-payments"},
     "transaction_limits": {
       "value": [
         {
@@ -69,15 +69,15 @@
           "minimum": {"amount": 500, "currency": "TZS"}
         }
       ],
-      "source": "docs",
+      "source": "docs-error-handling",
       "note": {
-        "en": "The documentation says the maximum varies by account type.",
-        "fr": "La documentation dit que le maximum varie selon le type de compte."
+        "en": "The documentation says the minimum is 500 shillings for a payment and 5,000 shillings for a payout, and that the maximum varies by account type. The value above is the payment minimum.",
+        "fr": "La documentation dit que le minimum est de 500 shillings pour un paiement et de 5 000 shillings pour un versement, et que le maximum varie selon le type de compte. La valeur ci-dessus est le minimum d'un paiement."
       }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WHMCS"],
-      "source": "docs"
+      "source": "docs-plugins"
     },
     "payout_requirements": {
       "value": [
@@ -86,7 +86,7 @@
           "fr": "Un solde suffisant sur le compte Snippe pour couvrir le versement et ses frais"
         }
       ],
-      "source": "docs"
+      "source": "docs-disbursements"
     },
     "prohibited_activities": {
       "value": [

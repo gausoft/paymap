@@ -18,10 +18,10 @@
     "note": "Last updated 2026-10-16. Merchants are SaaS publishers. KYC depends on the account type, individual or business (ID, selfie, company documents where relevant). Section 5 bans sports betting; games of chance or money, casinos, lotteries and stakes; sale or resale of VPN services; sale or resale of IPTV services. It states the bans apply to every SasPay payment method, even where the activity is allowed in a country."
   },
   "docs-intro": {
-    "url": "https://docs.saspay.me/llms.txt",
+    "url": "https://docs.saspay.me/",
     "kind": "official_docs",
-    "observed_at": "2026-12-01",
-    "note": "Docs index: REST API, hosted checkout, direct payment, OTP confirmation, payouts to mobile money (server IP allowlist required), payment links, per-country wallet balances, webhooks, WooCommerce plugin. Read 2026-12-03 at https://docs.saspay.me/api-reference/transactions and the wallet pages: Each transaction lists gateway routing attempts by priority; the provider used is never returned to the merchant. The wallet pages describe a SasPay balance per country, credited by collections and used for payouts. The terms of 2026-10-16 say SasPay does not hold or manage funds, which licensed providers do."
+    "observed_at": "2026-12-10",
+    "note": "Documentation home page, in French: create an account, quick start, sandbox mode, payments, payment links, payouts to mobile money, balances by country, webhooks and the WooCommerce plugin. Read 2026-12-03 at https://docs.saspay.me/api-reference/transactions and the wallet pages: Each transaction lists gateway routing attempts by priority; the provider used is never returned to the merchant. The wallet pages describe a SasPay balance per country, credited by collections and used for payouts. The terms of 2026-10-16 say SasPay does not hold or manage funds, which licensed providers do."
   },
   "docs-account": {
     "url": "https://docs.saspay.me/account-setup",

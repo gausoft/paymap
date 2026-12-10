@@ -24,10 +24,46 @@
     "note": "Verification requirements by business type, review delay, and the one-time access fee for full developer API access."
   },
   "docs": {
-    "url": "https://docs.snippe.sh/llms-full.txt",
+    "url": "https://docs.snippe.sh/docs/2026-01-25",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Full text of the public developer documentation, API version 2026-01-25: currency, networks, payouts, webhooks, SDKs, plugins."
+    "observed_at": "2026-12-10",
+    "note": "Overview page of the documentation, API version 2026-01-25: what Snippe is and how to start with the API."
+  },
+  "docs-payments": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/payments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Payments overview: payment types, statuses and endpoints, supported currency (Tanzanian shilling only) and the balance endpoint."
+  },
+  "docs-disbursements": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/disbursements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Disbursements overview: payout channels (mobile money and bank transfer), payout flow, and the payout amount plus fees deducted from the available balance."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Webhooks: event types, HMAC-SHA256 signature header (if configured), a signing key assigned to every account."
+  },
+  "docs-sdks": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/sdks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "SDKs: official client libraries for JavaScript, Python and PHP."
+  },
+  "docs-plugins": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Plugins: payment gateways for WordPress / WooCommerce and WHMCS, Tanzanian shilling only."
+  },
+  "docs-error-handling": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/error-handling",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Error handling: validation rules for amounts, with the minimum per payment and per payout and a maximum that varies by account type."
   },
   "status-page": {
     "url": "https://snippe-status.instatus.com/",

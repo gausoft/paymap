@@ -60,10 +60,10 @@
     ],
     "currencies": ["MWK"],
     "note": {
-      "en": "Unique account details are generated for each payment. The documentation says bank transfer is supported for MWK only. The limits article gives MK500,000,000 per transaction.",
-      "fr": "Des coordonnées de compte uniques sont générées pour chaque paiement. La documentation dit que le virement bancaire n'est pris en charge qu'en MWK. L'article sur les limites donne 500 000 000 MK par transaction."
+      "en": "Unique account details are generated for each payment. The limits article gives MK500,000,000 per transaction.",
+      "fr": "Des coordonnées de compte uniques sont générées pour chaque paiement. L'article sur les limites donne 500 000 000 MK par transaction."
     },
-    "source": "docs-bank-transfer"
+    "source": "help-methods"
   },
   {
     "country": "MW",
@@ -75,9 +75,9 @@
     ],
     "currencies": ["MWK"],
     "note": {
-      "en": "Transfers go to Airtel Money, TNM Mpamba and all Malawian banks, one by one or in bulk, from the PayChangu balance. The page names no currency; the kwacha is taken from the fee pages, which give amounts in kwacha.",
-      "fr": "Les transferts vont vers Airtel Money, TNM Mpamba et toutes les banques malawiennes, un par un ou en lot, depuis le solde PayChangu. La page ne nomme aucune devise ; le kwacha vient des pages de tarifs, qui donnent des montants en kwacha."
+      "en": "Transfers go to Airtel Money, TNM Mpamba and any local bank in Malawi, from the PayChangu main balance. The page names no currency; the kwacha is taken from its fee amounts, which are in kwacha.",
+      "fr": "Les transferts vont vers Airtel Money, TNM Mpamba et toute banque locale du Malawi, depuis le solde principal PayChangu. La page ne nomme aucune devise ; le kwacha vient de ses montants de frais, qui sont en kwacha."
     },
-    "source": "docs-payouts"
+    "source": "help-payout-fees"
   }
 ]

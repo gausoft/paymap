@@ -78,33 +78,39 @@
     "note": "Help centre home page, which links to the Yoco status page."
   },
   "docs-index": {
-    "url": "https://developer.yoco.com/llms.txt",
+    "url": "https://developer.yoco.com/",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
-    "note": "Index of the developer documentation: Checkout API, REST API with OAuth 2.0, webhooks, refunds, plugins, payment SDKs for iOS and Android, and an MCP server."
+    "observed_at": "2026-12-10",
+    "note": "Home page of the Yoco Developer Hub: documentation, API reference, SDKs, plugins and an MCP server."
+  },
+  "docs-refunds": {
+    "url": "https://developer.yoco.com/guides/online-payments/refunding-a-payment",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Refunding a payment: the Checkout API can refund any successfully processed payment, when the checkout was created with live keys."
   },
   "docs-testing": {
-    "url": "https://developer.yoco.com/docs/checkout-api/testing.md",
+    "url": "https://developer.yoco.com/docs/checkout-api/testing",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Checkout API testing: test keys are available immediately in the Yoco app, live keys stay locked until a domain is verified, and payments under 2.00 ZAR are not accepted."
   },
   "docs-webhooks": {
-    "url": "https://developer.yoco.com/docs/api/webhooks/verifying-events.md",
+    "url": "https://developer.yoco.com/docs/api/webhooks/verifying-events",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Webhook events carry a signature and a timestamp in the request headers; the examples check an HMAC SHA-256 signature."
   },
   "docs-plugins": {
-    "url": "https://developer.yoco.com/plugins.md",
+    "url": "https://developer.yoco.com/plugins",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Plugins for WooCommerce, Wix and Shopify."
   },
   "docs-sdks": {
-    "url": "https://developer.yoco.com/sdks.md",
+    "url": "https://developer.yoco.com/sdks",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Payment SDKs for native iOS and Android apps; access is limited to approved partners."
   },
   "legal-main-terms": {
