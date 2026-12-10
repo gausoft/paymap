@@ -8,8 +8,11 @@
     },
     "fixed": {"amount": 0, "currency": "KES"},
     "payer": "merchant",
-    "plan": "Buy Goods till",
-    "note": "No charge to the customer, except for payments at fuel stations.",
+    "plan": {"en": "Buy Goods till", "fr": "Caisse Buy Goods (Till)"},
+    "note": {
+      "en": "No charge to the customer, except for payments at fuel stations.",
+      "fr": "Aucun frais pour le client, sauf pour les paiements en station-service."
+    },
     "source": "business-till"
   },
   {
@@ -22,8 +25,11 @@
     "percent": 0.55,
     "cap": {"amount": 200, "currency": "KES"},
     "payer": "merchant",
-    "plan": "Buy Goods till",
-    "note": "The page gives 0.55% as the maximum rate. No charge to the customer, except for payments at fuel stations.",
+    "plan": {"en": "Buy Goods till", "fr": "Caisse Buy Goods (Till)"},
+    "note": {
+      "en": "The page gives 0.55% as the maximum rate. No charge to the customer, except for payments at fuel stations.",
+      "fr": "La page présente 0,55 % comme taux maximum. Aucun frais pour le client, sauf pour les paiements en station-service."
+    },
     "source": "business-till"
   },
   {
@@ -36,8 +42,11 @@
     },
     "fixed": {"amount": 0, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -50,8 +59,11 @@
     },
     "fixed": {"amount": 5, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -64,8 +76,11 @@
     },
     "fixed": {"amount": 10, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -78,8 +93,11 @@
     },
     "fixed": {"amount": 15, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -92,8 +110,11 @@
     },
     "fixed": {"amount": 20, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -106,8 +127,11 @@
     },
     "fixed": {"amount": 25, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -120,8 +144,11 @@
     },
     "fixed": {"amount": 34, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -134,8 +161,11 @@
     },
     "fixed": {"amount": 42, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -148,8 +178,11 @@
     },
     "fixed": {"amount": 48, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -162,8 +195,11 @@
     },
     "fixed": {"amount": 57, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -176,8 +212,11 @@
     },
     "fixed": {"amount": 62, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -190,8 +229,11 @@
     },
     "fixed": {"amount": 67, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -204,8 +246,11 @@
     },
     "fixed": {"amount": 72, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -218,8 +263,11 @@
     },
     "fixed": {"amount": 83, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -232,8 +280,11 @@
     },
     "fixed": {"amount": 99, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -246,8 +297,11 @@
     },
     "fixed": {"amount": 103, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -260,8 +314,11 @@
     },
     "fixed": {"amount": 108, "currency": "KES"},
     "payer": "configurable",
-    "plan": "PayBill",
-    "note": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+    "plan": {"en": "PayBill", "fr": "PayBill"},
+    "note": {
+      "en": "Total charge per payment. The business chooses who bears it: split between customer and business, the customer alone, or the business alone.",
+      "fr": "Frais total par paiement. L’entreprise choisit qui le paie : partagé entre le client et l’entreprise, le client seul, ou l’entreprise seule."
+    },
     "source": "paybill-tariff"
   },
   {
@@ -274,7 +331,10 @@
     },
     "fixed": {"amount": 0, "currency": "KES"},
     "payer": "merchant",
-    "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+    "note": {
+      "en": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+      "fr": "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher."
+    },
     "source": "b2c-tariff"
   },
   {
@@ -287,7 +347,10 @@
     },
     "fixed": {"amount": 5, "currency": "KES"},
     "payer": "merchant",
-    "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+    "note": {
+      "en": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+      "fr": "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher."
+    },
     "source": "b2c-tariff"
   },
   {
@@ -300,7 +363,10 @@
     },
     "fixed": {"amount": 9, "currency": "KES"},
     "payer": "merchant",
-    "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+    "note": {
+      "en": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+      "fr": "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher."
+    },
     "source": "b2c-tariff"
   },
   {
@@ -313,7 +379,10 @@
     },
     "fixed": {"amount": 11, "currency": "KES"},
     "payer": "merchant",
-    "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+    "note": {
+      "en": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+      "fr": "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher."
+    },
     "source": "b2c-tariff"
   },
   {
@@ -326,7 +395,10 @@
     },
     "fixed": {"amount": 13, "currency": "KES"},
     "payer": "merchant",
-    "note": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+    "note": {
+      "en": "Payment to a registered M-Pesa user. A second tariff, where the business also pays the customer's cash withdrawal charge, costs more.",
+      "fr": "Versement à un utilisateur M-Pesa inscrit. Un second barème, où l’entreprise paie aussi les frais de retrait d’espèces du client, coûte plus cher."
+    },
     "source": "b2c-tariff"
   }
 ]

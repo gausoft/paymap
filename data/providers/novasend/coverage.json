@@ -46,7 +46,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments are collection only.",
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
     "source": "pricing-ci"
   },
   {
@@ -57,7 +60,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments are collection only.",
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
     "source": "pricing-cm"
   },
   {
@@ -68,7 +74,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["CDF", "USD"],
-    "note": "Card payments are collection only.",
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
     "source": "pricing-rdc"
   }
 ]

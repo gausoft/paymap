@@ -15,7 +15,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -31,7 +34,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -47,7 +53,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -63,7 +72,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -79,7 +91,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -95,7 +110,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -111,7 +129,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   },
   {
@@ -127,7 +148,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF", "EUR", "USD"],
-    "note": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
     "source": "payment-methods"
   }
 ]

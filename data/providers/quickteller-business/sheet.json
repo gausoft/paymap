@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://business.quickteller.com",
   "headquarters": {"value": "NG", "source": "interswitch-privacy"},
-  "summary": "Payment platform of Interswitch for businesses in Nigeria. Collects cards, bank transfer, USSD, QR and wallets through a hosted checkout, payment links, invoices and an API. Rates are published for Nigeria."
+  "summary": {
+    "en": "Payment platform of Interswitch for businesses in Nigeria. Collects cards, bank transfer, USSD, QR and wallets through a hosted checkout, payment links, invoices and an API. Rates are published for Nigeria.",
+    "fr": "Plateforme de paiement d'Interswitch pour les entreprises au Nigeria. Encaisse les cartes, le virement bancaire, l'USSD, le QR et les portefeuilles par une page de paiement hébergée, des liens de paiement, des factures et une API. Les tarifs sont publiés pour le Nigeria."
+  }
 }

@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://tranzak.net",
   "headquarters": {"value": "CM", "source": "site-faq"},
-  "summary": "Payment company based in Cameroon. Collects mobile money and card payments and pays out to mobile money and bank accounts, with an API and a business portal. Rates are published."
+  "summary": {
+    "en": "Payment company based in Cameroon. Collects mobile money and card payments and pays out to mobile money and bank accounts, with an API and a business portal. Rates are published.",
+    "fr": "Société de paiement basée au Cameroun. Encaisse le mobile money et les cartes, et verse vers des comptes mobile money et bancaires, avec une API et un portail professionnel. Les tarifs sont publiés."
+  }
 }

@@ -3,31 +3,49 @@
     "public_docs": {
       "value": false,
       "source": "tg-business",
-      "note": "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error."
+      "note": {
+        "en": "No developer documentation is linked from the Yas sites of Togo, Senegal or Tanzania; yas.tg/developers and yas.sn/developers returned a 404 error.",
+        "fr": "Aucune documentation développeur n’est liée depuis les sites Yas du Togo, du Sénégal ou de Tanzanie ; yas.tg/developers et yas.sn/developers renvoient une erreur 404."
+      }
     }
   },
   "onboarding": {
     "signup": {
       "value": "on_request",
       "source": "tg-business",
-      "note": "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/."
+      "note": {
+        "en": "Contact form in Togo and Senegal. In Tanzania, corporate collection and disbursement accounts are requested by email, as stated at https://mixx.co.tz/corporate/collection-services/.",
+        "fr": "Formulaire de contact au Togo et au Sénégal. En Tanzanie, les comptes entreprise d’encaissement et de paiement se demandent par e-mail, comme l’indique https://mixx.co.tz/corporate/collection-services/."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["TZ"],
       "source": "tz-lipa",
-      "note": "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal."
+      "note": {
+        "en": "In Tanzania only: a registered Yas customer with a national ID can become a merchant. Not stated for Togo and Senegal.",
+        "fr": "En Tanzanie seulement : un client Yas enregistré, muni de sa carte d’identité nationale, peut devenir marchand. Non précisé pour le Togo et le Sénégal."
+      }
     },
     "documents": {
       "value": [
-        "Registered Yas phone number",
-        "Business licence",
-        "Tax identification number (TIN) certificate",
-        "Certificate of incorporation",
-        "Letter of introduction for a representative"
+        {"en": "Registered Yas phone number", "fr": "Numéro Yas enregistré"},
+        {"en": "Business licence", "fr": "Licence commerciale"},
+        {
+          "en": "Tax identification number (TIN) certificate",
+          "fr": "Certificat d’identification fiscale (TIN)"
+        },
+        {"en": "Certificate of incorporation", "fr": "Certificat d’immatriculation"},
+        {
+          "en": "Letter of introduction for a representative",
+          "fr": "Lettre d’introduction pour un représentant"
+        }
       ],
       "source": "tz-lipa-terms",
-      "note": "Tanzania, for companies. Not published for Togo and Senegal."
+      "note": {
+        "en": "Tanzania, for companies. Not published for Togo and Senegal.",
+        "fr": "Tanzanie, pour les sociétés. Non publié pour le Togo et le Sénégal."
+      }
     }
   }
 }

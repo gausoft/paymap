@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://www.kashier.io",
   "headquarters": {"value": "EG", "source": "site-pricing"},
-  "summary": "Payment gateway for businesses in Egypt. Collects cards, wallets and installments through a hosted checkout, payment links and an API, and sends payouts."
+  "summary": {
+    "en": "Payment gateway for businesses in Egypt. Collects cards, wallets and installments through a hosted checkout, payment links and an API, and sends payouts.",
+    "fr": "Passerelle de paiement pour les entreprises en Égypte. Encaisse cartes, portefeuilles et paiements échelonnés par page de paiement hébergée, liens de paiement et API, et effectue des versements."
+  }
 }

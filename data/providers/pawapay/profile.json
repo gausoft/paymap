@@ -5,12 +5,18 @@
     "webhook_signature": {
       "value": "asymmetric",
       "source": "docs-signatures",
-      "note": "Signing of callbacks is optional, based on RFC 9421."
+      "note": {
+        "en": "Signing of callbacks is optional, based on RFC 9421.",
+        "fr": "La signature des rappels est facultative, fondée sur la norme RFC 9421."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "docs",
-      "note": "No official SDK is cited by the documentation or published by the company on GitHub. The npm, PyPI and Packagist packages named pawapay belong to third parties."
+      "note": {
+        "en": "No official SDK is cited by the documentation or published by the company on GitHub. The npm, PyPI and Packagist packages named pawapay belong to third parties.",
+        "fr": "Aucun SDK officiel n’est cité par la documentation ni publié par la société sur GitHub. Les paquets npm, PyPI et Packagist nommés pawapay appartiennent à des tiers."
+      }
     },
     "public_pricing": {"value": true, "source": "fees"},
     "status_page": {"value": "https://status.pawapay.io/", "source": "status"},
@@ -21,27 +27,44 @@
     "individuals_allowed": {
       "value": false,
       "source": "terms",
-      "note": "Only legal persons can apply, including sole proprietors, partnerships and non-profit organisations."
+      "note": {
+        "en": "Only legal persons can apply, including sole proprietors, partnerships and non-profit organisations.",
+        "fr": "Seules les personnes morales peuvent faire une demande, y compris les entrepreneurs individuels, les sociétés de personnes et les organisations à but non lucratif."
+      }
     },
     "days": {
       "value": {"min": 1, "max": 1},
       "source": "contact-sales",
-      "note": "Review of the business verification (KYB) within one business day. The documents asked are not published."
+      "note": {
+        "en": "Review of the business verification (KYB) within one business day. The documents asked are not published.",
+        "fr": "Examen de la vérification d’entreprise (KYB) sous un jour ouvré. Les documents demandés ne sont pas publiés."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "terms",
-      "note": "The terms say funds are held in the PawaPay wallet, then settled to the merchant, with one wallet per country. In the five orchestration countries funds settle directly to the merchant."
+      "note": {
+        "en": "The terms say funds are held in the PawaPay wallet, then settled to the merchant, with one wallet per country. In the five orchestration countries funds settle directly to the merchant.",
+        "fr": "Les conditions disent que les fonds sont conservés dans le portefeuille PawaPay puis réglés au marchand, avec un portefeuille par pays. Dans les cinq pays d’orchestration, les fonds sont réglés directement au marchand."
+      }
     },
     "ecommerce_plugins": {
       "value": [],
       "source": "docs",
-      "note": "No e-commerce plugin is published."
+      "note": {
+        "en": "No e-commerce plugin is published.",
+        "fr": "Aucune extension e-commerce n’est publiée."
+      }
     },
     "payout_requirements": {
-      "value": ["Funds loaded in the PawaPay wallet before sending payouts"],
+      "value": [
+        {
+          "en": "Funds loaded in the PawaPay wallet before sending payouts",
+          "fr": "Fonds chargés dans le portefeuille PawaPay avant d’envoyer des versements"
+        }
+      ],
       "source": "docs-payouts"
     }
   },

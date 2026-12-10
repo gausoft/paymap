@@ -3,12 +3,18 @@
     "public_docs": {
       "value": true,
       "source": "docs",
-      "note": "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access."
+      "note": {
+        "en": "The docs describe a sandbox with test numbers, and warn that its transactions may involve real money. They do not say who can get access.",
+        "fr": "La documentation décrit un bac à sable avec des numéros de test et prévient que ses transactions peuvent engager de l’argent réel. Elle ne dit pas qui peut y accéder."
+      }
     },
     "public_pricing": {
       "value": false,
       "source": "pricing",
-      "note": "No rate table. Another page gives rates from 1%, without country or operator."
+      "note": {
+        "en": "No rate table. Another page gives rates from 1%, without country or operator.",
+        "fr": "Aucune grille de taux. Une autre page donne des taux à partir de 1 %, sans pays ni opérateur."
+      }
     },
     "docs_url": "https://docs.afribapay.com/"
   },
@@ -16,7 +22,10 @@
     "signup": {
       "value": "on_request",
       "source": "home",
-      "note": "The start button of the home page leads to the contact page."
+      "note": {
+        "en": "The start button of the home page leads to the contact page.",
+        "fr": "Le bouton pour commencer de la page d’accueil mène à la page de contact."
+      }
     }
   },
   "capabilities": [

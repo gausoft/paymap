@@ -5,7 +5,10 @@
     "min": 48,
     "max": 48,
     "unit": "hours",
-    "note": "The terms say the last transactions of the merchant are kept in the hold balance for 48 hours for security and interbank processing, without naming a plan. They add that, on packages with unlimited payouts, one payout per day can be made. The pricing page gives 72, 48 or 24 hours depending on the plan.",
+    "note": {
+      "en": "The terms say the last transactions of the merchant are kept in the hold balance for 48 hours for security and interbank processing, without naming a plan. They add that, on packages with unlimited payouts, one payout per day can be made. The pricing page gives 72, 48 or 24 hours depending on the plan.",
+      "fr": "Les conditions disent que les dernières transactions du marchand sont gardées dans le solde retenu pendant 48 heures pour des raisons de sécurité et de traitement interbancaire, sans nommer de forfait. Elles ajoutent que, pour les forfaits à versements illimités, un versement par jour peut être fait. La page des tarifs donne 72, 48 ou 24 heures selon le forfait."
+    },
     "source": "site-terms"
   },
   {
@@ -14,7 +17,10 @@
     "min": 72,
     "max": 72,
     "unit": "hours",
-    "note": "Comfort plan. The pricing page reads \"Balance held for 72h\"; the terms give 48 hours for every plan.",
+    "note": {
+      "en": "Comfort plan. The pricing page reads \"Balance held for 72h\"; the terms give 48 hours for every plan.",
+      "fr": "Forfait Comfort. La page des tarifs indique « Balance held for 72h » ; les conditions donnent 48 heures pour tous les forfaits."
+    },
     "source": "site-pricing"
   },
   {
@@ -23,7 +29,10 @@
     "min": 48,
     "max": 48,
     "unit": "hours",
-    "note": "Supreme plan. The pricing page reads \"Balance held for 48h\".",
+    "note": {
+      "en": "Supreme plan. The pricing page reads \"Balance held for 48h\".",
+      "fr": "Forfait Supreme. La page des tarifs indique « Balance held for 48h »."
+    },
     "source": "site-pricing"
   },
   {
@@ -32,7 +41,10 @@
     "min": 24,
     "max": 24,
     "unit": "hours",
-    "note": "Elite plan. The pricing page reads \"Balance held for 24h\"; the terms give 48 hours for every plan.",
+    "note": {
+      "en": "Elite plan. The pricing page reads \"Balance held for 24h\"; the terms give 48 hours for every plan.",
+      "fr": "Forfait Elite. La page des tarifs indique « Balance held for 24h » ; les conditions donnent 48 heures pour tous les forfaits."
+    },
     "source": "site-pricing"
   }
 ]

@@ -1,0 +1,79 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.5,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "payer": "configurable",
+    "note": {
+      "en": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate. Settlement delay differs between pages (observed 2026-11-28): the pricing page FAQ says the next day for local payments; the help article https://flutterwave.com/ci/support/payments/settlement-in-different-currencies says 1 to 5 business days.",
+      "fr": "Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Le délai de règlement diffère selon les pages (observé le 2026-11-28) : la FAQ de la page des tarifs indique le lendemain pour les paiements locaux ; l’article d’aide https://flutterwave.com/ci/support/payments/settlement-in-different-currencies indique 1 à 5 jours ouvrables."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "note": {
+      "en": "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.",
+      "fr": "Portefeuilles et mobile money. Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux."
+    },
+    "source": "pricing-ci",
+    "payer": "configurable"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "payer": "configurable",
+    "note": {
+      "en": "Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.",
+      "fr": "Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 1500, "currency": "XOF"},
+    "vat_included": false,
+    "note": {
+      "en": "Transfers from XOF 1 to XOF 49.9 million. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
+      "fr": "Transferts de 1 à 49,9 millions de XOF. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un virement bancaire, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : 1 jour ouvré."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 4000, "currency": "XOF"},
+    "vat_included": false,
+    "note": {
+      "en": "Transfers from XOF 50 million and above. Prices exclude VAT and local taxes; the page gives no rate. Bank transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): 1 working day.",
+      "fr": "Transferts à partir de 50 millions de XOF. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un virement bancaire, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : 1 jour ouvré."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "source": "pricing-ci",
+    "note": {
+      "en": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant.",
+      "fr": "Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un transfert mobile money, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : instantané."
+    }
+  }
+]

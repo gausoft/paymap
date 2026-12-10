@@ -6,7 +6,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.",
+    "note": {
+      "en": "Real-time settlement: funds reach the bank immediately after a withdrawal request. The page names no eligible bank.",
+      "fr": "Reversement en temps réel : les fonds arrivent à la banque dès la demande de retrait. La page ne nomme aucune banque éligible."
+    },
     "source": "business-hub-faq"
   }
 ]

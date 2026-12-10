@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-activation",
-      "note": "Creating an account gives immediate access to test mode."
+      "note": {
+        "en": "Creating an account gives immediate access to test mode.",
+        "fr": "La création d’un compte donne accès immédiatement au mode test."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "Android", "Flutter", "React Native", "Swift (iOS)"],
       "source": "docs-intro",
-      "note": "The docs also list server-side admin SDKs for PHP, Python and Node.js at https://docs.kkiapay.me/v1/plugin-et-sdk/admin-sdks-server-side."
+      "note": {
+        "en": "The docs also list server-side admin SDKs for PHP, Python and Node.js at https://docs.kkiapay.me/v1/plugin-et-sdk/admin-sdks-server-side.",
+        "fr": "La documentation liste aussi des SDK d’administration côté serveur pour PHP, Python et Node.js : https://docs.kkiapay.me/v1/plugin-et-sdk/admin-sdks-server-side."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "docs_url": "https://docs.kkiapay.me/v1"
@@ -19,16 +25,22 @@
       "value": true,
       "countries": ["BJ"],
       "source": "docs-activation",
-      "note": "The docs describe an individual consultant account in Benin with an IFU tax number. The FAQ says a registered business is required."
+      "note": {
+        "en": "The docs describe an individual consultant account in Benin with an IFU tax number. The FAQ says a registered business is required.",
+        "fr": "La documentation décrit un compte de consultant individuel au Bénin, avec un numéro fiscal IFU. La FAQ indique qu’une entreprise immatriculée est requise."
+      }
     },
     "documents": {
       "value": [
-        "RCCM number and a copy",
-        "IFU tax number and a copy",
-        "Identity document of the manager"
+        {"en": "RCCM number and a copy", "fr": "Numéro RCCM et une copie"},
+        {"en": "IFU tax number and a copy", "fr": "Numéro fiscal IFU et une copie"},
+        {"en": "Identity document of the manager", "fr": "Pièce d’identité du dirigeant"}
       ],
       "source": "docs-activation",
-      "note": "Companies registered in Benin. Scanned documents only."
+      "note": {
+        "en": "Companies registered in Benin. Scanned documents only.",
+        "fr": "Entreprises immatriculées au Bénin. Documents scannés uniquement."
+      }
     }
   },
   "capabilities": [

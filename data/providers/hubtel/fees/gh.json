@@ -1,0 +1,1143 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 2000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "fixed": {"amount": 20, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 2000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'G-money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « G-money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'G-money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « G-money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'G-money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « G-money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'G-money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « G-money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'G-money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « G-money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed under 'Receive money (consumer pays)', by amount band: the page says Hubtel adds a flat fee, or the percentage, to the amount it requests from the paying customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (consumer pays) », par tranche de montant : la page dit que Hubtel ajoute un forfait, ou le pourcentage, au montant qu'elle demande au client qui paie. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (consumer pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (consumer pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 20, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (consumer pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (consumer pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.25, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 20.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (consumer pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (consumer pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 100, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (consumer pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (consumer pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 100.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (consumer pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (consumer pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed as 'Card-not-present' under 'Receive money (consumer pays)', one rate for every amount: the page says Hubtel adds the percentage to the amount it requests from the paying customer.",
+      "fr": "Listé comme « Card-not-present » sous « Receive money (consumer pays) », un seul taux pour tous les montants : la page dit que Hubtel ajoute le pourcentage au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed as 'Card-not-present' under 'Receive money (consumer pays)', one rate for every amount: the page says Hubtel adds the percentage to the amount it requests from the paying customer.",
+      "fr": "Listé comme « Card-not-present » sous « Receive money (consumer pays) », un seul taux pour tous les montants : la page dit que Hubtel ajoute le pourcentage au montant qu'elle demande au client qui paie."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "customer",
+    "note": {
+      "en": "Listed as 'BankPay' under 'Receive money (consumer pays)', one rate for every amount. The page does not describe BankPay; it is entered as bank transfer, a match the page does not state.",
+      "fr": "Listé comme « BankPay » sous « Receive money (consumer pays) », un seul taux pour tous les montants. La page ne décrit pas BankPay ; il est saisi comme virement bancaire, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Receive money (business pays)', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Receive money (business pays) », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer.",
+      "fr": "Listé sous « Receive money (business pays) », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer.",
+      "fr": "Listé sous « Receive money (business pays) », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 20, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.25, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 20.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 100, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 100.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 0.75,
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 2000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 0.65,
+    "band": {
+      "from": {"amount": 2000.01, "currency": "GHS"},
+      "to": {"amount": 5000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 0.55,
+    "band": {
+      "from": {"amount": 5000.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Listed as 'Card Present (Visa)' under 'Receive money (business pays)', by amount band; Mastercard is not listed for card present. Card present is read as an in-person payment, a match the page does not state.",
+      "fr": "Listé comme « Card Present (Visa) » sous « Receive money (business pays) », par tranche de montant ; Mastercard n'est pas listé pour la carte présente. La carte présente est lue comme un paiement en personne, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', as 'Card-not-present', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer.",
+      "fr": "Listé sous « Receive money (business pays) », comme « Card-not-present », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', as 'Card-not-present', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer.",
+      "fr": "Listé sous « Receive money (business pays) », comme « Card-not-present », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "wallet", "brand": "g-money"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer. The page lists 'G-Money' without saying who operates it.",
+      "fr": "Listé sous « Receive money (business pays) », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client. La page liste « G-Money » sans dire qui l'exploite."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1.95,
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 100000, "currency": "GHS"}
+    },
+    "payer": "merchant",
+    "note": {
+      "en": "Listed under 'Receive money (business pays)', one rate for every amount: the page says the fee is taken from the business, which can also pass it on to the customer. The page lists 'GHQR', entered as QR.",
+      "fr": "Listé sous « Receive money (business pays) », un seul taux pour tous les montants : la page dit que le frais est pris sur l'entreprise, qui peut aussi le répercuter sur le client. La page liste « GHQR », saisi comme QR."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 500, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 500.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 30000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "The page names the network 'MTN Mobile Money', shown under the MTN MoMo brand. Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "La page nomme le réseau « MTN Mobile Money », affiché sous la marque MTN MoMo. Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 500, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 500.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 17.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 30000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 500, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 500.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 30000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 0.01, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 0.01, "currency": "GHS"},
+      "to": {"amount": 1, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 0.1, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1.01, "currency": "GHS"},
+      "to": {"amount": 10, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 0.5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 10.01, "currency": "GHS"},
+      "to": {"amount": 50, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "percent": 1,
+    "band": {
+      "from": {"amount": 50.01, "currency": "GHS"},
+      "to": {"amount": 500, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 5, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 500.01, "currency": "GHS"},
+      "to": {"amount": 1000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "band": {
+      "from": {"amount": 1000.01, "currency": "GHS"},
+      "to": {"amount": 30000, "currency": "GHS"}
+    },
+    "note": {
+      "en": "Listed under 'Send money fees', by amount band, as a flat amount ('Fixed') or a percentage ('Variable'). The page says a flat fee is subtracted from the amount before it is sent. The column is 'Send to Bank'; the developer documentation names the GhIPSS network for bank payouts.",
+      "fr": "Listé sous « Send money fees », par tranche de montant, en forfait (« Fixed ») ou en pourcentage (« Variable »). La page dit qu'un forfait est déduit du montant avant l'envoi. La colonne est « Send to Bank » ; la documentation développeur nomme le réseau GhIPSS pour les versements bancaires."
+    },
+    "source": "site-fees"
+  }
+]

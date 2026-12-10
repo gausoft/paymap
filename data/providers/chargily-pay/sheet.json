@@ -10,5 +10,8 @@
     "source": "site-about",
     "note": "The page says the company is founded and operating in Algeria; it gives no address."
   },
-  "summary": "Online payment gateway for merchants in Algeria. Checkout, payment links and QR code, with CIB and Edahabia cards, in Algerian dinar. Four plans from 0% to 4.5%, with a minimum and a maximum per transaction."
+  "summary": {
+    "en": "Online payment gateway for merchants in Algeria. Checkout, payment links and QR code, with CIB and Edahabia cards, in Algerian dinar. Four plans from 0% to 4.5%, with a minimum and a maximum per transaction.",
+    "fr": "Passerelle de paiement en ligne pour les marchands en Algérie. Paiement en ligne, liens de paiement et code QR, avec les cartes CIB et Edahabia, en dinar algérien. Quatre forfaits de 0 % à 4,5 %, avec un minimum et un maximum par transaction."
+  }
 }

@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["KES"],
-    "note": "The terms say that, unless explicitly stated otherwise and operating under a specific licence from the Central Bank of Kenya, Pay Hero is not a bank, a deposit-taking microfinance institution or a licensed financial institution, and that payments are routed through licensed payment service providers, telecom operators and financial institutions. No licence number is published on the pages read. The central bank's list of authorised payment service providers could not be read on 2026-12-09: the site's firewall refused the automated request. No country other than Kenya is named on the pages read. The terms state no currency; the pricing page states fees in Kenyan shillings.",
+    "note": {
+      "en": "The terms say that, unless explicitly stated otherwise and operating under a specific licence from the Central Bank of Kenya, Pay Hero is not a bank, a deposit-taking microfinance institution or a licensed financial institution, and that payments are routed through licensed payment service providers, telecom operators and financial institutions. No licence number is published on the pages read. The central bank's list of authorised payment service providers could not be read on 2026-12-09: the site's firewall refused the automated request. No country other than Kenya is named on the pages read. The terms state no currency; the pricing page states fees in Kenyan shillings.",
+      "fr": "Les conditions disent que, sauf mention contraire et agrément spécifique de la Banque centrale du Kenya, Pay Hero n'est ni une banque, ni une institution de microfinance recevant des dépôts, ni une institution financière agréée, et que les paiements passent par des prestataires de paiement agréés, des opérateurs télécoms et des institutions financières. Aucun numéro d'agrément n'est publié sur les pages lues. La liste des prestataires de paiement autorisés de la Banque centrale n'a pas pu être lue le 09/12/2026 : le pare-feu du site a refusé la requête automatisée. Aucun pays autre que le Kenya n'est nommé sur les pages lues. Les conditions n'indiquent aucune devise ; la page des tarifs indique les frais en shillings kényans."
+    },
     "source": "site-terms"
   },
   {
@@ -14,7 +17,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
-    "note": "The request names a payment channel registered by the merchant, and the only provider value documented is m-pesa. Payments are queued, then confirmed by a callback or a status request. This page states no currency; the pricing page states fees in Kenyan shillings.",
+    "note": {
+      "en": "The request names a payment channel registered by the merchant, and the only provider value documented is m-pesa. Payments are queued, then confirmed by a callback or a status request. This page states no currency; the pricing page states fees in Kenyan shillings.",
+      "fr": "La requête désigne un canal de paiement enregistré par le marchand, et la seule valeur de prestataire documentée est m-pesa. Les paiements sont mis en file, puis confirmés par un rappel ou une demande de statut. Cette page n'indique aucune devise ; la page des tarifs indique les frais en shillings kényans."
+    },
     "source": "docs-stk-push"
   },
   {
@@ -24,7 +30,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["KES"],
-    "note": "The home page lists Airtel Money with M-Pesa, banks, paybills, tills and cards as channels. The API documentation names only m-pesa as a provider value and the pricing page names no network, so how Airtel Money is collected is not described. The home page also lists cards and says payouts to mobile money or bank accounts are sent where supported; no card network, mobile money operator or bank is named, so none is listed here. The home page states no currency; the pricing page states fees in Kenyan shillings.",
+    "note": {
+      "en": "The home page lists Airtel Money with M-Pesa, banks, paybills, tills and cards as channels. The API documentation names only m-pesa as a provider value and the pricing page names no network, so how Airtel Money is collected is not described. The home page also lists cards and says payouts to mobile money or bank accounts are sent where supported; no card network, mobile money operator or bank is named, so none is listed here. The home page states no currency; the pricing page states fees in Kenyan shillings.",
+      "fr": "La page d'accueil cite Airtel Money avec M-Pesa, les banques, les paybills, les tills et les cartes comme canaux. La documentation de l'API ne nomme que m-pesa comme valeur de prestataire et la page des tarifs ne nomme aucun réseau : la façon d'encaisser par Airtel Money n'est donc pas décrite. La page d'accueil cite aussi les cartes et dit que des versements vers le mobile money ou des comptes bancaires sont envoyés là où c'est possible ; aucun réseau de cartes, opérateur de mobile money ni banque n'est nommé, aucun n'est donc listé ici. La page d'accueil n'indique aucune devise ; la page des tarifs indique les frais en shillings kényans."
+    },
     "source": "site-home"
   }
 ]

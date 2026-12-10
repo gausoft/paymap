@@ -5,5 +5,8 @@
   "verified_at": "2026-12-08",
   "families": ["aggregator"],
   "website": "https://squadco.com",
-  "summary": "Payment gateway for businesses in Nigeria. Payment links, online checkout, virtual accounts and bank payouts, with cards, USSD and bank transfer to collect."
+  "summary": {
+    "en": "Payment gateway for businesses in Nigeria. Payment links, online checkout, virtual accounts and bank payouts, with cards, USSD and bank transfer to collect.",
+    "fr": "Passerelle de paiement pour les entreprises au Nigeria. Liens de paiement, paiement en ligne, comptes virtuels et virements vers des banques, avec carte, USSD et virement bancaire pour encaisser."
+  }
 }

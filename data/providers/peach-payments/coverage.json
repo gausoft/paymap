@@ -22,7 +22,10 @@
       {"kind": "wallet", "brand": "moneybadger"}
     ],
     "currencies": ["ZAR"],
-    "note": "Bank transfer covers PayShap, Pay by Bank, Capitec Pay, Absa Pay and Peach EFT; QR is Scan to Pay. The page also lists 1Voucher and A+ store cards. Apple Pay and Google Pay need a merchant account at certain banks. The currency list holds the settlement currency only, while multi-currency methods exist: PayPal is in USD, GBP and EUR, and cards can be multi-currency through Absa Planet Payments.",
+    "note": {
+      "en": "Bank transfer covers PayShap, Pay by Bank, Capitec Pay, Absa Pay and Peach EFT; QR is Scan to Pay. The page also lists 1Voucher and A+ store cards. Apple Pay and Google Pay need a merchant account at certain banks. The currency list holds the settlement currency only, while multi-currency methods exist: PayPal is in USD, GBP and EUR, and cards can be multi-currency through Absa Planet Payments.",
+      "fr": "Le virement couvre PayShap, Pay by Bank, Capitec Pay, Absa Pay et Peach EFT ; le QR est Scan to Pay. La page cite aussi 1Voucher et les cartes de magasin A+. Apple Pay et Google Pay exigent un compte marchand chez certaines banques. La liste des devises ne contient que la devise de règlement, alors que des moyens multidevises existent : PayPal est en USD, GBP et EUR, et les cartes peuvent être multidevises via Absa Planet Payments."
+    },
     "source": "docs-methods"
   },
   {
@@ -32,7 +35,10 @@
       {"kind": "wallet", "brand": "payjustnow"}
     ],
     "currencies": ["ZAR"],
-    "note": "The documentation limits PayJustNow to in-store payments and says online shops are not yet supported; the fees page shows a rate without this limit.",
+    "note": {
+      "en": "The documentation limits PayJustNow to in-store payments and says online shops are not yet supported; the fees page shows a rate without this limit.",
+      "fr": "La documentation limite PayJustNow aux paiements en magasin et dit que les boutiques en ligne ne sont pas encore prises en charge ; la page des tarifs affiche un tarif sans cette limite."
+    },
     "source": "docs-methods"
   },
   {
@@ -42,7 +48,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["ZAR"],
-    "note": "Real-time EFT payouts to South African banks, with bank account verification between 03:00 and 23:00. A payout cannot be reversed, and failed payouts are billed.",
+    "note": {
+      "en": "Real-time EFT payouts to South African banks, with bank account verification between 03:00 and 23:00. A payout cannot be reversed, and failed payouts are billed.",
+      "fr": "Versements EFT en temps réel vers les banques sud-africaines, avec vérification du compte entre 03h00 et 23h00. Un versement ne peut pas être annulé, et les versements échoués sont facturés."
+    },
     "source": "docs-payouts"
   },
   {
@@ -55,7 +64,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES", "EUR", "USD"],
-    "note": "American Express is accepted through Equity Bank only. Cards are in shillings, and in euros and dollars depending on the acquirer. The fees page names PayPal in the Kenya Growth plan, which the documentation does not list for Kenya.",
+    "note": {
+      "en": "American Express is accepted through Equity Bank only. Cards are in shillings, and in euros and dollars depending on the acquirer. The fees page names PayPal in the Kenya Growth plan, which the documentation does not list for Kenya.",
+      "fr": "American Express n'est acceptée que par Equity Bank. Les cartes sont en shillings, et en euros et dollars selon l'acquéreur. La page des tarifs cite PayPal pour le plan Growth du Kenya, ce que la documentation ne liste pas pour le Kenya."
+    },
     "source": "docs-methods"
   },
   {
@@ -73,7 +85,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["MUR", "EUR", "USD"],
-    "note": "QR is MauCAS. Cards are in rupees, and in euros and dollars depending on the acquirer; Apple Pay is in rupees and dollars, and PayPal in dollars, pounds and euros; the currency list does not include every currency of these multi-currency methods, pounds for example.",
+    "note": {
+      "en": "QR is MauCAS. Cards are in rupees, and in euros and dollars depending on the acquirer; Apple Pay is in rupees and dollars, and PayPal in dollars, pounds and euros; the currency list does not include every currency of these multi-currency methods, pounds for example.",
+      "fr": "Le QR est MauCAS. Les cartes sont en roupies, et en euros et dollars selon l'acquéreur ; Apple Pay est en roupies et dollars, et PayPal en dollars, livres et euros ; la liste des devises ne contient pas toutes les devises de ces moyens multidevises, les livres par exemple."
+    },
     "source": "docs-methods"
   },
   {
@@ -84,7 +99,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "La page nomme MTN, affiché ici sous la marque MTN MoMo de la liste de référence, un rapprochement que la page n'énonce pas. Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -95,7 +113,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -105,7 +126,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. The page calls the currency the Central African CFA franc but asks for the code XOF and rejects XAF. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. The page calls the currency the Central African CFA franc but asks for the code XOF and rejects XAF. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "La page nomme MTN, affiché ici sous la marque MTN MoMo de la liste de référence, un rapprochement que la page n'énonce pas. La page parle de franc CFA d'Afrique centrale mais demande le code XOF et rejette XAF. Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -119,7 +143,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "The page names MTN, shown here under the MTN MoMo brand of the reference list, a match the page does not state. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "La page nomme MTN, affiché ici sous la marque MTN MoMo de la liste de référence, un rapprochement que la page n'énonce pas. Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -129,7 +156,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -143,7 +173,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   },
   {
@@ -154,7 +187,10 @@
       {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names T-Money, shown here under the Mixx by Yas brand of the reference list, which gives T-Money as a former name; the page does not state this match. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+    "note": {
+      "en": "The page names T-Money, shown here under the Mixx by Yas brand of the reference list, which gives T-Money as a former name; the page does not state this match. Mobile money payouts only, through the payouts API. They are enabled on request to the support team and paid from a separate balance for each country.",
+      "fr": "La page nomme T-Money, affiché ici sous la marque Mixx by Yas de la liste de référence, qui donne T-Money comme ancien nom ; la page n'énonce pas ce rapprochement. Versements mobile money uniquement, par l'API de versements. Ils s'activent sur demande auprès du support et se paient depuis un solde distinct par pays."
+    },
     "source": "docs-payouts"
   }
 ]

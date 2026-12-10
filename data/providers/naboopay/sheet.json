@@ -10,5 +10,8 @@
     "source": "site-terms",
     "note": "The terms give the head office in Saly; the home page gives the address Dakar."
   },
-  "summary": "Payment gateway in Senegal with a REST API. Collects Wave and Orange Money in XOF and announces Visa and Mastercard. Rates are published. Says in its terms that it operates as an agent of a licensed institution."
+  "summary": {
+    "en": "Payment gateway in Senegal with a REST API. Collects Wave and Orange Money in XOF and announces Visa and Mastercard. Rates are published. Says in its terms that it operates as an agent of a licensed institution.",
+    "fr": "Passerelle de paiement au Sénégal, avec une API REST. Encaisse Wave et Orange Money en XOF et annonce Visa et Mastercard. Les tarifs sont publiés. Dit dans ses conditions qu'elle opère comme agent d'un établissement agréé."
+  }
 }

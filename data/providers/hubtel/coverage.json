@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["GHS"],
-    "note": "The guide asks businesses to register at the business sign-up address, with the business registration documents ready; the home page addresses businesses in Ghana. Sign-up not tried.",
+    "note": {
+      "en": "The guide asks businesses to register at the business sign-up address, with the business registration documents ready; the home page addresses businesses in Ghana. Sign-up not tried.",
+      "fr": "Le guide demande aux entreprises de s'inscrire à l'adresse d'inscription professionnelle, avec les documents d'enregistrement de l'entreprise prêts ; la page d'accueil s'adresse aux entreprises du Ghana. Inscription non essayée."
+    },
     "source": "docs-go-live"
   },
   {
@@ -17,7 +20,10 @@
       {"kind": "mobile_money", "brand": "at-money"}
     ],
     "currencies": ["GHS"],
-    "note": "The page lists 'MTN Mobile Money', 'Telecel Cash' and 'AT Money' in both its receive and its send tables, all in GHS; the MTN network is shown under the MTN MoMo brand.",
+    "note": {
+      "en": "The page lists 'MTN Mobile Money', 'Telecel Cash' and 'AT Money' in both its receive and its send tables, all in GHS; the MTN network is shown under the MTN MoMo brand.",
+      "fr": "La page liste « MTN Mobile Money », « Telecel Cash » et « AT Money » dans ses tableaux de réception et d'envoi, tous en GHS ; le réseau MTN est affiché sous la marque MTN MoMo."
+    },
     "source": "site-fees"
   },
   {
@@ -28,7 +34,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["GHS"],
-    "note": "Listed as 'Card-not-present (Visa)' and 'Card-not-present (Mastercard)'; 'Card Present (Visa)' is also listed, and no card present line for Mastercard.",
+    "note": {
+      "en": "Listed as 'Card-not-present (Visa)' and 'Card-not-present (Mastercard)'; 'Card Present (Visa)' is also listed, and no card present line for Mastercard.",
+      "fr": "Listés comme « Card-not-present (Visa) » et « Card-not-present (Mastercard) » ; « Card Present (Visa) » est aussi listé, sans ligne carte présente pour Mastercard."
+    },
     "source": "site-fees"
   },
   {
@@ -38,7 +47,10 @@
       {"kind": "wallet", "brand": "g-money"}
     ],
     "currencies": ["GHS"],
-    "note": "Listed as 'Wallet (Hubtel, G-Money)' among the ways to pay in the Online Checkout guide, which is why it is entered as a wallet. The fees page lists 'G-money' in its receive tables and does not say who operates it.",
+    "note": {
+      "en": "Listed as 'Wallet (Hubtel, G-Money)' among the ways to pay in the Online Checkout guide, which is why it is entered as a wallet. The fees page lists 'G-money' in its receive tables and does not say who operates it.",
+      "fr": "Listé comme « Wallet (Hubtel, G-Money) » parmi les moyens de paiement dans le guide Online Checkout, d'où la saisie comme portefeuille. La page des tarifs liste « G-money » dans ses tableaux de réception et ne dit pas qui l'exploite."
+    },
     "source": "docs-online-checkout"
   },
   {
@@ -48,7 +60,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["GHS"],
-    "note": "Listed as 'GHQR' in the receive tables, entered as QR.",
+    "note": {
+      "en": "Listed as 'GHQR' in the receive tables, entered as QR.",
+      "fr": "Listé comme « GHQR » dans les tableaux de réception, saisi comme QR."
+    },
     "source": "site-fees"
   },
   {
@@ -59,7 +74,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GHS"],
-    "note": "Collection: a line named 'BankPay' in the receive (consumer pays) table, which the page does not describe; entered as bank transfer, a match the page does not state. Payout: the 'Send to Bank' column of the send table.",
+    "note": {
+      "en": "Collection: a line named 'BankPay' in the receive (consumer pays) table, which the page does not describe; entered as bank transfer, a match the page does not state. Payout: the 'Send to Bank' column of the send table.",
+      "fr": "Encaissement : une ligne nommée « BankPay » dans le tableau de réception (le client paie), que la page ne décrit pas ; saisie comme virement bancaire, un rapprochement que la page n'énonce pas. Versement : la colonne « Send to Bank » du tableau d'envoi."
+    },
     "source": "site-fees"
   },
   {
@@ -69,7 +87,10 @@
       {"kind": "direct_debit"}
     ],
     "currencies": ["GHS"],
-    "note": "The guide lists channels for MTN Ghana and Telecel Ghana wallets only, and names no currency; the conventions page of the documentation says amounts are in Ghana cedis (GHS). A customer approves the debits first.",
+    "note": {
+      "en": "The guide lists channels for MTN Ghana and Telecel Ghana wallets only, and names no currency; the conventions page of the documentation says amounts are in Ghana cedis (GHS). A customer approves the debits first.",
+      "fr": "Le guide liste des canaux pour les portefeuilles MTN Ghana et Telecel Ghana uniquement, et ne nomme aucune devise ; la page des conventions de la documentation dit que les montants sont en cedis ghanéens (GHS). Le client approuve d'abord les prélèvements."
+    },
     "source": "docs-direct-debit"
   }
 ]

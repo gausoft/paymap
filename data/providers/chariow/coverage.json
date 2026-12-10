@@ -14,7 +14,10 @@
       {"kind": "mobile_money", "brand": "sankmoney"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "api-payment-countries"
   },
   {
@@ -29,7 +32,10 @@
       {"kind": "wallet", "brand": "coris-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -43,7 +49,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["USD", "CDF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -55,7 +64,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -68,7 +80,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -84,7 +99,10 @@
       {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -97,7 +115,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also EU Mobile Money, networks without their own entry in the directory.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also EU Mobile Money, networks without their own entry in the directory.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays. Aussi EU Mobile Money, des réseaux sans fiche de marque dans l’annuaire."
+    },
     "source": "coverage"
   },
   {
@@ -110,7 +131,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -124,7 +148,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["GHS"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also Tigo Cash, networks without their own entry in the directory.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also Tigo Cash, networks without their own entry in the directory.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays. Aussi Tigo Cash, des réseaux sans fiche de marque dans l’annuaire."
+    },
     "source": "coverage"
   },
   {
@@ -137,7 +164,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["GNF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -150,7 +180,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["KES"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -164,7 +197,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["MGA"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -177,7 +213,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -189,7 +228,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["MZN"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -206,7 +248,10 @@
       {"kind": "mobile_money", "brand": "nita"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "api-payment-countries"
   },
   {
@@ -222,7 +267,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["NGN"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -235,7 +283,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["RWF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -247,7 +298,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -263,7 +317,10 @@
       {"kind": "mobile_money", "brand": "e-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "api-payment-countries"
   },
   {
@@ -276,7 +333,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -289,7 +349,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -303,7 +366,10 @@
       {"kind": "mobile_money", "brand": "halopesa"}
     ],
     "currencies": ["TZS"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also Tigo Cash, networks without their own entry in the directory.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country. Also Tigo Cash, networks without their own entry in the directory.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays. Aussi Tigo Cash, des réseaux sans fiche de marque dans l’annuaire."
+    },
     "source": "coverage"
   },
   {
@@ -316,7 +382,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["UGX"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -328,7 +397,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["ZAR"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   },
   {
@@ -342,7 +414,10 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "api-payment-countries"
   },
   {
@@ -354,7 +429,10 @@
       {"kind": "mobile_money", "brand": "ecocash"}
     ],
     "currencies": ["USD"],
-    "note": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+    "note": {
+      "en": "Card payments and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Methods are those buyers can use. The countries where sellers are paid are not published. Card networks are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, observed 2026-12-07), not country by country.",
+      "fr": "Les paiements par carte et en cryptomonnaies sont acceptés dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Ce sont les moyens utilisables par les acheteurs. Les pays où les vendeurs sont payés ne sont pas publiés. Les réseaux de cartes sont nommés sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow, relevée le 07/12/2026), pas pays par pays."
+    },
     "source": "coverage"
   }
 ]

@@ -6,7 +6,10 @@
     "max": 0,
     "conditional": true,
     "unit": "minutes",
-    "note": "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.",
+    "note": {
+      "en": "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.",
+      "fr": "Comptes Marchand Pro uniquement : reversement instantané sur demande. Autres comptes : les reversements suivent la période choisie par le marchand, tous les 3 jours, chaque semaine ou chaque mois."
+    },
     "source": "faq-settlement"
   }
 ]

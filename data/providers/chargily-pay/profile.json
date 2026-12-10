@@ -4,22 +4,34 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-account-verification",
-      "note": "Test mode is usable as soon as the account is created and moves no real funds; live payments need a review of the user account, then of the application, by the team. No delay is published. Not tried."
+      "note": {
+        "en": "Test mode is usable as soon as the account is created and moves no real funds; live payments need a review of the user account, then of the application, by the team. No delay is published. Not tried.",
+        "fr": "Le mode test est utilisable dès la création du compte et ne déplace pas d'argent réel ; les paiements réels exigent la vérification du compte utilisateur, puis de l'application, par l'équipe. Aucun délai n'est publié. Non essayé."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "The signature header holds an HMAC of the payload computed with the secret key; the samples use SHA-256."
+      "note": {
+        "en": "The signature header holds an HMAC of the payload computed with the secret key; the samples use SHA-256.",
+        "fr": "L'en-tête de signature contient un HMAC de la charge utile calculé avec la clé secrète ; les exemples utilisent SHA-256."
+      }
     },
     "official_sdks": {
       "value": ["PHP", "JavaScript", "Python", "C#", "Dart", "Java", "Go", "Swift", "Kotlin"],
       "source": "github-chargily",
-      "note": "Libraries named Chargily Pay in the GitHub organisation of the publisher, last pushed between 2024-03-11 and 2026-10-25. A NestJS package also exists."
+      "note": {
+        "en": "Libraries named Chargily Pay in the GitHub organisation of the publisher, last pushed between 2024-03-11 and 2026-10-25. A NestJS package also exists.",
+        "fr": "Bibliothèques nommées Chargily Pay dans l'organisation GitHub de l'éditeur, dernier envoi entre le 11/03/2024 et le 25/10/2026. Un paquet NestJS existe aussi."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "The FAQ says there are no subscription or activation fees."
+      "note": {
+        "en": "The FAQ says there are no subscription or activation fees.",
+        "fr": "La FAQ dit qu'il n'y a ni abonnement ni frais d'activation."
+      }
     },
     "docs_url": "https://dev.chargily.com/"
   },
@@ -27,35 +39,59 @@
     "signup": {
       "value": "online",
       "source": "docs-create-account",
-      "note": "Online registration with e-mail confirmation; the account starts in test mode. The review time for live payments is not published."
+      "note": {
+        "en": "Online registration with e-mail confirmation; the account starts in test mode. The review time for live payments is not published.",
+        "fr": "Inscription en ligne avec confirmation par e-mail ; le compte démarre en mode test. Le délai de vérification pour les paiements réels n'est pas publié."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["DZ"],
       "source": "site-terms",
-      "note": "The terms accept an individual or a legal entity, of Algerian nationality or legally residing in Algeria, or subject to Algerian law."
+      "note": {
+        "en": "The terms accept an individual or a legal entity, of Algerian nationality or legally residing in Algeria, or subject to Algerian law.",
+        "fr": "Les conditions acceptent une personne physique ou morale, de nationalité algérienne ou résidant légalement en Algérie, ou soumise au droit algérien."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-pricing",
-      "note": "The pricing page speaks of a balance held for 24 to 72 hours depending on the plan, and of withdrawals."
+      "note": {
+        "en": "The pricing page speaks of a balance held for 24 to 72 hours depending on the plan, and of withdrawals.",
+        "fr": "La page des tarifs parle d'un solde retenu de 24 à 72 heures selon le forfait, et de retraits."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WordPress", "Odoo", "Shopify", "WHMCS", "OpenCart"],
       "source": "github-chargily",
-      "note": "Chargily Pay version 2 plugins of the GitHub organisation, last pushed between 2024-03-11 and 2026-03-22."
+      "note": {
+        "en": "Chargily Pay version 2 plugins of the GitHub organisation, last pushed between 2024-03-11 and 2026-03-22.",
+        "fr": "Extensions Chargily Pay version 2 de l'organisation GitHub, dernier envoi entre le 11/03/2024 et le 22/03/2026."
+      }
     },
     "prohibited_activities": {
       "value": [
-        "Gambling, betting, and lotteries",
-        "Alcoholic beverages and tobacco",
-        "Pharmaceutical products",
-        "Products infringing on intellectual, industrial, or commercial property rights",
-        "Any goods or services prohibited by applicable legislation",
-        "Any goods or services requiring an official contract",
-        "Digital and foreign currencies (currency exchange service)"
+        {"en": "Gambling, betting, and lotteries", "fr": "Jeux d'argent, paris et loteries"},
+        {"en": "Alcoholic beverages and tobacco", "fr": "Boissons alcoolisées et tabac"},
+        {"en": "Pharmaceutical products", "fr": "Produits pharmaceutiques"},
+        {
+          "en": "Products infringing on intellectual, industrial, or commercial property rights",
+          "fr": "Produits portant atteinte aux droits de propriété intellectuelle, industrielle ou commerciale"
+        },
+        {
+          "en": "Any goods or services prohibited by applicable legislation",
+          "fr": "Tout bien ou service interdit par la législation applicable"
+        },
+        {
+          "en": "Any goods or services requiring an official contract",
+          "fr": "Tout bien ou service nécessitant un contrat officiel"
+        },
+        {
+          "en": "Digital and foreign currencies (currency exchange service)",
+          "fr": "Monnaies numériques et étrangères (service de change)"
+        }
       ],
       "source": "site-terms"
     }

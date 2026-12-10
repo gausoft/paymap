@@ -26,7 +26,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "Wave payout is listed, its rate is unclear.",
+    "note": {
+      "en": "Wave payout is listed, its rate is unclear.",
+      "fr": "L’envoi vers Wave est listé, mais son taux n’est pas clair."
+    },
     "source": "pricing"
   },
   {
@@ -89,7 +92,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout and card listed as coming soon on 2026-12-01.",
+    "note": {
+      "en": "Payout and card listed as coming soon on 2026-12-01.",
+      "fr": "Envoi et carte annoncés « bientôt disponibles » le 01/12/2026."
+    },
     "source": "pricing"
   },
   {
@@ -104,7 +110,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "Express Union is not listed for payout.",
+    "note": {
+      "en": "Express Union is not listed for payout.",
+      "fr": "Express Union n’est pas listé pour l’envoi."
+    },
     "source": "pricing"
   },
   {
@@ -118,7 +127,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["GNF"],
-    "note": "Currency per the service terms, which accept only the local legal currency.",
+    "note": {
+      "en": "Currency per the service terms, which accept only the local legal currency.",
+      "fr": "Devise déduite des conditions du service, qui n’acceptent que la monnaie légale du pays."
+    },
     "source": "pricing"
   },
   {
@@ -133,7 +145,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["CDF"],
-    "note": "Currency per the service terms, which accept only the local legal currency.",
+    "note": {
+      "en": "Currency per the service terms, which accept only the local legal currency.",
+      "fr": "Devise déduite des conditions du service, qui n’acceptent que la monnaie légale du pays."
+    },
     "source": "pricing"
   }
 ]

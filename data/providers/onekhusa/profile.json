@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-api-intro",
-      "note": "The documentation asks developers to register a sandbox on the web portal; the live environment opens after the KYC documents are submitted."
+      "note": {
+        "en": "The documentation asks developers to register a sandbox on the web portal; the live environment opens after the KYC documents are submitted.",
+        "fr": "La documentation demande aux développeurs d'enregistrer un bac à sable sur le portail web ; l'environnement réel s'ouvre après dépôt des pièces KYC."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-verify-webhook",
-      "note": "The signature is an HMAC-SHA512 of the raw payload with the merchant webhook secret."
+      "note": {
+        "en": "The signature is an HMAC-SHA512 of the raw payload with the merchant webhook secret.",
+        "fr": "La signature est un HMAC-SHA512 du corps brut avec le secret de webhook du marchand."
+      }
     },
     "official_sdks": {
       "value": [".NET (C#)"],
@@ -18,7 +24,10 @@
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "The home page adds an offer of 10% off transaction fees for 3 months for early adopters."
+      "note": {
+        "en": "The home page adds an offer of 10% off transaction fees for 3 months for early adopters.",
+        "fr": "L'accueil ajoute une offre de 10 % de remise sur les frais de transaction pendant 3 mois pour les premiers inscrits."
+      }
     },
     "docs_url": "https://docs.onekhusa.com"
   },
@@ -26,28 +35,52 @@
     "signup": {"value": "online", "source": "site-about"},
     "documents": {
       "value": [
-        "Memorandum and Articles of Association",
-        "Board resolution",
-        "Business registration certificate",
-        "Tax registration certificate",
-        "Proof of physical address (recent utility bill)"
+        {
+          "en": "Memorandum and Articles of Association",
+          "fr": "Statuts (Memorandum and Articles of Association)"
+        },
+        {"en": "Board resolution", "fr": "Résolution du conseil d'administration"},
+        {
+          "en": "Business registration certificate",
+          "fr": "Certificat d'enregistrement de l'entreprise"
+        },
+        {"en": "Tax registration certificate", "fr": "Certificat d'enregistrement fiscal"},
+        {
+          "en": "Proof of physical address (recent utility bill)",
+          "fr": "Justificatif d'adresse physique (facture récente de services)"
+        }
       ],
       "source": "site-kyc",
-      "note": "List for a private limited company. The page gives a different list for each type of business."
+      "note": {
+        "en": "List for a private limited company. The page gives a different list for each type of business.",
+        "fr": "Liste pour une société à responsabilité limitée privée. La page donne une liste différente pour chaque type d'entreprise."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-settlement",
-      "note": "Collected funds go to a pending balance, then to an available balance of the OneKhusa merchant account, from which payouts are made."
+      "note": {
+        "en": "Collected funds go to a pending balance, then to an available balance of the OneKhusa merchant account, from which payouts are made.",
+        "fr": "Les fonds encaissés vont sur un solde en attente, puis sur un solde disponible du compte marchand OneKhusa, depuis lequel les versements sont faits."
+      }
     },
     "prohibited_activities": {
       "value": [
-        "Money laundering and terrorist financing",
-        "Unlicensed or illegal gambling (betting, gaming, lottery)",
-        "Darknet-related activities",
-        "Scams, fraud and deceptive schemes"
+        {
+          "en": "Money laundering and terrorist financing",
+          "fr": "Blanchiment d'argent et financement du terrorisme"
+        },
+        {
+          "en": "Unlicensed or illegal gambling (betting, gaming, lottery)",
+          "fr": "Jeux d'argent non autorisés ou illégaux (paris, jeux, loterie)"
+        },
+        {"en": "Darknet-related activities", "fr": "Activités liées au darknet"},
+        {
+          "en": "Scams, fraud and deceptive schemes",
+          "fr": "Escroqueries, fraudes et montages trompeurs"
+        }
       ],
       "source": "site-kyc"
     }

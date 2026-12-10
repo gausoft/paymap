@@ -1,0 +1,56 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {"en": "The home page gives 4%.", "fr": "La page d'accueil donne 4 %."},
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {"en": "The home page gives 4%.", "fr": "La page d'accueil donne 4 %."},
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {"en": "The home page gives 3.7%.", "fr": "La page d'accueil donne 3,7 %."},
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {"en": "The home page gives 3.7%.", "fr": "La page d'accueil donne 3,7 %."},
+    "source": "site-pricing"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "unionpay"},
+    "direction": "collection",
+    "percent": 3.7,
+    "note": {
+      "en": "Given by the home page only; the country and pricing pages do not list UnionPay for Congo-Brazzaville.",
+      "fr": "Donné par la page d'accueil seule ; les pages du pays et des tarifs ne citent pas UnionPay pour le Congo-Brazzaville."
+    },
+    "source": "site-home"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "Given on the country page and the home page; the pricing page does not list it.",
+      "fr": "Indiqué sur la page du pays et sur la page d'accueil ; la page des tarifs ne le cite pas."
+    },
+    "source": "site-cg"
+  }
+]

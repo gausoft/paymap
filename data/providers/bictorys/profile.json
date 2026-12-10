@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-test-vs-live",
-      "note": "The documentation says test keys come with the account and are switched from the dashboard; the keys were not requested. The guide of March 2026 says only Senegal and Côte d'Ivoire answered in test."
+      "note": {
+        "en": "The documentation says test keys come with the account and are switched from the dashboard; the keys were not requested. The guide of March 2026 says only Senegal and Côte d'Ivoire answered in test.",
+        "fr": "La documentation dit que les clés de test viennent avec le compte et se changent depuis le tableau de bord ; les clés n'ont pas été demandées. Le guide de mars 2026 dit que seuls le Sénégal et la Côte d'Ivoire répondaient en test."
+      }
     },
     "webhook_signature": {
       "value": "shared_secret",
       "source": "docs-webhooks",
-      "note": "The official page checks a secret key sent in a header; the integration guide adds an optional HMAC-SHA256 signature."
+      "note": {
+        "en": "The official page checks a secret key sent in a header; the integration guide adds an optional HMAC-SHA256 signature.",
+        "fr": "La page officielle vérifie une clé secrète envoyée dans un en-tête ; le guide d'intégration ajoute une signature HMAC-SHA256 facultative."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "docs-integration",
-      "note": "The site mentions React, JavaScript, Android and React Native libraries and says an SDK is available on request; no public SDK or repository was found."
+      "note": {
+        "en": "The site mentions React, JavaScript, Android and React Native libraries and says an SDK is available on request; no public SDK or repository was found.",
+        "fr": "Le site mentionne des bibliothèques React, JavaScript, Android et React Native et dit qu'un SDK est disponible sur demande ; aucun SDK ni dépôt public n'a été trouvé."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "docs_url": "https://docs.bictorys.com/"
@@ -23,14 +32,20 @@
     "signup": {
       "value": "online",
       "source": "signup",
-      "note": "A merchant account is created online. Company documents are asked in the dashboard after sign-up; the list is not published."
+      "note": {
+        "en": "A merchant account is created online. Company documents are asked in the dashboard after sign-up; the list is not published.",
+        "fr": "Un compte marchand se crée en ligne. Les documents de l'entreprise sont demandés dans le tableau de bord après l'inscription ; la liste n'est pas publiée."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-mobile-money",
-      "note": "Collected money goes to a balance held at Bictorys; the documentation describes payouts to mobile money, while the home page promises transfers to bank accounts."
+      "note": {
+        "en": "Collected money goes to a balance held at Bictorys; the documentation describes payouts to mobile money, while the home page promises transfers to bank accounts.",
+        "fr": "L'argent encaissé va dans un solde tenu chez Bictorys ; la documentation décrit des versements vers du mobile money, alors que la page d'accueil promet des virements vers des comptes bancaires."
+      }
     },
     "transaction_limits": {
       "value": [
@@ -39,12 +54,18 @@
         }
       ],
       "source": "docs-payment-link",
-      "note": "Ceiling of a payment link, raised through customer service. No other limit is published."
+      "note": {
+        "en": "Ceiling of a payment link, raised through customer service. No other limit is published.",
+        "fr": "Plafond d'un lien de paiement, relevable via le service client. Aucune autre limite n'est publiée."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "Shopify"],
       "source": "docs-plugins",
-      "note": "The WooCommerce plugin is published by an individual author on WordPress.org; Shopify is a custom-app guide. The site also names Magento and PrestaShop, with no documentation, and Drupal is not available yet."
+      "note": {
+        "en": "The WooCommerce plugin is published by an individual author on WordPress.org; Shopify is a custom-app guide. The site also names Magento and PrestaShop, with no documentation, and Drupal is not available yet.",
+        "fr": "Le plugin WooCommerce est publié par un auteur individuel sur WordPress.org ; Shopify est un guide d'application personnalisée. Le site cite aussi Magento et PrestaShop, sans documentation, et Drupal n'est pas encore disponible."
+      }
     }
   },
   "capabilities": [

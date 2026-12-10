@@ -5,7 +5,10 @@
     "min": 0,
     "max": 2,
     "unit": "days",
-    "note": "Terms of service, clause 12 (version of 2025-01-20): funds are collected into an escrow account and settled within T+2 days, or as otherwise agreed with the merchant. The clause adds that, in the event of bank delay, settlement occurs on the business day following bank receipt.",
+    "note": {
+      "en": "Terms of service, clause 12 (version of 2025-01-20): funds are collected into an escrow account and settled within T+2 days, or as otherwise agreed with the merchant. The clause adds that, in the event of bank delay, settlement occurs on the business day following bank receipt.",
+      "fr": "Conditions d'utilisation, clause 12 (version du 20/01/2025) : les fonds sont collectés sur un compte séquestre puis reversés sous J+2, ou selon un autre accord avec le marchand. La clause précise qu'en cas de retard bancaire, le règlement a lieu le jour ouvré suivant la réception par la banque."
+    },
     "source": "site-terms"
   },
   {
@@ -14,7 +17,10 @@
     "min": 0,
     "max": 1,
     "unit": "days",
-    "note": "The pricing page says settlement is in real time or on a T+1 schedule, depending on the rail (mobile money or international cards) and the country. Its DR Congo plan says real-time settlement and its Congo-Brazzaville plan next-day bank transfer settlement.",
+    "note": {
+      "en": "The pricing page says settlement is in real time or on a T+1 schedule, depending on the rail (mobile money or international cards) and the country. Its DR Congo plan says real-time settlement and its Congo-Brazzaville plan next-day bank transfer settlement.",
+      "fr": "La page des tarifs dit que le reversement se fait en temps réel ou à J+1, selon le canal (mobile money ou cartes internationales) et le pays. Son offre RD Congo annonce un reversement en temps réel, son offre Congo-Brazzaville un virement bancaire le lendemain."
+    },
     "source": "site-pricing"
   },
   {
@@ -24,7 +30,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The DR Congo page, under bank cards, says instant settlement directly into the local bank account, without a stated time limit. It contradicts the longer delays given elsewhere.",
+    "note": {
+      "en": "The DR Congo page, under bank cards, says instant settlement directly into the local bank account, without a stated time limit. It contradicts the longer delays given elsewhere.",
+      "fr": "La page RD Congo, à la rubrique cartes bancaires, annonce un règlement instantané directement sur le compte bancaire local, sans délai chiffré. Elle contredit les délais plus longs donnés ailleurs."
+    },
     "source": "site-cd"
   },
   {
@@ -33,7 +42,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The FAQ says mobile money, card and QR code transactions are credited instantly to the merchant balance.",
+    "note": {
+      "en": "The FAQ says mobile money, card and QR code transactions are credited instantly to the merchant balance.",
+      "fr": "La FAQ dit que les transactions mobile money, carte et QR code sont créditées instantanément sur le solde du marchand."
+    },
     "source": "site-faq"
   },
   {
@@ -43,7 +55,10 @@
     "min": 0,
     "max": 24,
     "unit": "business_hours",
-    "note": "The FAQ says local bank transfers from the balance are executed within 24 business hours, and that daily automatic transfers can be scheduled.",
+    "note": {
+      "en": "The FAQ says local bank transfers from the balance are executed within 24 business hours, and that daily automatic transfers can be scheduled.",
+      "fr": "La FAQ dit que les virements bancaires locaux depuis le solde sont exécutés sous 24 heures ouvrées, et que des virements automatiques quotidiens peuvent être programmés."
+    },
     "source": "site-faq"
   }
 ]

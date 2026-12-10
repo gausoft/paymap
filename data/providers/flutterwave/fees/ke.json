@@ -1,0 +1,45 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.2,
+    "vat_included": false,
+    "source": "pricing-ke"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.9,
+    "vat_included": false,
+    "note": {"en": "Wallets and mobile money.", "fr": "Portefeuilles et mobile money."},
+    "source": "pricing-ke"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-ke"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "vat_included": false,
+    "source": "pricing-ke"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "vat_included": false,
+    "source": "pricing-ke"
+  }
+]

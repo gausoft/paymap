@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://notchpay.co",
   "headquarters": {"value": "CM", "source": "merchant-terms"},
-  "summary": "Mobile money payment platform based in Cameroon. Its merchant terms cover MTN Mobile Money and Orange Money collection in XAF and transfers to both wallets, for businesses established in Cameroon."
+  "summary": {
+    "en": "Mobile money payment platform based in Cameroon. Its merchant terms cover MTN Mobile Money and Orange Money collection in XAF and transfers to both wallets, for businesses established in Cameroon.",
+    "fr": "Plateforme de paiement mobile money basée au Cameroun. Ses conditions marchands couvrent l’encaissement MTN Mobile Money et Orange Money en XAF et les envois vers ces deux portefeuilles, pour les entreprises établies au Cameroun."
+  }
 }

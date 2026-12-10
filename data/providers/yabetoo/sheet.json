@@ -5,5 +5,8 @@
   "verified_at": "2026-12-09",
   "families": ["aggregator"],
   "website": "https://yabetoo.com",
-  "summary": "Payment platform. Collects mobile money payments through a hosted checkout page, payment links and an API, and sends payouts (the payout API is for partner accounts, on request)."
+  "summary": {
+    "en": "Payment platform. Collects mobile money payments through a hosted checkout page, payment links and an API, and sends payouts (the payout API is for partner accounts, on request).",
+    "fr": "Plateforme de paiement. Encaisse le mobile money par une page de paiement hébergée, des liens de paiement et une API, et envoie des versements (l'API de versement est réservée aux comptes partenaires, sur demande)."
+  }
 }

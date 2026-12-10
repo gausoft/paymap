@@ -5,7 +5,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Checkout and payment links",
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
     "source": "pricing"
   },
   {
@@ -14,7 +14,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Checkout and payment links",
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
     "source": "pricing"
   },
   {
@@ -23,7 +23,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Checkout and payment links",
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
     "source": "pricing"
   },
   {
@@ -32,7 +32,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Checkout and payment links",
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
     "source": "pricing"
   },
   {
@@ -41,7 +41,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Checkout and payment links",
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
     "source": "pricing"
   },
   {
@@ -50,7 +50,7 @@
     "direction": "collection",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -60,7 +60,7 @@
     "direction": "collection",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -70,7 +70,7 @@
     "direction": "collection",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -80,7 +80,7 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -90,7 +90,7 @@
     "direction": "collection",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -100,8 +100,11 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Online",
-    "note": "The developer docs give the same 1.5% for every mobile money payout.",
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
     "source": "pricing"
   },
   {
@@ -110,8 +113,11 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Online",
-    "note": "The developer docs give the same 1.5% for every mobile money payout.",
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
     "source": "pricing"
   },
   {
@@ -120,8 +126,11 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Online",
-    "note": "The developer docs give the same 1.5% for every mobile money payout.",
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
     "source": "pricing"
   },
   {
@@ -130,8 +139,11 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Online",
-    "note": "The developer docs give the same 1.5% for every mobile money payout.",
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
     "source": "pricing"
   },
   {
@@ -140,8 +152,11 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Online",
-    "note": "The developer docs give the same 1.5% for every mobile money payout.",
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
     "source": "pricing"
   },
   {
@@ -150,9 +165,12 @@
     "direction": "payout",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
-    "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
     "source": "pricing"
   },
   {
@@ -161,9 +179,12 @@
     "direction": "payout",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
-    "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
     "source": "pricing"
   },
   {
@@ -172,9 +193,12 @@
     "direction": "payout",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
-    "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
     "source": "pricing"
   },
   {
@@ -183,7 +207,7 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
     "source": "pricing"
   },
@@ -193,9 +217,12 @@
     "direction": "payout",
     "percent": 1,
     "vat_included": true,
-    "plan": "Jeko Box (in store)",
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
     "restricted_to": "in_person",
-    "note": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
     "source": "pricing"
   },
   {
@@ -204,8 +231,11 @@
     "direction": "payout",
     "fixed": {"amount": 1000, "currency": "XOF"},
     "vat_included": true,
-    "plan": "Online and Jeko Box",
-    "note": "Flat fee per transfer to a bank account (RIB). The pricing page gives the same amount.",
+    "plan": {"en": "Online and Jeko Box", "fr": "En ligne et Jèko Box"},
+    "note": {
+      "en": "Flat fee per transfer to a bank account (RIB). The pricing page gives the same amount.",
+      "fr": "Montant fixe par virement vers un compte bancaire (RIB). La page de tarifs donne le même montant."
+    },
     "source": "docs-pricing"
   }
 ]

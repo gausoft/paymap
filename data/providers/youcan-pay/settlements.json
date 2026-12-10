@@ -6,7 +6,10 @@
     "min": 4,
     "max": 10,
     "unit": "business_days",
-    "note": "Wire transfer to a bank account after a withdrawal request, depending on the bank's policy. A withdrawal at a CashPlus agency is said to be collectable the moment it is requested. The page says an identity check comes first.",
+    "note": {
+      "en": "Wire transfer to a bank account after a withdrawal request, depending on the bank's policy. A withdrawal at a CashPlus agency is said to be collectable the moment it is requested. The page says an identity check comes first.",
+      "fr": "Virement vers un compte bancaire après une demande de retrait, selon la politique de la banque. Un retrait dans une agence CashPlus est dit récupérable dès la demande. La page dit qu'une vérification d'identité vient d'abord."
+    },
     "source": "site-how-to-use"
   },
   {
@@ -16,7 +19,10 @@
     "min": 28,
     "max": 28,
     "unit": "days",
-    "note": "The page says 30% of every transaction is held by default for 28 days, to be released afterwards, as a fraud prevention measure. It does not state when the other 70% can be withdrawn. The pricing page and the FAQ say 30 days for the amount held during a week.",
+    "note": {
+      "en": "The page says 30% of every transaction is held by default for 28 days, to be released afterwards, as a fraud prevention measure. It does not state when the other 70% can be withdrawn. The pricing page and the FAQ say 30 days for the amount held during a week.",
+      "fr": "La page dit que 30 % de chaque transaction sont retenus par défaut pendant 28 jours, puis libérés, par mesure de prévention de la fraude. Elle ne dit pas quand les 70 % restants peuvent être retirés. La page des tarifs et la FAQ disent 30 jours pour le montant retenu pendant une semaine."
+    },
     "source": "site-how-to-use"
   },
   {
@@ -26,7 +32,10 @@
     "min": 30,
     "max": 30,
     "unit": "days",
-    "note": "The page says 30% of the volume collected is retained for fraud, chargebacks and refunds, and the amount retained in one week is returned after 30 days. The how-it-works page says 28 days. The French version of the pricing page says 30% of the amount collected by an international seller (\"vendeur international\"), where the English page and the FAQ say \"a seller\".",
+    "note": {
+      "en": "The page says 30% of the volume collected is retained for fraud, chargebacks and refunds, and the amount retained in one week is returned after 30 days. The how-it-works page says 28 days. The French version of the pricing page says 30% of the amount collected by an international seller (\"vendeur international\"), where the English page and the FAQ say \"a seller\".",
+      "fr": "La page dit que 30 % du volume encaissé sont retenus pour la fraude, les rétrofacturations et les remboursements, et que le montant retenu pendant une semaine est rendu après 30 jours. La page « Comment ça marche » dit 28 jours. La version française de la page des tarifs parle de 30 % du montant encaissé par un « vendeur international », là où la page anglaise et la FAQ disent « un vendeur »."
+    },
     "source": "site-pricing"
   }
 ]

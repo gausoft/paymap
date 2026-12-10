@@ -6,7 +6,10 @@
     "min": 0,
     "max": 30,
     "unit": "minutes",
-    "note": "Mobile money funds only. The FAQ says withdrawal requests are processed every 30 minutes.",
+    "note": {
+      "en": "Mobile money funds only. The FAQ says withdrawal requests are processed every 30 minutes.",
+      "fr": "Fonds mobile money uniquement. La FAQ dit que les demandes de retrait sont traitées toutes les 30 minutes."
+    },
     "source": "site-home"
   },
   {
@@ -15,7 +18,10 @@
     "min": 0,
     "max": 30,
     "unit": "days",
-    "note": "Card funds only. The FAQ says card payments are paid out monthly.",
+    "note": {
+      "en": "Card funds only. The FAQ says card payments are paid out monthly.",
+      "fr": "Fonds collectés par carte uniquement. La FAQ dit que PayPlus les reverse chaque mois."
+    },
     "source": "site-home",
     "trigger": "automatic"
   }

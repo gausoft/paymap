@@ -1,0 +1,89 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 1.4,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Virtual accounts'. The page says the NGN 50 fee is waived for transactions under NGN 500 and that the charges are deducted from every deposit; the FAQ says the end users bear the transaction charge. The billing configuration example of the documentation shows the platform default for this channel with a cap of NGN 1,000. The FAQ says a flat fee is possible, particularly for educational institutions.",
+      "fr": "Listé comme « Virtual accounts ». La page dit que les 50 NGN de frais fixes sont levés pour les transactions de moins de 500 NGN et que les frais sont déduits de chaque dépôt ; la FAQ dit que les utilisateurs finaux supportent les frais de transaction. L'exemple de configuration de facturation de la documentation montre le tarif par défaut de la plateforme pour ce canal avec un plafond de 1 000 NGN. La FAQ dit qu'un tarif forfaitaire est possible, notamment pour les établissements d'enseignement."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 1900, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'NGN card payments'. The page names no card network: Visa, Mastercard and Verve come from the FAQ list of supported cards, a match the pricing page does not state. The billing configuration example of the documentation shows a custom card rate of 1.5% with no fixed amount and the same cap.",
+      "fr": "Listé comme « NGN card payments ». La page ne nomme aucun réseau de cartes : Visa, Mastercard et Verve viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page des tarifs n'énonce pas. L'exemple de configuration de facturation de la documentation montre un tarif carte personnalisé de 1,5 % sans montant fixe et le même plafond."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 1900, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'NGN card payments'. The page names no card network: Visa, Mastercard and Verve come from the FAQ list of supported cards, a match the pricing page does not state. The billing configuration example of the documentation shows a custom card rate of 1.5% with no fixed amount and the same cap.",
+      "fr": "Listé comme « NGN card payments ». La page ne nomme aucun réseau de cartes : Visa, Mastercard et Verve viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page des tarifs n'énonce pas. L'exemple de configuration de facturation de la documentation montre un tarif carte personnalisé de 1,5 % sans montant fixe et le même plafond."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "verve"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 1900, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'NGN card payments'. The page names no card network: Visa, Mastercard and Verve come from the FAQ list of supported cards, a match the pricing page does not state. The billing configuration example of the documentation shows a custom card rate of 1.5% with no fixed amount and the same cap.",
+      "fr": "Listé comme « NGN card payments ». La page ne nomme aucun réseau de cartes : Visa, Mastercard et Verve viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page des tarifs n'énonce pas. L'exemple de configuration de facturation de la documentation montre un tarif carte personnalisé de 1,5 % sans montant fixe et le même plafond."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "note": {
+      "en": "Listed as 'USD/EUR/GBP card payment', 4.8% per transaction. The page says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the page does not state; Verve is not entered for this row.",
+      "fr": "Listé comme « USD/EUR/GBP card payment », 4,8 % par transaction. La page dit que les transactions par carte internationales sont traitées et réglées en nairas par défaut. Elle ne nomme aucun réseau : Visa et Mastercard viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page n'énonce pas ; Verve n'est pas saisi pour cette ligne."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "note": {
+      "en": "Listed as 'USD/EUR/GBP card payment', 4.8% per transaction. The page says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the page does not state; Verve is not entered for this row.",
+      "fr": "Listé comme « USD/EUR/GBP card payment », 4,8 % par transaction. La page dit que les transactions par carte internationales sont traitées et réglées en nairas par défaut. Elle ne nomme aucun réseau : Visa et Mastercard viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page n'énonce pas ; Verve n'est pas saisi pour cette ligne."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 25, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Transfers', NGN 25 per external bank transfer. The page says transfers from internal virtual accounts to virtual accounts across all Zainboxes are free. The billing configuration example of the documentation shows NGN 50 for outbound bank payouts, and the transfer guide says the charge of each form of transfer can be obtained through the merchant's commercials.",
+      "fr": "Listé comme « Transfers », 25 NGN par virement bancaire externe. La page dit que les virements des comptes virtuels internes vers les comptes virtuels de toutes les Zainbox sont gratuits. L'exemple de configuration de facturation de la documentation montre 50 NGN pour les versements bancaires sortants, et le guide des virements dit que le coût de chaque forme de virement peut être obtenu auprès des conditions commerciales du marchand."
+    },
+    "source": "site-pricing"
+  }
+]

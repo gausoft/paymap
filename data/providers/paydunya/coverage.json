@@ -11,7 +11,7 @@
       {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
-    "note": "Also E-money (Expresso).",
+    "note": {"en": "Also E-money (Expresso).", "fr": "Également E-money (Expresso)."},
     "source": "docs-operators"
   },
   {
@@ -49,7 +49,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
     "source": "docs-operators"
   },
   {
@@ -61,7 +64,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
     "source": "docs-operators"
   },
   {
@@ -73,7 +79,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
     "source": "docs-operators"
   },
   {

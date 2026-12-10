@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "getting-started",
-      "note": "Sign up, subscribe to a product and generate sandbox credentials. Sandbox amounts are in EUR."
+      "note": {
+        "en": "Sign up, subscribe to a product and generate sandbox credentials. Sandbox amounts are in EUR.",
+        "fr": "Inscription, abonnement à un produit, puis création des identifiants de test. Les montants de test sont en EUR."
+      }
     },
     "webhook_signature": {
       "value": "ip_allowlist",
       "source": "best-practices",
-      "note": "Callbacks are not signed: MTN advises checking that they come from its IP ranges. Each callback is sent once, with no retry."
+      "note": {
+        "en": "Callbacks are not signed: MTN advises checking that they come from its IP ranges. Each callback is sent once, with no retry.",
+        "fr": "Les notifications ne sont pas signées : MTN conseille de vérifier qu’elles viennent de ses plages d’adresses IP. Chaque notification n’est envoyée qu’une fois, sans nouvel essai."
+      }
     },
     "official_sdks": {
       "value": ["Java", "PHP", "Android", "JavaScript", "Node.js"],
@@ -18,7 +24,10 @@
     "public_pricing": {
       "value": true,
       "source": "fees-gh-collection",
-      "note": "Per-country terms pages; not every country publishes a rate."
+      "note": {
+        "en": "Per-country terms pages; not every country publishes a rate.",
+        "fr": "Pages de conditions par pays ; tous les pays ne publient pas de taux."
+      }
     },
     "docs_url": "https://momodeveloper.mtn.com/api-documentation"
   },
@@ -26,18 +35,33 @@
     "signup": {
       "value": "online",
       "source": "faqs",
-      "note": "The go-live request is filed on the portal; the local MTN entity then vets the signed contract and KYC documents before granting production access."
+      "note": {
+        "en": "The go-live request is filed on the portal; the local MTN entity then vets the signed contract and KYC documents before granting production access.",
+        "fr": "La demande de mise en production se dépose sur le portail ; la filiale MTN locale contrôle ensuite le contrat signé et les documents avant d’ouvrir l’accès réel."
+      }
     },
     "documents": {
       "value": [
-        "Signed application form and contract",
-        "Certificate of incorporation",
-        "Tax identification number or exemption certificate",
-        "ID of directors or signatories",
-        "Proof of address"
+        {
+          "en": "Signed application form and contract",
+          "fr": "Formulaire de demande et contrat signés"
+        },
+        {"en": "Certificate of incorporation", "fr": "Certificat d’immatriculation"},
+        {
+          "en": "Tax identification number or exemption certificate",
+          "fr": "Numéro d’identification fiscale ou attestation d’exonération"
+        },
+        {
+          "en": "ID of directors or signatories",
+          "fr": "Pièce d’identité des dirigeants ou signataires"
+        },
+        {"en": "Proof of address", "fr": "Justificatif d’adresse"}
       ],
       "source": "golive",
-      "note": "The list varies by country and business type."
+      "note": {
+        "en": "The list varies by country and business type.",
+        "fr": "La liste varie selon le pays et le type d’entreprise."
+      }
     }
   }
 }

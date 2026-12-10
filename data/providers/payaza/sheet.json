@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://www.payaza.africa",
   "headquarters": {"value": "NG", "source": "site-contact"},
-  "summary": "Payment gateway and payout platform based in Nigeria. Collects cards and virtual account transfers in Nigeria and Ghana and mobile money in other countries on request, with an API. Rates are published by country."
+  "summary": {
+    "en": "Payment gateway and payout platform based in Nigeria. Collects cards and virtual account transfers in Nigeria and Ghana and mobile money in other countries on request, with an API. Rates are published by country.",
+    "fr": "Passerelle de paiement et de reversement basée au Nigeria. Encaisse les cartes et les virements sur comptes virtuels au Nigeria et au Ghana, et le mobile money dans d'autres pays sur demande, par API. Les tarifs sont publiés par pays."
+  }
 }

@@ -1,0 +1,154 @@
+[
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "Pay in through the national switch. The page lists this rail at 1% for pay in and pay out. The data file of the fee calculator applies no fixed fee to pay in, while the page places the convenience fees under Natswitch Pay In · Pay Out.",
+      "fr": "Encaissement par le switch national. La page liste ce rail à 1 % en encaissement et en versement. Le fichier de données de la calculette n'applique pas de frais fixes à l'encaissement, alors que la page place les frais « convenience » sous Natswitch Pay In · Pay Out."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 1,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "The data file of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
+      "fr": "Le fichier de données de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
+    },
+    "source": "site-pricing-data"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "collection",
+    "percent": 1,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "The data file of the pricing page lists a mobile wallet pay in through the national switch at 1%. It does not name the wallets; the how-to-pay page names Airtel Money and TNM Mpamba.",
+      "fr": "Le fichier de données de la page des tarifs liste un encaissement par portefeuille mobile via le switch national à 1 %. Il ne nomme pas les portefeuilles ; la page « how to pay » nomme Airtel Money et TNM Mpamba."
+    },
+    "source": "site-pricing-data"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": {"en": "Direct mobile money", "fr": "Mobile money direct"},
+    "note": {
+      "en": "Direct mobile money rail, same rate for pay in and pay out. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+      "fr": "Rail mobile money direct, même taux en encaissement et en versement. La page des tarifs ne nomme pas les réseaux ; la documentation du paiement push donne Airtel Money et TNM Mpamba comme exemples de connecteurs mobile money."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": {"en": "Direct mobile money", "fr": "Mobile money direct"},
+    "note": {
+      "en": "Direct mobile money rail, same rate for pay in and pay out. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+      "fr": "Rail mobile money direct, même taux en encaissement et en versement. La page des tarifs ne nomme pas les réseaux ; la documentation du paiement push donne Airtel Money et TNM Mpamba comme exemples de connecteurs mobile money."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.5,
+    "plan": {"en": "International card", "fr": "Carte internationale"},
+    "note": {
+      "en": "International card rail, pay in only. The page does not say whether the rate covers every Visa and Mastercard card.",
+      "fr": "Rail carte internationale, encaissement seulement. La page ne dit pas si le taux couvre toutes les cartes Visa et Mastercard."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.5,
+    "plan": {"en": "International card", "fr": "Carte internationale"},
+    "note": {
+      "en": "International card rail, pay in only. The page does not say whether the rate covers every Visa and Mastercard card.",
+      "fr": "Rail carte internationale, encaissement seulement. La page ne dit pas si le taux couvre toutes les cartes Visa et Mastercard."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "percent": 1,
+    "fixed": {"amount": 700, "currency": "MWK"},
+    "vat_included": false,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "National switch payout to a bank account: 1% plus a fixed fee of MWK 700. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more.",
+      "fr": "Versement par le switch national vers un compte bancaire : 1 % plus des frais fixes de 700 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1,
+    "fixed": {"amount": 200, "currency": "MWK"},
+    "vat_included": false,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
+      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "payout",
+    "percent": 1,
+    "fixed": {"amount": 200, "currency": "MWK"},
+    "vat_included": false,
+    "plan": {"en": "National switch", "fr": "Switch national"},
+    "note": {
+      "en": "National switch payout to a mobile wallet: 1% plus a fixed fee of MWK 200. The page adds VAT of 17.5% and a levy of 0.05% on payouts. The data file of the pricing page applies the VAT to the sum of the fees, and the levy only to amounts of MWK 100,000 or more. The pricing page says only \"wallet\"; the documentation names Airtel Money and TNM Mpamba.",
+      "fr": "Versement par le switch national vers un portefeuille mobile : 1 % plus des frais fixes de 200 MWK. La page ajoute une TVA de 17,5 % et un prélèvement de 0,05 % sur les versements. Le fichier de données de la page des tarifs applique la TVA à la somme des frais, et le prélèvement seulement aux montants de 100 000 MWK ou plus. La page des tarifs dit seulement « wallet » ; la documentation nomme Airtel Money et TNM Mpamba."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 2.5,
+    "plan": {"en": "Direct mobile money", "fr": "Mobile money direct"},
+    "note": {
+      "en": "Direct mobile money rail, same rate for pay in and pay out. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+      "fr": "Rail mobile money direct, même taux en encaissement et en versement. La page des tarifs ne nomme pas les réseaux ; la documentation du paiement push donne Airtel Money et TNM Mpamba comme exemples de connecteurs mobile money."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "payout",
+    "percent": 2.5,
+    "plan": {"en": "Direct mobile money", "fr": "Mobile money direct"},
+    "note": {
+      "en": "Direct mobile money rail, same rate for pay in and pay out. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+      "fr": "Rail mobile money direct, même taux en encaissement et en versement. La page des tarifs ne nomme pas les réseaux ; la documentation du paiement push donne Airtel Money et TNM Mpamba comme exemples de connecteurs mobile money."
+    },
+    "source": "site-pricing"
+  }
+]

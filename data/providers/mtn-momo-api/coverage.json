@@ -38,7 +38,10 @@
     ],
     "currencies": ["GHS"],
     "source": "golive",
-    "note": "The go-live form names Ghana without a product set; Ghana's collection and disbursement pages are published."
+    "note": {
+      "en": "The go-live form names Ghana without a product set; Ghana's collection and disbursement pages are published.",
+      "fr": "Le formulaire de mise en production cite le Ghana sans liste de services ; les pages encaissement et envoi du Ghana sont publiées."
+    }
   },
   {
     "country": "ZM",

@@ -6,7 +6,10 @@
     "max": 48,
     "unit": "hours",
     "source": "pricing",
-    "note": "\"Free settlement within 48 hours\": the settlement reaches the QOS account, from which the merchant withdraws. Another answer of the same page says 24 hours."
+    "note": {
+      "en": "\"Free settlement within 48 hours\": the settlement reaches the QOS account, from which the merchant withdraws. Another answer of the same page says 24 hours.",
+      "fr": "« Règlement gratuit dans les 48 heures » : le règlement arrive sur le compte QOS, d’où le marchand retire. Une autre réponse de la même page dit 24 heures."
+    }
   },
   {
     "conditional": true,
@@ -15,6 +18,9 @@
     "max": 24,
     "unit": "hours",
     "source": "pricing",
-    "note": "\"You will be settled within 24 hours after a successful payment\", with withdrawal to the registered account at any time after settlement. Contradicts the 48 hours stated elsewhere on the same page."
+    "note": {
+      "en": "\"You will be settled within 24 hours after a successful payment\", with withdrawal to the registered account at any time after settlement. Contradicts the 48 hours stated elsewhere on the same page.",
+      "fr": "« Vous serez réglé dans les 24 heures suivant un paiement réussi », avec retrait vers le compte enregistré à tout moment après le règlement. Contredit les 48 heures indiquées ailleurs sur la même page."
+    }
   }
 ]

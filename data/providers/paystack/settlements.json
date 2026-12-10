@@ -6,7 +6,10 @@
     "min": 3,
     "max": 3,
     "unit": "business_days",
-    "note": "Help-centre payout schedule, English version: T+3.",
+    "note": {
+      "en": "Help-centre payout schedule, English version: T+3.",
+      "fr": "Calendrier des reversements du centre d’aide, version anglaise : T+3."
+    },
     "source": "payout-schedule-en"
   },
   {
@@ -16,7 +19,10 @@
     "min": 2,
     "max": 3,
     "unit": "business_days",
-    "note": "Help-centre payout schedule, French version.",
+    "note": {
+      "en": "Help-centre payout schedule, French version.",
+      "fr": "Calendrier des reversements du centre d’aide, version française."
+    },
     "source": "payout-schedule-fr"
   },
   {
@@ -26,7 +32,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "Pricing page: free automatic settlement within 24 hours.",
+    "note": {
+      "en": "Pricing page: free automatic settlement within 24 hours.",
+      "fr": "Page pricing : reversement automatique et gratuit sous 24 heures."
+    },
     "source": "pricing-ci"
   },
   {
@@ -36,7 +45,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Pricing page FAQ: the next working day (T+1).",
+    "note": {
+      "en": "Pricing page FAQ: the next working day (T+1).",
+      "fr": "FAQ de la page pricing : le jour ouvré suivant (T+1)."
+    },
     "source": "pricing-ci"
   },
   {
@@ -46,7 +58,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Help-centre payout schedule, naira payouts: T+1.",
+    "note": {
+      "en": "Help-centre payout schedule, naira payouts: T+1.",
+      "fr": "Calendrier des reversements du centre d’aide, reversements en naira : T+1."
+    },
     "source": "payout-schedule-en"
   },
   {
@@ -56,7 +71,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Help-centre payout schedule: T+1.",
+    "note": {
+      "en": "Help-centre payout schedule: T+1.",
+      "fr": "Calendrier des reversements du centre d’aide : T+1."
+    },
     "source": "payout-schedule-en"
   },
   {
@@ -66,7 +84,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "Help-centre payout schedule, shilling payouts: T+2.",
+    "note": {
+      "en": "Help-centre payout schedule, shilling payouts: T+2.",
+      "fr": "Calendrier des reversements du centre d’aide, reversements en shilling : T+2."
+    },
     "source": "payout-schedule-en"
   },
   {
@@ -76,7 +97,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "Help-centre payout schedule: T+2.",
+    "note": {
+      "en": "Help-centre payout schedule: T+2.",
+      "fr": "Calendrier des reversements du centre d’aide : T+2."
+    },
     "source": "payout-schedule-en"
   }
 ]

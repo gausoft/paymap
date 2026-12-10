@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["USD", "ZWG"],
-    "note": "The documentation describes the platform as a gateway for Zimbabwe and says two currencies are in use, US dollars and ZiG. Registration is as an individual or sole trader, or as a company with a Zimbabwean CR14. The documentation uses ZiG for EcoCash and PayGo and ZWG for Omari and Zimswitch; the data records ZWG for all of them. No licence number is published on the pages read. No register was consulted (the central bank page is protected by a captcha, 2026-12-09).",
+    "note": {
+      "en": "The documentation describes the platform as a gateway for Zimbabwe and says two currencies are in use, US dollars and ZiG. Registration is as an individual or sole trader, or as a company with a Zimbabwean CR14. The documentation uses ZiG for EcoCash and PayGo and ZWG for Omari and Zimswitch; the data records ZWG for all of them. No licence number is published on the pages read. No register was consulted (the central bank page is protected by a captcha, 2026-12-09).",
+      "fr": "La documentation décrit la plateforme comme une passerelle pour le Zimbabwe et dit que deux devises sont en usage, le dollar américain et le ZiG. L'inscription se fait comme particulier ou entrepreneur individuel, ou comme société avec un CR14 zimbabwéen. La documentation utilise ZiG pour EcoCash et PayGo et ZWG pour Omari et Zimswitch ; les données enregistrent ZWG pour tous. Aucun numéro d'agrément n'est publié sur les pages lues. Aucun registre consulté (la page de la banque centrale est protégée par un captcha, 09/12/2026)."
+    },
     "source": "docs-onboarding"
   },
   {
@@ -14,7 +17,10 @@
       {"kind": "mobile_money", "brand": "ecocash"}
     ],
     "currencies": ["USD", "ZWG"],
-    "note": "Amount per payment: 1.00 to 500.00 in US dollars, 2.00 to 8,000.00 in ZiG. Above the ceiling the payment is collected in several parts, one prompt per part on the customer's phone, and reversed in full if one part fails. Works in the hosted checkout and in the direct flow. The documentation sends the code ZiG for the ZiG version.",
+    "note": {
+      "en": "Amount per payment: 1.00 to 500.00 in US dollars, 2.00 to 8,000.00 in ZiG. Above the ceiling the payment is collected in several parts, one prompt per part on the customer's phone, and reversed in full if one part fails. Works in the hosted checkout and in the direct flow. The documentation sends the code ZiG for the ZiG version.",
+      "fr": "Montant par paiement : de 1,00 à 500,00 en dollars américains, de 2,00 à 8 000,00 en ZiG. Au-delà du plafond, le paiement est encaissé en plusieurs parties, une demande par partie sur le téléphone du client, et annulé en totalité si une partie échoue. Fonctionne dans la page de paiement hébergée et dans le flux direct. La documentation envoie le code ZiG pour la version en ZiG."
+    },
     "source": "docs-ecocash"
   },
   {
@@ -24,7 +30,10 @@
       {"kind": "mobile_money", "brand": "omari"}
     ],
     "currencies": ["USD", "ZWG"],
-    "note": "Amount per payment: 0.50 to 500.00 in US dollars, 0.10 to 100,000.00 in ZiG. The customer receives a one-time code by SMS, which completes the payment. Works in the hosted checkout and in the direct flow. The documentation sends the code ZWG for the ZiG version.",
+    "note": {
+      "en": "Amount per payment: 0.50 to 500.00 in US dollars, 0.10 to 100,000.00 in ZiG. The customer receives a one-time code by SMS, which completes the payment. Works in the hosted checkout and in the direct flow. The documentation sends the code ZWG for the ZiG version.",
+      "fr": "Montant par paiement : de 0,50 à 500,00 en dollars américains, de 0,10 à 100 000,00 en ZiG. Le client reçoit par SMS un code à usage unique, qui valide le paiement. Fonctionne dans la page de paiement hébergée et dans le flux direct. La documentation envoie le code ZWG pour la version en ZiG."
+    },
     "source": "docs-omari"
   },
   {
@@ -34,7 +43,10 @@
       {"kind": "wallet", "brand": "innbucks"}
     ],
     "currencies": ["USD"],
-    "note": "Amount per payment: 1.00 to 1,000.00 in US dollars. The customer scans a QR code or enters a short code in the InnBucks app or USSD menu. Works in the hosted checkout and in the direct flow.",
+    "note": {
+      "en": "Amount per payment: 1.00 to 1,000.00 in US dollars. The customer scans a QR code or enters a short code in the InnBucks app or USSD menu. Works in the hosted checkout and in the direct flow.",
+      "fr": "Montant par paiement : de 1,00 à 1 000,00 en dollars américains. Le client scanne un code QR ou saisit un code court dans l'application ou le menu USSD d'InnBucks. Fonctionne dans la page de paiement hébergée et dans le flux direct."
+    },
     "source": "docs-innbucks"
   },
   {
@@ -44,7 +56,10 @@
       {"kind": "wallet", "brand": "paygo"}
     ],
     "currencies": ["ZWG"],
-    "note": "ZiG only, 1.00 to 2,400.00 per payment. The customer scans a QR code with the PayGo app. The documentation sends the code ZiG. Works in the hosted checkout and in the direct flow.",
+    "note": {
+      "en": "ZiG only, 1.00 to 2,400.00 per payment. The customer scans a QR code with the PayGo app. The documentation sends the code ZiG. Works in the hosted checkout and in the direct flow.",
+      "fr": "ZiG uniquement, de 1,00 à 2 400,00 par paiement. Le client scanne un code QR avec l'application PayGo. La documentation envoie le code ZiG. Fonctionne dans la page de paiement hébergée et dans le flux direct."
+    },
     "source": "docs-paygo"
   },
   {
@@ -54,7 +69,10 @@
       {"kind": "card", "brand": "zimswitch"}
     ],
     "currencies": ["USD", "ZWG"],
-    "note": "Debit cards issued by local banks. Amount per payment: 0.10 to 5,000.00 in US dollars, 1.00 to 100,000.00 in ZiG. Card entry is on the Pesepay hosted page only. The documentation sends the code ZWG for the ZiG version. The pricing page writes the name as ZimSwitch.",
+    "note": {
+      "en": "Debit cards issued by local banks. Amount per payment: 0.10 to 5,000.00 in US dollars, 1.00 to 100,000.00 in ZiG. Card entry is on the Pesepay hosted page only. The documentation sends the code ZWG for the ZiG version. The pricing page writes the name as ZimSwitch.",
+      "fr": "Cartes de débit émises par des banques locales. Montant par paiement : de 0,10 à 5 000,00 en dollars américains, de 1,00 à 100 000,00 en ZiG. La saisie de la carte se fait uniquement sur la page hébergée de Pesepay. La documentation envoie le code ZWG pour la version en ZiG. La page des tarifs écrit le nom ZimSwitch."
+    },
     "source": "docs-zimswitch"
   },
   {
@@ -65,7 +83,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "US dollars only. Amount per payment: 0.10 to 10,000.00 for Visa, 0.10 to 20,000.00 for Mastercard. Card entry is on the Pesepay hosted page only. The documentation says cards issued by Zimbabwean banks go through Zimswitch, not through these two methods.",
+    "note": {
+      "en": "US dollars only. Amount per payment: 0.10 to 10,000.00 for Visa, 0.10 to 20,000.00 for Mastercard. Card entry is on the Pesepay hosted page only. The documentation says cards issued by Zimbabwean banks go through Zimswitch, not through these two methods.",
+      "fr": "Dollars américains uniquement. Montant par paiement : de 0,10 à 10 000,00 pour Visa, de 0,10 à 20 000,00 pour Mastercard. La saisie de la carte se fait uniquement sur la page hébergée de Pesepay. La documentation dit que les cartes émises par des banques zimbabwéennes passent par Zimswitch, pas par ces deux moyens."
+    },
     "source": "docs-cards"
   }
 ]

@@ -8,7 +8,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["EGP"],
-    "note": "Card networks listed for Egypt: Visa, Mastercard and American Express; the page says American Express is conditional and is enabled through the account manager. The same page lists other networks for Saudi Arabia, the UAE and Oman, which this directory does not cover. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Card networks listed for Egypt: Visa, Mastercard and American Express; the page says American Express is conditional and is enabled through the account manager. The same page lists other networks for Saudi Arabia, the UAE and Oman, which this directory does not cover. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Réseaux de cartes listés pour l'Égypte : Visa, Mastercard et American Express ; la page dit qu'American Express est conditionnel et s'active auprès du gestionnaire de compte. La même page liste d'autres réseaux pour l'Arabie saoudite, les Émirats et Oman, que cet annuaire ne couvre pas. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-cards"
   },
   {
@@ -21,7 +24,10 @@
       {"kind": "mobile_money", "brand": "we-pay"}
     ],
     "currencies": ["EGP"],
-    "note": "Wallets listed for Egypt: Vodafone Cash, Orange Cash, e& money and We Pay, and bank wallets without a bank named. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Wallets listed for Egypt: Vodafone Cash, Orange Cash, e& money and We Pay, and bank wallets without a bank named. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Portefeuilles listés pour l'Égypte : Vodafone Cash, Orange Cash, e& money et We Pay, ainsi que des portefeuilles bancaires sans banque nommée. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-wallets"
   },
   {
@@ -43,7 +49,10 @@
       {"kind": "wallet", "brand": "mylo"}
     ],
     "currencies": ["EGP"],
-    "note": "Buy now, pay later providers marked EGY on the page: the customer pays in instalments while Paymob pays the merchant in full at once. Tabby and Tamara are listed for Saudi Arabia and the UAE only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Buy now, pay later providers marked EGY on the page: the customer pays in instalments while Paymob pays the merchant in full at once. Tabby and Tamara are listed for Saudi Arabia and the UAE only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Enseignes de paiement en plusieurs fois marquées EGY sur la page : le client paie en plusieurs fois pendant que Paymob règle le marchand en totalité d'emblée. Tabby et Tamara ne sont listés que pour l'Arabie saoudite et les Émirats. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-bnpl"
   },
   {
@@ -51,7 +60,10 @@
     "collection": true,
     "methods": [],
     "currencies": ["EGP"],
-    "note": "Bank installments, in monthly payments through partner banks, Egypt only. The page names no bank. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Bank installments, in monthly payments through partner banks, Egypt only. The page names no bank. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Paiement en plusieurs fois par la banque, en mensualités via des banques partenaires, Égypte seulement. La page ne nomme aucune banque. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-bank-installments"
   },
   {
@@ -61,7 +73,10 @@
       {"kind": "apple_pay"}
     ],
     "currencies": ["EGP"],
-    "note": "Apple Pay is supported in Egypt, Saudi Arabia, the UAE and Oman, with live integration only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Apple Pay is supported in Egypt, Saudi Arabia, the UAE and Oman, with live integration only. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Apple Pay est pris en charge en Égypte, en Arabie saoudite, aux Émirats et à Oman, avec une intégration en production seulement. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-apple-pay"
   },
   {
@@ -71,7 +86,10 @@
       {"kind": "cash"}
     ],
     "currencies": ["EGP"],
-    "note": "Kiosk payments: the customer gets a payment reference and pays in cash at supported kiosk locations, Egypt only, with no refund. The page names no kiosk network; the FAQ names Fawry, Aman and Masary as cash networks. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+    "note": {
+      "en": "Kiosk payments: the customer gets a payment reference and pays in cash at supported kiosk locations, Egypt only, with no refund. The page names no kiosk network; the FAQ names Fawry, Aman and Masary as cash networks. The page states no currency; the Egyptian pound is taken from the FAQ, which says payouts are settled in EGP.",
+      "fr": "Paiement en kiosque : le client reçoit une référence de paiement et paie en espèces dans des kiosques acceptés, Égypte seulement, sans remboursement. La page ne nomme aucun réseau de kiosques ; la FAQ cite Fawry, Aman et Masary comme réseaux d'espèces. La page n'indique aucune devise ; la livre égyptienne vient de la FAQ, qui dit que les versements sont réglés en EGP."
+    },
     "source": "docs-kiosk"
   },
   {
@@ -92,7 +110,10 @@
       {"kind": "cash"}
     ],
     "currencies": ["EGP"],
-    "note": "The site FAQ lists cards (Visa, Mastercard, Meeza), e-wallets (Vodafone Cash, Etisalat, Orange, We Pay), installments (valU, Premium Card, Contact, Souhoola) and cash networks (Fawry, Aman, Masary). It names no country; Etisalat is read as e& money and Orange as Orange Cash, the names of the documentation. Meeza appears here only, not on the card page of the documentation. The FAQ says some merchants can accept USD or EUR, with payouts settled in EGP.",
+    "note": {
+      "en": "The site FAQ lists cards (Visa, Mastercard, Meeza), e-wallets (Vodafone Cash, Etisalat, Orange, We Pay), installments (valU, Premium Card, Contact, Souhoola) and cash networks (Fawry, Aman, Masary). It names no country; Etisalat is read as e& money and Orange as Orange Cash, the names of the documentation. Meeza appears here only, not on the card page of the documentation. The FAQ says some merchants can accept USD or EUR, with payouts settled in EGP.",
+      "fr": "La FAQ du site liste des cartes (Visa, Mastercard, Meeza), des portefeuilles (Vodafone Cash, Etisalat, Orange, We Pay), des paiements en plusieurs fois (valU, Premium Card, Contact, Souhoola) et des réseaux d'espèces (Fawry, Aman, Masary). Elle ne nomme aucun pays ; Etisalat est lu comme e& money et Orange comme Orange Cash, les noms de la documentation. Meeza n'apparaît qu'ici, pas sur la page des cartes de la documentation. La FAQ dit que certains marchands peuvent encaisser en USD ou en EUR, avec des versements réglés en EGP."
+    },
     "source": "site-faq"
   },
   {
@@ -105,7 +126,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["EGP"],
-    "note": "Paymob Send channels in Egypt: Vodafone Cash, Etisalat Cash (read as e& money), Orange Cash, bank wallets, bank cards, accounts or IBAN, an instant bank channel, and Egypt Post. Wallet payouts are instant; bank payouts take hours or up to 3 working days; Egypt Post takes the next business day or two. There is no self sign-up: Paymob provisions the account.",
+    "note": {
+      "en": "Paymob Send channels in Egypt: Vodafone Cash, Etisalat Cash (read as e& money), Orange Cash, bank wallets, bank cards, accounts or IBAN, an instant bank channel, and Egypt Post. Wallet payouts are instant; bank payouts take hours or up to 3 working days; Egypt Post takes the next business day or two. There is no self sign-up: Paymob provisions the account.",
+      "fr": "Canaux de Paymob Send en Égypte : Vodafone Cash, Etisalat Cash (lu comme e& money), Orange Cash, portefeuilles bancaires, cartes, comptes ou IBAN bancaires, un canal bancaire instantané et Egypt Post. Les versements vers un portefeuille sont instantanés ; les versements bancaires prennent quelques heures ou jusqu'à 3 jours ouvrés ; Egypt Post prend le jour ouvré suivant ou deux. Il n'y a pas d'inscription libre : Paymob ouvre le compte."
+    },
     "source": "docs-disbursement"
   }
 ]

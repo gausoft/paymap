@@ -12,7 +12,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["NGN"],
-    "note": "The documentation names Visa, Mastercard and Verve for cards. International cards are also accepted, with no network named. Checkout also offers Pay by Bank to customers in the United Kingdom and Europe. USSD goes through the customer's bank, with no bank named.",
+    "note": {
+      "en": "The documentation names Visa, Mastercard and Verve for cards. International cards are also accepted, with no network named. Checkout also offers Pay by Bank to customers in the United Kingdom and Europe. USSD goes through the customer's bank, with no bank named.",
+      "fr": "La documentation nomme Visa, Mastercard et Verve pour les cartes. Les cartes internationales sont aussi acceptées, sans réseau nommé. La page de paiement propose aussi le paiement par la banque aux clients du Royaume-Uni et d'Europe. Le USSD passe par la banque du client, sans banque nommée."
+    },
     "source": "docs-payment-methods"
   },
   {
@@ -25,7 +28,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["NGN"],
-    "note": "The checkout page lists Google Pay; the documentation of payment methods does not mention it.",
+    "note": {
+      "en": "The checkout page lists Google Pay; the documentation of payment methods does not mention it.",
+      "fr": "La page du paiement en ligne cite Google Pay ; la documentation des moyens de paiement ne le mentionne pas."
+    },
     "source": "site-checkout"
   },
   {
@@ -35,7 +41,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Transfers to Nigerian banks, described on the home page.",
+    "note": {
+      "en": "Transfers to Nigerian banks, described on the home page.",
+      "fr": "Virements vers les banques du Nigeria, décrits sur la page d'accueil."
+    },
     "source": "site-home"
   },
   {
@@ -43,7 +52,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["NGN"],
-    "note": "The documents asked are those of a business registered in Nigeria.",
+    "note": {
+      "en": "The documents asked are those of a business registered in Nigeria.",
+      "fr": "Les documents demandés sont ceux d'une entreprise immatriculée au Nigeria."
+    },
     "source": "docs-kyb"
   },
   {
@@ -64,7 +76,10 @@
       {"kind": "apple_pay"}
     ],
     "currencies": ["USD"],
-    "note": "Apple Pay and international cards are offered in DR Congo checkout for USD payments only. DR Congo accounts cannot use NGN.",
+    "note": {
+      "en": "Apple Pay and international cards are offered in DR Congo checkout for USD payments only. DR Congo accounts cannot use NGN.",
+      "fr": "Apple Pay et les cartes internationales sont proposés dans la page de paiement en RDC pour les paiements en USD seulement. Les comptes RDC ne peuvent pas utiliser le NGN."
+    },
     "source": "docs-payment-methods"
   },
   {
@@ -77,7 +92,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["CDF", "USD"],
-    "note": "The list of operators also holds a Nomba wallet. Mobile money, per transfer: 1 to 2,500 USD or 1 to 7,500,000 CDF, instant. Banks (an API example names Access Bank, Bank of Africa, Eco Bank, Equity Bank, Raw Bank and United Bank of Africa), per transfer: 1 to 500,000 USD or 3,000 to 22,000,000 CDF, same day before 5pm (UTC+1).",
+    "note": {
+      "en": "The list of operators also holds a Nomba wallet. Mobile money, per transfer: 1 to 2,500 USD or 1 to 7,500,000 CDF, instant. Banks (an API example names Access Bank, Bank of Africa, Eco Bank, Equity Bank, Raw Bank and United Bank of Africa), per transfer: 1 to 500,000 USD or 3,000 to 22,000,000 CDF, same day before 5pm (UTC+1).",
+      "fr": "La liste des opérateurs contient aussi un portefeuille Nomba. Mobile money, par virement : de 1 à 2 500 USD ou de 1 à 7 500 000 CDF, instantané. Banques (un exemple de l'API nomme Access Bank, Bank of Africa, Eco Bank, Equity Bank, Raw Bank et United Bank of Africa), par virement : de 1 à 500 000 USD ou de 3 000 à 22 000 000 CDF, le jour même avant 17h (UTC+1)."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -88,7 +106,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout to mobile money only. Per transfer: 100 to 200,000 XOF, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 100 to 200,000 XOF, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 100 à 200 000 XOF, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -101,7 +122,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout to mobile money only. Per transfer: 100 to 2,000,000 XOF, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 100 to 2,000,000 XOF, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 100 à 2 000 000 XOF, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -112,7 +136,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Payout to mobile money only. Per transfer: 100 to 1,000,000 XAF, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 100 to 1,000,000 XAF, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 100 à 1 000 000 XAF, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -123,7 +150,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Payout to mobile money only. Per transfer: 200 to 500,000 XAF, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 200 to 500,000 XAF, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 200 à 500 000 XAF, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -133,7 +163,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["GHS"],
-    "note": "Payout to mobile money only. Per transfer: 20 to 15,000 GHS, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 20 to 15,000 GHS, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 20 à 15 000 GHS, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -143,7 +176,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
-    "note": "Payout to mobile money only. Per transfer: 20 to 250,000 KES, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 20 to 250,000 KES, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 20 à 250 000 KES, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -154,7 +190,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["RWF"],
-    "note": "Payout to mobile money only. Per transfer: 100 to 10,000,000 RWF, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 100 to 10,000,000 RWF, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 100 à 10 000 000 RWF, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -165,7 +204,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["UGX"],
-    "note": "Payout to mobile money only. Per transfer: 5,500 to 5,000,000 UGX, instant.",
+    "note": {
+      "en": "Payout to mobile money only. Per transfer: 5,500 to 5,000,000 UGX, instant.",
+      "fr": "Versement vers du mobile money seulement. Par virement : de 5 500 à 5 000 000 UGX, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -175,7 +217,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["ETB"],
-    "note": "Payout to mobile money only. The operators listed are Safaricom M-Pesa and Ethio Telecom; Ethio Telecom is not named after a brand in this directory. Per transfer: 200 to 50,000 ETB, instant.",
+    "note": {
+      "en": "Payout to mobile money only. The operators listed are Safaricom M-Pesa and Ethio Telecom; Ethio Telecom is not named after a brand in this directory. Per transfer: 200 to 50,000 ETB, instant.",
+      "fr": "Versement vers du mobile money seulement. Les opérateurs cités sont Safaricom M-Pesa et Ethio Telecom ; Ethio Telecom n'est pas nommé d'après une marque de cet annuaire. Par virement : de 200 à 50 000 ETB, instantané."
+    },
     "source": "docs-payout-providers"
   },
   {
@@ -183,7 +228,10 @@
     "payout": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Payout to mobile money, with no operator named: the country is in the table of limits (500 to 500,000,000 XOF per transfer, instant) but not in the list of operators.",
+    "note": {
+      "en": "Payout to mobile money, with no operator named: the country is in the table of limits (500 to 500,000,000 XOF per transfer, instant) but not in the list of operators.",
+      "fr": "Versement vers du mobile money, sans opérateur nommé : le pays figure dans le tableau des plafonds (de 500 à 500 000 000 XOF par virement, instantané) mais pas dans la liste des opérateurs."
+    },
     "source": "docs-payout-countries"
   },
   {
@@ -191,7 +239,10 @@
     "payout": true,
     "methods": [],
     "currencies": ["TZS"],
-    "note": "Payout to mobile money, with no operator named: the country is in the table of limits (100 to 3,000,000 TZS per transfer, instant) but not in the list of operators.",
+    "note": {
+      "en": "Payout to mobile money, with no operator named: the country is in the table of limits (100 to 3,000,000 TZS per transfer, instant) but not in the list of operators.",
+      "fr": "Versement vers du mobile money, sans opérateur nommé : le pays figure dans le tableau des plafonds (de 100 à 3 000 000 TZS par virement, instantané) mais pas dans la liste des opérateurs."
+    },
     "source": "docs-payout-countries"
   },
   {
@@ -201,7 +252,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["ZAR"],
-    "note": "Payout to bank accounts only. Per transfer: 20 to 1,800,000 ZAR, next business day, cut-off 15:30 (Johannesburg time).",
+    "note": {
+      "en": "Payout to bank accounts only. Per transfer: 20 to 1,800,000 ZAR, next business day, cut-off 15:30 (Johannesburg time).",
+      "fr": "Versement vers des comptes bancaires seulement. Par virement : de 20 à 1 800 000 ZAR, le jour ouvré suivant, heure limite 15h30 (heure de Johannesburg)."
+    },
     "source": "docs-payout-countries"
   }
 ]

@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-authentication",
-      "note": "Sandbox credentials come from a sandbox portal where a developer registers; production credentials are given after the business KYC is submitted from that portal. The sign-up was not tried."
+      "note": {
+        "en": "Sandbox credentials come from a sandbox portal where a developer registers; production credentials are given after the business KYC is submitted from that portal. The sign-up was not tried.",
+        "fr": "Les identifiants du bac à sable viennent d'un portail où le développeur s'inscrit ; les identifiants de production sont fournis après dépôt du dossier KYC de l'entreprise depuis ce portail. L'inscription n'a pas été essayée."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "docs_url": "https://developerdocs.azampay.co.tz/"
@@ -13,14 +16,20 @@
     "signup": {
       "value": "online",
       "source": "docs-authentication",
-      "note": "The account starts in the sandbox portal; the KYC documents, the delay and whether individuals are accepted are not published."
+      "note": {
+        "en": "The account starts in the sandbox portal; the KYC documents, the delay and whether individuals are accepted are not published.",
+        "fr": "Le compte démarre dans le portail du bac à sable ; les pièces du KYC, le délai et l'acceptation des particuliers ne sont pas publiés."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "home",
-      "note": "The home page speaks of payouts made from the same balance as collections; no page says where the balance is held or how a withdrawal works."
+      "note": {
+        "en": "The home page speaks of payouts made from the same balance as collections; no page says where the balance is held or how a withdrawal works.",
+        "fr": "La page d'accueil parle de versements faits depuis le même solde que les encaissements ; aucune page ne dit où le solde est tenu ni comment fonctionne un retrait."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WHMCS"],

@@ -7,7 +7,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-environments",
-      "note": "The documentation publishes a sandbox dashboard with its own sign-up and test cards. Not tried."
+      "note": {
+        "en": "The documentation publishes a sandbox dashboard with its own sign-up and test cards. Not tried.",
+        "fr": "La documentation publie un tableau de bord de test avec sa propre inscription et des cartes de test. Non essayé."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "status_page": {"value": "https://status.konnect.network", "source": "status-page"},
@@ -20,7 +23,10 @@
     "ecommerce_plugins": {
       "value": ["WooCommerce", "PrestaShop", "WHMCS"],
       "source": "docs-getting-started",
-      "note": "The plugins page also names Magento and Drupal, with no documentation for them."
+      "note": {
+        "en": "The plugins page also names Magento and Drupal, with no documentation for them.",
+        "fr": "La page des modules cite aussi Magento et Drupal, sans documentation pour eux."
+      }
     }
   }
 }

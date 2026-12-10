@@ -7,7 +7,7 @@
     "conditional": true,
     "unit": "minutes",
     "source": "pricing-ci",
-    "note": "Described as instant."
+    "note": {"en": "Described as instant.", "fr": "Présenté comme instantané."}
   },
   {
     "country": "CI",
@@ -16,7 +16,7 @@
     "max": 72,
     "unit": "hours",
     "source": "pricing-ci",
-    "note": "Pricing page: within 72 hours."
+    "note": {"en": "Pricing page: within 72 hours.", "fr": "Page tarifs : sous 72 heures."}
   },
   {
     "country": "CI",
@@ -25,7 +25,10 @@
     "max": 24,
     "unit": "hours",
     "source": "home-ci",
-    "note": "Country home page: within 24 hours."
+    "note": {
+      "en": "Country home page: within 24 hours.",
+      "fr": "Page d’accueil du pays : sous 24 heures."
+    }
   },
   {
     "country": "CM",
@@ -35,7 +38,7 @@
     "conditional": true,
     "unit": "minutes",
     "source": "pricing-cm",
-    "note": "Described as instant."
+    "note": {"en": "Described as instant.", "fr": "Présenté comme instantané."}
   },
   {
     "country": "CM",
@@ -44,7 +47,7 @@
     "max": 72,
     "unit": "hours",
     "source": "pricing-cm",
-    "note": "Pricing page: within 72 hours."
+    "note": {"en": "Pricing page: within 72 hours.", "fr": "Page tarifs : sous 72 heures."}
   },
   {
     "country": "CM",
@@ -53,7 +56,10 @@
     "max": 24,
     "unit": "hours",
     "source": "home-cm",
-    "note": "Country home page: within 24 hours."
+    "note": {
+      "en": "Country home page: within 24 hours.",
+      "fr": "Page d’accueil du pays : sous 24 heures."
+    }
   },
   {
     "country": "CD",
@@ -62,7 +68,10 @@
     "max": 3,
     "unit": "business_days",
     "source": "pricing-rdc",
-    "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+    "note": {
+      "en": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.",
+      "fr": "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque."
+    }
   },
   {
     "country": "CD",
@@ -71,7 +80,10 @@
     "max": 3,
     "unit": "business_days",
     "source": "pricing-rdc",
-    "note": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk."
+    "note": {
+      "en": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.",
+      "fr": "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque."
+    }
   },
   {
     "country": "CD",
@@ -81,7 +93,10 @@
     "conditional": true,
     "unit": "minutes",
     "source": "home-rdc",
-    "note": "Country home page: described as instant."
+    "note": {
+      "en": "Country home page: described as instant.",
+      "fr": "Page d’accueil du pays : présenté comme instantané."
+    }
   },
   {
     "country": "CD",
@@ -90,6 +105,9 @@
     "max": 72,
     "unit": "hours",
     "source": "home-rdc",
-    "note": "Country home page: within 72 hours."
+    "note": {
+      "en": "Country home page: within 72 hours.",
+      "fr": "Page d’accueil du pays : sous 72 heures."
+    }
   }
 ]

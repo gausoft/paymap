@@ -5,6 +5,9 @@
     "max": 72,
     "unit": "hours",
     "source": "payin",
-    "note": "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace."
+    "note": {
+      "en": "Payin page: in under 72 hours. The pricing page says merchants ask for settlement at their own pace.",
+      "fr": "Page d’encaissement : en moins de 72 heures. La page tarifs indique que le marchand demande ses reversements à son rythme."
+    }
   }
 ]

@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["GMD"],
-    "note": "The terms say a business registered or otherwise legally recognised in The Gambia, or in another country Modem Pay has approved, can open an account. The terms state no currency; GMD is taken from the pricing and documentation pages, which give fees and minimum amounts in dalasi. The site names only The Gambia. Modem Pay states that it is licensed by the Central Bank of The Gambia as a Payment Aggregator (company registration no. 2025/C25067, which is not a licence number); that is the provider's own statement. The central bank's Fintech page, read on 2026-12-09, lists Modem Pay in a table of Payment Service Providers without a licence type, number or date.",
+    "note": {
+      "en": "The terms say a business registered or otherwise legally recognised in The Gambia, or in another country Modem Pay has approved, can open an account. The terms state no currency; GMD is taken from the pricing and documentation pages, which give fees and minimum amounts in dalasi. The site names only The Gambia. Modem Pay states that it is licensed by the Central Bank of The Gambia as a Payment Aggregator (company registration no. 2025/C25067, which is not a licence number); that is the provider's own statement. The central bank's Fintech page, read on 2026-12-09, lists Modem Pay in a table of Payment Service Providers without a licence type, number or date.",
+      "fr": "Les conditions disent qu'une entreprise enregistrée ou reconnue légalement en Gambie, ou dans un autre pays approuvé par Modem Pay, peut ouvrir un compte. Les conditions n'indiquent aucune devise ; le GMD est repris des pages de tarifs et de documentation, qui donnent frais et montants minimums en dalasis. Le site ne nomme que la Gambie. Modem Pay déclare être agréée par la Banque centrale de Gambie comme agrégateur de paiement (numéro d'enregistrement de société 2025/C25067, qui n'est pas un numéro d'agrément) ; c'est la déclaration du prestataire. La page Fintech de la banque centrale, lue le 09/12/2026, cite Modem Pay dans un tableau de Payment Service Providers sans type d'agrément, numéro ni date."
+    },
     "source": "site-terms"
   },
   {
@@ -18,7 +21,10 @@
       {"kind": "mobile_money", "brand": "yonna"}
     ],
     "currencies": ["GMD"],
-    "note": "The page names these five networks under mobile money; the reference list files Wave as a wallet, a match the page does not state. The documentation also names NAFA for direct charges; the pricing page does not, so it is left out. The documentation says the methods shown depend on the account.",
+    "note": {
+      "en": "The page names these five networks under mobile money; the reference list files Wave as a wallet, a match the page does not state. The documentation also names NAFA for direct charges; the pricing page does not, so it is left out. The documentation says the methods shown depend on the account.",
+      "fr": "La page nomme ces cinq réseaux sous la monnaie mobile ; la liste de référence classe Wave comme portefeuille, un rapprochement que la page n'énonce pas. La documentation nomme aussi NAFA pour les débits directs ; la page des tarifs ne le fait pas, il est donc écarté. La documentation dit que les moyens affichés dépendent du compte."
+    },
     "source": "site-pricing"
   },
   {
@@ -29,7 +35,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["GMD"],
-    "note": "The page says cards issued anywhere in the world are accepted, with 3D Secure when the bank requires it. No page states the currency of card payments; the documentation gives payment amounts in GMD, so GMD is entered.",
+    "note": {
+      "en": "The page says cards issued anywhere in the world are accepted, with 3D Secure when the bank requires it. No page states the currency of card payments; the documentation gives payment amounts in GMD, so GMD is entered.",
+      "fr": "La page dit que les cartes émises partout dans le monde sont acceptées, avec 3D Secure quand la banque l'exige. Aucune page n'indique la devise des paiements par carte ; la documentation donne les montants de paiement en GMD, le GMD est donc saisi."
+    },
     "source": "site-card-payments"
   },
   {
@@ -39,7 +48,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GMD"],
-    "note": "The pricing page lists bank transfer with a rate and a settlement time but does not say which banks or how the customer pays. The documentation table of payment methods does not list it.",
+    "note": {
+      "en": "The pricing page lists bank transfer with a rate and a settlement time but does not say which banks or how the customer pays. The documentation table of payment methods does not list it.",
+      "fr": "La page des tarifs liste le virement bancaire avec un taux et un délai de règlement mais ne dit ni quelles banques ni comment le client paie. Le tableau des moyens de paiement de la documentation ne le liste pas."
+    },
     "source": "site-pricing"
   },
   {
@@ -50,7 +62,10 @@
       {"kind": "mobile_money", "brand": "afrimoney"}
     ],
     "currencies": ["GMD"],
-    "note": "The documentation says payouts go to Wave and Afrimoney wallets. The site's transfers page names Wave, Afrimoney, APS, QMoney and any Gambian bank; the documentation names only the first two. The reference list files Wave as a wallet, a match the page does not state.",
+    "note": {
+      "en": "The documentation says payouts go to Wave and Afrimoney wallets. The site's transfers page names Wave, Afrimoney, APS, QMoney and any Gambian bank; the documentation names only the first two. The reference list files Wave as a wallet, a match the page does not state.",
+      "fr": "La documentation dit que les versements vont vers des portefeuilles Wave et Afrimoney. La page des transferts du site nomme Wave, Afrimoney, APS, QMoney et toute banque gambienne ; la documentation ne nomme que les deux premiers. La liste de référence classe Wave comme portefeuille, un rapprochement que la page n'énonce pas."
+    },
     "source": "docs-payouts"
   },
   {
@@ -60,7 +75,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GMD"],
-    "note": "The documentation page on bank payouts, the site's transfers page and the provider's blog all mention banks; the blog names nine and the documentation lists a sample of four (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank) while saying the live list comes from the API. The documentation warns that bank channels may appear in its list before bank payouts are fully open, and its payout overview names only Wave and Afrimoney as destinations.",
+    "note": {
+      "en": "The documentation page on bank payouts, the site's transfers page and the provider's blog all mention banks; the blog names nine and the documentation lists a sample of four (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank) while saying the live list comes from the API. The documentation warns that bank channels may appear in its list before bank payouts are fully open, and its payout overview names only Wave and Afrimoney as destinations.",
+      "fr": "La page de documentation sur les versements bancaires, la page des transferts du site et le blog du prestataire mentionnent tous des banques ; le blog en nomme neuf et la documentation en cite un échantillon de quatre (Ecobank Gambia, Trust Bank, GT Bank, Zenith Bank) tout en précisant que la liste à jour vient de l'API. La documentation avertit que des canaux bancaires peuvent apparaître dans sa liste avant l'ouverture complète des versements bancaires, et sa présentation des versements ne nomme que Wave et Afrimoney comme destinations."
+    },
     "source": "docs-payouts-bank"
   },
   {
@@ -70,7 +88,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GMD"],
-    "note": "The site's transfers page says money can be sent to Wave, Afrimoney, APS, QMoney or any Gambian bank through one API call. It names no bank.",
+    "note": {
+      "en": "The site's transfers page says money can be sent to Wave, Afrimoney, APS, QMoney or any Gambian bank through one API call. It names no bank.",
+      "fr": "La page des transferts du site dit que l'argent peut être envoyé vers Wave, Afrimoney, APS, QMoney ou n'importe quelle banque gambienne par un seul appel d'API. Elle ne nomme aucune banque."
+    },
     "source": "site-transfers"
   },
   {
@@ -80,7 +101,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GMD"],
-    "note": "The provider's blog names nine banks in The Gambia that payouts can reach: Ecobank, GTBank, Access Bank, Trust Bank, AGIB, Standard Chartered, BloomBank, Vista Bank and Mega Bank.",
+    "note": {
+      "en": "The provider's blog names nine banks in The Gambia that payouts can reach: Ecobank, GTBank, Access Bank, Trust Bank, AGIB, Standard Chartered, BloomBank, Vista Bank and Mega Bank.",
+      "fr": "Le blog du prestataire nomme neuf banques de Gambie que les versements peuvent atteindre : Ecobank, GTBank, Access Bank, Trust Bank, AGIB, Standard Chartered, BloomBank, Vista Bank et Mega Bank."
+    },
     "source": "blog-whats-new"
   }
 ]

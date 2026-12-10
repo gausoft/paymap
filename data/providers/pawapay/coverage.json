@@ -8,7 +8,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Orange is collection only: the disbursement column shows N/A.",
+    "note": {
+      "en": "Orange is collection only: the disbursement column shows N/A.",
+      "fr": "Orange est en encaissement seulement : la colonne versement indique N/A."
+    },
     "source": "markets"
   },
   {
@@ -32,7 +35,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["CDF", "USD"],
-    "note": "The documentation lists two entries for this country, one in Congolese francs and one in US dollars.",
+    "note": {
+      "en": "The documentation lists two entries for this country, one in Congolese francs and one in US dollars.",
+      "fr": "La documentation liste deux entrées pour ce pays, l’une en francs congolais et l’autre en dollars américains."
+    },
     "source": "markets"
   },
   {
@@ -79,7 +85,10 @@
       {"kind": "mobile_money", "brand": "telebirr"}
     ],
     "currencies": ["ETB"],
-    "note": "Cross-border settlements are currently unavailable for Ethiopia. The documentation also lists CBE Birr, which the site does not.",
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Ethiopia. The documentation also lists CBE Birr, which the site does not.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour l’Éthiopie. La documentation liste aussi CBE Birr, que le site ne cite pas."
+    },
     "source": "markets"
   },
   {
@@ -91,7 +100,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Moov is priced and documented but absent from the markets table.",
+    "note": {
+      "en": "Moov is priced and documented but absent from the markets table.",
+      "fr": "Moov est chiffré et documenté mais absent du tableau des marchés."
+    },
     "source": "markets"
   },
   {
@@ -104,7 +116,10 @@
       {"kind": "mobile_money", "brand": "at-money"}
     ],
     "currencies": ["GHS"],
-    "note": "A locally registered entity is required to go live in Ghana.",
+    "note": {
+      "en": "A locally registered entity is required to go live in Ghana.",
+      "fr": "Une entité enregistrée localement est nécessaire pour passer en production au Ghana."
+    },
     "source": "markets"
   },
   {
@@ -124,7 +139,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["LRD"],
-    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes. La devise n’est pas indiquée par PawaPay : affichée comme la monnaie nationale."
+    },
     "source": "markets"
   },
   {
@@ -135,7 +153,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["LSL"],
-    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise, with a contact sales mention.",
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise, with a contact sales mention.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Les tarifs sont indiqués comme Enterprise, avec une mention de contact des ventes."
+    },
     "source": "markets"
   },
   {
@@ -146,7 +167,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales.",
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes."
+    },
     "source": "markets"
   },
   {
@@ -158,7 +182,10 @@
       {"kind": "mobile_money", "brand": "tnm"}
     ],
     "currencies": ["MWK"],
-    "note": "Cross-border settlements are currently unavailable for Malawi.",
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Malawi.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour le Malawi."
+    },
     "source": "markets"
   },
   {
@@ -170,7 +197,10 @@
       {"kind": "mobile_money", "brand": "movitel"}
     ],
     "currencies": ["MZN"],
-    "note": "Cross-border settlements are currently unavailable for Mozambique.",
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Mozambique.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour le Mozambique."
+    },
     "source": "markets"
   },
   {
@@ -182,7 +212,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["NGN"],
-    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise.",
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Les tarifs sont indiqués comme Enterprise."
+    },
     "source": "markets"
   },
   {
@@ -224,7 +257,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["SSP"],
-    "note": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes. La devise n’est pas indiquée par PawaPay : affichée comme la monnaie nationale."
+    },
     "source": "markets"
   },
   {
@@ -261,7 +297,10 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "note": "The collection rate of MTN is marked tiered, with no values shown.",
+    "note": {
+      "en": "The collection rate of MTN is marked tiered, with no values shown.",
+      "fr": "Le tarif d’encaissement de MTN est indiqué par tranches, sans valeurs affichées."
+    },
     "source": "markets"
   },
   {
@@ -270,7 +309,10 @@
       {"kind": "mobile_money", "brand": "ecocash"}
     ],
     "currencies": ["USD"],
-    "note": "Listed in the markets table, with no rate and no orchestration status published.",
+    "note": {
+      "en": "Listed in the markets table, with no rate and no orchestration status published.",
+      "fr": "Listé dans le tableau des marchés, sans tarif ni statut d’orchestration publiés."
+    },
     "source": "markets"
   }
 ]

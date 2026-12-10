@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-getting-started",
-      "note": "Test requests can be made while the business verification (KYB) is under review; live requests need it completed."
+      "note": {
+        "en": "Test requests can be made while the business verification (KYB) is under review; live requests need it completed.",
+        "fr": "Des requêtes de test sont possibles pendant l'examen de la vérification d'entreprise (KYB) ; les requêtes réelles exigent qu'elle soit terminée."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
@@ -18,7 +21,10 @@
     "signup": {
       "value": "online",
       "source": "docs-getting-started",
-      "note": "The account is opened from the business dashboard; the documentation lists no KYB documents. Outside Nigeria, activation is on request; the sign-up page, opened directly, shows a login screen."
+      "note": {
+        "en": "The account is opened from the business dashboard; the documentation lists no KYB documents. Outside Nigeria, activation is on request; the sign-up page, opened directly, shows a login screen.",
+        "fr": "Le compte s'ouvre depuis le tableau de bord entreprise ; la documentation ne liste aucun document KYB. Hors Nigeria, l'ouverture se fait sur demande ; la page d'inscription, ouverte directement, affiche un écran de connexion."
+      }
     }
   },
   "operations": {
@@ -29,8 +35,14 @@
     },
     "payout_requirements": {
       "value": [
-        "A transaction PIN set on the dashboard, required for every payout",
-        "The server IP address allowlisted on the dashboard, required for live payout requests"
+        {
+          "en": "A transaction PIN set on the dashboard, required for every payout",
+          "fr": "Un code PIN de transaction défini sur le tableau de bord, exigé pour chaque reversement"
+        },
+        {
+          "en": "The server IP address allowlisted on the dashboard, required for live payout requests",
+          "fr": "L'adresse IP du serveur déclarée sur le tableau de bord, exigée pour les requêtes de reversement réelles"
+        }
       ],
       "source": "docs-transfers"
     }

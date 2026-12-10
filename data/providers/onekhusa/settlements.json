@@ -5,7 +5,10 @@
     "min": 0,
     "max": 10,
     "unit": "minutes",
-    "note": "T+0 applies to local mobile wallet and bank payments, released to the available balance of the OneKhusa merchant account after 10 minutes. The documentation says delays are managed by OneKhusa according to the payment method.",
+    "note": {
+      "en": "T+0 applies to local mobile wallet and bank payments, released to the available balance of the OneKhusa merchant account after 10 minutes. The documentation says delays are managed by OneKhusa according to the payment method.",
+      "fr": "Le J+0 s'applique aux paiements locaux par portefeuille mobile et par banque, libérés sur le solde disponible du compte marchand OneKhusa après 10 minutes. La documentation dit que les délais sont gérés par OneKhusa selon le moyen de paiement."
+    },
     "source": "docs-settlement"
   },
   {
@@ -14,7 +17,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "T+1 applies to local card payments and direct mobile money push payments, available the next business day, within 24 hours. The pricing page lists only international cards, so the local cards cited here are not published in this sheet.",
+    "note": {
+      "en": "T+1 applies to local card payments and direct mobile money push payments, available the next business day, within 24 hours. The pricing page lists only international cards, so the local cards cited here are not published in this sheet.",
+      "fr": "Le J+1 s'applique aux paiements par carte locale et aux paiements mobile money en push direct, disponibles le jour ouvré suivant, sous 24 heures. La page des tarifs liste seulement les cartes internationales : les cartes locales citées ici ne sont pas publiées dans cette fiche."
+    },
     "source": "docs-settlement"
   },
   {
@@ -23,7 +29,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "T+2 applies to international card and cross-border payments, available after 2 business days, after risk checks.",
+    "note": {
+      "en": "T+2 applies to international card and cross-border payments, available after 2 business days, after risk checks.",
+      "fr": "Le J+2 s'applique aux paiements par carte internationale et transfrontaliers, disponibles après 2 jours ouvrés, après contrôles de risque."
+    },
     "source": "docs-settlement"
   }
 ]

@@ -5,5 +5,8 @@
   "verified_at": "2026-12-08",
   "families": ["aggregator"],
   "website": "https://pay.genuka.com",
-  "summary": "Mobile money collection API with a hosted checkout, signed webhooks, SDKs and a sandbox from sign-up, for two currency zones. Not found in the UMOA payment institution lists or the Cameroonian Treasury list on 2026-12-08."
+  "summary": {
+    "en": "Mobile money collection API with a hosted checkout, signed webhooks, SDKs and a sandbox from sign-up, for two currency zones. Not found in the UMOA payment institution lists or the Cameroonian Treasury list on 2026-12-08.",
+    "fr": "API d'encaissement par mobile money avec page de paiement hébergée, webhooks signés, SDK et bac à sable dès l'inscription, pour deux zones monétaires. Non trouvée dans les listes UMOA des établissements de paiement ni dans la liste du Trésor camerounais au 2026-12-08."
+  }
 }

@@ -9,7 +9,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The documentation says: \"MTN Mobile Money and Orange Money only. There are no short-term plans to add other networks.\" No card or other way to pay is listed. Payouts go to MTN MoMo, Orange Money, a bank account or another Fapshi account.",
+    "note": {
+      "en": "The documentation says: \"MTN Mobile Money and Orange Money only. There are no short-term plans to add other networks.\" No card or other way to pay is listed. Payouts go to MTN MoMo, Orange Money, a bank account or another Fapshi account.",
+      "fr": "La documentation dit : « MTN Mobile Money and Orange Money only. There are no short-term plans to add other networks. » (MTN Mobile Money et Orange Money uniquement, aucun autre réseau prévu à court terme). Aucune carte ni autre moyen de paiement n'est listé. Les paiements sortants vont vers MTN MoMo, Orange Money, un compte bancaire ou un autre compte Fapshi."
+    },
     "source": "docs-getting-started"
   }
 ]

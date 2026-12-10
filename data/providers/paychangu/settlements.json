@@ -6,7 +6,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "T+1: payments land in a collection balance, are bundled at midnight and move in the morning to the main balance or the linked bank account. The article says all payment methods follow the same cycle. The USD article calls T+1 one business day.",
+    "note": {
+      "en": "T+1: payments land in a collection balance, are bundled at midnight and move in the morning to the main balance or the linked bank account. The article says all payment methods follow the same cycle. The USD article calls T+1 one business day.",
+      "fr": "J+1 : les paiements arrivent sur un solde d'encaissement, sont regroupés à minuit et passent le matin vers le solde principal ou le compte bancaire lié. L'article dit que tous les moyens de paiement suivent le même cycle. L'article sur le dollar appelle J+1 un jour ouvré."
+    },
     "source": "help-settlement"
   },
   {
@@ -16,7 +19,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "The article says that in the morning the funds move to the Main Balance or the linked bank account. The USD article calls T+1 one business day.",
+    "note": {
+      "en": "The article says that in the morning the funds move to the Main Balance or the linked bank account. The USD article calls T+1 one business day.",
+      "fr": "L'article dit que le matin, les fonds passent vers le solde principal ou le compte bancaire lié. L'article sur le dollar appelle J+1 un jour ouvré."
+    },
     "source": "help-settlement"
   },
   {
@@ -26,7 +32,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Funds can be settled automatically into an added bank account instead of the main balance, which is the default. The article does not restate the delay; the T+1 cycle is described in the settlement article.",
+    "note": {
+      "en": "Funds can be settled automatically into an added bank account instead of the main balance, which is the default. The article does not restate the delay; the T+1 cycle is described in the settlement article.",
+      "fr": "Les fonds peuvent être réglés automatiquement sur un compte bancaire ajouté plutôt que sur le solde principal, qui est le choix par défaut. L'article ne répète pas le délai ; le cycle J+1 est décrit dans l'article sur le règlement."
+    },
     "source": "help-settlement-method"
   },
   {
@@ -35,7 +44,10 @@
     "min": 1,
     "max": 2,
     "unit": "business_days",
-    "note": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds are typically settled into the linked bank account within 1 to 2 business days. It differs from the T+1 cycle of the help center.",
+    "note": {
+      "en": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds are typically settled into the linked bank account within 1 to 2 business days. It differs from the T+1 cycle of the help center.",
+      "fr": "La FAQ, lue dans le code JavaScript du site et commune à sept pages, dit que les fonds sont généralement réglés sur le compte bancaire lié en 1 à 2 jours ouvrés. Elle diffère du cycle J+1 du centre d'aide."
+    },
     "source": "site-payment-link"
   },
   {
@@ -45,7 +57,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds from sales are typically settled instantly, and that this can vary with the bank and the time of the transaction. It differs from the T+1 cycle of the help center.",
+    "note": {
+      "en": "The FAQ, read in the JavaScript code of the site and shared by seven pages, says funds from sales are typically settled instantly, and that this can vary with the bank and the time of the transaction. It differs from the T+1 cycle of the help center.",
+      "fr": "La FAQ, lue dans le code JavaScript du site et commune à sept pages, dit que les fonds des ventes sont généralement réglés instantanément, et que cela peut varier selon la banque et l'heure de la transaction. Elle diffère du cycle J+1 du centre d'aide."
+    },
     "source": "site-gateway"
   }
 ]

@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-environment",
-      "note": "Test access tokens give a simulated environment next to the live one."
+      "note": {
+        "en": "Test access tokens give a simulated environment next to the live one.",
+        "fr": "Des jetons d'accès de test donnent un environnement simulé à côté de l'environnement réel."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "The documentation offers two methods, HMAC-SHA256 and ECDSA P-256."
+      "note": {
+        "en": "The documentation offers two methods, HMAC-SHA256 and ECDSA P-256.",
+        "fr": "La documentation propose deux méthodes, HMAC-SHA256 et ECDSA P-256."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Rates for local payments and for Visa and Mastercard are published; no rate is published for payouts. The page says discounts apply to larger volumes."
+      "note": {
+        "en": "Rates for local payments and for Visa and Mastercard are published; no rate is published for payouts. The page says discounts apply to larger volumes.",
+        "fr": "Les tarifs des paiements locaux et de Visa et Mastercard sont publiés ; aucun tarif n'est publié pour les versements. La page dit que des remises s'appliquent aux volumes plus importants."
+      }
     },
     "docs_url": "https://docs.monime.io/"
   },
@@ -23,19 +32,28 @@
     "individuals_allowed": {
       "value": true,
       "source": "site-terms",
-      "note": "The terms describe services for individuals and businesses. The account creation guide lets a venture that is not formally registered create a Space."
+      "note": {
+        "en": "The terms describe services for individuals and businesses. The account creation guide lets a venture that is not formally registered create a Space.",
+        "fr": "Les conditions décrivent des services pour les particuliers et les entreprises. Le guide de création de compte permet à une activité non formellement enregistrée de créer un Space."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-home",
-      "note": "The page speaks of settling funds from the Monime account to the merchant's bank account."
+      "note": {
+        "en": "The page speaks of settling funds from the Monime account to the merchant's bank account.",
+        "fr": "La page parle de régler les fonds du compte Monime vers le compte bancaire du marchand."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WordPress", "Odoo"],
       "source": "github-monimesl",
-      "note": "A WordPress payment gateway plugin (last pushed 2026-06-10) and an Odoo payment gateway addon (last pushed 2026-10-07) are in the official GitHub organisation. The documentation describes the WordPress plugins as WooCommerce and GiveWP and a base for custom plugins."
+      "note": {
+        "en": "A WordPress payment gateway plugin (last pushed 2026-06-10) and an Odoo payment gateway addon (last pushed 2026-10-07) are in the official GitHub organisation. The documentation describes the WordPress plugins as WooCommerce and GiveWP and a base for custom plugins.",
+        "fr": "Une extension de paiement WordPress (dernier envoi 2026-06-10) et un module de paiement Odoo (dernier envoi 2026-10-07) se trouvent dans l'organisation GitHub officielle. La documentation décrit les extensions WordPress comme WooCommerce et GiveWP, et une base pour des extensions sur mesure."
+      }
     }
   },
   "capabilities": [

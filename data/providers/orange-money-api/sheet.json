@@ -6,5 +6,8 @@
   "verified_at": "2026-12-01",
   "families": ["operator_api"],
   "website": "https://developer.orange.com/apis/om-webpay",
-  "summary": "Orange's web payment API for Orange Money: the customer pays a merchant website from their wallet with a one-time code received by USSD. Open only to registered Orange Money merchants, who sign up in an Orange store in their country; rates come from the local Orange operator."
+  "summary": {
+    "en": "Orange's web payment API for Orange Money: the customer pays a merchant website from their wallet with a one-time code received by USSD. Open only to registered Orange Money merchants, who sign up in an Orange store in their country; rates come from the local Orange operator.",
+    "fr": "API de paiement web d’Orange pour Orange Money : le client paie sur le site du marchand depuis son portefeuille, avec un code à usage unique reçu par USSD. Réservée aux marchands Orange Money enregistrés, qui s’inscrivent en boutique Orange dans leur pays ; les tarifs viennent de l’opérateur Orange local."
+  }
 }

@@ -3,7 +3,10 @@
     "public_docs": {
       "value": true,
       "source": "docs",
-      "note": "The documentation pages are dated 1 June 2019."
+      "note": {
+        "en": "The documentation pages are dated 1 June 2019.",
+        "fr": "Les pages de la documentation sont datées du 1er juin 2019."
+      }
     },
     "public_pricing": {"value": true, "source": "site-home"},
     "docs_url": "https://developers.payplus.africa"
@@ -12,19 +15,28 @@
     "signup": {
       "value": "online",
       "source": "site-home",
-      "note": "The sign-up address did not answer on 9 December 2026."
+      "note": {
+        "en": "The sign-up address did not answer on 9 December 2026.",
+        "fr": "L'adresse d'inscription ne répondait pas le 9 décembre 2026."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-home",
-      "note": "Collected money is withdrawn with a request form."
+      "note": {
+        "en": "Collected money is withdrawn with a request form.",
+        "fr": "L'argent encaissé se retire par un formulaire de demande."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "PrestaShop"],
       "source": "docs",
-      "note": "The documentation offers both for download. The WooCommerce and one PrestaShop file returned an error on 9 December 2026."
+      "note": {
+        "en": "The documentation offers both for download. The WooCommerce and one PrestaShop file returned an error on 9 December 2026.",
+        "fr": "La documentation propose les deux en téléchargement. Le fichier WooCommerce et l'un des fichiers PrestaShop renvoyaient une erreur le 9 décembre 2026."
+      }
     }
   }
 }

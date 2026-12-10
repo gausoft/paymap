@@ -3,22 +3,34 @@
     "public_docs": {
       "value": true,
       "source": "docs-intro",
-      "note": "The page says new developer accounts can request up to 300 KES in test service credits for free, through WhatsApp. It describes no test environment."
+      "note": {
+        "en": "The page says new developer accounts can request up to 300 KES in test service credits for free, through WhatsApp. It describes no test environment.",
+        "fr": "La page dit que les nouveaux comptes développeur peuvent demander gratuitement jusqu'à 300 KES de crédits de service de test, par WhatsApp. Elle ne décrit aucun environnement de test."
+      }
     },
     "official_sdks": {
       "value": ["PHP"],
       "source": "docs-intro",
-      "note": "The same page lists a Node.js package credited to an individual, not to Pay Hero."
+      "note": {
+        "en": "The same page lists a Node.js package credited to an individual, not to Pay Hero.",
+        "fr": "La même page liste un paquet Node.js attribué à un particulier, et non à Pay Hero."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "app-pricing",
-      "note": "The page lists fees by payment amount in Kenyan shillings and the cost of SMS and WhatsApp notifications."
+      "note": {
+        "en": "The page lists fees by payment amount in Kenyan shillings and the cost of SMS and WhatsApp notifications.",
+        "fr": "La page liste les frais par montant de paiement en shillings kényans et le coût des notifications SMS et WhatsApp."
+      }
     },
     "status_page": {
       "value": "https://status.payhero.co.ke/",
       "source": "status",
-      "note": "The page tracks the merchant web application, the website and two other services; the payment API is not among them."
+      "note": {
+        "en": "The page tracks the merchant web application, the website and two other services; the payment API is not among them.",
+        "fr": "La page suit l'application web des marchands, le site et deux autres services ; l'API de paiement n'en fait pas partie."
+      }
     },
     "docs_url": "https://docs.payhero.co.ke"
   },
@@ -27,31 +39,73 @@
     "individuals_allowed": {"value": true, "source": "docs-intro"},
     "documents": {
       "value": [
-        "National ID or passport copies of beneficial owners and directors",
-        "Certificate of incorporation or business registration",
-        "KRA PIN certificates (company and directors)",
-        "Utility bills or proof of physical business address",
-        "Business licences or permits relevant to the trade"
+        {
+          "en": "National ID or passport copies of beneficial owners and directors",
+          "fr": "Copies de la pièce d'identité ou du passeport des bénéficiaires effectifs et des dirigeants"
+        },
+        {
+          "en": "Certificate of incorporation or business registration",
+          "fr": "Certificat de constitution ou d'immatriculation de l'entreprise"
+        },
+        {
+          "en": "KRA PIN certificates (company and directors)",
+          "fr": "Certificats fiscaux KRA PIN (entreprise et dirigeants)"
+        },
+        {
+          "en": "Utility bills or proof of physical business address",
+          "fr": "Factures de services ou justificatif d'adresse physique de l'entreprise"
+        },
+        {
+          "en": "Business licences or permits relevant to the trade",
+          "fr": "Licences ou permis de l'activité"
+        }
       ],
       "source": "site-terms",
-      "note": "The terms say the documents requested include, but are not limited to, these."
+      "note": {
+        "en": "The terms say the documents requested include, but are not limited to, these.",
+        "fr": "Les conditions disent que les documents demandés comprennent, sans s'y limiter, ceux-ci."
+      }
     }
   },
   "operations": {
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WordPress donations"],
       "source": "downloads",
-      "note": "The page offers both plugins as downloads."
+      "note": {
+        "en": "The page offers both plugins as downloads.",
+        "fr": "La page propose les deux extensions en téléchargement."
+      }
     },
     "prohibited_activities": {
       "value": [
-        "Illegal gambling, unlicensed betting, or prohibited lotteries",
-        "Sale of illegal drugs, controlled substances, or unapproved pharmaceuticals",
-        "Counterfeit goods, pirated software, or intellectual property infringement",
-        "Ponzi schemes, pyramid structures, multi-level marketing without regulatory clearance, or get-rich-quick opportunities",
-        "Human trafficking, weapons, firearms, explosives, or ammunition",
-        "Money laundering, terrorist financing, or sanctions evasion",
-        "Deceptive marketing, fake storefronts, or unauthorized merchant aggregation"
+        {
+          "en": "Illegal gambling, unlicensed betting, or prohibited lotteries",
+          "fr": "Jeux d'argent illégaux, paris sans licence ou loteries interdites"
+        },
+        {
+          "en": "Sale of illegal drugs, controlled substances, or unapproved pharmaceuticals",
+          "fr": "Vente de drogues illicites, de substances contrôlées ou de médicaments non autorisés"
+        },
+        {
+          "en": "Counterfeit goods, pirated software, or intellectual property infringement",
+          "fr": "Produits contrefaits, logiciels piratés ou atteinte à la propriété intellectuelle"
+        },
+        {
+          "en": "Ponzi schemes, pyramid structures, multi-level marketing without regulatory clearance, or get-rich-quick opportunities",
+          "fr": "Schémas de Ponzi, structures pyramidales, marketing multiniveau sans autorisation réglementaire ou promesses d'enrichissement rapide"
+        },
+        {
+          "en": "Human trafficking, weapons, firearms, explosives, or ammunition",
+          "fr": "Traite d'êtres humains, armes, armes à feu, explosifs ou munitions"
+        },
+        {
+          "en": "Money laundering, terrorist financing, or sanctions evasion",
+          "fr": "Blanchiment d'argent, financement du terrorisme ou contournement de sanctions"
+        },
+        {
+          "en": "Deceptive marketing, fake storefronts, or unauthorized merchant aggregation",
+          "fr": "Marketing trompeur, fausses boutiques ou agrégation de marchands non autorisée"
+        }
       ],
       "source": "site-terms"
     }

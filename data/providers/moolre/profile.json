@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-sandbox",
-      "note": "The sandbox runs on sandbox.moolre.com and the quickstart creates a test wallet through the API with the account username; keys are optional there. The page does not say whether identity verification is needed first. The FAQ says one API key serves both environments, while the documentation says sandbox and live keys are separate."
+      "note": {
+        "en": "The sandbox runs on sandbox.moolre.com and the quickstart creates a test wallet through the API with the account username; keys are optional there. The page does not say whether identity verification is needed first. The FAQ says one API key serves both environments, while the documentation says sandbox and live keys are separate.",
+        "fr": "Le bac à sable tourne sur sandbox.moolre.com et le guide de démarrage crée un portefeuille de test par l'API avec le nom d'utilisateur du compte ; les clés y sont facultatives. La page ne dit pas si une vérification d'identité est nécessaire au préalable. La FAQ dit qu'une même clé d'API sert aux deux environnements, alors que la documentation dit que les clés du bac à sable et du réel sont distinctes."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA256 of the timestamp and the raw body, keyed with the wallet secret, sent in the X-Moolre-Signature header."
+      "note": {
+        "en": "HMAC-SHA256 of the timestamp and the raw body, keyed with the wallet secret, sent in the X-Moolre-Signature header.",
+        "fr": "HMAC-SHA256 de l'horodatage et du corps brut, calculé avec le secret du portefeuille, envoyé dans l'en-tête X-Moolre-Signature."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "Python", "PHP", "iOS"],
       "source": "docs-plugins",
-      "note": "The page names the Node.js, Python and PHP SDKs official server SDKs; the iOS SDK page calls itself the official iOS SDK. React Native, Flutter and JavaScript packages are listed too, without the word official."
+      "note": {
+        "en": "The page names the Node.js, Python and PHP SDKs official server SDKs; the iOS SDK page calls itself the official iOS SDK. React Native, Flutter and JavaScript packages are listed too, without the word official.",
+        "fr": "La page nomme les SDK Node.js, Python et PHP SDK serveur officiels ; la page du SDK iOS se dit le SDK iOS officiel. Des paquets React Native, Flutter et JavaScript sont aussi listés, sans le mot officiel."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://docs.moolre.com"
@@ -23,34 +32,57 @@
     "signup": {"value": "online", "source": "site-faq"},
     "documents": {
       "value": [
-        "Business registration documents",
-        "Business operational permits",
-        "Address of the company",
-        "Board of directors",
-        "Bank statements"
+        {
+          "en": "Business registration documents",
+          "fr": "Documents d’immatriculation de l’entreprise"
+        },
+        {
+          "en": "Business operational permits",
+          "fr": "Autorisations d'exploitation de l'entreprise"
+        },
+        {"en": "Address of the company", "fr": "Adresse de l'entreprise"},
+        {"en": "Board of directors", "fr": "Conseil d'administration"},
+        {"en": "Bank statements", "fr": "Relevés bancaires"}
       ],
       "source": "site-faq",
-      "note": "The FAQ says Moolre may ask for these, for example after a change in transaction patterns or to set up some services; it is not given as a fixed list for every account. A profile stays limited until the owner's identity is verified."
+      "note": {
+        "en": "The FAQ says Moolre may ask for these, for example after a change in transaction patterns or to set up some services; it is not given as a fixed list for every account. A profile stays limited until the owner's identity is verified.",
+        "fr": "La FAQ dit que Moolre peut les demander, par exemple après un changement dans les habitudes de transaction ou pour activer certains services ; ce n'est pas donné comme une liste fixe pour chaque compte. Un profil reste limité tant que l'identité du titulaire n'est pas vérifiée."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-terms",
-      "note": "Funds sit in a Moolre account denominated in GHS, held in pooled accounts with partner banks, and can be withdrawn at any time."
+      "note": {
+        "en": "Funds sit in a Moolre account denominated in GHS, held in pooled accounts with partner banks, and can be withdrawn at any time.",
+        "fr": "Les fonds se trouvent sur un compte Moolre libellé en GHS, détenu sur des comptes mutualisés auprès de banques partenaires, et peuvent être retirés à tout moment."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "docs-autodebit",
-      "note": "Auto Debit: the customer approves once, later collections need no PIN within the approved caps. MTN is the only channel supported for now."
+      "note": {
+        "en": "Auto Debit: the customer approves once, later collections need no PIN within the approved caps. MTN is the only channel supported for now.",
+        "fr": "Prélèvement automatique (Auto Debit) : le client approuve une fois, les encaissements suivants ne demandent plus de code PIN dans les plafonds approuvés. MTN est pour l'instant le seul canal pris en charge."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
       "source": "docs-wordpress",
-      "note": "A second WooCommerce plugin sends SMS notifications."
+      "note": {
+        "en": "A second WooCommerce plugin sends SMS notifications.",
+        "fr": "Une seconde extension WooCommerce envoie des notifications par SMS."
+      }
     },
     "payout_requirements": {
-      "value": ["Server IP addresses on the disbursement allowlist of the API service"],
+      "value": [
+        {
+          "en": "Server IP addresses on the disbursement allowlist of the API service",
+          "fr": "Adresses IP des serveurs sur la liste autorisée pour les versements du service d'API"
+        }
+      ],
       "source": "docs-ip"
     }
   },

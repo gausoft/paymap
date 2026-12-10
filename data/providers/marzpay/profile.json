@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-sandbox",
-      "note": "The documentation says sandbox mode is on by default when a business signs up; the sign-up itself was not tried."
+      "note": {
+        "en": "The documentation says sandbox mode is on by default when a business signs up; the sign-up itself was not tried.",
+        "fr": "La documentation dit que le mode bac à sable est actif par défaut à l'inscription d'une entreprise ; l'inscription elle-même n'a pas été essayée."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA256 with a signing secret, checked \"if signing is on in the dashboard\": signing is an option the merchant turns on."
+      "note": {
+        "en": "HMAC-SHA256 with a signing secret, checked \"if signing is on in the dashboard\": signing is an option the merchant turns on.",
+        "fr": "HMAC-SHA256 avec un secret de signature, vérifié « si la signature est activée dans le tableau de bord » : la signature est une option que le marchand active."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://wallet.wearemarz.com/documentation"
@@ -18,53 +24,101 @@
     "signup": {
       "value": "online",
       "source": "site-register",
-      "note": "The sign-up form offers account types and a country field limited to Uganda and Kenya; the form was not submitted. The quickstart says other markets are enabled by subscribing to services in the dashboard marketplace."
+      "note": {
+        "en": "The sign-up form offers account types and a country field limited to Uganda and Kenya; the form was not submitted. The quickstart says other markets are enabled by subscribing to services in the dashboard marketplace.",
+        "fr": "Le formulaire d'inscription propose des types de compte et un champ pays limité à l'Ouganda et au Kenya ; le formulaire n'a pas été envoyé. Le guide de démarrage dit que les autres marchés s'activent en souscrivant aux services dans la place de marché du tableau de bord."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["UG"],
       "source": "site-register",
-      "note": "The form says individual accounts are only available in Uganda, and asks for a business account elsewhere."
+      "note": {
+        "en": "The form says individual accounts are only available in Uganda, and asks for a business account elsewhere.",
+        "fr": "Le formulaire dit que les comptes de particuliers n'existent qu'en Ouganda, et demande un compte entreprise ailleurs."
+      }
     },
     "documents": {
       "value": [
-        "Business account: proof of address",
-        "Business account: certificate of incorporation",
-        "Business account: memorandum of association",
-        "Business account: shareholding structure or register",
-        "Business account: copy of national ID or passport of the directors",
-        "Business account, optional: regulatory or operating licence",
-        "Business account, optional: tax identification document",
-        "Individual account: copy of national ID or passport, front and back",
-        "Individual account: proof of address"
+        {
+          "en": "Business account: proof of address",
+          "fr": "Compte entreprise : justificatif de domicile"
+        },
+        {
+          "en": "Business account: certificate of incorporation",
+          "fr": "Compte entreprise : certificat de constitution"
+        },
+        {
+          "en": "Business account: memorandum of association",
+          "fr": "Compte entreprise : statuts (memorandum of association)"
+        },
+        {
+          "en": "Business account: shareholding structure or register",
+          "fr": "Compte entreprise : structure ou registre des actionnaires"
+        },
+        {
+          "en": "Business account: copy of national ID or passport of the directors",
+          "fr": "Compte entreprise : copie de la pièce d'identité ou du passeport des dirigeants"
+        },
+        {
+          "en": "Business account, optional: regulatory or operating licence",
+          "fr": "Compte entreprise, facultatif : licence réglementaire ou d'exploitation"
+        },
+        {
+          "en": "Business account, optional: tax identification document",
+          "fr": "Compte entreprise, facultatif : document d'identification fiscale"
+        },
+        {
+          "en": "Individual account: copy of national ID or passport, front and back",
+          "fr": "Compte particulier : copie de la pièce d'identité ou du passeport, recto et verso"
+        },
+        {
+          "en": "Individual account: proof of address",
+          "fr": "Compte particulier : justificatif de domicile"
+        }
       ],
       "source": "site-register"
     },
     "days": {
       "value": {"min": 1, "max": 3},
       "source": "docs-getting-started",
-      "note": "The quickstart says most reviews finish in one to three business days."
+      "note": {
+        "en": "The quickstart says most reviews finish in one to three business days.",
+        "fr": "Le guide de démarrage dit que la plupart des vérifications se terminent en un à trois jours ouvrés."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-collections",
-      "note": "Mobile money collections are credited to the main wallet; card collections go to a separate card wallet."
+      "note": {
+        "en": "Mobile money collections are credited to the main wallet; card collections go to a separate card wallet.",
+        "fr": "Les encaissements mobile money sont crédités sur le portefeuille principal ; les encaissements par carte vont sur un portefeuille carte distinct."
+      }
     },
     "payout_requirements": {
       "value": [
-        "The server IP address on the API allowlist of the business",
-        "An active subscription to the disbursement service of the market, taken in the dashboard marketplace"
+        {
+          "en": "The server IP address on the API allowlist of the business",
+          "fr": "L'adresse IP du serveur sur la liste d'autorisation de l'API de l'entreprise"
+        },
+        {
+          "en": "An active subscription to the disbursement service of the market, taken in the dashboard marketplace",
+          "fr": "Un abonnement actif au service de décaissement du marché, pris dans la place de marché du tableau de bord"
+        }
       ],
       "source": "docs-getting-started"
     },
     "prohibited_activities": {
       "value": [
-        "Fraud",
-        "Terrorist financing",
-        "Gambling without a licence",
-        "Anything that breaches Ugandan or international law"
+        {"en": "Fraud", "fr": "Fraude"},
+        {"en": "Terrorist financing", "fr": "Financement du terrorisme"},
+        {"en": "Gambling without a licence", "fr": "Jeux d'argent sans licence"},
+        {
+          "en": "Anything that breaches Ugandan or international law",
+          "fr": "Tout ce qui enfreint le droit ougandais ou international"
+        }
       ],
       "source": "terms"
     }

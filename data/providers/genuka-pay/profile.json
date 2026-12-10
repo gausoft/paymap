@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-test-mode",
-      "note": "Sandbox keys and test numbers are available from sign-up and move no real money; the live application needs the company verification. Not tried."
+      "note": {
+        "en": "Sandbox keys and test numbers are available from sign-up and move no real money; the live application needs the company verification. Not tried.",
+        "fr": "Des clés de test et des numéros de test sont disponibles dès l'inscription et ne déplacent aucun argent réel ; l'application en production demande la vérification de l'entreprise. Non essayé."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA256 of the raw body, in the Signature header."
+      "note": {
+        "en": "HMAC-SHA256 of the raw body, in the Signature header.",
+        "fr": "HMAC-SHA256 du corps brut de la requête, dans l'en-tête Signature."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "PHP"],
@@ -22,27 +28,42 @@
     "signup": {
       "value": "online",
       "source": "home",
-      "note": "Company verification is required before live collection."
+      "note": {
+        "en": "Company verification is required before live collection.",
+        "fr": "La vérification de l'entreprise est requise avant d'encaisser en production."
+      }
     },
     "documents": {
       "value": [
-        "Business registration",
-        "Tax ID",
-        "Company statutes",
-        "Board minutes",
-        "Non-bankruptcy certificate",
-        "Proof of address: utility bill, rent receipt, residence certificate or location plan",
-        "Identity document: national ID, passport or nationality certificate"
+        {"en": "Business registration", "fr": "Immatriculation de l'entreprise"},
+        {"en": "Tax ID", "fr": "Identifiant fiscal"},
+        {"en": "Company statutes", "fr": "Statuts de la société"},
+        {"en": "Board minutes", "fr": "Procès-verbal du conseil"},
+        {"en": "Non-bankruptcy certificate", "fr": "Certificat de non-faillite"},
+        {
+          "en": "Proof of address: utility bill, rent receipt, residence certificate or location plan",
+          "fr": "Justificatif de domicile : facture de service, quittance de loyer, certificat de résidence ou plan de localisation"
+        },
+        {
+          "en": "Identity document: national ID, passport or nationality certificate",
+          "fr": "Pièce d'identité : carte nationale d'identité, passeport ou certificat de nationalité"
+        }
       ],
       "source": "docs-kyc",
-      "note": "The dashboard shows which documents are required for the entity type."
+      "note": {
+        "en": "The dashboard shows which documents are required for the entity type.",
+        "fr": "Le tableau de bord indique les documents exigés selon le type d'entité."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-payouts",
-      "note": "The payouts page shows a balance and a settlement account per environment, and the documentation says payouts are debited from it. The home page says funds never pass through Genuka Pay and are held by approved payment providers. No page names a partner bank or institution. The coverage guide says the merchant chooses an operator, not a provider, and Genuka Pay handles the routing behind it. The terms call the platform an orchestrator; it is listed as an aggregator because the merchant connects no provider account of their own."
+      "note": {
+        "en": "The payouts page shows a balance and a settlement account per environment, and the documentation says payouts are debited from it. The home page says funds never pass through Genuka Pay and are held by approved payment providers. No page names a partner bank or institution. The coverage guide says the merchant chooses an operator, not a provider, and Genuka Pay handles the routing behind it. The terms call the platform an orchestrator; it is listed as an aggregator because the merchant connects no provider account of their own.",
+        "fr": "La page des paiements sortants affiche un solde et un compte de règlement par environnement, et la documentation dit que les paiements sortants y sont débités. La page d'accueil dit que les fonds ne transitent jamais par Genuka Pay et sont conservés par des prestataires de paiement agréés. Aucune page ne nomme de banque ou d'établissement partenaire. Le guide de couverture dit que le marchand choisit un opérateur, pas un prestataire, et que Genuka Pay gère l'acheminement derrière. Les conditions présentent la plateforme comme un orchestrateur ; elle est classée agrégateur parce que le marchand ne branche aucun compte prestataire à lui."
+      }
     },
     "transaction_limits": {
       "value": [
@@ -108,12 +129,18 @@
         }
       ],
       "source": "docs-coverage",
-      "note": "Limit of each payment in live mode, in the currency of the country: 100 minimum, and a maximum of 100,000 at level 1 (verified e-mail) or 500,000 at levels 2 and 3 (identity or company validated); the maximum shown is the higher one. Monthly caps are 300,000, 1,500,000 and 10,000,000 by level."
+      "note": {
+        "en": "Limit of each payment in live mode, in the currency of the country: 100 minimum, and a maximum of 100,000 at level 1 (verified e-mail) or 500,000 at levels 2 and 3 (identity or company validated); the maximum shown is the higher one. Monthly caps are 300,000, 1,500,000 and 10,000,000 by level.",
+        "fr": "Limite de chaque paiement en production, dans la devise du pays : 100 au minimum, et un maximum de 100 000 au niveau 1 (e-mail vérifié) ou de 500 000 aux niveaux 2 et 3 (identité ou entreprise validée) ; le maximum affiché est le plus élevé. Les plafonds mensuels sont de 300 000, 1 500 000 et 10 000 000 selon le niveau."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "subscriptions-page",
-      "note": "Subscription billing: the payer approves each invoice by mobile money, nothing is debited automatically."
+      "note": {
+        "en": "Subscription billing: the payer approves each invoice by mobile money, nothing is debited automatically.",
+        "fr": "Facturation d'abonnements : le payeur valide chaque facture par mobile money, rien n'est débité automatiquement."
+      }
     }
   }
 }

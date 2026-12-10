@@ -4,17 +4,26 @@
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "Webhooks are delivered through a third-party service; the documentation gives an HMAC-SHA256 check with the signing secret of each subscription."
+      "note": {
+        "en": "Webhooks are delivered through a third-party service; the documentation gives an HMAC-SHA256 check with the signing secret of each subscription.",
+        "fr": "Les webhooks sont acheminés par un service tiers ; la documentation donne une vérification HMAC-SHA256 avec le secret de signature de chaque abonnement."
+      }
     },
     "official_sdks": {
       "value": ["Web", "iOS", "Android", "Flutter", "React Native"],
       "source": "docs-client-sdks",
-      "note": "Client SDKs for card capture and digital wallets, installed from a package registry whose access Stitch provisions during onboarding."
+      "note": {
+        "en": "Client SDKs for card capture and digital wallets, installed from a package registry whose access Stitch provisions during onboarding.",
+        "fr": "SDK clients pour la saisie de carte et les portefeuilles numériques, installés depuis un registre de paquets dont Stitch fournit l'accès à l'intégration."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-express-pricing",
-      "note": "Stitch Express only; direct API rates are not published."
+      "note": {
+        "en": "Stitch Express only; direct API rates are not published.",
+        "fr": "Stitch Express uniquement ; les tarifs de l'API directe ne sont pas publiés."
+      }
     },
     "status_page": {"value": "https://status.stitch.money/", "source": "status-page"},
     "docs_url": "https://docs.stitch.money/"
@@ -23,19 +32,28 @@
     "signup": {
       "value": "online",
       "source": "site-express-signup",
-      "note": "Stitch Express only. The Pay by bank page says the direct API is integrated after contacting the sales team."
+      "note": {
+        "en": "Stitch Express only. The Pay by bank page says the direct API is integrated after contacting the sales team.",
+        "fr": "Stitch Express uniquement. La page Pay by bank dit que l'API directe s'intègre après avoir contacté l'équipe commerciale."
+      }
     },
     "days": {
       "value": {"min": 0, "max": 1},
       "source": "site-express",
-      "note": "The page says verification takes a maximum of 1 business day after the steps are completed. It says the documents asked depend on the type of business and the industry, and lists none."
+      "note": {
+        "en": "The page says verification takes a maximum of 1 business day after the steps are completed. It says the documents asked depend on the type of business and the industry, and lists none.",
+        "fr": "La page dit que la vérification prend au maximum 1 jour ouvré une fois les étapes terminées. Elle dit que les documents demandés dépendent du type d'entreprise et du secteur, et n'en liste aucun."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "express-terms",
-      "note": "Stitch Express only: the terms describe an Express balance that Stitch holds for the merchant, withdrawn from the dashboard to the nominated bank account. For card payments, the terms say that once the merchant accepts the acquiring terms of the card acquirer, that company settles the amounts due and Stitch is out of the flow of funds."
+      "note": {
+        "en": "Stitch Express only: the terms describe an Express balance that Stitch holds for the merchant, withdrawn from the dashboard to the nominated bank account. For card payments, the terms say that once the merchant accepts the acquiring terms of the card acquirer, that company settles the amounts due and Stitch is out of the flow of funds.",
+        "fr": "Stitch Express uniquement : les conditions décrivent un solde Express que Stitch détient pour le marchand, retiré depuis le tableau de bord vers le compte bancaire désigné. Pour les paiements par carte, les conditions disent qu'une fois les conditions d'acquisition de l'acquéreur acceptées par le marchand, cette société règle les sommes dues et Stitch sort du flux de fonds."
+      }
     },
     "recurring_payments": {"value": true, "source": "docs-payment-products"},
     "ecommerce_plugins": {
@@ -44,8 +62,14 @@
     },
     "payout_requirements": {
       "value": [
-        "A float account, set up with the support team, is required for disbursements",
-        "Disbursements are available to South African customers only"
+        {
+          "en": "A float account, set up with the support team, is required for disbursements",
+          "fr": "Un compte de réserve (float), mis en place avec l'équipe support, est requis pour les décaissements"
+        },
+        {
+          "en": "Disbursements are available to South African customers only",
+          "fr": "Les décaissements sont réservés aux clients sud-africains"
+        }
       ],
       "source": "docs-disbursements"
     }

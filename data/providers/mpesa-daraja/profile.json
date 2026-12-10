@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "portal-terms",
-      "note": "Free sign-up on the developer portal; a test PayBill number may be allocated."
+      "note": {
+        "en": "Free sign-up on the developer portal; a test PayBill number may be allocated.",
+        "fr": "Inscription gratuite sur le portail développeur ; un numéro PayBill de test peut être attribué."
+      }
     },
     "webhook_signature": {
       "value": "ip_allowlist",
       "source": "getting-started",
-      "note": "Callbacks are not signed: Safaricom publishes the gateway IP addresses to allow. If the callback server is unavailable, the result is discarded."
+      "note": {
+        "en": "Callbacks are not signed: Safaricom publishes the gateway IP addresses to allow. If the callback server is unavailable, the result is discarded.",
+        "fr": "Les notifications ne sont pas signées : Safaricom publie les adresses IP de sa passerelle à autoriser. Si le serveur de notification est indisponible, le résultat est perdu."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "getting-started",
-      "note": "Code samples in Curl, Ruby, PHP, Python, Node.js and Java."
+      "note": {
+        "en": "Code samples in Curl, Ruby, PHP, Python, Node.js and Java.",
+        "fr": "Exemples de code en Curl, Ruby, PHP, Python, Node.js et Java."
+      }
     },
     "public_pricing": {"value": true, "source": "paybill-tariff"},
     "docs_url": "https://developer.safaricom.co.ke/apis/GettingStarted"
@@ -23,7 +32,10 @@
     "signup": {
       "value": "on_request",
       "source": "getting-started",
-      "note": "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ."
+      "note": {
+        "en": "Developer sign-up is online. Going live requires an M-Pesa PayBill, Till or B2C account and an administrator on the M-Pesa business portal. Apps are approved within 24 working hours, according to the developer FAQ.",
+        "fr": "L’inscription développeur se fait en ligne. Le passage en production exige un compte M-Pesa PayBill, Till ou B2C et un administrateur sur le portail M-Pesa entreprise. Les applications sont validées sous 24 heures ouvrées, selon la FAQ développeur."
+      }
     }
   }
 }

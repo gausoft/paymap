@@ -7,7 +7,7 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing"
   },
   {
@@ -18,7 +18,7 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing"
   },
   {
@@ -29,7 +29,7 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing"
   },
   {
@@ -40,7 +40,7 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing"
   },
   {
@@ -51,7 +51,7 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing"
   },
   {
@@ -62,9 +62,12 @@
     "fixed": {"amount": 100, "currency": "XOF"},
     "vat_included": true,
     "payer": "configurable",
-    "plan": "Free",
+    "plan": {"en": "Free", "fr": "Gratuit"},
     "source": "pricing",
-    "note": "Visa and Mastercard, announced for every country."
+    "note": {
+      "en": "Visa and Mastercard, announced for every country.",
+      "fr": "Visa et Mastercard, annoncées pour tous les pays."
+    }
   },
   {
     "country": "CI",
@@ -74,6 +77,9 @@
     "minimum": {"amount": 200, "currency": "XOF"},
     "vat_included": true,
     "source": "pricing",
-    "note": "Transfer to a mobile money account, free, minimum 200 XOF. The terms of sale mention fees on withdrawals to mobile money or a bank account; the pricing page and the terms of use say transfers are free."
+    "note": {
+      "en": "Transfer to a mobile money account, free, minimum 200 XOF. The terms of sale mention fees on withdrawals to mobile money or a bank account; the pricing page and the terms of use say transfers are free.",
+      "fr": "Transfert vers un compte mobile money, gratuit, minimum 200 F. Les conditions de vente évoquent des frais sur les retraits vers mobile money ou compte bancaire ; la page des tarifs et les conditions d’utilisation disent les transferts gratuits."
+    }
   }
 ]

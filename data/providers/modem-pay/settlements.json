@@ -5,7 +5,10 @@
     "min": 30,
     "max": 30,
     "unit": "minutes",
-    "note": "Mobile money payments (Wave, Afrimoney, QMoney, APS, Yonna), stated as \"About 30 minutes\". The terms say settlement times are estimates that depend on the providers.",
+    "note": {
+      "en": "Mobile money payments (Wave, Afrimoney, QMoney, APS, Yonna), stated as \"About 30 minutes\". The terms say settlement times are estimates that depend on the providers.",
+      "fr": "Paiements par monnaie mobile (Wave, Afrimoney, QMoney, APS, Yonna), indiqués « environ 30 minutes ». Les conditions disent que les délais de règlement sont des estimations qui dépendent des fournisseurs."
+    },
     "source": "site-pricing"
   },
   {
@@ -14,7 +17,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Bank transfer payments, stated as \"Next business day\".",
+    "note": {
+      "en": "Bank transfer payments, stated as \"Next business day\".",
+      "fr": "Paiements par virement bancaire, indiqués « jour ouvré suivant »."
+    },
     "source": "site-pricing"
   },
   {
@@ -23,7 +29,10 @@
     "min": 2,
     "max": 3,
     "unit": "business_days",
-    "note": "Visa and Mastercard payments, stated as \"2 to 3 business days\".",
+    "note": {
+      "en": "Visa and Mastercard payments, stated as \"2 to 3 business days\".",
+      "fr": "Paiements Visa et Mastercard, indiqués « 2 à 3 jours ouvrés »."
+    },
     "source": "site-pricing"
   }
 ]

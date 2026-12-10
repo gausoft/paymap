@@ -4,23 +4,35 @@
     "sandbox": {
       "value": "none",
       "source": "docs-intro",
-      "note": "No test mode. The dashboard can send a test Pulse, a fake event with identifiers prefixed test_, and the docs advise using a test store."
+      "note": {
+        "en": "No test mode. The dashboard can send a test Pulse, a fake event with identifiers prefixed test_, and the docs advise using a test store.",
+        "fr": "Aucun mode test. Le tableau de bord peut envoyer un Pulse de test, un événement factice dont les identifiants commencent par test_, et la documentation conseille d’utiliser une boutique de test."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-pulses",
-      "note": "HMAC-SHA256 of the raw body, per-Pulse secret."
+      "note": {
+        "en": "HMAC-SHA256 of the raw body, per-Pulse secret.",
+        "fr": "HMAC-SHA256 du corps brut, secret propre à chaque Pulse."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "docs-intro",
-      "note": "SDK support is announced as coming soon. The only official package is a node for the n8n automation tool."
+      "note": {
+        "en": "SDK support is announced as coming soon. The only official package is a node for the n8n automation tool.",
+        "fr": "Le support de SDK est annoncé comme « bientôt disponible ». Le seul paquet officiel est un nœud pour l’outil d’automatisation n8n."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "status_page": {
       "value": "https://chariow.hyperping.app",
       "source": "status",
-      "note": "The status page lists no component for payments, collection or withdrawal."
+      "note": {
+        "en": "The status page lists no component for payments, collection or withdrawal.",
+        "fr": "La page d’état ne liste aucun composant pour les paiements, l’encaissement ou les retraits."
+      }
     },
     "docs_url": "https://chariow.dev"
   },
@@ -29,35 +41,56 @@
     "individuals_allowed": {
       "value": true,
       "source": "help-verification",
-      "note": "The sign-up form asks for a name and an e-mail address, with no company field. A seller can list products before verification but cannot withdraw until it is done."
+      "note": {
+        "en": "The sign-up form asks for a name and an e-mail address, with no company field. A seller can list products before verification but cannot withdraw until it is done.",
+        "fr": "Le formulaire d’inscription demande un nom et une adresse e-mail, sans champ société. Un vendeur peut mettre des produits en vente avant la vérification, mais ne peut pas retirer tant qu’elle n’est pas faite."
+      }
     },
     "documents": {
       "value": [
-        "Selfie",
-        "Photo of the front of an ID document",
-        "Photo of the back of an ID document"
+        {"en": "Selfie", "fr": "Selfie"},
+        {
+          "en": "Photo of the front of an ID document",
+          "fr": "Photo du recto d’une pièce d’identité"
+        },
+        {"en": "Photo of the back of an ID document", "fr": "Photo du verso d’une pièce d’identité"}
       ],
       "source": "help-verification"
     },
     "days": {
       "value": {"min": 0, "max": 1},
       "source": "help-verification",
-      "note": "Verification is processed within 24 hours at most."
+      "note": {
+        "en": "Verification is processed within 24 hours at most.",
+        "fr": "La vérification est traitée sous 24 heures au maximum."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "terms",
-      "note": "Earnings go to an Axa Zara Wallet, then are withdrawn to mobile money. The terms say Chariow is neither a payment service provider nor a Merchant of Record, and that payments run through licensed third-party providers, in partnership with MiMo Global Inc."
+      "note": {
+        "en": "Earnings go to an Axa Zara Wallet, then are withdrawn to mobile money. The terms say Chariow is neither a payment service provider nor a Merchant of Record, and that payments run through licensed third-party providers, in partnership with MiMo Global Inc.",
+        "fr": "Les gains vont sur un portefeuille Axa Zara, puis sont retirés vers le mobile money. Les conditions disent que Chariow n’est ni un prestataire de paiement ni un Merchant of Record, et que les paiements passent par des prestataires tiers agréés, en partenariat avec MiMo Global Inc."
+      }
     },
     "payout_requirements": {
       "value": [
-        "A local phone number linked to a partner mobile money operator in the seller's country",
-        "Identity verification with a selfie and an ID document"
+        {
+          "en": "A local phone number linked to a partner mobile money operator in the seller's country",
+          "fr": "Un numéro de téléphone local lié à un opérateur mobile money partenaire dans le pays du vendeur"
+        },
+        {
+          "en": "Identity verification with a selfie and an ID document",
+          "fr": "Vérification d’identité avec un selfie et une pièce d’identité"
+        }
       ],
       "source": "help-withdrawal",
-      "note": "The help centre says Mobile Money is the only withdrawal method and that the countries are limited; the site FAQ says the opposite, with local and international bank accounts in more than 30 African countries."
+      "note": {
+        "en": "The help centre says Mobile Money is the only withdrawal method and that the countries are limited; the site FAQ says the opposite, with local and international bank accounts in more than 30 African countries.",
+        "fr": "Le centre d’aide dit que le mobile money est le seul moyen de retrait et que les pays sont limités ; la FAQ du site dit l’inverse, avec des comptes bancaires locaux et internationaux dans plus de 30 pays africains."
+      }
     }
   }
 }

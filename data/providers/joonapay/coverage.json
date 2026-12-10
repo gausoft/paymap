@@ -8,7 +8,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout only on the coverage table; no rate shown.",
+    "note": {
+      "en": "Payout only on the coverage table; no rate shown.",
+      "fr": "Versement seulement dans le tableau de couverture ; aucun taux affiché."
+    },
     "source": "coverage"
   },
   {
@@ -31,7 +34,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["CDF", "USD"],
-    "note": "The currency guide lists two entries for this country, one in Congolese francs and one in US dollars.",
+    "note": {
+      "en": "The currency guide lists two entries for this country, one in Congolese francs and one in US dollars.",
+      "fr": "Le guide des devises liste deux entrées pour ce pays, l’une en francs congolais et l’autre en dollars américains."
+    },
     "source": "coverage"
   },
   {
@@ -89,7 +95,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["GNF"],
-    "note": "Payout only on the coverage table; no rate shown.",
+    "note": {
+      "en": "Payout only on the coverage table; no rate shown.",
+      "fr": "Versement seulement dans le tableau de couverture ; aucun taux affiché."
+    },
     "source": "coverage"
   },
   {
@@ -101,7 +110,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Payout only on the coverage table; no rate shown.",
+    "note": {
+      "en": "Payout only on the coverage table; no rate shown.",
+      "fr": "Versement seulement dans le tableau de couverture ; aucun taux affiché."
+    },
     "source": "coverage"
   },
   {
@@ -116,7 +128,10 @@
       {"kind": "mobile_money", "brand": "zamani-cash"}
     ],
     "currencies": ["XOF"],
-    "note": "Amana, Nita and Zamani are listed in addition.",
+    "note": {
+      "en": "Amana, Nita and Zamani are listed in addition.",
+      "fr": "Amana, Nita et Zamani sont aussi indiqués."
+    },
     "source": "coverage"
   },
   {
@@ -138,7 +153,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "The catalogue lists the old code SLL; amounts are in current leones (SLE).",
+    "note": {
+      "en": "The catalogue lists the old code SLL; amounts are in current leones (SLE).",
+      "fr": "Le catalogue liste l’ancien code SLL ; les montants sont en leones actuels (SLE)."
+    },
     "source": "coverage"
   },
   {
@@ -151,7 +169,10 @@
       {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names this network Free Money, now Mixx by Yas.",
+    "note": {
+      "en": "The page names this network Free Money, now Mixx by Yas.",
+      "fr": "La page nomme ce réseau Free Money, aujourd’hui Mixx by Yas."
+    },
     "source": "coverage"
   },
   {
@@ -163,7 +184,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Collection and payout are open, with the rate shown as on request. The network named T-Money on the site is shown here under its current brand, Mixx by Yas.",
+    "note": {
+      "en": "Collection and payout are open, with the rate shown as on request. The network named T-Money on the site is shown here under its current brand, Mixx by Yas.",
+      "fr": "La collecte et le versement sont ouverts, avec un taux affiché « sur demande ». Le réseau nommé T-Money sur le site est affiché ici sous sa marque actuelle, Mixx by Yas."
+    },
     "source": "coverage"
   },
   {

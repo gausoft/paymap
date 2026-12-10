@@ -5,7 +5,10 @@
     "min": 1,
     "max": 1,
     "unit": "days",
-    "note": "The package table lists 'Next-day settlements' for the Standard and the Enterprise package.",
+    "note": {
+      "en": "The package table lists 'Next-day settlements' for the Standard and the Enterprise package.",
+      "fr": "Le tableau des offres indique « Next-day settlements » pour l'offre Standard et l'offre Enterprise."
+    },
     "source": "site-pricing"
   },
   {
@@ -15,7 +18,10 @@
     "min": 0,
     "max": 0,
     "unit": "days",
-    "note": "The FAQ says the funds reflect in the nominated bank account the same day or under interbank standard EFT rules, and gives no further delay.",
+    "note": {
+      "en": "The FAQ says the funds reflect in the nominated bank account the same day or under interbank standard EFT rules, and gives no further delay.",
+      "fr": "La FAQ dit que les fonds apparaissent sur le compte bancaire désigné le jour même ou selon les règles EFT interbancaires standard, sans autre délai."
+    },
     "source": "site-faq"
   },
   {
@@ -25,7 +31,10 @@
     "min": 1,
     "max": 1,
     "unit": "days",
-    "note": "Pay by Bank and bank app methods: the documentation states one settlement a day, at 15:00 on weekdays and 08:00 on Saturdays, none on Sundays and public holidays. It gives a cycle, not a delay; one day is the length of the cycle.",
+    "note": {
+      "en": "Pay by Bank and bank app methods: the documentation states one settlement a day, at 15:00 on weekdays and 08:00 on Saturdays, none on Sundays and public holidays. It gives a cycle, not a delay; one day is the length of the cycle.",
+      "fr": "Pay by Bank et moyens par application bancaire : la documentation indique un règlement par jour, à 15h00 en semaine et 08h00 le samedi, aucun le dimanche ni les jours fériés. Elle donne un cycle, pas un délai ; un jour est la durée du cycle."
+    },
     "source": "docs"
   },
   {
@@ -35,7 +44,10 @@
     "min": 1,
     "max": 1,
     "unit": "days",
-    "note": "PayShap Request: the documentation says payments typically settle the next day, like Pay by Bank. The row gives the documented delay, not a cycle.",
+    "note": {
+      "en": "PayShap Request: the documentation says payments typically settle the next day, like Pay by Bank. The row gives the documented delay, not a cycle.",
+      "fr": "PayShap Request : la documentation dit que les paiements sont généralement réglés le lendemain, comme Pay by Bank. La ligne donne le délai documenté, pas un cycle."
+    },
     "source": "docs"
   },
   {
@@ -45,7 +57,10 @@
     "min": 1,
     "max": 7,
     "unit": "days",
-    "note": "Card payments: the documentation says they typically settle once a week after the transaction is processed. It gives a cycle, not a delay.",
+    "note": {
+      "en": "Card payments: the documentation says they typically settle once a week after the transaction is processed. It gives a cycle, not a delay.",
+      "fr": "Paiements par carte : la documentation dit qu'ils sont généralement réglés une fois par semaine après le traitement de la transaction. Elle donne un cycle, pas un délai."
+    },
     "source": "docs"
   },
   {
@@ -55,7 +70,10 @@
     "min": 1,
     "max": 7,
     "unit": "days",
-    "note": "Buy now, pay later: the documentation says the full transaction amount is settled weekly. It gives a cycle, not a delay.",
+    "note": {
+      "en": "Buy now, pay later: the documentation says the full transaction amount is settled weekly. It gives a cycle, not a delay.",
+      "fr": "Achat maintenant, paiement plus tard : la documentation dit que le montant total de la transaction est réglé chaque semaine. Elle donne un cycle, pas un délai."
+    },
     "source": "docs"
   },
   {
@@ -64,7 +82,10 @@
     "min": 1,
     "max": 3,
     "unit": "days",
-    "note": "Crypto payments: the documentation says typically the next day, like Pay by Bank, but it can take up to 3 days.",
+    "note": {
+      "en": "Crypto payments: the documentation says typically the next day, like Pay by Bank, but it can take up to 3 days.",
+      "fr": "Paiements en crypto : la documentation dit généralement le lendemain, comme Pay by Bank, mais cela peut aller jusqu'à 3 jours."
+    },
     "source": "docs"
   }
 ]

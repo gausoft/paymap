@@ -1,0 +1,72 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "One rate shown for M-Pesa, Airtel Money, Equitel and Telkom; Equitel and Telkom have no brand in the reference list and are not shown.",
+      "fr": "Un seul taux affiché pour M-Pesa, Airtel Money, Equitel et Telkom ; Equitel et Telkom n'ont pas de marque dans la liste de référence et ne sont pas affichés."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "One rate shown for M-Pesa, Airtel Money, Equitel and Telkom; Equitel and Telkom have no brand in the reference list and are not shown.",
+      "fr": "Un seul taux affiché pour M-Pesa, Airtel Money, Equitel et Telkom ; Equitel et Telkom n'ont pas de marque dans la liste de référence et ne sont pas affichés."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

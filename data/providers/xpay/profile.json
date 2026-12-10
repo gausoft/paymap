@@ -4,23 +4,35 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-test-mode",
-      "note": "New accounts start in test mode with their own test keys, before any approval."
+      "note": {
+        "en": "New accounts start in test mode with their own test keys, before any approval.",
+        "fr": "Les nouveaux comptes démarrent en mode test avec leurs propres clés de test, avant toute approbation."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["JavaScript", "React"],
       "source": "docs-sdk",
-      "note": "The page says native iOS, Android and React Native SDKs are not yet shipped."
+      "note": {
+        "en": "The page says native iOS, Android and React Native SDKs are not yet shipped.",
+        "fr": "La page dit que les SDK natifs iOS, Android et React Native ne sont pas encore livrés."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Only the card rates are published. Fawry, valU and Apple Pay have no rate on the page."
+      "note": {
+        "en": "Only the card rates are published. Fawry, valU and Apple Pay have no rate on the page.",
+        "fr": "Seuls les tarifs des cartes sont publiés. Fawry, valU et Apple Pay n'ont pas de tarif sur la page."
+      }
     },
     "status_page": {
       "value": "https://stats.uptimerobot.com/7aPuncLg5g",
       "source": "site-security",
-      "note": "The security page links to it as a public record. Its figures load by script and were not read."
+      "note": {
+        "en": "The security page links to it as a public record. Its figures load by script and were not read.",
+        "fr": "La page de sécurité y renvoie comme registre public. Ses chiffres se chargent par script et n'ont pas été lus."
+      }
     },
     "docs_url": "https://docs.xpay.app/en"
   },
@@ -30,34 +42,63 @@
       "value": true,
       "countries": ["EG"],
       "source": "docs-onboarding",
-      "note": "Egyptian individuals with a national ID can apply; an individual who is not Egyptian cannot."
+      "note": {
+        "en": "Egyptian individuals with a national ID can apply; an individual who is not Egyptian cannot.",
+        "fr": "Les particuliers égyptiens munis d'une carte d'identité nationale peuvent postuler ; un particulier non égyptien ne le peut pas."
+      }
     },
     "documents": {
-      "value": ["National ID", "Proof of address", "Commercial registry extract", "Tax card"],
+      "value": [
+        {"en": "National ID", "fr": "Carte d'identité nationale"},
+        {"en": "Proof of address", "fr": "Justificatif d’adresse"},
+        {"en": "Commercial registry extract", "fr": "Extrait du registre du commerce"},
+        {"en": "Tax card", "fr": "Carte fiscale"}
+      ],
       "source": "docs-onboarding",
-      "note": "Individuals give a national ID, a recent utility bill or equivalent, and a rental contract, ownership deed or handover record. Companies give the applicant's ID, a commercial registry extract from the last 3 months and a tax card or tax authority letter, plus company papers when there are partners. Some business types need further documents."
+      "note": {
+        "en": "Individuals give a national ID, a recent utility bill or equivalent, and a rental contract, ownership deed or handover record. Companies give the applicant's ID, a commercial registry extract from the last 3 months and a tax card or tax authority letter, plus company papers when there are partners. Some business types need further documents.",
+        "fr": "Les particuliers fournissent une carte d'identité nationale, une facture récente de services ou équivalent, et un contrat de location, un acte de propriété ou un procès-verbal de remise. Les entreprises fournissent la pièce d'identité du demandeur, un extrait du registre du commerce de moins de 3 mois et une carte fiscale ou une lettre de l'administration fiscale, plus les documents de société quand il y a des associés. Certains types d'activité exigent d'autres documents."
+      }
     },
     "days": {
       "value": {"min": 5, "max": 7},
       "source": "site-faq",
-      "note": "The FAQ says account review and activation can take 5 to 7 business days. The documentation says the application review usually takes a few business days, followed by a contract and a bank decision with no delay given."
+      "note": {
+        "en": "The FAQ says account review and activation can take 5 to 7 business days. The documentation says the application review usually takes a few business days, followed by a contract and a bank decision with no delay given.",
+        "fr": "La FAQ dit que l'examen et l'activation du compte peuvent prendre 5 à 7 jours ouvrés. La documentation dit que l'examen de la demande prend en général quelques jours ouvrés, suivi d'un contrat et d'une décision de la banque sans délai indiqué."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-payouts",
-      "note": "Collected money is held in a balance and paid out to the merchant's bank account or wallet on the schedule described in the source note."
+      "note": {
+        "en": "Collected money is held in a balance and paid out to the merchant's bank account or wallet on the schedule described in the source note.",
+        "fr": "L'argent encaissé est conservé sur un solde et versé sur le compte bancaire ou le portefeuille du marchand selon le calendrier décrit dans la note de source."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "Odoo", "Magento"],
       "source": "docs-plugins",
-      "note": "The FAQ says XPay does not provide native, pre-built plugins for platforms such as Shopify or WooCommerce."
+      "note": {
+        "en": "The FAQ says XPay does not provide native, pre-built plugins for platforms such as Shopify or WooCommerce.",
+        "fr": "La FAQ dit que XPay ne propose pas d'extensions natives prêtes à l'emploi pour des plateformes comme Shopify ou WooCommerce."
+      }
     },
     "prohibited_activities": {
-      "value": ["Crypto", "Forex", "Top-ups and wallet cash-in", "Gambling", "Adult content"],
+      "value": [
+        {"en": "Crypto", "fr": "Cryptomonnaies"},
+        {"en": "Forex", "fr": "Change (forex)"},
+        {"en": "Top-ups and wallet cash-in", "fr": "Recharges et dépôts en portefeuille"},
+        {"en": "Gambling", "fr": "Jeux d'argent"},
+        {"en": "Adult content", "fr": "Contenu pour adultes"}
+      ],
       "source": "docs-onboarding",
-      "note": "The page says some types of business cannot be accepted, \"such as\" these; the list is not stated as complete."
+      "note": {
+        "en": "The page says some types of business cannot be accepted, \"such as\" these; the list is not stated as complete.",
+        "fr": "La page dit que certains types d'activité ne peuvent pas être acceptés, « tels que » ceux-ci ; la liste n'est pas donnée comme complète."
+      }
     }
   },
   "capabilities": [

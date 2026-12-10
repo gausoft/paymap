@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "after_kyc",
       "source": "docs",
-      "note": "Staging credentials are issued on request through the account manager or support. The documentation says money-in integrations can go straight to production, and that staging payments with a bank other than Ozow Demo Bank move real funds."
+      "note": {
+        "en": "Staging credentials are issued on request through the account manager or support. The documentation says money-in integrations can go straight to production, and that staging payments with a bank other than Ozow Demo Bank move real funds.",
+        "fr": "Les identifiants de préproduction sont délivrés sur demande auprès du gestionnaire de compte ou du support. La documentation dit que les intégrations d'encaissement peuvent passer directement en production, et que les paiements de préproduction avec une banque autre qu'Ozow Demo Bank déplacent de vrais fonds."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs",
-      "note": "One API webhooks are delivered through Svix, with an HMAC-SHA256 signature. The deprecated Payments API signs notifications with a SHA512 hash."
+      "note": {
+        "en": "One API webhooks are delivered through Svix, with an HMAC-SHA256 signature. The deprecated Payments API signs notifications with a SHA512 hash.",
+        "fr": "Les webhooks de One API sont délivrés via Svix, avec une signature HMAC-SHA256. L'ancienne API Payments signe ses notifications avec un hachage SHA512."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript (embedded checkout)"],
       "source": "docs",
-      "note": "The documentation says there is no native iOS or Android SDK. The Ozow SDK is a script for embedded checkout (iframe or modal) that needs jQuery 1.12 or higher."
+      "note": {
+        "en": "The documentation says there is no native iOS or Android SDK. The Ozow SDK is a script for embedded checkout (iframe or modal) that needs jQuery 1.12 or higher.",
+        "fr": "La documentation dit qu'il n'existe pas de SDK natif iOS ou Android. Le SDK Ozow est un script de paiement intégré (iframe ou fenêtre modale) qui requiert jQuery 1.12 ou plus."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "status_page": {"value": "https://status.ozow.com", "source": "status-page"},
@@ -24,42 +33,63 @@
     "signup": {
       "value": "online",
       "source": "site-faq",
-      "note": "The site banner reads 'Online onboarding closes 15 Dec 2026 and reopens 5 Jan 2027' (read 2026-12-09). The FAQ tells applicants to enter correct bank details and an operational website when registering, and says what to e-mail when registering returns errors. The sign-up page answered 403 to automated requests and was not read."
+      "note": {
+        "en": "The site banner reads 'Online onboarding closes 15 Dec 2026 and reopens 5 Jan 2027' (read 2026-12-09). The FAQ tells applicants to enter correct bank details and an operational website when registering, and says what to e-mail when registering returns errors. The sign-up page answered 403 to automated requests and was not read.",
+        "fr": "Le bandeau du site indique « Online onboarding closes 15 Dec 2026 and reopens 5 Jan 2027 » (lu le 09/12/2026). La FAQ demande, à l'inscription, des coordonnées bancaires exactes et un site web opérationnel, et indique quoi envoyer par e-mail quand l'inscription renvoie des erreurs. La page d'inscription a répondu 403 aux requêtes automatisées et n'a pas été lue."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["ZA"],
       "source": "site-become-a-merchant",
-      "note": "The page calls this option 'Informal' and lists the South African ID document, registered mobile number, banking details and proof of South African residency. The FAQ describes it as for anyone without a registered company."
+      "note": {
+        "en": "The page calls this option 'Informal' and lists the South African ID document, registered mobile number, banking details and proof of South African residency. The FAQ describes it as for anyone without a registered company.",
+        "fr": "La page appelle cette option « Informal » et liste la pièce d'identité sud-africaine, le numéro de mobile enregistré, les coordonnées bancaires et un justificatif de résidence sud-africaine. La FAQ la décrit comme destinée à toute personne sans société enregistrée."
+      }
     },
     "documents": {
       "value": [
-        "CIPC business registration number",
-        "South African ID document",
-        "Registered mobile number",
-        "Banking details",
-        "Proof of South African residency",
-        "Additional licences if required"
+        {
+          "en": "CIPC business registration number",
+          "fr": "Numéro d'immatriculation de l'entreprise (CIPC)"
+        },
+        {"en": "South African ID document", "fr": "Pièce d'identité sud-africaine"},
+        {"en": "Registered mobile number", "fr": "Numéro de mobile enregistré"},
+        {"en": "Banking details", "fr": "Coordonnées bancaires"},
+        {"en": "Proof of South African residency", "fr": "Justificatif de résidence sud-africaine"},
+        {"en": "Additional licences if required", "fr": "Licences supplémentaires si nécessaire"}
       ],
       "source": "site-become-a-merchant",
-      "note": "The list is the 'Formal' list of the merchant page, for a registered company. The 'Informal' list on the same page holds the same items except the CIPC number and the additional licences. When registering returns errors, the FAQ asks for these items by e-mail. Registered company: a completed merchant form, a bank confirmation letter, company registration documents, the director ID and a company logo. Informal merchant: a completed merchant form, a bank confirmation letter, an ID, a company logo and proof of residence. For both profiles, the FAQ tips say to enter correct bank details and an operational website."
+      "note": {
+        "en": "The list is the 'Formal' list of the merchant page, for a registered company. The 'Informal' list on the same page holds the same items except the CIPC number and the additional licences. When registering returns errors, the FAQ asks for these items by e-mail. Registered company: a completed merchant form, a bank confirmation letter, company registration documents, the director ID and a company logo. Informal merchant: a completed merchant form, a bank confirmation letter, an ID, a company logo and proof of residence. For both profiles, the FAQ tips say to enter correct bank details and an operational website.",
+        "fr": "La liste est celle « Formal » de la page marchand, pour une société enregistrée. La liste « Informal » de la même page contient les mêmes éléments sauf le numéro CIPC et les licences supplémentaires. Quand l'inscription renvoie des erreurs, la FAQ demande ces éléments par e-mail. Société enregistrée : un formulaire marchand rempli, une lettre de confirmation bancaire, les documents d'immatriculation de la société, la pièce d'identité du dirigeant et un logo de l'entreprise. Marchand informel : un formulaire marchand rempli, une lettre de confirmation bancaire, une pièce d'identité, un logo de l'entreprise et un justificatif de résidence. Pour les deux profils, les conseils de la FAQ demandent des coordonnées bancaires exactes et un site web opérationnel."
+      }
     },
     "days": {
       "value": {"min": 0, "max": 2},
       "source": "site-faq",
-      "note": "The FAQ says an account can take 'up to three (3) hours to two (2) working days' to be created."
+      "note": {
+        "en": "The FAQ says an account can take 'up to three (3) hours to two (2) working days' to be created.",
+        "fr": "La FAQ dit qu'un compte peut demander « up to three (3) hours to two (2) working days » pour être créé."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": false,
       "source": "docs",
-      "note": "The documentation says payments are settled to the merchant's bank account. Payouts and refunds come from a separate float the merchant funds by transfer; incoming payments can flow into the float only by an arrangement Ozow approves at its discretion. The FAQ says Ozow does not hold any funds, while the terms say Ozow may aggregate and hold funds before settling."
+      "note": {
+        "en": "The documentation says payments are settled to the merchant's bank account. Payouts and refunds come from a separate float the merchant funds by transfer; incoming payments can flow into the float only by an arrangement Ozow approves at its discretion. The FAQ says Ozow does not hold any funds, while the terms say Ozow may aggregate and hold funds before settling.",
+        "fr": "La documentation dit que les paiements sont réglés sur le compte bancaire du marchand. Les versements et remboursements sortent d'une réserve distincte que le marchand alimente par virement ; les paiements entrants ne vont dans cette réserve que par un arrangement que Ozow approuve à sa discrétion. La FAQ dit que Ozow ne détient aucun fonds, alors que les conditions disent que Ozow peut agréger et détenir des fonds avant règlement."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "docs",
-      "note": "Limited availability and by approval only: Capitec Pay Variable Recurring Payments is the one method available, for merchants Ozow has approved for a specific use case."
+      "note": {
+        "en": "Limited availability and by approval only: Capitec Pay Variable Recurring Payments is the one method available, for merchants Ozow has approved for a specific use case.",
+        "fr": "Disponibilité limitée et sur approbation uniquement : Capitec Pay Variable Recurring Payments est le seul moyen disponible, pour les marchands que Ozow a approuvés pour un cas d'usage précis."
+      }
     },
     "ecommerce_plugins": {
       "value": [
@@ -75,30 +105,60 @@
         "Xero"
       ],
       "source": "docs",
-      "note": "The documentation lists these ten, Xero being a pay-now link on invoices. The main site integrations page also lists BigCommerce, CS-Cart, J2Store and WP eCommerce."
+      "note": {
+        "en": "The documentation lists these ten, Xero being a pay-now link on invoices. The main site integrations page also lists BigCommerce, CS-Cart, J2Store and WP eCommerce.",
+        "fr": "La documentation liste ces dix, Xero étant un lien de paiement sur les factures. La page d'intégrations du site principal liste aussi BigCommerce, CS-Cart, J2Store et WP eCommerce."
+      }
     },
     "payout_requirements": {
       "value": [
-        "Approval by Ozow of the use case before payouts are enabled",
-        "Mandatory staging tests with evidence, then sign-off by Ozow",
-        "A float funded by the merchant",
-        "A verification webhook confirming each payout on the API, or approval of the batch by a second person on the Dashboard"
+        {
+          "en": "Approval by Ozow of the use case before payouts are enabled",
+          "fr": "Approbation du cas d'usage par Ozow avant l'activation des versements"
+        },
+        {
+          "en": "Mandatory staging tests with evidence, then sign-off by Ozow",
+          "fr": "Tests obligatoires en préproduction avec preuves, puis validation par Ozow"
+        },
+        {"en": "A float funded by the merchant", "fr": "Une réserve alimentée par le marchand"},
+        {
+          "en": "A verification webhook confirming each payout on the API, or approval of the batch by a second person on the Dashboard",
+          "fr": "Un webhook de vérification confirmant chaque versement par l'API, ou l'approbation du lot par une seconde personne sur le tableau de bord"
+        }
       ],
       "source": "docs"
     },
     "prohibited_activities": {
       "value": [
-        "Cash loans or shell banks",
-        "Adult entertainment",
-        "Trading without a valid licence where a government-issued licence is required",
-        "International gambling, betting and lotteries",
-        "Anonymous businesses, where the identity of the business or its ownership is unknown",
-        "Businesses of unknown nature, where the industry is unknown",
-        "Unlawful businesses",
-        "Sanctioned merchants or related parties"
+        {"en": "Cash loans or shell banks", "fr": "Prêts en espèces ou banques fictives"},
+        {"en": "Adult entertainment", "fr": "Divertissement pour adultes"},
+        {
+          "en": "Trading without a valid licence where a government-issued licence is required",
+          "fr": "Activité sans licence valide là où une licence délivrée par l'État est exigée"
+        },
+        {
+          "en": "International gambling, betting and lotteries",
+          "fr": "Jeux d'argent, paris et loteries internationaux"
+        },
+        {
+          "en": "Anonymous businesses, where the identity of the business or its ownership is unknown",
+          "fr": "Entreprises anonymes, dont l'identité ou l'actionnariat est inconnu"
+        },
+        {
+          "en": "Businesses of unknown nature, where the industry is unknown",
+          "fr": "Entreprises de nature inconnue, dont le secteur est inconnu"
+        },
+        {"en": "Unlawful businesses", "fr": "Activités illégales"},
+        {
+          "en": "Sanctioned merchants or related parties",
+          "fr": "Marchands sanctionnés ou parties liées"
+        }
       ],
       "source": "docs",
-      "note": "Listed by the documentation as businesses that cannot use the bank API methods (Capitec Pay, Absa Pay, Nedbank Direct EFT and PayShap Request). The same list excludes businesses that are not South African, and says high-risk industries are not excluded but carry extra obligations."
+      "note": {
+        "en": "Listed by the documentation as businesses that cannot use the bank API methods (Capitec Pay, Absa Pay, Nedbank Direct EFT and PayShap Request). The same list excludes businesses that are not South African, and says high-risk industries are not excluded but carry extra obligations.",
+        "fr": "Listé par la documentation comme les activités qui ne peuvent pas utiliser les moyens par API bancaire (Capitec Pay, Absa Pay, Nedbank Direct EFT et PayShap Request). La même liste exclut les entreprises non sud-africaines, et dit que les secteurs à haut risque ne sont pas exclus mais ajoutent des obligations."
+      }
     }
   },
   "capabilities": [

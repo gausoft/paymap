@@ -6,7 +6,10 @@
     "max": 1,
     "unit": "days",
     "source": "coverage",
-    "note": "\"Règlement dès J+0 sur votre compte bancaire local\", then \"J+0 à J+1\" for mobile money, incoming bank transfers and GIM-UEMOA in the FAQ of the same page."
+    "note": {
+      "en": "\"Règlement dès J+0 sur votre compte bancaire local\", then \"J+0 à J+1\" for mobile money, incoming bank transfers and GIM-UEMOA in the FAQ of the same page.",
+      "fr": "« Règlement dès J+0 sur votre compte bancaire local », puis « J+0 à J+1 » pour le mobile money, les virements entrants et le GIM-UEMOA dans la FAQ de la même page."
+    }
   },
   {
     "conditional": true,
@@ -15,7 +18,10 @@
     "max": 1,
     "unit": "days",
     "source": "coverage",
-    "note": "The same page also shows a counter named \"J+1 Règlement bancaire\", which contradicts J+0."
+    "note": {
+      "en": "The same page also shows a counter named \"J+1 Règlement bancaire\", which contradicts J+0.",
+      "fr": "La même page affiche aussi un compteur « J+1 Règlement bancaire », qui contredit J+0."
+    }
   },
   {
     "destination": "bank_account",
@@ -23,6 +29,9 @@
     "max": 2,
     "unit": "business_days",
     "source": "coverage",
-    "note": "Cards, from the FAQ of the collection page."
+    "note": {
+      "en": "Cards, from the FAQ of the collection page.",
+      "fr": "Cartes, d’après la FAQ de la page d’encaissement."
+    }
   }
 ]

@@ -6,7 +6,10 @@
     "max": 0,
     "conditional": true,
     "unit": "minutes",
-    "note": "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.",
+    "note": {
+      "en": "Merchant agreement: funds are normally available as soon as they are credited. The provider may set an availability period for new accounts or some activities, shown on the dashboard.",
+      "fr": "Contrat marchand : les fonds sont normalement disponibles dès qu’ils sont crédités. Le service peut imposer un délai de disponibilité aux nouveaux comptes ou à certaines activités, affiché dans le tableau de bord."
+    },
     "source": "merchant-terms-settlement"
   }
 ]

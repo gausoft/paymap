@@ -6,7 +6,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -16,7 +19,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -26,7 +32,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -36,7 +45,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -46,7 +58,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -56,7 +71,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -66,7 +84,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -76,7 +97,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -86,7 +110,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -96,7 +123,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -106,7 +136,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -116,7 +149,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   },
   {
@@ -126,7 +162,10 @@
     "min": 2,
     "max": 2,
     "unit": "business_days",
-    "note": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+    "note": {
+      "en": "Local payments. Settlement is automatic, after charges are deducted, into the merchant's bank account. The documentation adds that availability depends on the business country and industry.",
+      "fr": "Paiements locaux. Le règlement est automatique, frais déduits, sur le compte bancaire du marchand. La documentation ajoute que la disponibilité dépend du pays et du secteur de l'entreprise."
+    },
     "source": "docs-settlement"
   },
   {
@@ -136,7 +175,10 @@
     "min": 5,
     "max": 5,
     "unit": "days",
-    "note": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+    "note": {
+      "en": "International payments, 5 days from the transaction (T+5), after charges are deducted.",
+      "fr": "Paiements internationaux, 5 jours après la transaction (J+5), frais déduits."
+    },
     "source": "docs-settlement"
   }
 ]

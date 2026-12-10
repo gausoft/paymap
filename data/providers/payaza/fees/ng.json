@@ -1,0 +1,86 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.4,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.4,
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 250, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Virtual account transfer'.",
+      "fr": "Listé comme « Virtual account transfer »."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Payment link (transfer)' and 'Payment link (Payment with Bank or transfer)', both 100 NGN per transaction.",
+      "fr": "Listé comme « Payment link (transfer) » et « Payment link (Payment with Bank or transfer) », tous deux à 100 NGN par transaction."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Payout only', with no method named; entered as bank transfer, the payout of the NGN account described in the transfers guide. The page also lists a split or bulk payment at 100 NGN per transaction.",
+      "fr": "Listé comme « Payout only », sans moyen nommé ; saisi comme virement bancaire, le reversement du compte NGN décrit dans le guide des virements. La page liste aussi un paiement fractionné ou groupé à 100 NGN par transaction."
+    },
+    "source": "site-pricing"
+  }
+]

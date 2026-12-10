@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "site-developers",
-      "note": "The page says sandbox keys are available in minutes and generated in the developer settings, and that the sandbox is free. Not tried."
+      "note": {
+        "en": "The page says sandbox keys are available in minutes and generated in the developer settings, and that the sandbox is free. Not tried.",
+        "fr": "La page dit que des clés de bac à sable sont disponibles en quelques minutes, générées dans les paramètres développeur, et que le bac à sable est gratuit. Non essayé."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "PHP (Laravel)"],
       "source": "github-sdk",
-      "note": "A Node.js module and a Laravel package. The Python and Flutter repositories of the organisation have no usable README and are left out."
+      "note": {
+        "en": "A Node.js module and a Laravel package. The Python and Flutter repositories of the organisation have no usable README and are left out.",
+        "fr": "Un module Node.js et un paquet Laravel. Les dépôts Python et Flutter de l'organisation n'ont pas de README exploitable et sont écartés."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Five business plans are published; the enterprise plan is on request."
+      "note": {
+        "en": "Five business plans are published; the enterprise plan is on request.",
+        "fr": "Cinq offres pour entreprises sont publiées ; l'offre entreprise est sur demande."
+      }
     },
     "docs_url": "https://developers.slick-pay.com"
   },
@@ -22,19 +31,30 @@
     "signup": {
       "value": "online",
       "source": "site-business",
-      "note": "The page says a business account opens in minutes. The terms add that card payment through the gateway needs an authorization request on the interbank site and an agreement with the merchant's bank."
+      "note": {
+        "en": "The page says a business account opens in minutes. The terms add that card payment through the gateway needs an authorization request on the interbank site and an agreement with the merchant's bank.",
+        "fr": "La page dit qu'un compte entreprise s'ouvre en quelques minutes. Les conditions ajoutent que le paiement par carte via la passerelle demande une demande d'autorisation sur le site interbancaire et un accord avec la banque du marchand."
+      }
     },
     "documents": {
-      "value": ["Commercial register"],
+      "value": [
+        {"en": "Commercial register", "fr": "Registre du commerce"}
+      ],
       "source": "site-terms",
-      "note": "The terms say merchants using the SlickPay collection contract complete the KYC by uploading the commercial register and filling in the required information. The business page says a verified identity and business details are needed and gives no list."
+      "note": {
+        "en": "The terms say merchants using the SlickPay collection contract complete the KYC by uploading the commercial register and filling in the required information. The business page says a verified identity and business details are needed and gives no list.",
+        "fr": "Les conditions disent que les marchands sous contrat d'encaissement SlickPay complètent le KYC en téléversant le registre du commerce et en remplissant les informations demandées. La page entreprise dit qu'une identité vérifiée et les informations de l'entreprise sont nécessaires, sans donner de liste."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-scan-pay",
-      "note": "The page says payments from the QR code land in the merchant's SlickPay wallet and can be withdrawn to a bank."
+      "note": {
+        "en": "The page says payments from the QR code land in the merchant's SlickPay wallet and can be withdrawn to a bank.",
+        "fr": "La page dit que les paiements par code QR arrivent dans le portefeuille SlickPay du marchand et peuvent être retirés vers une banque."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WHMCS"],
@@ -42,7 +62,10 @@
     },
     "prohibited_activities": {
       "value": [
-        "Fundraising operations, except for associations holding the Fundraising Authorization issued by competent authorities"
+        {
+          "en": "Fundraising operations, except for associations holding the Fundraising Authorization issued by competent authorities",
+          "fr": "Opérations de collecte de fonds, sauf pour les associations titulaires de l'autorisation de collecte délivrée par les autorités compétentes"
+        }
       ],
       "source": "site-terms"
     }

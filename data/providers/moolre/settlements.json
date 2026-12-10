@@ -6,7 +6,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "The FAQ says collections settle automatically every day to a mobile money or bank account, and that unused balances may be settled to the settlement account within 24 hours, which it attributes to the account terms. The terms page read the same day does not state this delay.",
+    "note": {
+      "en": "The FAQ says collections settle automatically every day to a mobile money or bank account, and that unused balances may be settled to the settlement account within 24 hours, which it attributes to the account terms. The terms page read the same day does not state this delay.",
+      "fr": "La FAQ dit que les encaissements sont reversés automatiquement chaque jour sur un compte mobile money ou bancaire, et que les soldes non utilisés peuvent être reversés sur le compte de règlement sous 24 heures, ce qu'elle attribue aux conditions du compte. La page des conditions lue le même jour ne donne pas ce délai."
+    },
     "source": "site-faq"
   }
 ]

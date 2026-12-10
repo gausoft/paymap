@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-test-mode",
-      "note": "Every account starts in test mode with its own keys; test mode needs no KYC."
+      "note": {
+        "en": "Every account starts in test mode with its own keys; test mode needs no KYC.",
+        "fr": "Chaque compte démarre en mode test avec ses propres clés ; le mode test ne demande pas de KYC."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA512 of the raw request body, in the x-modem-signature header."
+      "note": {
+        "en": "HMAC-SHA512 of the raw request body, in the x-modem-signature header.",
+        "fr": "HMAC-SHA512 du corps brut de la requête, dans l'en-tête x-modem-signature."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "Python", "PHP", "Laravel"],
@@ -18,7 +24,10 @@
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Reseller and enterprise pricing are quoted by sales; payout fees are returned by an API call."
+      "note": {
+        "en": "Reseller and enterprise pricing are quoted by sales; payout fees are returned by an API call.",
+        "fr": "Les tarifs revendeur et entreprise sont sur devis ; les frais de versement sont renvoyés par un appel d'API."
+      }
     },
     "docs_url": "https://docs.modempay.com/documentation/introduction"
   },
@@ -27,26 +36,35 @@
     "individuals_allowed": {
       "value": false,
       "source": "site-terms",
-      "note": "The terms say accounts are for business use only; the business must be registered or otherwise legally recognised in The Gambia or in a country Modem Pay has approved."
+      "note": {
+        "en": "The terms say accounts are for business use only; the business must be registered or otherwise legally recognised in The Gambia or in a country Modem Pay has approved.",
+        "fr": "Les conditions disent que les comptes sont réservés à un usage professionnel ; l'entreprise doit être enregistrée ou reconnue légalement en Gambie ou dans un pays approuvé par Modem Pay."
+      }
     },
     "documents": {
       "value": [
-        "Registration documents",
-        "Tax identification",
-        "Identity documents",
-        "Selfie holding an identity document",
-        "Proof of address",
-        "Bank details"
+        {"en": "Registration documents", "fr": "Documents d'enregistrement"},
+        {"en": "Tax identification", "fr": "Identification fiscale"},
+        {"en": "Identity documents", "fr": "Pièces d'identité"},
+        {"en": "Selfie holding an identity document", "fr": "Selfie avec une pièce d'identité"},
+        {"en": "Proof of address", "fr": "Justificatif d’adresse"},
+        {"en": "Bank details", "fr": "Coordonnées bancaires"}
       ],
       "source": "site-terms",
-      "note": "The terms say Modem Pay may ask for these and any other information it considers necessary. No verification delay is published."
+      "note": {
+        "en": "The terms say Modem Pay may ask for these and any other information it considers necessary. No verification delay is published.",
+        "fr": "Les conditions disent que Modem Pay peut demander ces éléments et toute autre information qu'elle juge nécessaire. Aucun délai de vérification n'est publié."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-balances",
-      "note": "Settled money sits in a payout balance from which payouts and refunds are taken."
+      "note": {
+        "en": "Settled money sits in a payout balance from which payouts and refunds are taken.",
+        "fr": "L'argent réglé se trouve dans un solde de versement d'où sont prélevés les versements et les remboursements."
+      }
     },
     "transaction_limits": {
       "value": [
@@ -56,33 +74,69 @@
         }
       ],
       "source": "docs-payments",
-      "note": "Minimum payment amount in the documentation. No maximum is published; the terms say limits are set per account."
+      "note": {
+        "en": "Minimum payment amount in the documentation. No maximum is published; the terms say limits are set per account.",
+        "fr": "Montant minimum d'un paiement selon la documentation. Aucun maximum n'est publié ; les conditions disent que les limites sont fixées par compte."
+      }
     },
     "recurring_payments": {"value": true, "source": "site-card-payments"},
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WordPress payment form"],
       "source": "docs-intro",
-      "note": "Both are installed from a ZIP file. The WooCommerce page describes mobile money payments and marks the WordPress directory listing as coming soon."
+      "note": {
+        "en": "Both are installed from a ZIP file. The WooCommerce page describes mobile money payments and marks the WordPress directory listing as coming soon.",
+        "fr": "Les deux s'installent depuis un fichier ZIP. La page WooCommerce décrit des paiements par monnaie mobile et indique que l'inscription au répertoire WordPress est à venir."
+      }
     },
     "payout_requirements": {
       "value": [
-        "A payout balance that covers the amount plus the fee",
-        "The beneficiary name and the wallet number"
+        {
+          "en": "A payout balance that covers the amount plus the fee",
+          "fr": "Un solde de versement qui couvre le montant plus les frais"
+        },
+        {
+          "en": "The beneficiary name and the wallet number",
+          "fr": "Le nom du bénéficiaire et le numéro du portefeuille"
+        }
       ],
       "source": "docs-payouts"
     },
     "prohibited_activities": {
       "value": [
-        "Online dating and adult services",
-        "Gambling operators without a licence for every country served",
-        "Forex, lending, investment schemes and crypto services without a licence",
-        "Illegal, dangerous and regulated goods",
-        "Counterfeit goods, fake documents and fraud",
-        "Hacking tools and the sale of personal data",
-        "Political parties, election campaigns and political fundraising"
+        {
+          "en": "Online dating and adult services",
+          "fr": "Rencontres en ligne et services pour adultes"
+        },
+        {
+          "en": "Gambling operators without a licence for every country served",
+          "fr": "Opérateurs de jeux d'argent sans licence pour chaque pays servi"
+        },
+        {
+          "en": "Forex, lending, investment schemes and crypto services without a licence",
+          "fr": "Forex, prêts, schémas d'investissement et services crypto sans licence"
+        },
+        {
+          "en": "Illegal, dangerous and regulated goods",
+          "fr": "Biens illégaux, dangereux et réglementés"
+        },
+        {
+          "en": "Counterfeit goods, fake documents and fraud",
+          "fr": "Contrefaçons, faux documents et fraude"
+        },
+        {
+          "en": "Hacking tools and the sale of personal data",
+          "fr": "Outils de piratage et vente de données personnelles"
+        },
+        {
+          "en": "Political parties, election campaigns and political fundraising",
+          "fr": "Partis politiques, campagnes électorales et collectes de fonds politiques"
+        }
       ],
       "source": "site-prohibited",
-      "note": "Shortened from the provider's list, which also names higher-risk businesses accepted under a licence and approval, and businesses that need a separate written agreement."
+      "note": {
+        "en": "Shortened from the provider's list, which also names higher-risk businesses accepted under a licence and approval, and businesses that need a separate written agreement.",
+        "fr": "Abrégé de la liste du prestataire, qui nomme aussi des activités à risque élevé acceptées sous licence et approbation, et des activités qui exigent un accord écrit séparé."
+      }
     }
   },
   "capabilities": [

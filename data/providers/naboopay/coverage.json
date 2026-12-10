@@ -9,7 +9,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "No page lists the countries served; Senegal is the only country the pages tie to the service (head office, +221 examples). The sign-up form offers 13 countries and 'Other' for the account holder's country, and no page says they are served. Wave and Orange Money are the two methods named in the API documentation, which also limits refunds and payouts to them. Visa and Mastercard are announced on the home page and in the terms but do not appear in the API reference pages. Amounts are in XOF only.",
+    "note": {
+      "en": "No page lists the countries served; Senegal is the only country the pages tie to the service (head office, +221 examples). The sign-up form offers 13 countries and 'Other' for the account holder's country, and no page says they are served. Wave and Orange Money are the two methods named in the API documentation, which also limits refunds and payouts to them. Visa and Mastercard are announced on the home page and in the terms but do not appear in the API reference pages. Amounts are in XOF only.",
+      "fr": "Aucune page ne liste les pays servis ; le Sénégal est le seul pays que les pages rattachent au service (siège, exemples en +221). Le formulaire d'inscription propose 13 pays et « Autre » pour le pays du titulaire, et aucune page ne dit qu'ils sont servis. Wave et Orange Money sont les deux moyens nommés dans la documentation de l'API, qui leur limite aussi les remboursements et les transferts. Visa et Mastercard sont annoncés sur la page d'accueil et dans les conditions mais n'apparaissent pas dans les pages de référence de l'API. Les montants sont en XOF uniquement."
+    },
     "source": "site-home"
   }
 ]

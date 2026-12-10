@@ -11,7 +11,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-ng"
   },
   {
@@ -28,7 +31,10 @@
       {"kind": "mobile_money", "brand": "at-money"}
     ],
     "currencies": ["GHS"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-gh"
   },
   {
@@ -41,7 +47,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-ke"
   },
   {
@@ -53,7 +62,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["MWK"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-mw"
   },
   {
@@ -67,7 +79,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["RWF"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-rw"
   },
   {
@@ -81,7 +96,10 @@
       {"kind": "wallet"}
     ],
     "currencies": ["ZAR"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-za"
   },
   {
@@ -97,7 +115,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["TZS"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-tz"
   },
   {
@@ -111,7 +132,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["UGX"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-ug"
   },
   {
@@ -126,7 +150,10 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-zm"
   },
   {
@@ -140,7 +167,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-cm"
   },
   {
@@ -156,7 +186,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-ci"
   },
   {
@@ -170,7 +203,10 @@
       {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
-    "note": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
     "source": "pricing-sn"
   },
   {
@@ -183,7 +219,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "From the mobile money help article only: it covers mobile money networks and says nothing about cards.",
+    "note": {
+      "en": "From the mobile money help article only: it covers mobile money networks and says nothing about cards.",
+      "fr": "D’après l’article d’aide sur le mobile money uniquement : il couvre les réseaux mobile money et ne dit rien des cartes."
+    },
     "source": "help-momo-ci"
   },
   {
@@ -193,7 +232,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["XOF"],
-    "note": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section.",
+    "note": {
+      "en": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section.",
+      "fr": "D’après l’article sur les délais de transfert, qui se trouve dans la section /us/ du centre d’aide et non dans la section Côte d’Ivoire."
+    },
     "source": "transfer-time-ci"
   }
 ]

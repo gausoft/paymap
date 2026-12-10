@@ -5,12 +5,18 @@
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "Signing can be turned off per account."
+      "note": {
+        "en": "Signing can be turned off per account.",
+        "fr": "La signature peut être désactivée pour un compte."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "products",
-      "note": "Lists a REST API and an MCP server; names no SDK."
+      "note": {
+        "en": "Lists a REST API and an MCP server; names no SDK.",
+        "fr": "Présente une API REST et un serveur MCP ; aucun SDK nommé."
+      }
     },
     "public_pricing": {"value": false, "source": "terms"},
     "pricing_route": {"value": "dashboard", "source": "terms"},

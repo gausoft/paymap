@@ -5,7 +5,10 @@
     "min": 2,
     "max": 2,
     "unit": "days",
-    "note": "The pricing page describes indirect settlement: the customer's payment goes to a Pesepay trust account held by a bank, then to the merchant's bank account 2 days after the day of the transaction (T+2). The page states no condition on this delay; the documentation adds one.",
+    "note": {
+      "en": "The pricing page describes indirect settlement: the customer's payment goes to a Pesepay trust account held by a bank, then to the merchant's bank account 2 days after the day of the transaction (T+2). The page states no condition on this delay; the documentation adds one.",
+      "fr": "La page des tarifs décrit un règlement indirect : le paiement du client va sur un compte de dépôt de Pesepay détenu par une banque, puis sur le compte bancaire du marchand 2 jours après le jour de la transaction (J+2). La page n'énonce aucune condition sur ce délai ; la documentation en ajoute une."
+    },
     "source": "site-pricing"
   },
   {
@@ -15,7 +18,10 @@
     "min": 2,
     "max": 2,
     "unit": "days",
-    "note": "The documentation also says T+2 days from the day the customer completes the transaction, once the minimum amount defined in the merchant agreement is reached. The amount is not published. Payout accounts are set per currency, and a change of account needs Pesepay approval.",
+    "note": {
+      "en": "The documentation also says T+2 days from the day the customer completes the transaction, once the minimum amount defined in the merchant agreement is reached. The amount is not published. Payout accounts are set per currency, and a change of account needs Pesepay approval.",
+      "fr": "La documentation dit aussi J+2 à compter du jour où le client termine la transaction, une fois atteint le montant minimum défini dans le contrat marchand. Ce montant n'est pas publié. Les comptes de versement sont définis par devise, et un changement de compte nécessite l'approbation de Pesepay."
+    },
     "source": "docs-onboarding"
   }
 ]

@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["SLE"],
-    "note": "Registration takes a Sierra Leonean phone number or an e-mail address. No other country is named by the public pages. The footer of every page says Monime is licensed by the Bank of Sierra Leone; no licence number is published and no register was found to check it. The documentation names SLE and USD as supported amounts.",
+    "note": {
+      "en": "Registration takes a Sierra Leonean phone number or an e-mail address. No other country is named by the public pages. The footer of every page says Monime is licensed by the Bank of Sierra Leone; no licence number is published and no register was found to check it. The documentation names SLE and USD as supported amounts.",
+      "fr": "L'inscription demande un numéro de téléphone sierra-léonais ou une adresse e-mail. Aucun autre pays n'est nommé par les pages publiques. Le pied de page de chaque page dit que Monime est agréée par la Banque de Sierra Leone ; aucun numéro d'agrément n'est publié et aucun registre n'a été trouvé pour le vérifier. La documentation nomme SLE et USD comme montants pris en charge."
+    },
     "source": "docs-signup"
   },
   {
@@ -15,7 +18,10 @@
       {"kind": "mobile_money", "brand": "afrimoney"}
     ],
     "currencies": ["SLE"],
-    "note": "The page names Orange Money and Afrimoney. The API reference calls the second one Africell Money, which the reference list files as the former name of Afrimoney. The plugin pages also list QMoney in a provider table; the API lists only Orange Money and Africell Money, so QMoney is not shown here. The currency comes from the documentation, not from this page.",
+    "note": {
+      "en": "The page names Orange Money and Afrimoney. The API reference calls the second one Africell Money, which the reference list files as the former name of Afrimoney. The plugin pages also list QMoney in a provider table; the API lists only Orange Money and Africell Money, so QMoney is not shown here. The currency comes from the documentation, not from this page.",
+      "fr": "La page nomme Orange Money et Afrimoney. La référence de l'API appelle le second Africell Money, que la liste de référence classe comme l'ancien nom d'Afrimoney. Les pages des extensions listent aussi QMoney dans un tableau de fournisseurs ; l'API ne liste qu'Orange Money et Africell Money, QMoney n'est donc pas affiché ici. La devise vient de la documentation, pas de cette page."
+    },
     "source": "docs-how-it-works"
   },
   {
@@ -26,7 +32,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["SLE", "USD"],
-    "note": "The pricing page says cards are charged and settled in local currency; it lists Visa and Mastercard under international transactions. The documentation names SLE and USD as supported amounts, so both are shown; no page says which currency applies to which payment.",
+    "note": {
+      "en": "The pricing page says cards are charged and settled in local currency; it lists Visa and Mastercard under international transactions. The documentation names SLE and USD as supported amounts, so both are shown; no page says which currency applies to which payment.",
+      "fr": "La page des tarifs dit que les cartes sont débitées et réglées en monnaie locale ; elle liste Visa et Mastercard sous les transactions internationales. La documentation nomme SLE et USD comme montants pris en charge, les deux sont donc affichées ; aucune page ne dit quelle devise s'applique à quel paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -37,7 +46,10 @@
       {"kind": "google_pay"}
     ],
     "currencies": ["SLE", "USD"],
-    "note": "The page says international customers pay with Visa, Mastercard, Apple Pay or Google Pay and speaks of local currency. The currencies come from the documentation, which names SLE and USD as supported amounts; no page says which currency applies to which payment.",
+    "note": {
+      "en": "The page says international customers pay with Visa, Mastercard, Apple Pay or Google Pay and speaks of local currency. The currencies come from the documentation, which names SLE and USD as supported amounts; no page says which currency applies to which payment.",
+      "fr": "La page dit que les clients internationaux paient avec Visa, Mastercard, Apple Pay ou Google Pay et parle de monnaie locale. Les devises viennent de la documentation, qui nomme SLE et USD comme montants pris en charge ; aucune page ne dit quelle devise s'applique à quel paiement."
+    },
     "source": "docs-how-it-works"
   },
   {
@@ -47,7 +59,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["SLE"],
-    "note": "The pricing page lists bank account and bank transfer payments. The documentation names Sierra Leone Commercial Bank among the banks; its lists of banks differ from page to page (three identifiers in the checkout settings, five in the plugin tables), so no bank is named here. Digital wallets are also listed (two names on one page, another in the API reference) and are not shown here. The currency comes from the documentation, not from this page.",
+    "note": {
+      "en": "The pricing page lists bank account and bank transfer payments. The documentation names Sierra Leone Commercial Bank among the banks; its lists of banks differ from page to page (three identifiers in the checkout settings, five in the plugin tables), so no bank is named here. Digital wallets are also listed (two names on one page, another in the API reference) and are not shown here. The currency comes from the documentation, not from this page.",
+      "fr": "La page des tarifs liste les paiements par compte bancaire et par virement bancaire. La documentation nomme Sierra Leone Commercial Bank parmi les banques ; ses listes de banques diffèrent d'une page à l'autre (trois identifiants dans les réglages de paiement, cinq dans les tableaux des extensions), aucune banque n'est donc nommée ici. Des portefeuilles numériques sont aussi listés (deux noms sur une page, un autre dans la référence de l'API) et ne sont pas affichés ici. La devise vient de la documentation, pas de cette page."
+    },
     "source": "site-pricing"
   },
   {
@@ -57,7 +72,10 @@
       {"kind": "ussd"}
     ],
     "currencies": ["SLE"],
-    "note": "A single USSD code accepts payments on all mobile money networks, with no internet needed by the customer. The currency comes from the documentation, not from this page.",
+    "note": {
+      "en": "A single USSD code accepts payments on all mobile money networks, with no internet needed by the customer. The currency comes from the documentation, not from this page.",
+      "fr": "Un seul code USSD accepte les paiements sur tous les réseaux de mobile money, sans internet pour le client. La devise vient de la documentation, pas de cette page."
+    },
     "source": "site-payment-codes"
   },
   {
@@ -68,7 +86,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "The page says payouts go to banks, mobile money and digital wallets. The documentation example sends a payout to an Orange Money number; no page lists which other wallets receive payouts. The currency comes from the documentation, not from this page.",
+    "note": {
+      "en": "The page says payouts go to banks, mobile money and digital wallets. The documentation example sends a payout to an Orange Money number; no page lists which other wallets receive payouts. The currency comes from the documentation, not from this page.",
+      "fr": "La page dit que les versements vont vers des banques, du mobile money et des portefeuilles numériques. L'exemple de la documentation envoie un versement vers un numéro Orange Money ; aucune page ne liste quels autres portefeuilles reçoivent des versements. La devise vient de la documentation, pas de cette page."
+    },
     "source": "site-payouts"
   }
 ]

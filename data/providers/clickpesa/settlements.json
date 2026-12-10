@@ -5,7 +5,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Withdrawal of the TZS or USD balance to the settlement bank account by ACH, \"settled within 1 working day\".",
+    "note": {
+      "en": "Withdrawal of the TZS or USD balance to the settlement bank account by ACH, \"settled within 1 working day\".",
+      "fr": "Retrait du solde en TZS ou en USD vers le compte bancaire de règlement par ACH, « réglé sous 1 jour ouvré »."
+    },
     "source": "docs-withdraws",
     "country": "TZ"
   },
@@ -15,7 +18,10 @@
     "min": 0,
     "max": 0,
     "unit": "days",
-    "note": "Withdrawal by RTGS (TISS): the guide says \"settled within the same day\" and its FAQ says \"instant\", on working days only.",
+    "note": {
+      "en": "Withdrawal by RTGS (TISS): the guide says \"settled within the same day\" and its FAQ says \"instant\", on working days only.",
+      "fr": "Retrait par RTGS (TISS) : le guide dit « réglé le jour même » et sa FAQ dit « instantané », les jours ouvrés seulement."
+    },
     "source": "docs-withdraws",
     "country": "TZ"
   },
@@ -25,7 +31,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The page promises to \"get settled instant, with our self-initiated settlement\", without saying where the money goes or in which conditions.",
+    "note": {
+      "en": "The page promises to \"get settled instant, with our self-initiated settlement\", without saying where the money goes or in which conditions.",
+      "fr": "La page promet d'être « réglé instantanément, avec notre règlement auto-déclenché », sans dire où va l'argent ni à quelles conditions."
+    },
     "source": "payment-gateway",
     "country": "TZ"
   }

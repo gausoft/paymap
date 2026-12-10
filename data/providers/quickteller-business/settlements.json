@@ -5,7 +5,10 @@
     "min": 48,
     "max": 48,
     "unit": "hours",
-    "note": "The pricing page says settlement is done in 48 hours or less, which it equates with the transaction date plus one day. The page gives an upper bound only; 48 hours is entered as both bounds, so the actual delay may be shorter. It does not say whether the days are business days.",
+    "note": {
+      "en": "The pricing page says settlement is done in 48 hours or less, which it equates with the transaction date plus one day. The page gives an upper bound only; 48 hours is entered as both bounds, so the actual delay may be shorter. It does not say whether the days are business days.",
+      "fr": "La page des tarifs dit que le règlement se fait en 48 heures ou moins, ce qu'elle assimile à la date de la transaction plus un jour. La page ne donne qu'une borne haute ; 48 heures est saisi comme les deux bornes, le délai réel peut donc être plus court. Elle ne dit pas si ces jours sont ouvrés."
+    },
     "source": "site-pricing"
   },
   {
@@ -14,7 +17,10 @@
     "min": 1,
     "max": 1,
     "unit": "days",
-    "note": "The settlement report guide says settlement is at T+1, paid to the bank account the merchant designated; payments processed on the report date are not part of that day's settlement.",
+    "note": {
+      "en": "The settlement report guide says settlement is at T+1, paid to the bank account the merchant designated; payments processed on the report date are not part of that day's settlement.",
+      "fr": "Le guide du rapport de règlement dit que le règlement se fait à J+1, versé sur le compte bancaire que le marchand a désigné ; les paiements traités à la date du rapport ne font pas partie du règlement de ce jour."
+    },
     "source": "docs-settlement"
   }
 ]

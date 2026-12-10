@@ -10,21 +10,30 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["TND"],
-    "note": "Licensing: payment facilitator, status announced by the company; not found in the lists of payment institutions as of 2026-12-09.",
+    "note": {
+      "en": "Licensing: payment facilitator, status announced by the company; not found in the lists of payment institutions as of 2026-12-09.",
+      "fr": "Agrément : facilitateur de paiement, statut annoncé par l'entreprise ; non trouvé dans les listes d'établissements de paiement au 09/12/2026."
+    },
     "source": "site-pricing"
   },
   {
     "country": "TN",
     "methods": [],
     "currencies": ["TND"],
-    "note": "The page names e-dinar as La Poste cards, shown here as a card brand of the reference list.",
+    "note": {
+      "en": "The page names e-dinar as La Poste cards, shown here as a card brand of the reference list.",
+      "fr": "La page nomme l'e-dinar comme les cartes de La Poste, affiché ici comme une marque de carte de la liste de référence."
+    },
     "source": "site-pricing"
   },
   {
     "country": "TN",
     "methods": [],
     "currencies": ["TND"],
-    "note": "The API documentation also lists payments in EUR and USD, converted automatically, and a Konnect wallet method that the pricing page does not name.",
+    "note": {
+      "en": "The API documentation also lists payments in EUR and USD, converted automatically, and a Konnect wallet method that the pricing page does not name.",
+      "fr": "La documentation de l'API cite aussi des paiements en EUR et en USD, convertis automatiquement, et un moyen « portefeuille Konnect » que la page des tarifs ne nomme pas."
+    },
     "source": "docs-initiate-payment"
   }
 ]

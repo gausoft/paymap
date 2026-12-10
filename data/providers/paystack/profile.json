@@ -3,7 +3,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "create-business",
-      "note": "A new account starts in test mode immediately after sign-up."
+      "note": {
+        "en": "A new account starts in test mode immediately after sign-up.",
+        "fr": "Un nouveau compte démarre en mode test dès l’inscription."
+      }
     },
     "public_pricing": {"value": true, "source": "fees"},
     "status_page": {"value": "https://status.paystack.com", "source": "status"}
@@ -13,17 +16,26 @@
       "value": true,
       "countries": ["NG"],
       "source": "compliance-ng",
-      "note": "Starter Business type: identification, BVN and a personal bank account number, all in the same name (Nigeria)."
+      "note": {
+        "en": "Starter Business type: identification, BVN and a personal bank account number, all in the same name (Nigeria).",
+        "fr": "Type « Starter Business » : pièce d’identité, BVN et numéro de compte bancaire personnel, tous au même nom (Nigeria)."
+      }
     },
     "documents": {
       "value": [
-        "Government-issued identification",
-        "Bank Verification Number (BVN)",
-        "Personal bank account number",
-        "Contact and business owner information"
+        {"en": "Government-issued identification", "fr": "Pièce d’identité officielle"},
+        {"en": "Bank Verification Number (BVN)", "fr": "Numéro de vérification bancaire (BVN)"},
+        {"en": "Personal bank account number", "fr": "Numéro de compte bancaire personnel"},
+        {
+          "en": "Contact and business owner information",
+          "fr": "Coordonnées et informations sur le dirigeant"
+        }
       ],
       "source": "compliance-ng",
-      "note": "Nigeria, Starter Business. Registered businesses provide CAC documents that vary by registration type."
+      "note": {
+        "en": "Nigeria, Starter Business. Registered businesses provide CAC documents that vary by registration type.",
+        "fr": "Nigeria, « Starter Business ». Les entreprises immatriculées fournissent des documents CAC qui varient selon le type d’immatriculation."
+      }
     }
   }
 }

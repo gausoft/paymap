@@ -6,7 +6,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "Pay Later only: the merchant is paid the full order value, minus fees, within 24 hours of the customer's confirmation. The Express page repeats the 24 hours. The page names no destination.",
+    "note": {
+      "en": "Pay Later only: the merchant is paid the full order value, minus fees, within 24 hours of the customer's confirmation. The Express page repeats the 24 hours. The page names no destination.",
+      "fr": "Pay Later uniquement : le marchand reçoit la valeur totale de la commande, moins les frais, dans les 24 heures suivant la confirmation du client. La page Express répète les 24 heures. La page ne nomme aucune destination."
+    },
     "source": "site-bnpl"
   },
   {
@@ -16,7 +19,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "PayShap Request only: the page says funds are confirmed and settled instantly. The page names no destination.",
+    "note": {
+      "en": "PayShap Request only: the page says funds are confirmed and settled instantly. The page names no destination.",
+      "fr": "PayShap Request uniquement : la page dit que les fonds sont confirmés et réglés instantanément. La page ne nomme aucune destination."
+    },
     "source": "site-payshap-request"
   },
   {
@@ -26,7 +32,10 @@
     "min": 1,
     "max": 3,
     "unit": "days",
-    "note": "Manual EFT only: the page says manual EFTs typically take 1 to 3 days to clear. The same page gives another delay, kept as a separate entry. The page names no destination.",
+    "note": {
+      "en": "Manual EFT only: the page says manual EFTs typically take 1 to 3 days to clear. The same page gives another delay, kept as a separate entry. The page names no destination.",
+      "fr": "Virement manuel uniquement : la page dit que les virements manuels prennent en général 1 à 3 jours pour être compensés. La même page donne un autre délai, gardé comme entrée séparée. La page ne nomme aucune destination."
+    },
     "source": "site-manual-eft"
   },
   {
@@ -36,7 +45,10 @@
     "min": 2,
     "max": 3,
     "unit": "days",
-    "note": "Manual EFT only: the FAQ on the same page says settlement can take 2 to 3 days. The page names no destination.",
+    "note": {
+      "en": "Manual EFT only: the FAQ on the same page says settlement can take 2 to 3 days. The page names no destination.",
+      "fr": "Virement manuel uniquement : la FAQ de la même page dit que le règlement peut prendre 2 à 3 jours. La page ne nomme aucune destination."
+    },
     "source": "site-manual-eft"
   }
 ]

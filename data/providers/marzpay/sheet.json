@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://wallet.wearemarz.com",
   "headquarters": {"value": "UG", "source": "site-contact"},
-  "summary": "Payment platform based in Uganda, with a merchant wallet. Collects mobile money in several countries and cards in Uganda, and pays out to mobile money and, in Uganda, to banks, with an API. Rates are published for Uganda."
+  "summary": {
+    "en": "Payment platform based in Uganda, with a merchant wallet. Collects mobile money in several countries and cards in Uganda, and pays out to mobile money and, in Uganda, to banks, with an API. Rates are published for Uganda.",
+    "fr": "Plateforme de paiement basée en Ouganda, avec un portefeuille marchand. Encaisse le mobile money dans plusieurs pays et les cartes en Ouganda, et reverse vers le mobile money et, en Ouganda, vers les banques, avec une API. Les tarifs sont publiés pour l'Ouganda."
+  }
 }

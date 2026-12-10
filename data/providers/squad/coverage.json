@@ -9,7 +9,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN", "USD"],
-    "note": "The pricing page names Mastercard, Visa, USSD and bank transfer for payment links, with international transactions priced in USD.",
+    "note": {
+      "en": "The pricing page names Mastercard, Visa, USSD and bank transfer for payment links, with international transactions priced in USD.",
+      "fr": "La page des tarifs nomme Mastercard, Visa, USSD et virement bancaire pour les liens de paiement, les transactions internationales étant tarifées en USD."
+    },
     "source": "site-pricing"
   },
   {
@@ -20,7 +23,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN", "USD"],
-    "note": "USSD shortcodes listed: Access (Diamond) Bank 426, Access Bank 901, EcoBank 326, First City Monument Bank 329, Fidelity Bank 770, First Bank 894, Guaranty Trust 737, Heritage Bank 745, Keystone Bank 7111, Rubies (Highstreet) MFB 779, Stanbic IBTC Bank 909, Sterling Bank 822, United Bank for Africa 919, Union Bank 826, Unity Bank 7799, VFD Bank 5037, Wema Bank 945, Zenith Bank 966. Bank transfer shows the customer a preset account number. The currency parameter allows NGN or USD; the page does not say which channels accept USD, and a code sample of the page mentions KSH amounts.",
+    "note": {
+      "en": "USSD shortcodes listed: Access (Diamond) Bank 426, Access Bank 901, EcoBank 326, First City Monument Bank 329, Fidelity Bank 770, First Bank 894, Guaranty Trust 737, Heritage Bank 745, Keystone Bank 7111, Rubies (Highstreet) MFB 779, Stanbic IBTC Bank 909, Sterling Bank 822, United Bank for Africa 919, Union Bank 826, Unity Bank 7799, VFD Bank 5037, Wema Bank 945, Zenith Bank 966. Bank transfer shows the customer a preset account number. The currency parameter allows NGN or USD; the page does not say which channels accept USD, and a code sample of the page mentions KSH amounts.",
+      "fr": "Codes USSD cités : Access (Diamond) Bank 426, Access Bank 901, EcoBank 326, First City Monument Bank 329, Fidelity Bank 770, First Bank 894, Guaranty Trust 737, Heritage Bank 745, Keystone Bank 7111, Rubies (Highstreet) MFB 779, Stanbic IBTC Bank 909, Sterling Bank 822, United Bank for Africa 919, Union Bank 826, Unity Bank 7799, VFD Bank 5037, Wema Bank 945, Zenith Bank 966. Le virement bancaire affiche au client un numéro de compte prédéfini. Le paramètre de devise autorise NGN ou USD ; la page ne dit pas quels canaux acceptent l'USD, et un exemple de code de la page mentionne des montants en KSH."
+    },
     "source": "docs-payment-modal"
   },
   {
@@ -32,7 +38,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["NGN", "USD"],
-    "note": "Google Pay is offered on the web only, to customers using a Chromium-based browser such as Google Chrome.",
+    "note": {
+      "en": "Google Pay is offered on the web only, to customers using a Chromium-based browser such as Google Chrome.",
+      "fr": "Google Pay est proposé sur le web seulement, aux clients qui utilisent un navigateur basé sur Chromium comme Google Chrome."
+    },
     "source": "docs-google-pay"
   },
   {
@@ -42,7 +51,10 @@
       {"kind": "direct_debit"}
     ],
     "currencies": ["NGN"],
-    "note": "The create-mandate endpoint is described for a GTBank account only (bank code 058).",
+    "note": {
+      "en": "The create-mandate endpoint is described for a GTBank account only (bank code 058).",
+      "fr": "Le point d'accès de création de mandat est décrit pour un compte GTBank seulement (code banque 058)."
+    },
     "source": "docs-direct-debit"
   },
   {
@@ -52,7 +64,10 @@
       {"kind": "virtual_account"}
     ],
     "currencies": ["NGN"],
-    "note": "Money sent to a virtual account is credited to the merchant's GTBank physical account. The documentation page names no currency; NGN comes from the cap of the pricing page.",
+    "note": {
+      "en": "Money sent to a virtual account is credited to the merchant's GTBank physical account. The documentation page names no currency; NGN comes from the cap of the pricing page.",
+      "fr": "L'argent envoyé sur un compte virtuel est crédité sur le compte bancaire GTBank du marchand. La page de documentation ne nomme aucune devise ; le NGN vient du plafond de la page des tarifs."
+    },
     "source": "docs-virtual-account"
   },
   {
@@ -62,7 +77,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Transfers to any financial institution in Nigeria, priced in naira on the pricing page.",
+    "note": {
+      "en": "Transfers to any financial institution in Nigeria, priced in naira on the pricing page.",
+      "fr": "Virements vers toute institution financière du Nigeria, tarifés en nairas sur la page des tarifs."
+    },
     "source": "site-pricing"
   },
   {
@@ -70,7 +88,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["NGN"],
-    "note": "The sign-up steps ask for a Bank Verification Number and/or National Identification Number, and Corporate Affairs Commission documents for a registered business.",
+    "note": {
+      "en": "The sign-up steps ask for a Bank Verification Number and/or National Identification Number, and Corporate Affairs Commission documents for a registered business.",
+      "fr": "Les étapes d'inscription demandent un numéro de vérification bancaire (BVN) et/ou un numéro d'identification nationale (NIN), et des documents de la Corporate Affairs Commission pour une entreprise immatriculée."
+    },
     "source": "site-home"
   }
 ]

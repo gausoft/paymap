@@ -5,7 +5,10 @@
     "min": 24,
     "max": 48,
     "unit": "hours",
-    "note": "The home page frequently asked questions say payouts are typically processed within 24 to 48 hours after the request. The page names no country and no destination. The answer is loaded by the script of the home page, read there; the pricing page does not carry this question.",
+    "note": {
+      "en": "The home page frequently asked questions say payouts are typically processed within 24 to 48 hours after the request. The page names no country and no destination. The answer is loaded by the script of the home page, read there; the pricing page does not carry this question.",
+      "fr": "La foire aux questions de la page d'accueil dit que les versements sont en général traités sous 24 à 48 heures après la demande. La page ne nomme ni pays ni destination. La réponse est chargée par le script de la page d'accueil, lue là ; la page des tarifs ne porte pas cette question."
+    },
     "source": "site-home"
   },
   {
@@ -14,7 +17,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The home page describes settlements via linking as instant and cost-free, with no duration stated; the schema needs a number, so 0 minutes stands for \"instant\" and is not a duration given by the site. The same home page gives 24 to 48 hours in its frequently asked questions. The payouts page says funds sent out reach recipients \"instantly 24/7/365\"; that sentence concerns payments sent from the account, not settlement.",
+    "note": {
+      "en": "The home page describes settlements via linking as instant and cost-free, with no duration stated; the schema needs a number, so 0 minutes stands for \"instant\" and is not a duration given by the site. The same home page gives 24 to 48 hours in its frequently asked questions. The payouts page says funds sent out reach recipients \"instantly 24/7/365\"; that sentence concerns payments sent from the account, not settlement.",
+      "fr": "La page d'accueil décrit les règlements par liaison de compte comme instantanés et sans frais, sans durée chiffrée ; le schéma exige un nombre, 0 minute représente donc « instantané » et n'est pas une durée donnée par le site. La même page d'accueil donne 24 à 48 heures dans sa foire aux questions. La page des versements dit que les fonds envoyés arrivent « instantanément 24 h/24, 7 j/7, 365 jours par an » ; cette phrase concerne les paiements envoyés depuis le compte, pas le règlement."
+    },
     "source": "site-home"
   }
 ]

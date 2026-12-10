@@ -13,6 +13,9 @@
     ],
     "currencies": ["XOF"],
     "source": "docs-intro",
-    "note": "Card payments are advertised on the marketing pages and in the terms of service, but the developer docs list no card method. Cards are left out until the docs confirm them."
+    "note": {
+      "en": "Card payments are advertised on the marketing pages and in the terms of service, but the developer docs list no card method. Cards are left out until the docs confirm them.",
+      "fr": "Le paiement par carte est annoncé sur les pages commerciales et dans les conditions générales, mais la documentation développeur ne liste aucun moyen carte. Les cartes ne sont pas reprises tant que la documentation ne les confirme pas."
+    }
   }
 ]

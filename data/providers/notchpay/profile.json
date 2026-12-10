@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-testing",
-      "note": "Test keys from the dashboard in test mode, with test mobile money numbers for each outcome."
+      "note": {
+        "en": "Test keys from the dashboard in test mode, with test mobile money numbers for each outcome.",
+        "fr": "Clés de test dans le tableau de bord en mode test, avec des numéros mobile money de test pour chaque résultat."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks-verify",
-      "note": "HMAC SHA-256 in the x-notch-signature header."
+      "note": {
+        "en": "HMAC SHA-256 in the x-notch-signature header.",
+        "fr": "HMAC SHA-256 dans l’en-tête x-notch-signature."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "PHP", "Python", "iOS", "Android", "React Native", "Flutter"],
@@ -19,7 +25,10 @@
     "status_page": {
       "value": "https://status.notchpay.co",
       "source": "home",
-      "note": "Linked as System status from the site footer."
+      "note": {
+        "en": "Linked as System status from the site footer.",
+        "fr": "Lien « System status » en pied de page du site."
+      }
     },
     "docs_url": "https://developer.notchpay.co"
   },
@@ -27,19 +36,34 @@
     "signup": {
       "value": "online",
       "source": "merchant-terms",
-      "note": "Account opened online, for businesses, associations and sole traders established in Cameroon. Live payments start once the business is verified."
+      "note": {
+        "en": "Account opened online, for businesses, associations and sole traders established in Cameroon. Live payments start once the business is verified.",
+        "fr": "Compte ouvert en ligne, pour les entreprises, associations et entrepreneurs individuels établis au Cameroun. Les paiements réels démarrent une fois l’entreprise vérifiée."
+      }
     },
     "documents": {
       "value": [
-        "Business name and registration number",
-        "Business registration documents",
-        "Tax identification number",
-        "Ownership structure and beneficial owners",
-        "Director or officer information",
-        "Bank account information"
+        {
+          "en": "Business name and registration number",
+          "fr": "Raison sociale et numéro d’immatriculation"
+        },
+        {
+          "en": "Business registration documents",
+          "fr": "Documents d’immatriculation de l’entreprise"
+        },
+        {"en": "Tax identification number", "fr": "Numéro d’identification fiscale"},
+        {
+          "en": "Ownership structure and beneficial owners",
+          "fr": "Structure de l’actionnariat et bénéficiaires effectifs"
+        },
+        {"en": "Director or officer information", "fr": "Informations sur les dirigeants"},
+        {"en": "Bank account information", "fr": "Coordonnées bancaires"}
       ],
       "source": "docs-compliance",
-      "note": "Business accounts; requirements depend on account type and volume."
+      "note": {
+        "en": "Business accounts; requirements depend on account type and volume.",
+        "fr": "Comptes entreprise ; les exigences dépendent du type de compte et du volume."
+      }
     }
   }
 }

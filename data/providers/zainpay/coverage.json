@@ -8,7 +8,10 @@
       {"kind": "card", "brand": "verve"}
     ],
     "currencies": ["NGN"],
-    "note": "The pricing page lists NGN card payments without naming a network; Visa, Mastercard and Verve are the networks the FAQ lists for Zainpay card payment, a match the pricing page does not state.",
+    "note": {
+      "en": "The pricing page lists NGN card payments without naming a network; Visa, Mastercard and Verve are the networks the FAQ lists for Zainpay card payment, a match the pricing page does not state.",
+      "fr": "La page des tarifs liste des paiements par carte en NGN sans nommer de réseau ; Visa, Mastercard et Verve sont les réseaux que la FAQ cite pour le paiement par carte Zainpay, un rapprochement que la page des tarifs n'énonce pas."
+    },
     "source": "site-pricing"
   },
   {
@@ -19,7 +22,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD", "EUR", "GBP"],
-    "note": "The pricing page lists USD, EUR and GBP card payments for customers paying globally, and says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the pricing page does not state. The card guide of the documentation names no currency other than the NGN default.",
+    "note": {
+      "en": "The pricing page lists USD, EUR and GBP card payments for customers paying globally, and says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the pricing page does not state. The card guide of the documentation names no currency other than the NGN default.",
+      "fr": "La page des tarifs liste des paiements par carte en USD, EUR et GBP pour des clients qui paient depuis le monde entier, et dit que les transactions par carte internationales sont traitées et réglées en nairas par défaut. Elle ne nomme aucun réseau : Visa et Mastercard viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page des tarifs n'énonce pas. Le guide des cartes de la documentation ne nomme aucune devise autre que le NGN par défaut."
+    },
     "source": "site-pricing"
   },
   {
@@ -29,7 +35,10 @@
       {"kind": "virtual_account"}
     ],
     "currencies": ["NGN"],
-    "note": "Static (permanent) accounts tied to a verified person and dynamic (temporary) accounts for one payment, valid from 5 minutes to 72 hours. The guide names FCMB, Fidelity Bank and GT Bank for creating accounts; its reconciliation page names Moniepoint, Fidelity Bank and GT Bank. The guide states amounts in kobo and the pricing page prices virtual accounts in NGN.",
+    "note": {
+      "en": "Static (permanent) accounts tied to a verified person and dynamic (temporary) accounts for one payment, valid from 5 minutes to 72 hours. The guide names FCMB, Fidelity Bank and GT Bank for creating accounts; its reconciliation page names Moniepoint, Fidelity Bank and GT Bank. The guide states amounts in kobo and the pricing page prices virtual accounts in NGN.",
+      "fr": "Comptes statiques (permanents) liés à une personne vérifiée et comptes dynamiques (temporaires) pour un seul paiement, valables de 5 minutes à 72 heures. Le guide nomme FCMB, Fidelity Bank et GT Bank pour la création de comptes ; sa page de rapprochement nomme Moniepoint, Fidelity Bank et GT Bank. Le guide exprime les montants en kobo et la page des tarifs chiffre les comptes virtuels en NGN."
+    },
     "source": "docs-virtual-accounts"
   },
   {
@@ -39,7 +48,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "On the hosted checkout page the customer can pay by card or by bank transfer, depending on the channels the merchant enables. The guide gives no rate for the bank transfer channel. The currency is the default of the payment request, NGN.",
+    "note": {
+      "en": "On the hosted checkout page the customer can pay by card or by bank transfer, depending on the channels the merchant enables. The guide gives no rate for the bank transfer channel. The currency is the default of the payment request, NGN.",
+      "fr": "Sur la page de paiement hébergée, le client peut payer par carte ou par virement bancaire, selon les canaux que le marchand active. Le guide ne donne aucun tarif pour le canal virement bancaire. La devise est celle par défaut de la demande de paiement, le NGN."
+    },
     "source": "docs-cards"
   },
   {
@@ -49,7 +61,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Transfers from the Zainbox wallet to any Nigerian bank account, with a minimum of NGN 5.00 per transfer. The guide names no currency code: amounts are in kobo and the pricing page prices transfers in NGN.",
+    "note": {
+      "en": "Transfers from the Zainbox wallet to any Nigerian bank account, with a minimum of NGN 5.00 per transfer. The guide names no currency code: amounts are in kobo and the pricing page prices transfers in NGN.",
+      "fr": "Virements depuis le portefeuille de la Zainbox vers tout compte bancaire nigérian, avec un minimum de 5,00 NGN par virement. Le guide ne donne aucun code de devise : les montants sont en kobo et la page des tarifs chiffre les virements en NGN."
+    },
     "source": "docs-transfers"
   }
 ]

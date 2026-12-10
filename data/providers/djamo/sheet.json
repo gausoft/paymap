@@ -6,5 +6,8 @@
   "families": ["wallet"],
   "website": "https://www.djamo.com",
   "headquarters": {"value": "CI", "source": "legal-ci"},
-  "summary": "Payment wallet. DJAMO Côte d'Ivoire and DJAMO Sénégal are listed as payment institutions in the UMOA. Djamo Business collects by QR code, payment link and a REST API into a Djamo balance; the API takes payments between Djamo accounts only and is open to selected partners."
+  "summary": {
+    "en": "Payment wallet. DJAMO Côte d'Ivoire and DJAMO Sénégal are listed as payment institutions in the UMOA. Djamo Business collects by QR code, payment link and a REST API into a Djamo balance; the API takes payments between Djamo accounts only and is open to selected partners.",
+    "fr": "Portefeuille de paiement. DJAMO Côte d’Ivoire et DJAMO Sénégal figurent comme établissements de paiement dans l’UMOA. Djamo Business encaisse par QR code, lien de paiement et une API REST sur un solde Djamo ; l’API n’accepte que les paiements entre comptes Djamo et est ouverte à des partenaires sélectionnés."
+  }
 }

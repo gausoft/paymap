@@ -4,23 +4,35 @@
     "sandbox": {
       "value": "none",
       "source": "docs-business",
-      "note": "The docs describe no test environment and show production API keys only."
+      "note": {
+        "en": "The docs describe no test environment and show production API keys only.",
+        "fr": "La documentation ne décrit aucun environnement de test et ne montre que des clés API de production."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhook",
-      "note": "The docs offer a shared secret as a simpler option and an HMAC-SHA256 signing secret as the recommended one."
+      "note": {
+        "en": "The docs offer a shared secret as a simpler option and an HMAC-SHA256 signing secret as the recommended one.",
+        "fr": "La documentation propose un secret partagé, plus simple, et un secret de signature HMAC-SHA256, recommandé."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "docs-business",
-      "note": "The docs give code samples in cURL, PHP, JavaScript and Java, not SDKs."
+      "note": {
+        "en": "The docs give code samples in cURL, PHP, JavaScript and Java, not SDKs.",
+        "fr": "La documentation donne des exemples de code en cURL, PHP, JavaScript et Java, pas de SDK."
+      }
     },
     "public_pricing": {"value": true, "source": "business-page"},
     "status_page": {
       "value": "https://status.wave.com/",
       "source": "status-page",
-      "note": "Not linked from the business page or the API docs."
+      "note": {
+        "en": "Not linked from the business page or the API docs.",
+        "fr": "Non liée depuis la page Business ni depuis la documentation API."
+      }
     },
     "docs_url": "https://docs.wave.com/business"
   },
@@ -28,7 +40,10 @@
     "signup": {
       "value": "on_request",
       "source": "business-page",
-      "note": "The business page offers a contact-sales link and no online sign-up. The API docs add that API access is enabled through API support. No conditions or documents are stated."
+      "note": {
+        "en": "The business page offers a contact-sales link and no online sign-up. The API docs add that API access is enabled through API support. No conditions or documents are stated.",
+        "fr": "La page Business propose de contacter l’équipe commerciale, sans inscription en ligne. La documentation API ajoute que l’accès API s’active auprès du support API. Aucune condition ni aucun document n’est indiqué."
+      }
     }
   },
   "capabilities": [

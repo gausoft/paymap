@@ -5,5 +5,8 @@
   "verified_at": "2026-12-09",
   "families": ["aggregator"],
   "website": "https://www.maishapay.net",
-  "summary": "Payment aggregator. Collects mobile money and card payments through an API, payment links and a card terminal, and sends payouts."
+  "summary": {
+    "en": "Payment aggregator. Collects mobile money and card payments through an API, payment links and a card terminal, and sends payouts.",
+    "fr": "Agrégateur de paiement. Encaisse le mobile money et les cartes par API, liens de paiement et terminal carte, et envoie des versements."
+  }
 }

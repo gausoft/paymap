@@ -5,5 +5,8 @@
   "verified_at": "2026-12-09",
   "families": ["aggregator"],
   "website": "https://snippe.sh",
-  "summary": "Payment platform for businesses and creators in Tanzania. Collects mobile money and QR payments through payment links, a hosted checkout and an API, and sends payouts to mobile money and bank accounts. Rates are published."
+  "summary": {
+    "en": "Payment platform for businesses and creators in Tanzania. Collects mobile money and QR payments through payment links, a hosted checkout and an API, and sends payouts to mobile money and bank accounts. Rates are published.",
+    "fr": "Plateforme de paiement pour les entreprises et les créateurs en Tanzanie. Encaisse les paiements par mobile money et par QR code via des liens de paiement, une page de paiement hébergée et une API, et effectue des versements vers le mobile money et les comptes bancaires. Les tarifs sont publiés."
+  }
 }

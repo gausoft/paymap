@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-home",
-      "note": "Test credentials are published in a text file of the developer site; not tried. The page footer reads 2009-2017, so the information may be old."
+      "note": {
+        "en": "Test credentials are published in a text file of the developer site; not tried. The page footer reads 2009-2017, so the information may be old.",
+        "fr": "Des identifiants de test sont publiés dans un fichier texte du site développeur ; non essayé. Le pied de page affiche 2009-2017, l'information peut donc être ancienne."
+      }
     },
     "public_pricing": {
       "value": false,
       "source": "site-pricing",
-      "note": "The pricing addresses tried answered 404 and the online payments page gives no rate, only \"a per transaction fee\"."
+      "note": {
+        "en": "The pricing addresses tried answered 404 and the online payments page gives no rate, only \"a per transaction fee\".",
+        "fr": "Les adresses de tarifs essayées ont répondu 404 et la page des paiements en ligne ne donne aucun taux, seulement « a per transaction fee »."
+      }
     },
     "pricing_route": {
       "value": "sales",
       "source": "site-online",
-      "note": "The \"Get Started\" button leads to a demo request."
+      "note": {
+        "en": "The \"Get Started\" button leads to a demo request.",
+        "fr": "Le bouton « Get Started » mène à une demande de démonstration."
+      }
     },
     "docs_url": "https://developer.pesapal.com/"
   },
@@ -22,14 +31,20 @@
     "signup": {
       "value": "on_request",
       "source": "site-online",
-      "note": "The \"Get Started\" button leads to a demo request. Documents and review time are not published."
+      "note": {
+        "en": "The \"Get Started\" button leads to a demo request. Documents and review time are not published.",
+        "fr": "Le bouton « Get Started » mène à une demande de démonstration. Les documents et le délai d'examen ne sont pas publiés."
+      }
     }
   },
   "operations": {
     "recurring_payments": {
       "value": true,
       "source": "docs-home",
-      "note": "A recurring payments endpoint is listed; its behaviour was not read."
+      "note": {
+        "en": "A recurring payments endpoint is listed; its behaviour was not read.",
+        "fr": "Un point d'accès de paiements récurrents est listé ; son fonctionnement n'a pas été lu."
+      }
     }
   },
   "capabilities": [

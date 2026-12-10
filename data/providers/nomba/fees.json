@@ -8,7 +8,10 @@
     "starting_rate": true,
     "cap": {"amount": 1800, "currency": "NGN"},
     "source": "site-checkout",
-    "note": "The checkout page gives \"1.0 - 1.4%\" per transaction, capped at 1,800 NGN, for local cards in naira; the rate each merchant pays is not stated. It does not say whether tax is included."
+    "note": {
+      "en": "The checkout page gives \"1.0 - 1.4%\" per transaction, capped at 1,800 NGN, for local cards in naira; the rate each merchant pays is not stated. It does not say whether tax is included.",
+      "fr": "La page du paiement en ligne indique « 1,0 - 1,4 % » par transaction, plafonné à 1 800 NGN, pour les cartes locales en naira ; le taux payé par chaque marchand n'est pas précisé. Elle ne dit pas si les taxes sont comprises."
+    }
   },
   {
     "country": "NG",
@@ -18,7 +21,10 @@
     "percent": 1.4,
     "cap": {"amount": 1800, "currency": "NGN"},
     "source": "site-affiliates",
-    "note": "The affiliate page gives 1.4% per transaction, capped at 1,800 NGN, as Nomba's processing fee, which differs from the lower end of the checkout page."
+    "note": {
+      "en": "The affiliate page gives 1.4% per transaction, capped at 1,800 NGN, as Nomba's processing fee, which differs from the lower end of the checkout page.",
+      "fr": "La page des affiliés indique 1,4 % par transaction, plafonné à 1 800 NGN, comme frais de traitement de Nomba, ce qui diffère de la borne basse de la page du paiement en ligne."
+    }
   },
   {
     "country": "NG",
@@ -27,7 +33,10 @@
     "card_origin": "international",
     "percent": 3.8,
     "source": "site-checkout",
-    "note": "The checkout page gives 3.8% for international cards, with no cap. It does not say whether tax is included."
+    "note": {
+      "en": "The checkout page gives 3.8% for international cards, with no cap. It does not say whether tax is included.",
+      "fr": "La page du paiement en ligne indique 3,8 % pour les cartes internationales, sans plafond. Elle ne dit pas si les taxes sont comprises."
+    }
   },
   {
     "country": "NG",
@@ -35,6 +44,9 @@
     "direction": "payout",
     "fixed": {"amount": 40, "currency": "USD"},
     "source": "site-wire-transfers",
-    "note": "International wire transfer: a flat 40 USD whatever the amount, in USD, GBP, EUR, CNY or NGN. The page names no country; it is placed under Nigeria, where the accounts are opened."
+    "note": {
+      "en": "International wire transfer: a flat 40 USD whatever the amount, in USD, GBP, EUR, CNY or NGN. The page names no country; it is placed under Nigeria, where the accounts are opened.",
+      "fr": "Virement international : 40 USD fixes quel que soit le montant, en USD, GBP, EUR, CNY ou NGN. La page ne nomme aucun pays ; il est placé sous le Nigeria, où les comptes sont ouverts."
+    }
   }
 ]

@@ -4,22 +4,34 @@
     "sandbox": {
       "value": "self_serve",
       "source": "site-start",
-      "note": "The page says the test environment needs no verified account, and that a verified account is needed to collect real payments."
+      "note": {
+        "en": "The page says the test environment needs no verified account, and that a verified account is needed to collect real payments.",
+        "fr": "La page dit que l'environnement de test ne demande pas de compte vérifié, et qu'un compte vérifié est nécessaire pour encaisser de vrais paiements."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "The documentation describes an HMAC-SHA256 signature in a header, with a timestamp against replays."
+      "note": {
+        "en": "The documentation describes an HMAC-SHA256 signature in a header, with a timestamp against replays.",
+        "fr": "La documentation décrit une signature HMAC-SHA256 dans un en-tête, avec un horodatage contre les rejeux."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "PHP", "Python"],
       "source": "site-pricing",
-      "note": "The pricing page names JavaScript, PHP and Python. The documentation also has a Java library page, and the Java SDK page of the website (https://yabetoo.com/developpeurs/sdk/java) says no Java SDK is published."
+      "note": {
+        "en": "The pricing page names JavaScript, PHP and Python. The documentation also has a Java library page, and the Java SDK page of the website (https://yabetoo.com/developpeurs/sdk/java) says no Java SDK is published.",
+        "fr": "La page des tarifs nomme JavaScript, PHP et Python. La documentation a aussi une page de bibliothèque Java, et la page SDK Java du site (https://yabetoo.com/developpeurs/sdk/java) dit qu'aucun SDK Java n'est publié."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Collection and payout rates are published. Withdrawal to a bank account, payout to a wallet, recurring payments and the Connect surcharge are shown as 'on quote'."
+      "note": {
+        "en": "Collection and payout rates are published. Withdrawal to a bank account, payout to a wallet, recurring payments and the Connect surcharge are shown as 'on quote'.",
+        "fr": "Les taux d'encaissement et de versement sont publiés. Le retrait vers un compte bancaire, le reversement vers un wallet, les paiements récurrents et la surcharge Connect sont indiqués « sur devis »."
+      }
     },
     "status_page": {"value": "https://status.yabetoo.com", "source": "site-status"},
     "docs_url": "https://docs.yabetoopay.com/"
@@ -29,12 +41,21 @@
     "individuals_allowed": {
       "value": false,
       "source": "site-terms",
-      "note": "The terms say access to the services is reserved to professionals and companies; they do not say whether a self-employed person counts as a professional. The activation guide asks for a business type, without listing the types."
+      "note": {
+        "en": "The terms say access to the services is reserved to professionals and companies; they do not say whether a self-employed person counts as a professional. The activation guide asks for a business type, without listing the types.",
+        "fr": "Les conditions disent que l'accès aux services est réservé aux professionnels et aux entreprises ; elles ne disent pas si un indépendant compte comme professionnel. Le guide d'activation demande un type d'entreprise, sans en lister les types."
+      }
     },
     "documents": {
       "value": [
-        "Identity document, front and back (identity card, driving licence or passport)",
-        "Company registration documents (up to 4 files of 4 MB each)"
+        {
+          "en": "Identity document, front and back (identity card, driving licence or passport)",
+          "fr": "Pièce d'identité, recto et verso (carte d'identité, permis de conduire ou passeport)"
+        },
+        {
+          "en": "Company registration documents (up to 4 files of 4 MB each)",
+          "fr": "Documents d'immatriculation de l'entreprise (jusqu'à 4 fichiers de 4 Mo chacun)"
+        }
       ],
       "source": "docs-activate"
     }
@@ -43,35 +64,68 @@
     "merchant_balance": {
       "value": true,
       "source": "site-withdrawals",
-      "note": "Collected money sits in a wallet and is withdrawn to a Mobile Money number on request, with a confirmation code."
+      "note": {
+        "en": "Collected money sits in a wallet and is withdrawn to a Mobile Money number on request, with a confirmation code.",
+        "fr": "L'argent encaissé reste sur un wallet et se retire vers un numéro Mobile Money sur demande, avec un code de confirmation."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "site-subscriptions",
-      "note": "Each due date is a Mobile Money payment that the customer validates: the page says there is no bank-style automatic debit. Pricing for recurring payments is 'on quote'."
+      "note": {
+        "en": "Each due date is a Mobile Money payment that the customer validates: the page says there is no bank-style automatic debit. Pricing for recurring payments is 'on quote'.",
+        "fr": "Chaque échéance est un paiement Mobile Money que le client valide : la page dit qu'il n'y a pas de prélèvement automatique au sens bancaire. Le tarif des paiements récurrents est « sur devis »."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
       "source": "docs-wordpress",
-      "note": "The developers page of the website (https://yabetoo.com/developpeurs/plugins) says there is no WooCommerce, PrestaShop, Shopify or Odoo module, and lists a payment module for the Dolibarr ERP."
+      "note": {
+        "en": "The developers page of the website (https://yabetoo.com/developpeurs/plugins) says there is no WooCommerce, PrestaShop, Shopify or Odoo module, and lists a payment module for the Dolibarr ERP.",
+        "fr": "La page développeurs du site (https://yabetoo.com/developpeurs/plugins) dit qu'il n'existe pas de module WooCommerce, PrestaShop, Shopify ni Odoo, et cite un module de paiement pour l'ERP Dolibarr."
+      }
     },
     "payout_requirements": {
       "value": [
-        "Partner account: the disbursement API is available only to partner accounts, on request"
+        {
+          "en": "Partner account: the disbursement API is available only to partner accounts, on request",
+          "fr": "Compte partenaire : l'API de décaissement est réservée aux comptes partenaires, sur demande"
+        }
       ],
       "source": "docs-disbursement"
     },
     "prohibited_activities": {
       "value": [
-        "Illegal, fraudulent or deceptive activity",
-        "Money laundering, terrorist financing or sanctions evasion",
-        "Sale of illicit goods or services (narcotics, weapons, counterfeits, protected species)",
-        "Pyramid or Ponzi schemes and promises of unrealistic gains",
-        "Content infringing the rights of others or human dignity",
-        "Identity theft, phishing or deceptive data collection"
+        {
+          "en": "Illegal, fraudulent or deceptive activity",
+          "fr": "Activité illégale, frauduleuse ou trompeuse"
+        },
+        {
+          "en": "Money laundering, terrorist financing or sanctions evasion",
+          "fr": "Blanchiment de capitaux, financement du terrorisme ou contournement de sanctions"
+        },
+        {
+          "en": "Sale of illicit goods or services (narcotics, weapons, counterfeits, protected species)",
+          "fr": "Vente de biens ou services illicites (stupéfiants, armes, contrefaçons, espèces protégées)"
+        },
+        {
+          "en": "Pyramid or Ponzi schemes and promises of unrealistic gains",
+          "fr": "Schémas pyramidaux ou de Ponzi et promesses de gains irréalistes"
+        },
+        {
+          "en": "Content infringing the rights of others or human dignity",
+          "fr": "Contenu portant atteinte aux droits d'autrui ou à la dignité humaine"
+        },
+        {
+          "en": "Identity theft, phishing or deceptive data collection",
+          "fr": "Usurpation d'identité, hameçonnage ou collecte trompeuse de données"
+        }
       ],
       "source": "site-acceptable-use",
-      "note": "The policy also lists activities that need prior authorisation, such as gambling, financial services and exchange, regulated goods, fundraising and marketplaces that redistribute funds."
+      "note": {
+        "en": "The policy also lists activities that need prior authorisation, such as gambling, financial services and exchange, regulated goods, fundraising and marketplaces that redistribute funds.",
+        "fr": "La politique cite aussi des activités soumises à autorisation préalable, comme les jeux d'argent, les services financiers et le change, les produits réglementés, la collecte de fonds et les places de marché qui redistribuent des fonds."
+      }
     }
   },
   "capabilities": [

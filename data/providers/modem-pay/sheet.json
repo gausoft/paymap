@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://modempay.com",
   "headquarters": {"value": "GM", "source": "site-pricing"},
-  "summary": "Payment gateway and API for businesses in The Gambia. Collects mobile money, cards and bank transfers through payment links, a hosted checkout and an API, and sends payouts."
+  "summary": {
+    "en": "Payment gateway and API for businesses in The Gambia. Collects mobile money, cards and bank transfers through payment links, a hosted checkout and an API, and sends payouts.",
+    "fr": "Passerelle de paiement et API pour les entreprises en Gambie. Encaisse monnaie mobile, cartes et virements bancaires par liens de paiement, page de paiement hébergée et API, et effectue des versements."
+  }
 }

@@ -3,7 +3,10 @@
     "public_docs": {
       "value": false,
       "source": "site-home",
-      "note": "The home page shows one sample request (POST /api/v1/pay with a token, phone number, amount, identifier and network) and says the full documentation is in the merchant space, once the account is open. Not read."
+      "note": {
+        "en": "The home page shows one sample request (POST /api/v1/pay with a token, phone number, amount, identifier and network) and says the full documentation is in the merchant space, once the account is open. Not read.",
+        "fr": "La page d'accueil montre un exemple de requête (POST /api/v1/pay avec un jeton, un numéro de téléphone, un montant, un identifiant et un réseau) et dit que la documentation complète se trouve dans l'espace marchand, une fois le compte ouvert. Non lue."
+      }
     },
     "public_pricing": {"value": true, "source": "site-home"}
   },
@@ -11,38 +14,65 @@
     "signup": {
       "value": "online",
       "source": "site-signup",
-      "note": "The home page says account opening is free, with no setup or monthly fee."
+      "note": {
+        "en": "The home page says account opening is free, with no setup or monthly fee.",
+        "fr": "La page d'accueil dit que l'ouverture du compte est gratuite, sans frais d'installation ni frais mensuels."
+      }
     },
     "documents": {
       "value": [
-        "RCCM number",
-        "CFE card (company registration)",
-        "Tax card",
-        "Flooz and/or TMoney merchant account",
-        "Website or mobile app",
-        "E-mail address"
+        {"en": "RCCM number", "fr": "Numéro RCCM"},
+        {
+          "en": "CFE card (company registration)",
+          "fr": "Carte CFE (immatriculation de l'entreprise)"
+        },
+        {"en": "Tax card", "fr": "Carte fiscale"},
+        {"en": "Flooz and/or TMoney merchant account", "fr": "Compte marchand Flooz et/ou TMoney"},
+        {"en": "Website or mobile app", "fr": "Site web ou application mobile"},
+        {"en": "E-mail address", "fr": "Adresse e-mail"}
       ],
       "source": "site-terms",
-      "note": "The FAQ of the home page asks for the CFE and the tax card in the dashboard; the terms (B.2) ask for the RCCM number, a Flooz and/or TMoney merchant account, a website or mobile app and an e-mail address, and make a bank account optional. For a company outside Togo the terms ask for the RCCM number of the country concerned. The terms add that proof of business and activity can be requested at any time, for example a gambling licence."
+      "note": {
+        "en": "The FAQ of the home page asks for the CFE and the tax card in the dashboard; the terms (B.2) ask for the RCCM number, a Flooz and/or TMoney merchant account, a website or mobile app and an e-mail address, and make a bank account optional. For a company outside Togo the terms ask for the RCCM number of the country concerned. The terms add that proof of business and activity can be requested at any time, for example a gambling licence.",
+        "fr": "La FAQ de la page d'accueil demande la carte CFE et la carte fiscale dans l'espace du tableau de bord ; les conditions générales (B.2) demandent le numéro RCCM, un compte marchand Flooz et/ou TMoney, un site web ou une application mobile et une adresse e-mail, et rendent le compte bancaire facultatif. Pour une entreprise hors du Togo, elles demandent le numéro RCCM du pays concerné. Elles ajoutent que des preuves de l'entreprise et de l'activité peuvent être demandées à tout moment, par exemple un agrément de jeux de hasard."
+      }
     },
     "days": {
       "value": {"min": 1, "max": 1},
       "source": "site-home",
-      "note": "The FAQ says activation usually takes 24 working hours."
+      "note": {
+        "en": "The FAQ says activation usually takes 24 working hours.",
+        "fr": "La FAQ dit que l'activation prend généralement 24 heures ouvrées."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "source": "site-terms",
-      "note": "The terms (A.1 and B.1.2) say the collection API is open to individuals and companies and that individuals can receive payments from other individuals; B.2 still asks for an RCCM number."
+      "note": {
+        "en": "The terms (A.1 and B.1.2) say the collection API is open to individuals and companies and that individuals can receive payments from other individuals; B.2 still asks for an RCCM number.",
+        "fr": "Les conditions générales (A.1 et B.1.2) disent que l'API de collecte est ouverte aux particuliers et aux entreprises et que les particuliers peuvent recevoir des paiements d'autres particuliers ; B.2 demande tout de même un numéro RCCM."
+      }
     }
   },
   "operations": {
     "prohibited_activities": {
       "value": [
-        "Activities that break a law, a contract, an order or a regulation",
-        "Products that risk consumer safety, drugs and related items, illegal items, items promoting hatred, violence or racial intolerance, obscene items",
-        "Products or services that government agencies identify as highly likely to involve fraud",
-        "Activities related to or financing terrorism"
+        {
+          "en": "Activities that break a law, a contract, an order or a regulation",
+          "fr": "Activités qui violent une loi, un contrat, une ordonnance ou une réglementation"
+        },
+        {
+          "en": "Products that risk consumer safety, drugs and related items, illegal items, items promoting hatred, violence or racial intolerance, obscene items",
+          "fr": "Produits présentant un risque pour la sécurité du consommateur, drogues et objets associés, objets illégaux, objets prônant la haine, la violence ou l'intolérance raciale, objets obscènes"
+        },
+        {
+          "en": "Products or services that government agencies identify as highly likely to involve fraud",
+          "fr": "Produits ou services identifiés par les agences gouvernementales comme présentant une forte probabilité de fraude"
+        },
+        {
+          "en": "Activities related to or financing terrorism",
+          "fr": "Activités en lien avec le terrorisme ou son financement"
+        }
       ],
       "source": "site-terms"
     }

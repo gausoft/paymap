@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://www.afribapay.com",
   "headquarters": {"value": "CI", "source": "legal"},
-  "summary": "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found."
+  "summary": {
+    "en": "Mobile money collection and payouts through one API, with payment links and a hosted checkout. The docs warn that sandbox transactions may involve real money. No public rate table found.",
+    "fr": "Encaissement et envoi par mobile money via une seule API, avec liens de paiement et page de paiement hébergée. La documentation prévient que les transactions du bac à sable peuvent engager de l’argent réel. Aucune grille de tarifs publique trouvée."
+  }
 }
