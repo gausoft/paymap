@@ -1,4 +1,4 @@
-import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, MONETARY_UNIONS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
 import type { MethodFamily } from '../lib/site-types';
 import type { Locale } from './locales';
 
@@ -111,6 +111,10 @@ export interface CoverageStrings {
   /** A country whose source names no network or card; `kinds` are the ways of paying it states. */
   readonly unnamed: (kinds: string) => string;
   readonly notes: (count: number) => string;
+  /** Closes a note found on several entries when it concerns every country listed. */
+  readonly noteAllCountries: string;
+  /** Closes a note found on several entries when it concerns only some countries. */
+  readonly noteCountries: (names: string) => string;
   readonly country: string;
   readonly collect: string;
   readonly send: string;
@@ -178,6 +182,10 @@ export interface FeeStrings {
   readonly startingAt: (rate: string) => string;
   readonly cardOrigins: Names<typeof CARD_ORIGINS>;
   readonly payers: Names<typeof FEE_PAYERS>;
+  /** Heads the methods and countries a repeated note, or a uniform rate, concerns. */
+  readonly appliesTo: string;
+  /** Stands for every country of the direction, in place of a row of flags. */
+  readonly allCountries: string;
 }
 
 /** The settlement section: how long collected money takes to become the merchant's. */
@@ -195,14 +203,28 @@ export interface SettlementStrings {
   readonly noCountry: string;
   /** The page a delay was read on, so two statements that disagree can be told apart. */
   readonly per: (page: string) => string;
+  /** Closes a note said once above the delays when every delay carries it. */
+  readonly noteAllRows: string;
+  /** Closes a note said once above the delays when only some carry it; `rows` are their labels. */
+  readonly noteRows: (rows: string) => string;
 }
 
 export interface LicenceStrings {
   readonly holder: (holder: string) => string;
   /** The chip of a licence held by a partner, from the name of its type: `Partner bank`. */
   readonly partner: (type: string) => string;
-  /** The countries looked up are shown as flags beside the sentence. */
-  readonly notFound: (register: string, date: string) => string;
+  /** The outcome of a register search that found nothing. Never read as "unlicensed". */
+  readonly notFoundResult: string;
+  /** `zone` is the monetary union the register covers. */
+  readonly zone: (zone: string) => string;
+  /** Heads the flags of the countries looked up, when the search named countries. */
+  readonly countriesSearched: string;
+  readonly checked: (date: string) => string;
+  /** A register's title with the day its list was published: `List of payment institutions, as of 31 Aug 2026`. */
+  readonly listed: (title: string, date: string) => string;
+  readonly source: string;
+  /** Monetary unions as the zone of a register. */
+  readonly unions: Readonly<Record<(typeof MONETARY_UNIONS)[number], string>>;
   /** Said once under the list. */
   readonly partnerCaveat: string;
 }

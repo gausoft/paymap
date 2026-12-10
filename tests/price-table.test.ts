@@ -69,4 +69,22 @@ describe('merchant view of a sheet', () => {
 
     expect(operationsFacts(held, strings)[0]?.value).toBe(`Sur un solde ${held.name}`);
   });
+
+  it('says a note found on several countries once, and keeps the other notes on their country', () => {
+    const table = priceTable(
+      record([
+        fee('Alpha', 4.5, { note: 'Gateway rate plus 1%.' }),
+        fee('Beta', 6, { note: 'Own note.' }),
+        fee('Alpha', 4.5, { country: 'SN', note: 'Gateway rate plus 1%.' }),
+        fee('Alpha', 4.5, { country: 'TG', note: 'Gateway rate plus 1%.' }),
+        fee('Beta', 6, { country: 'TG', note: 'Gateway rate plus 1%.' }),
+        fee('Alpha', 4.5, { country: 'KE' }),
+      ]),
+      lookups,
+      strings,
+    );
+
+    expect(table?.repeated).toEqual([{ note: 'Gateway rate plus 1%.', countries: ['CI', 'SN', 'TG'], everywhere: false }]);
+    expect(table?.rows.map((row) => row.notes)).toEqual([['Own note.'], [], [], []]);
+  });
 });

@@ -9,6 +9,7 @@ import IdentityBadges from './IdentityBadges.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
+import NoteText from '../NoteText.astro';
 import OperationsGrid from './OperationsGrid.astro';
 import PriceTable from './PriceTable.astro';
 import PrivateFees from './PrivateFees.astro';
@@ -20,6 +21,7 @@ import type { Provider } from '../../schema/provider';
 import { integrationFacts, onboardingFacts, operationsFacts } from '../../lib/site-facts';
 import { flagUrl, formatDate, initial } from '../../lib/site-format';
 import { disputedCountries, settlementFacts } from '../../lib/site-settlements';
+import { sayNotesOnce } from '../../lib/settlement-notes';
 import { sectionSourceKeys } from '../../lib/site-sources';
 import { priceTable } from '../../lib/price-table';
 import { collectionOnly, coverageView } from '../../lib/site-coverage';
@@ -67,7 +69,7 @@ const prices = priceTable(provider, lookups, strings);
 const compact = collectionOnly(coverageView(provider));
 const onboarding = onboardingFacts(provider, strings);
 const operations = operationsFacts(provider, strings);
-const settlements = settlementFacts(provider, strings);
+const { facts: settlements, common: settlementNotes } = sayNotesOnce(settlementFacts(provider, strings), strings);
 const disputes = disputedCountries(provider, strings).map((place) => (place === '' ? strings.settlements.noCountry : place));
 const empty = {
   coverage: provider.coverage.length + provider.capabilities.length === 0,
@@ -166,6 +168,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
           <>
             <p class="muted section-sub">{strings.settlements.intro}</p>
             {disputes.length > 0 && <p class="section-sub settlement-dispute">{strings.settlements.contradiction(disputes.join(', '))}</p>}
+            {settlementNotes.map((note) => <p class="muted section-sub"><NoteText locale={locale} note={note} /></p>)}
             <FactList locale={locale} facts={settlements} />
           </>
         )

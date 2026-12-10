@@ -44,7 +44,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
     {currencies.length > 0 && <small>{currencies.join(', ')}</small>}
   </header>
   {card.unpublished !== '' && <p class="fee-unpublished"><NoteText locale={locale} note={card.unpublished} /></p>}
-  {card.common !== '' && <p class="fee-common">{card.common}</p>}
+  {(card.commonShown ?? card.common) !== '' && <p class="fee-common">{card.commonShown ?? card.common}</p>}
   <div id={listId}>
     {
       card.blocks.map((block, b) => (
@@ -53,7 +53,8 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
           {block.common !== '' && <p class="fee-plan-common" data-fee-extra={folded(starts[b] ?? 0)}><NoteText locale={locale} note={block.common} /></p>}
           <ul class="fee-lines">
             {block.lines.map((line, l) => (
-              <li class:list={['fee-line', { 'is-joined': line.joined }]} data-fee-extra={folded((starts[b] ?? 0) + l)}>
+              <li class:list={['fee-line', { 'is-joined': line.joined, 'is-grouped': line.grouped === true }]} data-fee-extra={folded((starts[b] ?? 0) + l)}>
+                {line.groupNote !== undefined && <p class="fee-group-note"><NoteText locale={locale} note={line.groupNote} /></p>}
                 <div class="fee-what">
                   {line.chips.length > 0 && (
                     <div class="fee-chips">
@@ -66,7 +67,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
                       )}
                     </div>
                   )}
-                  {line.note !== '' && <p><NoteText locale={locale} note={line.note} /></p>}
+                  {(line.shown ?? line.note) !== '' && <p><NoteText locale={locale} note={line.shown ?? line.note} /></p>}
                 </div>
                 <div class="fee-price">
                   {line.rate}
@@ -126,6 +127,8 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
   .fee-card [hidden] { display: none; }
   .fee-what { display: flex; flex-direction: column; gap: var(--space-1-5); min-width: 0; }
   .fee-chips { display: flex; gap: var(--space-1-5); flex-wrap: wrap; }
+  .fee-group-note { grid-column: 1 / -1; margin: 0; font-size: var(--text-sm); color: var(--ink-2); }
+  .fee-line.is-grouped { padding-inline: var(--space-2-5); background: var(--sable); }
   .fee-what p { margin: 0; font-size: var(--text-xs); color: var(--ink-2); }
   .fee-price { align-self: start; font: 500 var(--text-xl) var(--display); text-align: right; white-space: nowrap; }
   .fee-price small { display: block; font: 400 var(--text-2xs) var(--ui); color: var(--ink-3); }

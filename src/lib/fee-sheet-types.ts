@@ -7,7 +7,35 @@ export interface FeeSection {
   direction: Fee['direction'];
   /** What every fee of the direction shares, said once under its title. */
   shared: string;
+  /** Notes that several countries repeat, said once here with the methods and countries they concern. */
+  groups: FeeGroupNote[];
+  /** Set when every fee of the direction is one and the same rate: it is then said once, with no card. */
+  uniform: FeeUniform | null;
   cards: FeeCountry[];
+}
+
+/** The one rate of a direction, and every method it applies to with its countries. */
+export interface FeeUniform {
+  rate: string;
+  /** Cap, floor and amount band, under the rate. */
+  limits: string;
+  /** The widest reach first, ties in data order. */
+  methods: FeeReach[];
+}
+
+/** One method and the countries a note or a rate concerns; `chip` is `null` when the sheet has a single method of its own. */
+export interface FeeReach {
+  chip: FeeChip | null;
+  /** Country codes, in the order of the cards. */
+  countries: string[];
+  /** True when every country of the direction is in `countries`. */
+  everywhere: boolean;
+}
+
+/** A note word for word the same on lines of several countries. */
+export interface FeeGroupNote {
+  note: string;
+  methods: FeeReach[];
 }
 
 export interface FeeCountry {
@@ -16,6 +44,11 @@ export interface FeeCountry {
   unpublished: string;
   /** What every fee of the country shares, said once at the top of its card. */
   common: string;
+  /** The part of `common` that comes from the sheet itself, and `common` without it. */
+  commonRemark?: string;
+  commonRest?: string;
+  /** Set when the remark is said above the cards: the text to print instead of `common`. */
+  commonShown?: string;
   /** The fees outside any plan first, then one block per plan in data order. */
   blocks: FeeBlock[];
 }
@@ -38,6 +71,18 @@ export interface FeePriceLine {
   note: string;
   /** The next line is another method of the same group: no separator between them. */
   joined: boolean;
+  /** Said once above the first line of a group of lines that carry the same note. */
+  groupNote?: string;
+  /** The line belongs to such a group. */
+  grouped?: true;
+  /** The rate is a precise one (band, floor, cap, "from", "about", restriction): its note never leaves the line. */
+  precise?: true;
+  /** The part of `note` that comes from the sheet itself, apart from payer, VAT and origin. */
+  remark?: string;
+  /** `note` without `remark`: what the line still says when the remark is said elsewhere. */
+  rest?: string;
+  /** Set when the remark is said elsewhere (above the cards, or under its group): the text to print instead of `note`, which stays whole as data. */
+  shown?: string;
 }
 
 /** A card without brand is named by its origin; any other method shows its own chip. */

@@ -1,6 +1,6 @@
 import type { Provider } from '../schema/provider';
 import { methodKey } from './offer-match';
-import type { CoverageRow, CoverageView } from './site-types';
+import type { CoverageRow, CoverageView, NoteScope } from './site-types';
 
 type Entry = Provider['coverage'][number];
 
@@ -16,8 +16,19 @@ export function coverageView(provider: Provider): CoverageView {
     rows,
     singleCurrency: singleCurrency(rows),
     showMethods: rows.some((row) => row.methods.length > 0),
-    notes: [...new Set(provider.coverage.flatMap((entry) => (entry.note === undefined ? [] : [entry.note])))],
+    notes: notes(provider),
+    scopes: notes(provider).map((note) => scope(provider, note)),
   };
+}
+
+function notes(provider: Provider): string[] {
+  return [...new Set(provider.coverage.flatMap((entry) => (entry.note === undefined ? [] : [entry.note])))];
+}
+
+function scope(provider: Provider, note: string): NoteScope {
+  const carrying = provider.coverage.filter((entry) => entry.note === note);
+
+  return { countries: [...new Set(carrying.map((entry) => entry.country))], entries: carrying.length };
 }
 
 function coverageRow(provider: Provider, country: string): CoverageRow {

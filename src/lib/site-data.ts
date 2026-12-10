@@ -57,6 +57,8 @@ function lookups(dataset: Dataset): Lookups {
     currencies: new Map(dataset.countries.map((country) => [country.code, country.currency])),
     brands: new Map(dataset.brands.map((brand) => [brand.id, brand.name])),
     regulators: new Map(dataset.regulators.map((regulator) => [regulator.id, regulator.name])),
+    regulatorCountries: new Map(dataset.regulators.map((regulator) => [regulator.id, regulator.countries])),
+    registers: new Map(dataset.registers.map(({ register }) => [register.source_url, { name: register.register, asOf: register.as_of }])),
     unions: new Map(dataset.countries.flatMap((country) => (country.monetary_union === undefined ? [] : [[country.code, country.monetary_union] as const]))),
     marks: new Map(dataset.logos.filter((logo) => logo.variant === 'mark').map((logo) => [logo.provider, `/${logo.file}`])),
     roundMarks: new Set(dataset.logos.filter((logo) => logo.variant === 'mark' && logo.shape === 'round').map((logo) => logo.provider)),
