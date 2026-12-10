@@ -18,57 +18,57 @@
     "note": "Central Bank of Nigeria page of payment service providers, read 2026-12-09: 'Interswitch Limited' under category C, Switching and Processing Licence, number 9 of that list. The register lists the company, not the Quickteller Business product. No licence number or date is given."
   },
   "docs-intro": {
-    "url": "https://docs.interswitchgroup.com/docs/quickteller-business.md",
+    "url": "https://docs.interswitchgroup.com/docs/quickteller-business",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Introduction to Quickteller Business: free registration, test and live modes, payment links, invoices, subscription plans, revenue split and transaction refunds. An account is created online, then a business; it starts in test mode and needs KYC to go live. The documentation page header is dated 2025-11-10."
+    "observed_at": "2026-12-10",
+    "note": "Introduction to Quickteller Business: free registration, test and live modes, payment links, invoices, subscription plans, revenue split and transaction refunds. An account is created online, then a business; it starts in test mode and needs KYC to go live. The documentation page shows it was last modified on 2025-11-10."
   },
   "docs-kyc": {
-    "url": "https://docs.interswitchgroup.com/docs/kyc-requirements.md",
+    "url": "https://docs.interswitchgroup.com/docs/kyc-requirements",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "KYC requirements: an Individual Business account type verified with a BVN and an identification document, and a Registered Business account type with business registration documents and a Tax Identification Number. An individual business is settled up to 500k, after which the profile is pending until business documents are uploaded; the page gives no currency for that amount. Parts of the page are images and are not readable. The documentation page header is dated 2025-11-10."
+    "observed_at": "2026-12-10",
+    "note": "KYC requirements: an Individual Business account type verified with a BVN and an identification document, and a Registered Business account type with business registration documents and a Tax Identification Number. An individual business is settled up to 500k, after which the profile is pending until business documents are uploaded; the page gives no currency for that amount. Parts of the page are images and are not readable. The documentation page shows it was last modified on 2025-11-10."
   },
   "docs-non-card": {
-    "url": "https://docs.interswitchgroup.com/docs/non-card-payments.md",
+    "url": "https://docs.interswitchgroup.com/docs/non-card-payments",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Ways to pay besides cards: USSD, dynamic and static bank transfer, QR code and wallet. Static transfer accounts are issued by 9 Payment Service Bank, Wema Bank or Fidelity Bank. The wallet providers named are OPAY, MOMO, PalmPay and Pocket. The documentation page header is dated 2025-11-10."
+    "observed_at": "2026-12-10",
+    "note": "Ways to pay besides cards: USSD, dynamic and static bank transfer, QR code and wallet. Static transfer accounts are issued by 9 Payment Service Bank, Wema Bank or Fidelity Bank. The wallet providers named are OPAY, MOMO, PalmPay and Pocket. The documentation page shows it was last modified on 2025-11-10."
   },
   "docs-webhooks": {
-    "url": "https://docs.interswitchgroup.com/docs/webhooks.md",
+    "url": "https://docs.interswitchgroup.com/docs/webhooks",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Each notification is hashed with HMAC-SHA512 and the hash is sent in the X-Interswitch-Signature header. The documentation page header is dated 2025-11-11."
+    "observed_at": "2026-12-10",
+    "note": "Each notification is hashed with HMAC-SHA512 and the hash is sent in the X-Interswitch-Signature header. The documentation page shows it was last modified on 2025-11-11."
   },
   "docs-mobile-sdk": {
-    "url": "https://docs.interswitchgroup.com/docs/mobile-sdk.md",
+    "url": "https://docs.interswitchgroup.com/docs/mobile-sdk",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Mobile SDKs for Android, iOS, React Native and Flutter. The documentation page header is dated 2026-05-05."
+    "observed_at": "2026-12-10",
+    "note": "Mobile SDKs for Android, iOS, React Native and Flutter. The documentation page shows it was last modified on 2026-05-05."
   },
   "docs-plugins": {
-    "url": "https://docs.interswitchgroup.com/docs/plugins-overview.md",
+    "url": "https://docs.interswitchgroup.com/docs/plugins-overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Plugins listed: WordPress WooCommerce and Magento. The WooCommerce plugin page was read; the Magento marketplace page answered with an error and was not read. The documentation page header is dated 2026-08-31."
+    "observed_at": "2026-12-10",
+    "note": "Plugins listed: WordPress WooCommerce and Magento. The WooCommerce plugin page was read; the Magento marketplace page answered with an error and was not read. The documentation page shows it was last modified on 2026-08-31."
   },
   "docs-refunds": {
-    "url": "https://docs.interswitchgroup.com/docs/refunds.md",
+    "url": "https://docs.interswitchgroup.com/docs/refunds",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Full or partial refunds of a successful transaction, from the dashboard or through the API. The documentation page header is dated 2026-06-25."
+    "observed_at": "2026-12-10",
+    "note": "Full or partial refunds of a successful transaction, through the API. The documentation page shows it was last modified on 2026-06-25."
   },
   "docs-recurring": {
-    "url": "https://docs.interswitchgroup.com/docs/recurring-payments.md",
+    "url": "https://docs.interswitchgroup.com/docs/recurring-payments",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Recurring payments with tokenised Verve, Visa and Mastercard cards, in NGN only. The documentation page header is dated 2025-11-10."
+    "observed_at": "2026-12-10",
+    "note": "Recurring payments with tokenised Verve, Visa and Mastercard cards, in NGN only. The documentation page shows it was last modified on 2025-11-10."
   },
   "docs-settlement": {
-    "url": "https://docs.interswitchgroup.com/docs/settlement-report-guide.md",
+    "url": "https://docs.interswitchgroup.com/docs/settlement-report-guide",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Settlement report guide: settlement is at T+1 and is paid to the bank account the merchant designated. The documentation page header is dated 2025-11-10."
+    "observed_at": "2026-12-10",
+    "note": "Settlement report guide: settlement is at T+1 and is paid to the bank account the merchant designated. The documentation page shows it was last modified on 2025-11-10."
   }
 }
