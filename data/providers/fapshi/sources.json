@@ -54,21 +54,21 @@
     "note": "Plugins page: WooCommerce and GiveWP."
   },
   "docs-getting-started": {
-    "url": "https://docs.fapshi.com/en/api-reference/getting-started.md",
+    "url": "https://docs.fapshi.com/en/api-reference/getting-started",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Getting started: Cameroon, XAF, \"MTN Mobile Money and Orange Money only\", amount limits per API transaction, no payment aggregators."
   },
   "docs-activate": {
-    "url": "https://docs.fapshi.com/en/guides/getting-started/activate-account.md",
+    "url": "https://docs.fapshi.com/en/guides/getting-started/activate-account",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Account activation: required before testing the API, usually within 48 hours; only Cameroonian identity documents are accepted."
   },
   "docs-webhook": {
-    "url": "https://docs.fapshi.com/en/api-reference/endpoint/webhook.md",
+    "url": "https://docs.fapshi.com/en/api-reference/endpoint/webhook",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Webhooks: a static shared secret header, not a signature; one request per event and no automatic retry."
   },
   "docs-llms": {
