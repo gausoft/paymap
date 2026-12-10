@@ -1,6 +1,6 @@
 {
   "integration": {
-    "public_docs": {"value": true, "source": "docs-llms-full"},
+    "public_docs": {"value": true, "source": "docs-developer-resources"},
     "sandbox": {
       "value": "self_serve",
       "source": "docs-environment",
