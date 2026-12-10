@@ -107,40 +107,10 @@
     "observed_at": "2026-12-09",
     "note": "Help center article: full or partial refunds from the dashboard."
   },
-  "docs-llms": {
-    "url": "https://developer.paychangu.com/llms.txt",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Index of the public developer documentation, including the WooCommerce, GiveWP and WHMCS plugin pages."
-  },
-  "docs-test": {
-    "url": "https://developer.paychangu.com/docs/test",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Test mode with test API keys, test cards and mobile money test numbers."
-  },
-  "docs-webhooks": {
-    "url": "https://developer.paychangu.com/docs/webhooks",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Webhook signature header, SHA-256 HMAC."
-  },
-  "docs-bank-transfer": {
-    "url": "https://developer.paychangu.com/docs/bank-transfer",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Direct charge by bank transfer, supported for MWK only."
-  },
-  "docs-payouts": {
-    "url": "https://developer.paychangu.com/docs/introduction-2",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Transfers from the PayChangu balance to Airtel Money, TNM Mpamba and Malawian banks, one by one or in bulk."
-  },
-  "docs-bank-payout": {
-    "url": "https://developer.paychangu.com/docs/bank-account",
-    "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Bank payout prerequisites: completed KYC and activation on request."
+  "wp-plugins": {
+    "url": "https://profiles.wordpress.org/paychangultd/",
+    "kind": "third_party",
+    "observed_at": "2026-12-10",
+    "note": "Developer profile on the WordPress.org plugin directory: two plugins, PayChangu Payment Gateway for WooCommerce and Paychangu Payment Gateway for GiveWP, each with a plugin page naming PayChangu."
   }
 }

@@ -1,15 +1,5 @@
 {
   "integration": {
-    "public_docs": {"value": true, "source": "docs-llms"},
-    "sandbox": {
-      "value": "self_serve",
-      "source": "docs-test",
-      "note": {
-        "en": "Test API keys are in the dashboard once an account exists; the help center says a new account stays in test mode until verification. Not tried.",
-        "fr": "Les clés d'API de test sont dans le tableau de bord dès qu'un compte existe ; le centre d'aide dit qu'un nouveau compte reste en mode test jusqu'à la vérification. Non essayé."
-      }
-    },
-    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["JavaScript", "Flutter", "Python"],
       "source": "site-sdks",
@@ -80,25 +70,8 @@
       }
     },
     "ecommerce_plugins": {
-      "value": ["WooCommerce", "GiveWP", "WHMCS"],
-      "source": "docs-llms"
-    },
-    "payout_requirements": {
-      "value": [
-        {
-          "en": "Completed KYC and an approved account",
-          "fr": "Vérification d'identité (KYC) terminée et compte approuvé"
-        },
-        {
-          "en": "Activation of the feature requested from PayChangu by e-mail or support form",
-          "fr": "Activation de la fonction demandée à PayChangu par e-mail ou formulaire d'assistance"
-        }
-      ],
-      "source": "docs-bank-payout",
-      "note": {
-        "en": "Stated on the bank payout page; the mobile money payout page states no prerequisite.",
-        "fr": "Indiqué sur la page des versements bancaires ; la page des versements mobile money n'indique aucun prérequis."
-      }
+      "value": ["WooCommerce", "GiveWP"],
+      "source": "wp-plugins"
     },
     "prohibited_activities": {
       "value": [
