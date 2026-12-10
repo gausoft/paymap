@@ -41,11 +41,17 @@
     "observed_at": "2026-12-06",
     "note": "Developer pages: test mode without condition; live keys need a verified (KYB) account and an access request approved by Monniz."
   },
-  "docs-api": {
-    "url": "https://api.monniz.shop/docs",
+  "docs-payments": {
+    "url": "https://monniz.shop/developers/payments",
     "kind": "official_docs",
-    "observed_at": "2026-12-06",
-    "note": "API reference and OpenAPI specification (https://api.monniz.shop/docs.openapi), identical on 2026-12-05 and 2026-12-06."
+    "observed_at": "2026-12-10",
+    "note": "Payments API documentation page: creating a payment, with an amount of 10 to 99,999,999 XOF."
+  },
+  "docs-sdk": {
+    "url": "https://monniz.shop/developers/sdk",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "SDK and plugins page: PHP, Node.js and Python libraries marked as coming soon, WooCommerce plugin, and webhook verification with an HMAC-SHA256 signature."
   },
   "cb-umoa-register": {
     "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",

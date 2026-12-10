@@ -1,15 +1,15 @@
 {
   "integration": {
-    "public_docs": {"value": true, "source": "docs-api"},
+    "public_docs": {"value": true, "source": "docs-payments"},
     "sandbox": {
       "value": "self_serve",
       "source": "developers",
       "note": {"en": "Test mode without condition.", "fr": "Mode test sans condition."}
     },
-    "webhook_signature": {"value": "hmac", "source": "docs-api"},
+    "webhook_signature": {"value": "hmac", "source": "docs-sdk"},
     "official_sdks": {
       "value": [],
-      "source": "docs-api",
+      "source": "docs-sdk",
       "note": {
         "en": "PHP, Node and Python libraries are marked as coming soon.",
         "fr": "Les bibliothèques PHP, Node et Python sont annoncées « bientôt »."
@@ -71,7 +71,7 @@
           "maximum": {"amount": 99999999, "currency": "XOF"}
         }
       ],
-      "source": "docs-api",
+      "source": "docs-payments",
       "note": {
         "en": "Range of an API payment. Limits per verification level are said to be shown in the application, not published.",
         "fr": "Fourchette d’un paiement par l’API. Les plafonds par niveau de vérification seraient visibles dans l’application, ils ne sont pas publiés."
