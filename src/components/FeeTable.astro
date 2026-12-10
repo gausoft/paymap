@@ -1,6 +1,7 @@
 ---
 import FeeCountryCard from './FeeCountryCard.astro';
 import FeeReachList from './FeeReachList.astro';
+import FeeUniformRate from './FeeUniformRate.astro';
 import NoteText from './NoteText.astro';
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
@@ -31,19 +32,25 @@ for (const entry of provider.coverage) {
       <h3 class="fee-dir">
         {strings.directions[section.direction]} <small>{strings.fees.countries(section.cards.length)}</small>
       </h3>
-      {section.shared !== '' && <p class="fee-shared"><NoteText locale={locale} note={section.shared} /></p>}
-      {section.groups.map((group) => (
-        <div class="fee-group">
-          <p class="fee-group-text"><NoteText locale={locale} note={group.note} /></p>
-          <p class="fee-applies">{strings.fees.appliesTo}</p>
-          <FeeReachList locale={locale} methods={group.methods} lookups={lookups} strings={strings} />
-        </div>
-      ))}
-      <div class="fee-countries">
-        {section.cards.map((card) => (
-          <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
-        ))}
-      </div>
+      {section.uniform !== null ? (
+        <FeeUniformRate locale={locale} section={section} lookups={lookups} strings={strings} />
+      ) : (
+        <>
+          {section.shared !== '' && <p class="fee-shared"><NoteText locale={locale} note={section.shared} /></p>}
+          {section.groups.map((group) => (
+            <div class="fee-group">
+              <p class="fee-group-text"><NoteText locale={locale} note={group.note} /></p>
+              <p class="fee-applies">{strings.fees.appliesTo}</p>
+              <FeeReachList locale={locale} methods={group.methods} lookups={lookups} strings={strings} />
+            </div>
+          ))}
+          <div class="fee-countries">
+            {section.cards.map((card) => (
+              <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
+            ))}
+          </div>
+        </>
+      )}
     </section>
   ))
 }

@@ -27,7 +27,7 @@ describe('detailed fee sheets', () => {
       const sections = feeSections(provider as NonNullable<typeof provider>, site.lookups, providerStrings(locale));
 
       expect(withoutModelFields(sections.map(({ direction, shared, cards }) => ({ direction, shared, cards })))).toMatchSnapshot();
-      expect(sections.every((section) => section.groups.length === 0)).toBe(true);
+      expect(sections.every((section) => section.uniform === null && section.groups.length === 0)).toBe(true);
     });
   }
 });

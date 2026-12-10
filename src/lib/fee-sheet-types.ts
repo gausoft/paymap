@@ -9,7 +9,18 @@ export interface FeeSection {
   shared: string;
   /** Notes that several countries repeat, said once here with the methods and countries they concern. */
   groups: FeeGroupNote[];
+  /** Set when every fee of the direction is one and the same rate: it is then said once, with no card. */
+  uniform: FeeUniform | null;
   cards: FeeCountry[];
+}
+
+/** The one rate of a direction, and every method it applies to with its countries. */
+export interface FeeUniform {
+  rate: string;
+  /** Cap, floor and amount band, under the rate. */
+  limits: string;
+  /** The widest reach first, ties in data order. */
+  methods: FeeReach[];
 }
 
 /** One method and the countries a note or a rate concerns; `chip` is `null` when the sheet has a single method of its own. */

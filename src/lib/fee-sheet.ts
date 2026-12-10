@@ -3,6 +3,7 @@ import { dataText } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { FEE_DIRECTIONS } from '../schema/constants';
 import { sayNotesOnce } from './fee-notes';
+import { uniformFees } from './fee-uniform';
 import { methodKey } from './offer-match';
 import { bandText, limitText, rateText } from './site-format';
 import type { FeeBlock, FeeChip, FeeCountry, FeePriceLine, FeeSection } from './fee-sheet-types';
@@ -76,7 +77,9 @@ export function feeSections(provider: Provider, lookups: Lookups, strings: Provi
     const shared = sentences([plan === null ? undefined : strings.fees.plan(dataText(strings.locale, plan)), ...liftTexts(lift, context)]);
     const cards = countryOrder(fees, provider).map((country) => countryCard(country, fees, { lift, single: plan !== null }, context));
 
-    sections.push(sayNotesOnce({ direction, shared, groups: [], cards }));
+    const uniform = uniformFees(fees, provider, cards.map((card) => card.country), strings);
+
+    sections.push(sayNotesOnce({ direction, shared, groups: [], uniform, cards }));
   }
 
   return sections;

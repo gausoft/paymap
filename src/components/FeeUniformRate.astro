@@ -1,0 +1,51 @@
+---
+import FeeReachList from './FeeReachList.astro';
+import NoteText from './NoteText.astro';
+import type { Locale } from '../i18n/locales';
+import type { ProviderStrings } from '../i18n/provider-types';
+import type { FeeSection } from '../lib/fee-sheet-types';
+import type { Lookups } from '../lib/site-types';
+
+/**
+ * A direction priced the same everywhere: the rate once, in large type, what the provider says
+ * of it, then every method with its countries as flags.
+ */
+interface Props {
+  locale: Locale;
+  section: FeeSection;
+  lookups: Lookups;
+  strings: ProviderStrings;
+}
+
+const { locale, section, lookups, strings } = Astro.props;
+const uniform = section.uniform;
+---
+
+{
+  uniform !== null && (
+    <>
+      <div class="fee-uniform">
+        <div class="fee-uniform-rate">
+          {uniform.rate}
+          {uniform.limits !== '' && <small>{uniform.limits}</small>}
+        </div>
+        {section.shared !== '' && <p><NoteText locale={locale} note={section.shared} /></p>}
+      </div>
+      <p class="fee-applies">{strings.fees.appliesTo}</p>
+      <FeeReachList locale={locale} methods={uniform.methods} lookups={lookups} strings={strings} flags />
+    </>
+  )
+}
+
+<style>
+  .fee-uniform { display: flex; gap: var(--space-5); align-items: center; margin: var(--space-2) 0 0; padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--lagune-50); }
+  .fee-uniform-rate { font: 500 var(--text-6xl)/1 var(--display); color: var(--lagune); white-space: nowrap; }
+  .fee-uniform-rate small { display: block; margin-top: var(--space-1-5); font: 400 var(--text-sm)/1.3 var(--ui); color: var(--ink-2); white-space: normal; }
+  .fee-applies { margin: var(--space-3) 0 0; font-size: var(--text-sm); color: var(--ink-2); }
+  .fee-uniform p { margin: 0; font-size: var(--text-base); line-height: 1.5; color: var(--ink); }
+
+  @media (max-width: 640px) {
+    .fee-uniform { flex-direction: column; align-items: flex-start; gap: var(--space-2-5); padding: var(--space-4); }
+    .fee-uniform-rate { font-size: var(--text-5xl); }
+  }
+</style>

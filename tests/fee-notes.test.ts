@@ -113,6 +113,7 @@ describe('a sheet without repeated notes', () => {
     const lines = plain.cards.flatMap((card) => card.blocks.flatMap((block) => block.lines));
 
     expect(plain.groups).toEqual([]);
+    expect(plain.uniform).toBeNull();
     expect(lines.some((line) => line.shown !== undefined || line.groupNote !== undefined)).toBe(false);
   });
 });
