@@ -37,33 +37,33 @@
     "note": "Public developer documentation of Chargily Pay, version 2, with an index for machines. The introduction speaks of integrating e-payment through \"EDAHABIA of Algerie Poste and CIB of SATIM\"; the page does not say that SATIM or Algérie Poste confirm it."
   },
   "docs-create-account": {
-    "url": "https://dev.chargily.com/pay-v2/create-account.md",
+    "url": "https://dev.chargily.com/pay-v2/create-account",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Account creation: online registration with e-mail confirmation, or Google or GitHub sign-in; the account starts in test mode."
   },
   "docs-account-verification": {
-    "url": "https://dev.chargily.com/pay-v2/account-verification.md",
+    "url": "https://dev.chargily.com/pay-v2/account-verification",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Test mode is usable immediately after creating an account, without real funds; live payments need the user account, then the application, to be reviewed and approved by a member of the team. No delay is given."
   },
   "docs-checkout": {
-    "url": "https://dev.chargily.com/pay-v2/api-reference/checkouts/create.md",
+    "url": "https://dev.chargily.com/pay-v2/api-reference/checkouts/create",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Create a checkout: currency dzd only; payment_method edahabia (default), cib or chargily_app, with a QR code address returned for chargily_app; the customer can change method on the checkout page; fees can be paid by the merchant, the customer or split."
   },
   "docs-fees": {
-    "url": "https://dev.chargily.com/pay-v2/fees.md",
+    "url": "https://dev.chargily.com/pay-v2/fees",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Fees page: 0% fee on all transactions during the first month, then a plan to choose; for each transaction the merchant can pay the fees or pass them to the customer."
   },
   "docs-webhooks": {
-    "url": "https://dev.chargily.com/pay-v2/webhooks.md",
+    "url": "https://dev.chargily.com/pay-v2/webhooks",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Webhooks: HTTPS POST with a JSON payload and a signature header holding an HMAC of the payload, computed with the secret key (SHA-256 in the sample)."
   },
   "github-chargily": {
