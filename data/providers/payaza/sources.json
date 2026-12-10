@@ -12,10 +12,16 @@
     "note": "Contact page: office address in Lagos, Nigeria."
   },
   "docs-index": {
-    "url": "https://docs.payaza.africa/llms.txt",
+    "url": "https://docs.payaza.africa/introduction",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
-    "note": "Index of the public documentation, with the pages of the SDKs and the WordPress plugin."
+    "observed_at": "2026-12-10",
+    "note": "Welcome page of the public documentation: guides, SDKs and API references."
+  },
+  "docs-sdks": {
+    "url": "https://docs.payaza.africa/api-reference/libraries/node",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "SDKs section of the documentation: server SDKs for Node.js and Java, client SDKs for the web, Flutter, iOS Swift and React Native."
   },
   "docs-getting-started": {
     "url": "https://docs.payaza.africa/guides/getting-started",

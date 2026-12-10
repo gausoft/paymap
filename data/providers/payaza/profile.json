@@ -12,7 +12,7 @@
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["Node.js", "Java", "Web", "Flutter", "iOS (Swift)", "React Native"],
-      "source": "docs-index"
+      "source": "docs-sdks"
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://docs.payaza.africa"
