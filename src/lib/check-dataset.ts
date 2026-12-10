@@ -3,6 +3,7 @@ import { checkGlossary } from './check-glossary';
 import { checkLicencesAgainstRegisters } from './check-licences';
 import { checkBrandLogos, checkLogos, checkMethodLogos, checkProviderMarks } from './check-logos';
 import { checkReferenceData, reporter } from './check-reference-data';
+import { checkReadableLinks } from './check-readable-links';
 import { checkReferences } from './check-references';
 import { checkSources } from './check-sources';
 import type { Dataset, Issue, KnownIds, Report } from './dataset-types';
@@ -19,12 +20,16 @@ export function checkDataset(dataset: Dataset): Issue[] {
 
   checkGlossary(dataset.glossary, (file) => reporter(issues, file));
 
+  for (const { file, group } of dataset.glossary) checkReadableLinks(group, reporter(issues, file));
+  for (const { file, register } of dataset.registers) checkReadableLinks(register, reporter(issues, file));
+
   for (const { file, provider } of dataset.providers) {
     const report = reporter(issues, file);
 
     checkSlug(file, provider, report);
     checkProviderMarks(dataset.logos, provider, report);
     checkSources(provider, report);
+    checkReadableLinks(provider, report);
     checkReferences(provider, { known, report });
     checkLicencesAgainstRegisters(provider, dataset.registers, report);
   }
