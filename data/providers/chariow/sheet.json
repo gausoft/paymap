@@ -6,7 +6,7 @@
   "families": ["aggregator"],
   "website": "https://chariow.com",
   "summary": {
-    "en": "Platform for selling digital products by Axa Zara LLC (Delaware), which says it is neither a payment service provider nor a Merchant of Record. Buyers pay in 26 African countries; sellers are paid to a wallet and withdraw to mobile money. Individuals can sign up.",
-    "fr": "Plateforme de vente de produits numériques d’Axa Zara LLC (Delaware), qui dit n’être ni un prestataire de paiement ni un Merchant of Record. Les acheteurs paient dans 26 pays africains ; les vendeurs sont payés sur un portefeuille et retirent vers le mobile money. Les particuliers peuvent s’inscrire."
+    "en": "Platform for selling digital products by Axa Zara LLC (Delaware), which says it is neither a payment service provider nor a Merchant of Record. Sellers are paid to a wallet and withdraw to mobile money. Individuals can sign up.",
+    "fr": "Plateforme de vente de produits numériques d’Axa Zara LLC (Delaware), qui dit n’être ni un prestataire de paiement ni un Merchant of Record. Les vendeurs sont payés sur un portefeuille et retirent vers le mobile money. Les particuliers peuvent s’inscrire."
   }
 }
