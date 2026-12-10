@@ -86,6 +86,6 @@
     }
   },
   "capabilities": [
-    {"kind": "refund", "source": "docs-index"}
+    {"kind": "refund", "source": "docs-refunds"}
   ]
 }
