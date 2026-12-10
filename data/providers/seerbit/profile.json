@@ -4,8 +4,8 @@
       "value": true,
       "source": "docs-methods",
       "note": {
-        "en": "The documentation is public and has an index for machines at https://doc.seerbit.com/llms.txt.",
-        "fr": "La documentation est publique et dispose d'un index pour les machines à https://doc.seerbit.com/llms.txt."
+        "en": "The documentation is public and also offers an index for machines.",
+        "fr": "La documentation est publique et propose aussi un index pour les machines."
       }
     },
     "sandbox": {
