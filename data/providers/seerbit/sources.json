@@ -18,45 +18,45 @@
     "note": "Sign-up form: first name, last name, business country, business name, e-mail, phone number and password. Page read, nothing entered."
   },
   "docs-methods": {
-    "url": "https://doc.seerbit.com/payment-methods/overview.md",
+    "url": "https://doc.seerbit.com/payment-methods/overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Overview of the ways to pay: card payments (Mastercard, Visa and Verve), bank account, transfer, USSD, mobile money and in-store terminal."
   },
   "docs-settlement": {
-    "url": "https://doc.seerbit.com/online-payments/after-payments/receive-settlement.md",
+    "url": "https://doc.seerbit.com/online-payments/after-payments/receive-settlement",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Settlement schedule by country, local and international payments. Settlement is automatic and paid after charges are deducted."
   },
   "docs-test-live": {
-    "url": "https://doc.seerbit.com/test-and-live.md",
+    "url": "https://doc.seerbit.com/test-and-live",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Test mode is available on sign-up; live keys come after the business is approved. The base address is the same in both modes."
   },
   "docs-webhooks": {
-    "url": "https://doc.seerbit.com/online-payments/after-payments/webhook-events.md",
+    "url": "https://doc.seerbit.com/online-payments/after-payments/webhook-events",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Each delivery carries an X-Webhook-Signature header, an HMAC-SHA256 of the request body."
   },
   "docs-sdks": {
-    "url": "https://doc.seerbit.com/sdks/overview.md",
+    "url": "https://doc.seerbit.com/sdks/overview",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "List of official server, web and mobile libraries."
   },
   "docs-plugins": {
-    "url": "https://doc.seerbit.com/online-payments/integrations/e-commerce-plugin.md",
+    "url": "https://doc.seerbit.com/online-payments/integrations/e-commerce-plugin",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "E-commerce plugins: WooCommerce, Magento, Wix, Zoho Books and Ecwid."
   },
   "docs-subscription": {
-    "url": "https://doc.seerbit.com/online-payments/payment-features/subscription.md",
+    "url": "https://doc.seerbit.com/online-payments/payment-features/subscription",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Recurring payments (subscriptions) with plans."
   }
 }
