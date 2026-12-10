@@ -71,8 +71,8 @@
       ],
       "source": "docs-error-handling",
       "note": {
-        "en": "The documentation says the maximum varies by account type.",
-        "fr": "La documentation dit que le maximum varie selon le type de compte."
+        "en": "The documentation says the minimum is 500 shillings for a payment and 5,000 shillings for a payout, and that the maximum varies by account type. The value above is the payment minimum.",
+        "fr": "La documentation dit que le minimum est de 500 shillings pour un paiement et de 5 000 shillings pour un versement, et que le maximum varie selon le type de compte. La valeur ci-dessus est le minimum d'un paiement."
       }
     },
     "ecommerce_plugins": {
