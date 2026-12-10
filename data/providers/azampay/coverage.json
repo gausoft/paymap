@@ -15,7 +15,7 @@
       "en": "The reference calls Mixx by Yas by its former name, Tigo. Bank transfers name CRDB and NMB only, with a one-time code the customer generates. The reference does not state a currency; the pricing page uses TZS.",
       "fr": "La référence nomme Mixx by Yas par son ancien nom, Tigo. Les virements bancaires ne citent que CRDB et NMB, avec un code à usage unique que le client génère. La référence n'indique aucune devise ; la page des tarifs utilise le TZS."
     },
-    "source": "docs-tanzania-api"
+    "source": "docs-tanzania-checkout"
   },
   {
     "country": "TZ",
@@ -30,7 +30,7 @@
       "en": "The reference lists only these three networks for payouts; HaloPesa and M-Pesa are absent from that list, and banks are not mentioned. It calls Mixx by Yas by its former name, Tigo.",
       "fr": "La référence ne liste que ces trois réseaux pour les versements ; HaloPesa et M-Pesa sont absents de cette liste, et les banques ne sont pas mentionnées. Elle nomme Mixx by Yas par son ancien nom, Tigo."
     },
-    "source": "docs-tanzania-api"
+    "source": "docs-tanzania-disbursement"
   },
   {
     "country": "TZ",
@@ -124,7 +124,7 @@
       "en": "Sandbox reference: production hosts are given once an account is open. Banks named for collection are GTBank and Equity. The Rwanda page of the site says Airtel Money is coming soon.",
       "fr": "Référence du bac à sable : les adresses de production sont fournies une fois le compte ouvert. Les banques citées pour l'encaissement sont GTBank et Equity. La page Rwanda du site dit qu'Airtel Money arrive bientôt."
     },
-    "source": "docs-rwanda-api"
+    "source": "docs-rwanda-checkout"
   },
   {
     "country": "RW",
@@ -139,7 +139,7 @@
       "en": "Sandbox reference. Bank payouts name twelve banks and institutions, among them Bank of Kigali, Equity and I&M. The Rwanda page of the site says bank transfer payouts are coming soon.",
       "fr": "Référence du bac à sable. Les versements bancaires citent douze banques et institutions, dont Bank of Kigali, Equity et I&M. La page Rwanda du site dit que les versements par virement bancaire arrivent bientôt."
     },
-    "source": "docs-rwanda-api"
+    "source": "docs-rwanda-disbursement"
   },
   {
     "country": "RW",

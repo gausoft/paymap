@@ -53,17 +53,29 @@
     "observed_at": "2026-12-08",
     "note": "Rwanda page: MTN Mobile Money live; Airtel Money, cards and bank transfer payouts coming soon; its own price list (3.0% and RWF 200)."
   },
-  "docs-tanzania-api": {
-    "url": "https://developerdocs.azampay.co.tz/tanzania/v1/schema.json",
+  "docs-tanzania-checkout": {
+    "url": "https://developerdocs.azampay.co.tz/tanzania/checkout-api",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
-    "note": "OpenAPI reference for Tanzania: collection providers Airtel, Tigo, Halopesa, Azampesa and Mpesa; payout providers Airtel, Azampesa and Tigo; bank collection with CRDB and NMB. It has no card route."
+    "observed_at": "2026-12-10",
+    "note": "API reference page for Tanzania checkout: collection providers Airtel, Tigo, Halopesa, Azampesa and Mpesa; bank collection with CRDB and NMB, with the one-time code steps. It has no card route."
   },
-  "docs-rwanda-api": {
-    "url": "https://developerdocs.azampay.co.tz/rwanda/v1/schema.json",
+  "docs-tanzania-disbursement": {
+    "url": "https://developerdocs.azampay.co.tz/tanzania/disbursement",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
-    "note": "OpenAPI reference for Rwanda (sandbox), amounts in RWF: collection with MTN, Airtel, GTBank and Equity; payout to MTN, Airtel and twelve banks and institutions."
+    "observed_at": "2026-12-10",
+    "note": "API reference page for Tanzania disbursement: payout operators Airtel, Azampesa and Tigo."
+  },
+  "docs-rwanda-checkout": {
+    "url": "https://developerdocs.azampay.co.tz/rwanda/checkout-api",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "API reference page for Rwanda checkout (sandbox), amounts in RWF: collection with MTN, Airtel, GTBank and Equity."
+  },
+  "docs-rwanda-disbursement": {
+    "url": "https://developerdocs.azampay.co.tz/rwanda/disbursement-rwanda",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "API reference page for Rwanda disbursement (sandbox): payout to MTN, Airtel and twelve banks and institutions."
   },
   "docs-authentication": {
     "url": "https://developerdocs.azampay.co.tz/authentication",
