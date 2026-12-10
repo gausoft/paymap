@@ -174,6 +174,19 @@ p { text-wrap: pretty; }
 
 .card { background: var(--surface); border-radius: var(--radius-2xl); box-shadow: var(--shadow); padding: var(--space-6); }
 
+/*
+ * Cards of one section share the row: as many columns as fit at `--card-min` each, every card
+ * the same width and the same height, and a row that is not full hands its space to the cards
+ * it holds. Tune it per grid with `--card-min` and `--card-gap`, never with a column count.
+ * A card standing alone sets `--card-measure` so its text stays readable while its tint spans the row.
+ */
+.fluid-cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min, 18rem)), 1fr));
+  gap: var(--card-gap, var(--space-2-5)); align-items: stretch;
+}
+
+.fluid-cards > :nth-child(1 of :not(script)):nth-last-child(1 of :not(script)) { --card-measure: 42rem; }
+
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
   min-height: 48px; padding: 0 var(--space-5); border-radius: var(--radius-md);

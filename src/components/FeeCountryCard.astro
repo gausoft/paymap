@@ -120,7 +120,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
   .fee-unpublished { margin: 0 0 var(--space-0-5); font-size: var(--text-2xs); color: var(--safran-text); }
   .fee-plan { margin: var(--space-2-5) 0 0; font: 500 var(--text-4xs) var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--safran-text); }
   .fee-plan-common { margin: var(--space-1) 0 0; font-size: var(--text-2xs); color: var(--ink-3); }
-  .fee-lines { margin: 0; padding: 0; list-style: none; }
+  .fee-lines { margin: 0; padding: 0; list-style: none; max-width: var(--card-measure, none); }
   .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-1) var(--space-5); padding: var(--space-3-5) 0; border-bottom: 1px solid var(--line); }
   .fee-line.is-joined { border-bottom: 0; padding-bottom: 0; }
   .fee-line:last-child, .fee-lines.is-cut .fee-line:has(+ [hidden]) { border-bottom: 0; }

@@ -44,7 +44,7 @@ for (const entry of provider.coverage) {
               <FeeReachList locale={locale} methods={group.methods} lookups={lookups} strings={strings} />
             </div>
           ))}
-          <div class="fee-countries">
+          <div class="fee-countries fluid-cards">
             {section.cards.map((card) => (
               <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
             ))}
@@ -62,9 +62,5 @@ for (const entry of provider.coverage) {
   .fee-group-text { margin: 0; font-size: var(--text-sm); color: var(--ink-2); }
   .fee-applies { margin: var(--space-2) 0 0; font-size: var(--text-sm); color: var(--ink-3); }
   .fee-shared { margin: var(--space-2-5) 0 0; font-size: var(--text-xs); color: var(--ink-2); }
-  .fee-countries { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3-5); margin-top: var(--space-3); }
-
-  @media (max-width: 640px) {
-    .fee-countries { grid-template-columns: 1fr; }
-  }
+  .fee-countries { --card-min: 22rem; --card-gap: var(--space-3-5); margin-top: var(--space-3); }
 </style>
