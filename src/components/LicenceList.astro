@@ -1,11 +1,13 @@
 ---
 import { countryName } from '../i18n/country-names';
+import CountryFlag from './CountryFlag.astro';
 import type { Locale } from '../i18n/locales';
 import { regulatorName } from '../i18n/regulator-names';
 import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { registerSearches } from '../lib/licence-absences';
-import { flagUrl, formatDate } from '../lib/site-format';
+import { registerRows } from '../lib/licence-registers';
+import { flagUrl } from '../lib/site-format';
+import ExternalIcon from './ExternalIcon.astro';
 import type { Lookups } from '../lib/site-types';
 
 /**
@@ -20,9 +22,11 @@ interface Props {
 
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
-const searches = registerSearches(provider.not_found_in);
+const registers = registerRows(provider, lookups, strings);
 ---
 
+{
+  provider.licences.length > 0 && (
 <ul class="licences">
   {
     provider.licences.map((licence) => (
@@ -45,36 +49,42 @@ const searches = registerSearches(provider.not_found_in);
       </li>
     ))
   }
-  {
-    searches.map((search) => (
-      <li>
-        <span class="licence-country">
-          {search.countries.length === 1 ? (
-            <Fragment>
-              <img class="flag" src={flagUrl(search.countries[0]!)} alt="" />
-              {countryName(locale, search.countries[0]!)}
-            </Fragment>
-          ) : (
-            <span class="licence-flags">
-              {search.countries.map((code) => (
-                <img class="flag" src={flagUrl(code)} alt={countryName(locale, code)} title={countryName(locale, code)} />
-              ))}
-            </span>
-          )}
-        </span>
-        <span class="licence-body">
-          <span class="muted">
-            {strings.licences.notFound(
-              regulatorName(locale, lookups.regulators.get(search.regulator) ?? search.regulator),
-              formatDate(search.checkedAt, locale),
-            )}
-          </span>
-        </span>
-      </li>
-    ))
-  }
 </ul>
-{searches.length > 0 && <p class="muted licence-caveat">{strings.licences.partnerCaveat}</p>}
+  )
+}
+{
+  registers.length > 0 && (
+    <ul class="registers">
+      {registers.map((register) => (
+        <li>
+          <div class="register-head">
+            <span class="register-result">{strings.licences.notFoundResult}</span>
+            <strong>{register.regulator}</strong>
+          </div>
+          <p class="muted register-meta">
+            {register.zone?.kind === 'union' && <span>{strings.licences.zone(register.zone.name)}</span>}
+            {register.zone?.kind === 'countries' && (
+              <span class="register-countries">
+                {strings.licences.countriesSearched}
+                {register.zone.codes.map((code) => <CountryFlag locale={locale} code={code} size={18} />)}
+              </span>
+            )}
+            <span>{strings.licences.checked(register.checkedAt)}</span>
+            <span>
+              {strings.licences.source}{' '}
+              <a href={register.url} rel="nofollow noopener noreferrer" target="_blank">
+                {register.title}
+                <ExternalIcon />
+                <span class="visually-hidden">{strings.newTab}</span>
+              </a>
+            </span>
+          </p>
+        </li>
+      ))}
+    </ul>
+  )
+}
+{registers.length > 0 && <p class="muted licence-caveat">{strings.licences.partnerCaveat}</p>}
 
 <style>
   .licences { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
@@ -85,11 +95,17 @@ const searches = registerSearches(provider.not_found_in);
   .licence-type { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
   .licence-number { font: 500 var(--text-xs)/1.3 var(--mono); }
   .licence-by { font-size: var(--text-sm); }
-  .licence-flags { display: flex; flex-wrap: wrap; gap: var(--space-1); white-space: normal; }
   .licence-caveat { margin: var(--space-3) 0 0; font-size: var(--text-sm); }
+  .registers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+  .registers li { padding: var(--space-3) var(--space-3-5); border-radius: var(--radius-lg); background: var(--sable); }
+  .register-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5) var(--space-2-5); font-size: var(--text-base); }
+  .register-result { padding: var(--space-0-5) var(--space-2-5); border-radius: var(--radius-pill); background: var(--sable-creux); color: var(--ink-2); font-size: var(--text-sm); font-weight: 600; }
+  .register-meta { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: var(--space-1-5) 0 0; font-size: var(--text-sm); overflow-wrap: anywhere; }
+  .register-meta span { min-width: 0; }
+  .register-meta a { display: inline-flex; align-items: center; gap: var(--space-1); max-width: 100%; }
+  .register-countries { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); }
 
   @media (max-width: 640px) {
     .licences li { grid-template-columns: 1fr; gap: var(--space-1-5); }
-    .licence-country:empty { display: none; }
   }
 </style>

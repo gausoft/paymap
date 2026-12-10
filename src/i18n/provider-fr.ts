@@ -147,7 +147,13 @@ export const PROVIDER_FR: ProviderStrings = {
   licences: {
     holder: (holder) => `titulaire : ${holder}`,
     partner: (type) => `${type} partenaire`,
-    notFound: (register, date) => `Non trouvé dans le registre ${register}, vérifié le ${date}.`,
+    notFoundResult: 'Non trouvé',
+    zone: (zone) => `Zone : ${zone}`,
+    countriesSearched: 'Pays :',
+    checked: (date) => `Vérifié le ${date}`,
+    listed: (title, date) => `${title}, au ${date}`,
+    source: 'Source :',
+    unions: { uemoa: 'UEMOA', cemac: 'CEMAC' },
     partnerCaveat: 'Un service peut opérer via un partenaire agréé.',
   },
   methods: {

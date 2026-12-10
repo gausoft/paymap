@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { registerSearches } from '../src/lib/licence-absences';
 
 describe('registerSearches', () => {
-  it('reads one register as one statement, whatever the lists and countries', () => {
+  it('reads one register page as one statement, whatever the countries, and each list apart', () => {
     const checked = { checked_at: '2026-01-10' };
 
     expect(
@@ -13,8 +13,9 @@ describe('registerSearches', () => {
         { regulator: 'dgtcfm', country: 'CM', source: 'treasury', ...checked },
       ]),
     ).toEqual([
-      { regulator: 'bceao', checkedAt: '2026-01-10', countries: ['BJ', 'TG'] },
-      { regulator: 'dgtcfm', checkedAt: '2026-01-10', countries: ['CM'] },
+      { regulator: 'bceao', checkedAt: '2026-01-10', source: 'list-a', countries: ['BJ', 'TG'] },
+      { regulator: 'bceao', checkedAt: '2026-01-10', source: 'list-b', countries: ['BJ'] },
+      { regulator: 'dgtcfm', checkedAt: '2026-01-10', source: 'treasury', countries: ['CM'] },
     ]);
   });
 
@@ -25,8 +26,8 @@ describe('registerSearches', () => {
         { regulator: 'bceao', checked_at: '2026-02-10', source: 'list-b' },
       ]),
     ).toEqual([
-      { regulator: 'bceao', checkedAt: '2026-01-10', countries: [] },
-      { regulator: 'bceao', checkedAt: '2026-02-10', countries: [] },
+      { regulator: 'bceao', checkedAt: '2026-01-10', source: 'list-a', countries: [] },
+      { regulator: 'bceao', checkedAt: '2026-02-10', source: 'list-b', countries: [] },
     ]);
   });
 });

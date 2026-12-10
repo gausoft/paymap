@@ -12,6 +12,8 @@ const LOOKUPS: Lookups = {
   currencies: new Map(),
   brands: new Map([['mtn-momo', 'MTN MoMo']]),
   regulators: new Map(),
+  regulatorCountries: new Map(),
+  registers: new Map(),
   unions: new Map([
     ['TG', 'uemoa'],
     ['BJ', 'uemoa'],

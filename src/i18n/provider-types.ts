@@ -1,4 +1,4 @@
-import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, MONETARY_UNIONS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
 import type { MethodFamily } from '../lib/site-types';
 import type { Locale } from './locales';
 
@@ -201,8 +201,18 @@ export interface LicenceStrings {
   readonly holder: (holder: string) => string;
   /** The chip of a licence held by a partner, from the name of its type: `Partner bank`. */
   readonly partner: (type: string) => string;
-  /** The countries looked up are shown as flags beside the sentence. */
-  readonly notFound: (register: string, date: string) => string;
+  /** The outcome of a register search that found nothing. Never read as "unlicensed". */
+  readonly notFoundResult: string;
+  /** `zone` is the monetary union the register covers. */
+  readonly zone: (zone: string) => string;
+  /** Heads the flags of the countries looked up, when the search named countries. */
+  readonly countriesSearched: string;
+  readonly checked: (date: string) => string;
+  /** A register's title with the day its list was published: `List of payment institutions, as of 31 Aug 2026`. */
+  readonly listed: (title: string, date: string) => string;
+  readonly source: string;
+  /** Monetary unions as the zone of a register. */
+  readonly unions: Readonly<Record<(typeof MONETARY_UNIONS)[number], string>>;
   /** Said once under the list. */
   readonly partnerCaveat: string;
 }
