@@ -14,3 +14,7 @@
 /*.md
   Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex
+
+# Preview copies of the site (workers.dev) must never be indexed; the production host is paymap.africa.
+https://:name.:account.workers.dev/*
+  X-Robots-Tag: noindex

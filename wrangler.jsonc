@@ -8,8 +8,9 @@
     "not_found_handling": "404-page"
   },
   "workers_dev": false,
-  "preview_urls": false,
+  "preview_urls": true,
   "routes": [{ "pattern": "paymap.africa", "custom_domain": true }],
-  // Branch builds upload a Preview. It gets no public URL, so search engines never see a copy of the site.
+  // Branch builds upload a Preview with a workers.dev address so a change can be seen before merging.
+  // public/_headers tells search engines not to index those addresses.
   "previews": {}
 }
