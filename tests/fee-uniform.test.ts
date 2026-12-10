@@ -102,3 +102,37 @@ describe('a direction that stays in cards', () => {
     expect(sections([fee('TG', MOMO), fee('TG', CARD)])[0]?.uniform).toBeNull();
   });
 });
+
+describe('every fact of a fee decides uniformity', () => {
+  const EUR = { amount: 100, currency: 'EUR' };
+
+  /** The base fee carries each optional fact; the odd one out changes exactly one of them. */
+  const BASE = { vat_included: false, fixed: { amount: 100, currency: 'XOF' }, minimum: { amount: 50, currency: 'XOF' }, cap: { amount: 5000, currency: 'XOF' }, band: { to: { amount: 10000, currency: 'XOF' } }, starting_rate: true, approximate: true, restricted_to: 'merchant_app', plan: 'Pro', plan_is_processor: true };
+
+  const DIFFERENCES: Array<[string, object]> = [
+    ['percent', { percent: 14 }],
+    ['VAT', { vat_included: true }],
+    ['payer', { payer: 'customer' }],
+    ['fixed amount', { fixed: { amount: 150, currency: 'XOF' } }],
+    ['currency of the fixed amount', { fixed: EUR }],
+    ['floor', { minimum: { amount: 60, currency: 'XOF' } }],
+    ['cap', { cap: { amount: 6000, currency: 'XOF' } }],
+    ['band', { band: { to: { amount: 20000, currency: 'XOF' } } }],
+    ['starting rate', { starting_rate: undefined }],
+    ['approximate rate', { approximate: undefined }],
+    ['restriction', { restricted_to: undefined }],
+    ['plan', { plan: 'Lite' }],
+    ['processor plan', { plan_is_processor: undefined }],
+    ['note', { note: 'Only here.' }],
+  ];
+
+  const lines = (odd: object): object[] => [fee('TG', MOMO, BASE), fee('BJ', MOMO, BASE), fee('SN', MOMO, { ...BASE, ...odd })];
+
+  it('is uniform when nothing differs', () => {
+    expect(sections(lines({}))[0]?.uniform).not.toBeNull();
+  });
+
+  it.each(DIFFERENCES)('is not uniform when the %s differs on one line', (_name, odd) => {
+    expect(sections(lines(odd))[0]?.uniform).toBeNull();
+  });
+});

@@ -117,3 +117,44 @@ describe('a sheet without repeated notes', () => {
     expect(lines.some((line) => line.shown !== undefined || line.groupNote !== undefined)).toBe(false);
   });
 });
+
+describe('a note is said in one group only', () => {
+  it('whether a country shares it on every fee or only on some lines', () => {
+    const mixed = section([
+      fee('TG', MOMO, 1, { note: 'Rate by volume.' }),
+      fee('TG', CARD, 2, { note: 'Rate by volume.' }),
+      fee('BJ', MOMO, 1, { note: 'Rate by volume.' }),
+      fee('BJ', CARD, 2, { note: 'Rate by volume.' }),
+      fee('SN', MOMO, 1, { note: 'Rate by volume.' }),
+      fee('SN', CARD, 2),
+    ]);
+
+    expect(mixed.groups.map((group) => group.note)).toEqual(['Rate by volume.']);
+    expect(mixed.groups[0]?.methods.flatMap((reach) => reach.countries).sort()).toEqual(['BJ', 'SN', 'TG']);
+  });
+});
+
+describe('a note that qualifies a precise rate', () => {
+  const PRECISE: Array<[string, object]> = [
+    ['band', { band: { to: { amount: 10000, currency: 'XOF' } } }],
+    ['floor', { minimum: { amount: 50, currency: 'XOF' } }],
+    ['cap', { cap: { amount: 5000, currency: 'XOF' } }],
+    ['starting rate', { starting_rate: true }],
+    ['approximate rate', { approximate: true }],
+    ['restriction', { restricted_to: 'merchant_app' }],
+  ];
+
+  it.each(PRECISE)('never leaves its line when it carries a %s', (_name, extra) => {
+    const shown = section([fee('TG', MOMO, 1, { note: 'Rate by volume.', ...extra }), fee('BJ', MOMO, 1, { note: 'Rate by volume.', ...extra }), fee('SN', CARD, 3)]);
+    const lines = shown.cards.flatMap((card) => card.blocks.flatMap((block) => block.lines));
+
+    expect(shown.groups).toEqual([]);
+    expect(lines.every((line) => line.shown === undefined && line.groupNote === undefined)).toBe(true);
+  });
+
+  it('stays on its country card when one fee of the country is precise', () => {
+    const shown = section([fee('TG', MOMO, 1, { note: 'Same.' }), fee('TG', CARD, 2, { note: 'Same.', cap: { amount: 5000, currency: 'XOF' } }), fee('BJ', MOMO, 1, { note: 'Same.' }), fee('BJ', CARD, 2, { note: 'Same.' })]);
+
+    expect(shown.groups.flatMap((group) => group.methods.flatMap((reach) => reach.countries))).not.toContain('TG');
+  });
+});

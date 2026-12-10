@@ -50,6 +50,8 @@ interface Entry {
   remark: string;
   cost: Cost;
   tiered: boolean;
+  /** The rate carries a band, a floor, a cap, "from", "about" or a restriction. */
+  precise: boolean;
 }
 
 const NOTHING: Lift = { payer: undefined, vat: undefined, note: undefined };
@@ -195,7 +197,7 @@ function entry(fee: Fee, said: Lift, context: SheetContext): Entry {
 
   const origin = plain ? undefined : fee.card_origin;
 
-  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, remark: left.note === undefined ? '' : dataText(strings.locale, left.note), cost: cost(fee), tiered: fee.band !== undefined };
+  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, remark: left.note === undefined ? '' : dataText(strings.locale, left.note), cost: cost(fee), tiered: fee.band !== undefined, precise: [fee.band, fee.cap, fee.minimum, fee.restricted_to, fee.approximate, fee.starting_rate].some((value) => value !== undefined) };
 }
 
 /** A fee shown as free (no amount, or zero) ranks first, as `rateText` says it. */
@@ -264,7 +266,7 @@ function priceLines(entries: Entry[], context: SheetContext): FeePriceLine[] {
     const rest = sentences([originSentence, ...first.sentences.slice(0, first.remark === '' ? undefined : -1)]);
     const remark = first.remark === '' ? {} : { remark: first.remark, rest };
 
-    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false, ...remark }, originSentence);
+    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false, ...remark, ...(group.some((item) => item.precise) ? { precise: true as const } : {}) }, originSentence);
   });
 }
 

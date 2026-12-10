@@ -10,7 +10,8 @@ export interface SettlementRows {
 
 /**
  * A note word for word the same on several rows is said once above them: it names the rows it
- * concerns, or says it concerns every delay listed. A row with its own note keeps it.
+ * concerns, or says it concerns every delay listed. A row with its own note keeps it, and so do
+ * the rows of a label that carries several different notes: the label could not tell them apart.
  */
 export function sayNotesOnce(facts: Fact[], strings: ProviderStrings): SettlementRows {
   const rows = new Map<string, Fact[]>();
@@ -19,7 +20,7 @@ export function sayNotesOnce(facts: Fact[], strings: ProviderStrings): Settlemen
     if (fact.note !== undefined) rows.set(fact.note, [...(rows.get(fact.note) ?? []), fact]);
   }
 
-  const repeated = [...rows].filter(([, carriers]) => carriers.length > 1);
+  const repeated = [...rows].filter(([, carriers]) => carriers.length > 1 && !ambiguous(carriers, facts));
   const hoisted = new Set(repeated.map(([note]) => note));
 
   return {
@@ -34,6 +35,16 @@ function withoutNote({ note: _note, ...fact }: Fact): Fact {
 
 function sentence(text: string): string {
   return /[.!?…]$/.test(text) ? text : `${text}.`;
+}
+
+/**
+ * Naming the rows must name exactly the rows that carry the note: when another row has the same
+ * label with a different note (or none), the label would point at both, so the notes stay put.
+ */
+function ambiguous(carriers: Fact[], facts: Fact[]): boolean {
+  const labels = new Set(carriers.map((fact) => fact.label));
+
+  return facts.some((fact) => labels.has(fact.label) && !carriers.includes(fact));
 }
 
 function scope(carriers: Fact[], listed: number, strings: ProviderStrings): string {

@@ -33,3 +33,22 @@ describe('sayNotesOnce for settlements', () => {
     expect(sayNotesOnce(rows, PROVIDER_EN)).toEqual({ facts: rows, common: [] });
   });
 });
+
+describe('sayNotesOnce when two statements share a label', () => {
+  const ROWS: Fact[] = [
+    { label: 'Senegal', value: '1 day', note: 'Per the pricing page.' },
+    { label: 'Senegal', value: '2 days', note: 'Per the help page.' },
+    { label: 'Togo', value: '1 day', note: 'Per the pricing page.' },
+    { label: 'Benin', value: '1 day', note: 'Per the pricing page.' },
+  ];
+
+  it('keeps the notes on their lines, since the label would point at both statements', () => {
+    expect(sayNotesOnce(ROWS, PROVIDER_EN)).toEqual({ facts: ROWS, common: [] });
+  });
+
+  it('keeps a note when a row of the same label has none', () => {
+    const rows: Fact[] = [{ label: 'Togo', value: '1 day', note: 'Same.' }, { label: 'Benin', value: '1 day', note: 'Same.' }, { label: 'Benin', value: '2 days' }];
+
+    expect(sayNotesOnce(rows, PROVIDER_EN).common).toEqual([]);
+  });
+});

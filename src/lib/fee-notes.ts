@@ -8,14 +8,17 @@ type Unit = FeePriceLine[];
 const MIN_COUNTRIES = 2;
 
 /**
- * Says each note once, wherever the lines that carry it are. A note found on lines of several
- * countries moves above the cards with the methods and countries it concerns; a note repeated
- * inside a country is said once above the lines it covers, which are brought together in the
- * order of their first appearance. A line with its own note keeps it. Only what the sheet says
- * in its own words is repeated this way: the payer, the VAT and the card origin stay on their lines.
+ * Says each note once, wherever the lines that carry it are, in a single pass: a note is one
+ * statement of the direction whether a country shares it across all its fees or only some of its
+ * lines carry it. A note found in several countries moves above the cards with the methods and
+ * countries it concerns; a note repeated inside one country is said once above the lines it
+ * covers, which are brought together in the order of their first appearance. A line with its own
+ * note keeps it. Only the sheet's own words are said once: the payer, the VAT and the card origin
+ * stay on their lines, and so does a note that qualifies a precise rate (band, floor, cap,
+ * "from", "about", restriction).
  */
 export function sayNotesOnce(section: FeeSection): FeeSection {
-  const groups = [...hoistCardNotes(section.cards), ...hoistAcrossCountries(section.cards)];
+  const groups = hoistAcrossCountries(section.cards);
 
   for (const card of section.cards) {
     for (const block of card.blocks) {
@@ -26,33 +29,26 @@ export function sayNotesOnce(section: FeeSection): FeeSection {
   return { ...section, groups };
 }
 
-/** What every fee of a country says in its own words, when several countries say the same: once above, naming the countries. */
-function hoistCardNotes(cards: FeeCountry[]): FeeGroupNote[] {
-  const found = new Map<string, FeeCountry[]>();
-
-  for (const card of cards) {
-    if (card.commonRemark !== undefined) found.set(card.commonRemark, [...(found.get(card.commonRemark) ?? []), card]);
-  }
-
-  return [...found]
-    .filter(([, carriers]) => carriers.length >= MIN_COUNTRIES)
-    .map(([note, carriers]) => {
-      carriers.forEach((card) => (card.commonShown = card.commonRest ?? ''));
-      const countries = carriers.map((card) => card.country);
-
-      return { note, methods: [{ chip: null, countries, everywhere: countries.length === cards.length }] };
-    });
+/** Where a note is found: on every fee of a country, or on one group of its lines. */
+interface Place {
+  country: string;
+  card: FeeCountry;
+  unit?: Unit;
 }
 
-/** Notes of several countries leave their lines and come back as one statement each. */
+/** Notes found in several countries leave their lines and cards and come back as one statement each. */
 function hoistAcrossCountries(cards: FeeCountry[]): FeeGroupNote[] {
-  const found = new Map<string, Array<{ country: string; unit: Unit }>>();
+  const found = new Map<string, Place[]>();
+  const add = (note: string, place: Place): void => void found.set(note, [...(found.get(note) ?? []), place]);
 
   for (const card of cards) {
+    const precise = card.blocks.some((block) => block.lines.some((line) => line.precise === true));
+
+    if (card.commonRemark !== undefined && !precise) add(card.commonRemark, { country: card.country, card });
+
     for (const block of card.blocks) {
       for (const unit of unitsOf(block.lines)) {
-        const note = remarkOf(unit);
-        if (note !== '') found.set(note, [...(found.get(note) ?? []), { country: card.country, unit }]);
+        if (remarkOf(unit) !== '') add(remarkOf(unit), { country: card.country, card, unit });
       }
     }
   }
@@ -60,7 +56,7 @@ function hoistAcrossCountries(cards: FeeCountry[]): FeeGroupNote[] {
   const repeated = [...found].filter(([, places]) => new Set(places.map((place) => place.country)).size >= MIN_COUNTRIES);
 
   return repeated.map(([note, places]) => {
-    places.forEach(({ unit }) => say(unit[unit.length - 1] as FeePriceLine));
+    places.forEach((place) => (place.unit === undefined ? (place.card.commonShown = place.card.commonRest ?? '') : say(place.unit[place.unit.length - 1] as FeePriceLine)));
 
     return { note, methods: reach(places, cards.map((card) => card.country)) };
   });
@@ -72,11 +68,11 @@ function say(line: FeePriceLine): void {
 }
 
 /** Each method of the lines that carried the note, with its countries in the order of the cards. */
-function reach(places: Array<{ country: string; unit: Unit }>, order: string[]): FeeReach[] {
+function reach(places: Place[], order: string[]): FeeReach[] {
   const byChip = new Map<string, { chip: FeeChip | null; countries: Set<string> }>();
 
   for (const { country, unit } of places) {
-    const chips = unit.flatMap((line) => line.chips);
+    const chips = unit?.flatMap((line) => line.chips) ?? [];
 
     for (const chip of chips.length === 0 ? [null] : chips) {
       const key = chip === null ? '' : chipKey(chip);
@@ -114,11 +110,11 @@ function unitsOf(lines: FeePriceLine[]): Unit[] {
   return current.length === 0 ? units : [...units, current];
 }
 
-/** The remark a group of lines still has to say: empty when it has none, or once it is said elsewhere. */
+/** The remark a group of lines still has to say: empty when it has none, when it qualifies a precise rate, or once it is said elsewhere. */
 function remarkOf(unit: Unit): string {
   const last = unit[unit.length - 1];
 
-  return last === undefined || last.shown !== undefined ? '' : (last.remark ?? '');
+  return last === undefined || last.shown !== undefined || unit.some((line) => line.precise === true) ? '' : (last.remark ?? '');
 }
 
 /** Units with the same note become one group, in the place of the first, and say it once above its first line. */

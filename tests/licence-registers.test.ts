@@ -28,8 +28,9 @@ const LOOKUPS: Lookups = {
 
 const SOURCES = {
   list: { url: LIST_URL, kind: 'regulator_register', observed_at: '2026-12-07' },
-  other: { url: OTHER_URL, kind: 'regulator_register', observed_at: '2026-12-07' },
+  other: { url: OTHER_URL, kind: 'regulator_register', observed_at: '2026-12-07', note: 'Second list of the regulator: no line for the provider.' },
   page: { url: PAGE_URL, kind: 'regulator_register', observed_at: '2026-12-07' },
+  second: { url: 'https://www.regulator.example/report.pdf', kind: 'regulator_register', observed_at: '2026-12-07', note: 'Supervision report 2025: list of institutions with no line for the provider.' },
 };
 
 function rows(absences: object[], strings = PROVIDER_EN): ReturnType<typeof registerRows> {
@@ -42,7 +43,7 @@ describe('registerRows', () => {
   it('gives each register consulted its own row, with the title of the list and never the name of its file', () => {
     const shown = rows([{ ...CHECKED, source: 'list' }, { ...CHECKED, source: 'other' }]);
 
-    expect(shown.map((row) => row.title)).toEqual(['UMOA list of licensed payment institutions, as of 31 Aug 2026 (PDF)', 'regulator.example (PDF)']);
+    expect(shown.map((row) => row.title)).toEqual(['UMOA list of licensed payment institutions, as of 31 Aug 2026 (PDF)', 'Second list of the regulator (regulator.example (PDF))']);
     expect(shown.some((row) => /LISTE_DES|\.pdf/i.test(row.title.replace('(PDF)', '')))).toBe(false);
   });
 
@@ -64,8 +65,15 @@ describe('registerRows', () => {
     expect(row?.zone).toEqual({ kind: 'countries', codes: ['TG', 'BJ'] });
   });
 
-  it('names a page that is no register snapshot by its host', () => {
+  it('names a page that is no register snapshot by its host when its source says nothing more', () => {
     expect(rows([{ ...CHECKED, source: 'page' }])[0]?.title).toBe('regulator.example');
+  });
+
+  it('tells two pages of one host apart by what their sources say they are', () => {
+    const titles = rows([{ ...CHECKED, source: 'other' }, { ...CHECKED, source: 'second' }]).map((row) => row.title);
+
+    expect(new Set(titles).size).toBe(2);
+    expect(titles.every((title) => !/\.pdf\)?$|^https?:/i.test(title.replace(' (PDF)', '')))).toBe(true);
   });
 
   it('writes the French register and regulator names with the regulator named in full', () => {

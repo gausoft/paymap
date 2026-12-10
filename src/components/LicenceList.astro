@@ -84,7 +84,7 @@ const registers = registerRows(provider, lookups, strings);
     </ul>
   )
 }
-{registers.length > 0 && <p class="muted licence-caveat">{strings.licences.partnerCaveat}</p>}
+{provider.licences.some((licence) => licence.partner === true) && <p class="muted licence-caveat">{strings.licences.partnerCaveat}</p>}
 
 <style>
   .licences { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }

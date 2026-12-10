@@ -75,6 +75,8 @@ export interface FeePriceLine {
   groupNote?: string;
   /** The line belongs to such a group. */
   grouped?: true;
+  /** The rate is a precise one (band, floor, cap, "from", "about", restriction): its note never leaves the line. */
+  precise?: true;
   /** The part of `note` that comes from the sheet itself, apart from payer, VAT and origin. */
   remark?: string;
   /** `note` without `remark`: what the line still says when the remark is said elsewhere. */

@@ -1,15 +1,18 @@
 ---
 import CountryFlag from './CountryFlag.astro';
 import MethodChip from './MethodChip.astro';
+import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
 import type { ProviderStrings } from '../i18n/provider-types';
 import type { FeeReach } from '../lib/fee-sheet-types';
+import { methodName } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 
 /**
  * Each method with the countries it concerns, one row per method: the method on the left, its
  * flags on the right, wrapping on a narrow screen. A method that concerns every country says so
- * in words, unless the flags are asked for.
+ * in words, unless the flags are asked for. A row with flags is one control, not one per flag: it
+ * opens on the names of its countries (a touch has no hover), and says them all when read.
  */
 interface Props {
   locale: Locale;
@@ -21,38 +24,62 @@ interface Props {
 }
 
 const { locale, methods, lookups, strings, flags = false } = Astro.props;
+
+/** What a screen reader says for a row: the method, then its countries in words. */
+function spoken(reach: FeeReach): string {
+  const names = reach.countries.map((code) => countryName(locale, code)).join(', ');
+  const method = reach.chip === null ? '' : reach.chip.kind === 'card' ? reach.chip.label : methodName(reach.chip.method, lookups, strings);
+
+  return method === '' ? names : `${method}: ${names}`;
+}
 ---
 
 <ul class="fee-reach" role="list">
   {
-    methods.map((reach) => (
-      <li>
-        {reach.chip !== null && (reach.chip.kind === 'card' ? <MethodChip method={{ kind: 'card' }} label={reach.chip.label} lookups={lookups} strings={strings} size="large" /> : <MethodChip method={reach.chip.method} lookups={lookups} strings={strings} size="large" />)}
-        {
-          reach.everywhere && !flags ? (
-            <span class="fee-reach-all">{strings.fees.allCountries}</span>
-          ) : (
-            <span class="fee-reach-flags">
-              {reach.countries.map((code) => <CountryFlag locale={locale} code={code} size={22} />)}
-            </span>
-          )
-        }
-      </li>
-    ))
+    methods.map((reach) => {
+      const chip =
+        reach.chip === null ? null : reach.chip.kind === 'card' ? (
+          <MethodChip method={{ kind: 'card' }} label={reach.chip.label} lookups={lookups} strings={strings} size="large" />
+        ) : (
+          <MethodChip method={reach.chip.method} lookups={lookups} strings={strings} size="large" />
+        );
+
+      return reach.everywhere && !flags ? (
+        <li class="fee-reach-row">
+          {chip}
+          <span class="fee-reach-all">{strings.fees.allCountries}</span>
+        </li>
+      ) : (
+        <li>
+          <details class="fee-reach-more">
+            <summary class="fee-reach-row" aria-label={spoken(reach)}>
+              {chip}
+              <span class="fee-reach-flags" aria-hidden="true">
+                {reach.countries.map((code) => <CountryFlag locale={locale} code={code} size={22} focusable={false} />)}
+              </span>
+            </summary>
+            <p class="fee-reach-names">{reach.countries.map((code) => countryName(locale, code)).join(', ')}</p>
+          </details>
+        </li>
+      );
+    })
   }
 </ul>
 
 <style>
   .fee-reach { display: flex; flex-direction: column; gap: var(--space-2); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
-  .fee-reach li { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: var(--space-2-5) var(--space-4); align-items: center; padding: var(--space-2-5) var(--space-3-5); border-radius: var(--radius-lg); background: var(--sable); }
-  .fee-reach li > :first-child:last-child { grid-column: 1 / -1; }
-  .fee-reach li > :global(.method-chip) { justify-self: start; }
+  .fee-reach > li { border-radius: var(--radius-lg); background: var(--sable); }
+  .fee-reach-row { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: var(--space-2-5) var(--space-4); align-items: center; padding: var(--space-2-5) var(--space-3-5); }
+  .fee-reach-row > :first-child:last-child { grid-column: 1 / -1; }
+  .fee-reach-row > :global(.method-chip) { justify-self: start; }
+  .fee-reach-more > summary { list-style: none; cursor: pointer; border-radius: var(--radius-lg); }
+  .fee-reach-more > summary::-webkit-details-marker { display: none; }
+  .fee-reach-more > summary:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
   .fee-reach-flags { display: flex; flex-wrap: wrap; gap: var(--space-1-5); min-width: 0; }
   .fee-reach-all { font-size: var(--text-sm); color: var(--ink-2); }
-  /* A touch shows the name as a click would: the flag keeps the focus after the tap. */
-  .fee-reach-flags :global(.tip-host:focus > .tip) { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  .fee-reach-names { margin: 0; padding: 0 var(--space-3-5) var(--space-2-5); font-size: var(--text-sm); line-height: 1.5; color: var(--ink-2); }
 
   @media (max-width: 640px) {
-    .fee-reach li { grid-template-columns: minmax(0, 1fr); }
+    .fee-reach-row { grid-template-columns: minmax(0, 1fr); }
   }
 </style>

@@ -12,7 +12,7 @@ import { dataRoot, loadSite } from '../src/lib/site-data';
 const DETAILED = ['zainpay', 'ozow'];
 
 /** What the model keeps for notes said elsewhere: it changes nothing on a sheet that says no note twice. */
-const MODEL_ONLY = new Set(['remark', 'rest', 'commonRemark', 'commonRest']);
+const MODEL_ONLY = new Set(['remark', 'rest', 'precise', 'commonRemark', 'commonRest']);
 
 const site = loadSite(dataRoot());
 
