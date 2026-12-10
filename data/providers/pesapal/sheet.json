@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://www.pesapal.com",
   "headquarters": {"value": "KE", "source": "site-home"},
-  "summary": "Payment provider with a Nairobi address, offering online and in-store payments and an API with published test credentials. Found in the Central Bank of Kenya list. No fees are published."
+  "summary": {
+    "en": "Payment provider with a Nairobi address, offering online and in-store payments and an API with published test credentials. Found in the Central Bank of Kenya list. No fees are published.",
+    "fr": "Prestataire de paiement avec une adresse à Nairobi, proposant des paiements en ligne et en magasin et une API avec des identifiants de test publiés. Trouvé dans la liste de la Banque centrale du Kenya. Aucun tarif n'est publié."
+  }
 }

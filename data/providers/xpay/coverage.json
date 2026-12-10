@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["EGP"],
-    "note": "The documentation says XPay accepts companies registered in Egypt and Egyptian individuals with a national ID; a company registered abroad, or an individual who is not Egyptian, cannot apply. Payouts are in Egyptian pounds only.",
+    "note": {
+      "en": "The documentation says XPay accepts companies registered in Egypt and Egyptian individuals with a national ID; a company registered abroad, or an individual who is not Egyptian, cannot apply. Payouts are in Egyptian pounds only.",
+      "fr": "La documentation dit que XPay accepte les entreprises immatriculées en Égypte et les particuliers égyptiens munis d'une carte d'identité nationale ; une entreprise immatriculée à l'étranger, ou un particulier non égyptien, ne peut pas postuler. Les versements se font en livres égyptiennes uniquement."
+    },
     "source": "docs-onboarding"
   },
   {
@@ -16,7 +19,10 @@
       {"kind": "card", "brand": "meeza"}
     ],
     "currencies": ["EGP", "USD", "EUR", "GBP", "LYD", "CNY"],
-    "note": "The FAQ names Visa, Mastercard and Meeza cards and lists 15 currencies, of which SAR, AED, QAR, KWD, JOD, OMR, BHD, AUD and CAD are not in the reference list and are left out of the currency field; customers pay in their currency and the merchant is settled in Egyptian pounds at a variable rate based on the official bank rate. The documentation names Visa and Mastercard and does not name Meeza. The security page states that XPay is licensed and supervised by the Central Bank of Egypt; no licence number is published and the central bank register was not read, because its site rejected the automated request on 2026-12-09.",
+    "note": {
+      "en": "The FAQ names Visa, Mastercard and Meeza cards and lists 15 currencies, of which SAR, AED, QAR, KWD, JOD, OMR, BHD, AUD and CAD are not in the reference list and are left out of the currency field; customers pay in their currency and the merchant is settled in Egyptian pounds at a variable rate based on the official bank rate. The documentation names Visa and Mastercard and does not name Meeza. The security page states that XPay is licensed and supervised by the Central Bank of Egypt; no licence number is published and the central bank register was not read, because its site rejected the automated request on 2026-12-09.",
+      "fr": "La FAQ nomme les cartes Visa, Mastercard et Meeza et liste 15 devises, dont SAR, AED, QAR, KWD, JOD, OMR, BHD, AUD et CAD ne figurent pas dans la liste de référence et sont omises du champ des devises ; le client paie dans sa devise et le marchand est réglé en livres égyptiennes à un taux variable fondé sur le taux officiel des banques. La documentation nomme Visa et Mastercard et ne nomme pas Meeza. La page de sécurité déclare que XPay est agréée et supervisée par la Banque centrale d'Égypte ; aucun numéro d'agrément n'est publié et le registre de la banque centrale n'a pas été lu, car son site a rejeté la requête automatisée le 09/12/2026."
+    },
     "source": "site-faq"
   },
   {
@@ -27,7 +33,10 @@
       {"kind": "cash"}
     ],
     "currencies": ["EGP"],
-    "note": "The FAQ names \"ValU (buy now, pay later)\" and \"Fawry (cash at thousands of outlets)\". The reference list files valU as a wallet, a match the page does not state. No page states a currency for these two methods; the local currency is assumed.",
+    "note": {
+      "en": "The FAQ names \"ValU (buy now, pay later)\" and \"Fawry (cash at thousands of outlets)\". The reference list files valU as a wallet, a match the page does not state. No page states a currency for these two methods; the local currency is assumed.",
+      "fr": "La FAQ nomme « ValU (achetez maintenant, payez plus tard) » et « Fawry (espèces dans des milliers de points) ». La liste de référence classe valU comme portefeuille, un rapprochement que la page n'énonce pas. Aucune page ne donne la devise de ces deux moyens ; la devise locale est supposée."
+    },
     "source": "site-faq"
   },
   {
@@ -37,7 +46,10 @@
       {"kind": "apple_pay"}
     ],
     "currencies": ["EGP"],
-    "note": "Apple Pay is turned on by support for registered companies only, not for individuals. No page states a currency for this method; the local currency is assumed.",
+    "note": {
+      "en": "Apple Pay is turned on by support for registered companies only, not for individuals. No page states a currency for this method; the local currency is assumed.",
+      "fr": "Apple Pay est activé par le support pour les entreprises enregistrées uniquement, pas pour les particuliers. Aucune page ne donne la devise de ce moyen ; la devise locale est supposée."
+    },
     "source": "docs-apple-pay"
   }
 ]

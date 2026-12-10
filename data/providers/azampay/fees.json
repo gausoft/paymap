@@ -4,8 +4,11 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 1,
-    "plan": "Customer pays operator fees",
-    "note": "The pricing page names no country, gives no grid by operator and does not say whether tax is included. It says the terms of service allow fees to vary by volume and method, and offers volume discounts from TZS 100 million a month.",
+    "plan": {"en": "Customer pays operator fees", "fr": "Le client paie les frais d'opérateur"},
+    "note": {
+      "en": "The pricing page names no country, gives no grid by operator and does not say whether tax is included. It says the terms of service allow fees to vary by volume and method, and offers volume discounts from TZS 100 million a month.",
+      "fr": "La page des tarifs ne nomme aucun pays, ne donne pas de grille par opérateur et ne dit pas si les taxes sont comprises. Elle dit que les conditions d'utilisation permettent des frais variables selon le volume et le moyen de paiement, et propose des remises de volume à partir de 100 millions de TZS par mois."
+    },
     "source": "pricing"
   },
   {
@@ -13,8 +16,11 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 3,
-    "plan": "Merchant absorbs fees",
-    "note": "The pricing page names no country, gives no grid by operator and does not say whether tax is included.",
+    "plan": {"en": "Merchant absorbs fees", "fr": "Le marchand absorbe les frais"},
+    "note": {
+      "en": "The pricing page names no country, gives no grid by operator and does not say whether tax is included.",
+      "fr": "La page des tarifs ne nomme aucun pays, ne donne pas de grille par opérateur et ne dit pas si les taxes sont comprises."
+    },
     "source": "pricing"
   },
   {
@@ -23,7 +29,10 @@
     "direction": "collection",
     "percent": 3.5,
     "vat_included": false,
-    "note": "The pricing page names no country and gives no grid by card type. It says \"plus VAT\" and does not give the VAT rate.",
+    "note": {
+      "en": "The pricing page names no country and gives no grid by card type. It says \"plus VAT\" and does not give the VAT rate.",
+      "fr": "La page des tarifs ne nomme aucun pays et ne donne pas de grille par type de carte. Elle dit « plus TVA » sans donner le taux de TVA."
+    },
     "source": "pricing"
   },
   {
@@ -31,7 +40,10 @@
     "method": {"kind": "wallet", "brand": "azampesa"},
     "direction": "payout",
     "fixed": {"amount": 0, "currency": "TZS"},
-    "note": "Free for a payout from AzamPesa to AzamPesa, within the AzamPay network.",
+    "note": {
+      "en": "Free for a payout from AzamPesa to AzamPesa, within the AzamPay network.",
+      "fr": "Gratuit pour un versement d'AzamPesa vers AzamPesa, au sein du réseau AzamPay."
+    },
     "source": "pricing"
   },
   {
@@ -39,7 +51,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "payout",
     "fixed": {"amount": 200, "currency": "TZS"},
-    "note": "The page says \"disbursement to other networks\", per transaction, without naming the networks or saying whether banks are included.",
+    "note": {
+      "en": "The page says \"disbursement to other networks\", per transaction, without naming the networks or saying whether banks are included.",
+      "fr": "La page dit « versement vers d'autres réseaux », par transaction, sans nommer les réseaux ni dire si les banques sont comprises."
+    },
     "source": "pricing"
   },
   {
@@ -47,8 +62,11 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 3,
-    "plan": "Merchant absorbs fees",
-    "note": "Rwanda price list, marked live. It has no row for the customer-pays-operator-fees model and does not say whether tax is included.",
+    "plan": {"en": "Merchant absorbs fees", "fr": "Le marchand absorbe les frais"},
+    "note": {
+      "en": "Rwanda price list, marked live. It has no row for the customer-pays-operator-fees model and does not say whether tax is included.",
+      "fr": "Grille de prix du Rwanda, indiquée comme disponible. Elle n'a pas de ligne pour le modèle où le client paie les frais d'opérateur et ne dit pas si les taxes sont comprises."
+    },
     "source": "site-rwanda"
   },
   {
@@ -56,7 +74,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "payout",
     "fixed": {"amount": 200, "currency": "RWF"},
-    "note": "The page says \"disbursement to other networks\", per transaction, marked live, without naming the networks.",
+    "note": {
+      "en": "The page says \"disbursement to other networks\", per transaction, marked live, without naming the networks.",
+      "fr": "La page dit « versement vers d'autres réseaux », par transaction, indiqué comme disponible, sans nommer les réseaux."
+    },
     "source": "site-rwanda"
   }
 ]

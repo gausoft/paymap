@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-sandbox",
-      "note": "The sandbox dashboard is available soon after sign-up, before the account is approved; a Peach Payments account is needed, none was created."
+      "note": {
+        "en": "The sandbox dashboard is available soon after sign-up, before the account is approved; a Peach Payments account is needed, none was created.",
+        "fr": "Le tableau de bord de test est disponible peu après l'inscription, avant l'approbation du compte ; un compte Peach Payments est nécessaire, aucun n'a été créé."
+      }
     },
     "official_sdks": {
       "value": ["iOS", "Android"],
       "source": "docs-index",
-      "note": "Mobile SDK V1, with release notes for both systems."
+      "note": {
+        "en": "Mobile SDK V1, with release notes for both systems.",
+        "fr": "SDK mobile V1, avec notes de version pour les deux systèmes."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-fees",
-      "note": "Rates are published for South Africa only; Kenya and Mauritius show custom volume-based rates."
+      "note": {
+        "en": "Rates are published for South Africa only; Kenya and Mauritius show custom volume-based rates.",
+        "fr": "Les tarifs sont publiés pour l'Afrique du Sud seulement ; le Kenya et Maurice affichent des tarifs sur mesure selon le volume."
+      }
     },
     "status_page": {"value": "https://status.peachpayments.com/", "source": "status-page"},
     "docs_url": "https://developer.peachpayments.com/"
@@ -23,20 +32,44 @@
     "signup": {"value": "online", "source": "site-get-started"},
     "documents": {
       "value": [
-        "Business details: legal entity name, registration number, VAT number and business model",
-        "Identity of every director: South African ID card, ID book or passport (a driver's licence is not accepted), with a face scan",
-        "Proof of beneficial ownership, with identity and address of each owner of 5% or more",
-        "Bank account details, with a bank statement or confirmation letter under three months old if the automatic check fails twice",
-        "Proof of business address, such as a utility bill or lease",
-        "A website with a refund policy, terms and conditions, a product list and contact information"
+        {
+          "en": "Business details: legal entity name, registration number, VAT number and business model",
+          "fr": "Détails de l'entreprise : raison sociale, numéro d'immatriculation, numéro de TVA et modèle d'affaires"
+        },
+        {
+          "en": "Identity of every director: South African ID card, ID book or passport (a driver's licence is not accepted), with a face scan",
+          "fr": "Identité de chaque administrateur : carte d'identité, livret d'identité ou passeport sud-africain (le permis de conduire est refusé), avec un scan du visage"
+        },
+        {
+          "en": "Proof of beneficial ownership, with identity and address of each owner of 5% or more",
+          "fr": "Preuve des bénéficiaires effectifs, avec identité et adresse de chaque détenteur de 5 % ou plus"
+        },
+        {
+          "en": "Bank account details, with a bank statement or confirmation letter under three months old if the automatic check fails twice",
+          "fr": "Coordonnées du compte bancaire, avec un relevé ou une lettre de confirmation de moins de trois mois si la vérification automatique échoue deux fois"
+        },
+        {
+          "en": "Proof of business address, such as a utility bill or lease",
+          "fr": "Justificatif de l'adresse de l'entreprise, comme une facture de services ou un bail"
+        },
+        {
+          "en": "A website with a refund policy, terms and conditions, a product list and contact information",
+          "fr": "Un site avec une politique de remboursement, des conditions générales, une liste de produits et des coordonnées"
+        }
       ],
       "source": "docs-onboarding",
-      "note": "This is the route for South African businesses with monthly revenue from 100,000 to 1 million rand, selling in rand through Shopify, Wix, WooCommerce, Magento, Ecwid or payment links. The documents for Kenya, Mauritius and mobile money payouts are not published."
+      "note": {
+        "en": "This is the route for South African businesses with monthly revenue from 100,000 to 1 million rand, selling in rand through Shopify, Wix, WooCommerce, Magento, Ecwid or payment links. The documents for Kenya, Mauritius and mobile money payouts are not published.",
+        "fr": "C'est le parcours des entreprises sud-africaines dont le chiffre d'affaires mensuel va de 100 000 à 1 million de rand, vendant en rand par Shopify, Wix, WooCommerce, Magento, Ecwid ou des liens de paiement. Les pièces pour le Kenya, Maurice et les versements mobile money ne sont pas publiées."
+      }
     },
     "days": {
       "value": {"min": 0, "max": 2},
       "source": "docs-onboarding",
-      "note": "The page says the risk check can take up to 48 hours."
+      "note": {
+        "en": "The page says the risk check can take up to 48 hours.",
+        "fr": "La page dit que le contrôle des risques peut prendre jusqu'à 48 heures."
+      }
     }
   },
   "operations": {
@@ -56,9 +89,18 @@
     },
     "payout_requirements": {
       "value": [
-        "Mobile money payouts are enabled by the support team on request; activating payouts in the dashboard enables real-time EFT only",
-        "A source of funds document, a bank statement or bank confirmation letter, sent before the first payout",
-        "Enough funds in the account for the destination country, which has its own separate balance"
+        {
+          "en": "Mobile money payouts are enabled by the support team on request; activating payouts in the dashboard enables real-time EFT only",
+          "fr": "Les versements mobile money sont activés par le support sur demande ; l'activation des versements dans le tableau de bord n'ouvre que l'EFT en temps réel"
+        },
+        {
+          "en": "A source of funds document, a bank statement or bank confirmation letter, sent before the first payout",
+          "fr": "Un justificatif d'origine des fonds, relevé bancaire ou lettre de confirmation de la banque, envoyé avant le premier versement"
+        },
+        {
+          "en": "Enough funds in the account for the destination country, which has its own separate balance",
+          "fr": "Des fonds suffisants sur le compte pour le pays de destination, qui a son propre solde distinct"
+        }
       ],
       "source": "docs-payouts"
     }

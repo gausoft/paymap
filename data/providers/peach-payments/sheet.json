@@ -6,5 +6,8 @@
   "families": ["aggregator", "orchestrator"],
   "website": "https://www.peachpayments.com",
   "headquarters": {"value": "ZA", "source": "site-fees"},
-  "summary": "Payment gateway and orchestration platform for online payments, with payouts to bank accounts and mobile money wallets."
+  "summary": {
+    "en": "Payment gateway and orchestration platform for online payments, with payouts to bank accounts and mobile money wallets.",
+    "fr": "Passerelle et plateforme d'orchestration de paiements en ligne, avec versements vers des comptes bancaires et des portefeuilles mobile money."
+  }
 }

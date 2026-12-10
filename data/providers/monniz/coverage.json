@@ -14,7 +14,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "Wave, Orange Money, MTN MoMo, Moov Money, Djamo and Visa or Mastercard cards, as listed on the pricing page. The terms list other networks (Free Money, T-Money, Flooz, Airtel Money) without a country.",
+    "note": {
+      "en": "Wave, Orange Money, MTN MoMo, Moov Money, Djamo and Visa or Mastercard cards, as listed on the pricing page. The terms list other networks (Free Money, T-Money, Flooz, Airtel Money) without a country.",
+      "fr": "Wave, Orange Money, MTN MoMo, Moov Money, Djamo et cartes Visa ou Mastercard, selon la page des tarifs. Les conditions citent d’autres réseaux (Free Money, T-Money, Flooz, Airtel Money) sans préciser de pays."
+    },
     "source": "pricing"
   },
   {
@@ -22,7 +25,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+    "note": {
+      "en": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+      "fr": "Cité parmi les pays où l’on peut ouvrir un compte. Réseaux et tarifs de ce pays non relevés."
+    },
     "source": "home"
   },
   {
@@ -30,7 +36,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+    "note": {
+      "en": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+      "fr": "Cité parmi les pays où l’on peut ouvrir un compte. Réseaux et tarifs de ce pays non relevés."
+    },
     "source": "home"
   },
   {
@@ -38,7 +47,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "The pricing page says mobile money payment is not yet open in this country.",
+    "note": {
+      "en": "The pricing page says mobile money payment is not yet open in this country.",
+      "fr": "La page des tarifs indique que le paiement par mobile money n’est pas encore ouvert dans ce pays."
+    },
     "source": "home"
   },
   {
@@ -46,7 +58,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+    "note": {
+      "en": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+      "fr": "Cité parmi les pays où l’on peut ouvrir un compte. Réseaux et tarifs de ce pays non relevés."
+    },
     "source": "home"
   },
   {
@@ -54,7 +69,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+    "note": {
+      "en": "Named among the countries where an account can be opened. Networks and rates for this country were not read.",
+      "fr": "Cité parmi les pays où l’on peut ouvrir un compte. Réseaux et tarifs de ce pays non relevés."
+    },
     "source": "home"
   },
   {
@@ -62,7 +80,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["XAF"],
-    "note": "Listed in the terms and on the pricing page, not on the home page. Networks and rates for this country were not read.",
+    "note": {
+      "en": "Listed in the terms and on the pricing page, not on the home page. Networks and rates for this country were not read.",
+      "fr": "Cité dans les conditions et sur la page des tarifs, pas sur l’accueil. Réseaux et tarifs de ce pays non relevés."
+    },
     "source": "terms"
   }
 ]

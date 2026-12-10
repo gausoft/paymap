@@ -11,7 +11,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["ZAR"],
-    "note": "Online payments: payment links, invoices, a payment page, an online store gateway and an API. Cards issued outside South Africa are accepted and paid in rand. Bank transfer (EFT) is offered for invoices. Diners Club cards are not accepted.",
+    "note": {
+      "en": "Online payments: payment links, invoices, a payment page, an online store gateway and an API. Cards issued outside South Africa are accepted and paid in rand. Bank transfer (EFT) is offered for invoices. Diners Club cards are not accepted.",
+      "fr": "Paiements en ligne : liens de paiement, factures, page de paiement, passerelle pour boutique en ligne et API. Les cartes émises hors d'Afrique du Sud sont acceptées et réglées en rand. Le virement bancaire (EFT) est proposé pour les factures. Les cartes Diners Club ne sont pas acceptées."
+    },
     "source": "site-online-payments"
   },
   {
@@ -23,7 +26,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["ZAR"],
-    "note": "Online store gateway: all Visa and Mastercard debit and credit cards, and local and international Amex cards, are accepted. SASSA and virtual cards are accepted; Diners Club, fleet, RCS and petrol cards are not. Payments are in rand only.",
+    "note": {
+      "en": "Online store gateway: all Visa and Mastercard debit and credit cards, and local and international Amex cards, are accepted. SASSA and virtual cards are accepted; Diners Club, fleet, RCS and petrol cards are not. Payments are in rand only.",
+      "fr": "Passerelle pour boutique en ligne : toutes les cartes de débit et de crédit Visa et Mastercard, et les cartes Amex locales et internationales, sont acceptées. Les cartes SASSA et les cartes virtuelles sont acceptées ; les cartes Diners Club, flotte, RCS et carburant ne le sont pas. Les paiements se font en rand seulement."
+    },
     "source": "help-gateway"
   },
   {
@@ -36,7 +42,10 @@
       {"kind": "wallet", "brand": "samsung-pay"}
     ],
     "currencies": ["ZAR"],
-    "note": "Card machines: tap, chip or swipe on debit and credit cards, with Amex and SASSA cards welcome. The page names no other card network; Samsung Pay is named on this page only. Yoco's 2025 withdrawal from the American Express clearing house is recorded under licences.",
+    "note": {
+      "en": "Card machines: tap, chip or swipe on debit and credit cards, with Amex and SASSA cards welcome. The page names no other card network; Samsung Pay is named on this page only. Yoco's 2025 withdrawal from the American Express clearing house is recorded under licences.",
+      "fr": "Terminaux : sans contact, puce ou bande magnétique sur les cartes de débit et de crédit, avec les cartes Amex et SASSA bienvenues. La page ne nomme aucun autre réseau de cartes ; Samsung Pay est nommé sur cette page seulement. Le retrait de Yoco de la chambre de compensation American Express en 2025 est consigné dans les agréments."
+    },
     "source": "site-card-machines"
   },
   {
@@ -47,7 +56,10 @@
       {"kind": "google_pay"}
     ],
     "currencies": ["ZAR"],
-    "note": "Through Apple Pay and Google Pay the help centre says Visa, Mastercard and Amex are supported; no special activation is described.",
+    "note": {
+      "en": "Through Apple Pay and Google Pay the help centre says Visa, Mastercard and Amex are supported; no special activation is described.",
+      "fr": "Via Apple Pay et Google Pay, le centre d'aide dit que Visa, Mastercard et Amex sont pris en charge ; aucune activation particulière n'est décrite."
+    },
     "source": "help-apple-google-pay"
   },
   {
@@ -57,7 +69,10 @@
       {"kind": "wallet", "brand": "payflex"}
     ],
     "currencies": ["ZAR"],
-    "note": "Buy now, pay later at the online checkout, in two, three or four interest-free instalments, for eligible merchants only; Yoco decides eligibility.",
+    "note": {
+      "en": "Buy now, pay later at the online checkout, in two, three or four interest-free instalments, for eligible merchants only; Yoco decides eligibility.",
+      "fr": "Achat maintenant, paiement plus tard sur la page de paiement en ligne, en deux, trois ou quatre échéances sans intérêt, pour les marchands éligibles seulement ; Yoco décide de l'éligibilité."
+    },
     "source": "help-payflex"
   },
   {
@@ -67,7 +82,10 @@
       {"kind": "wallet", "brand": "happy-pay"}
     ],
     "currencies": ["ZAR"],
-    "note": "Buy now, pay later at the online checkout, in two instalments, for eligible merchants only; Yoco decides eligibility.",
+    "note": {
+      "en": "Buy now, pay later at the online checkout, in two instalments, for eligible merchants only; Yoco decides eligibility.",
+      "fr": "Achat maintenant, paiement plus tard sur la page de paiement en ligne, en deux échéances, pour les marchands éligibles seulement ; Yoco décide de l'éligibilité."
+    },
     "source": "help-happy-pay"
   },
   {
@@ -75,7 +93,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["ZAR"],
-    "note": "Companies registered outside South Africa are not onboarded, and the services are intended for use in South Africa only.",
+    "note": {
+      "en": "Companies registered outside South Africa are not onboarded, and the services are intended for use in South Africa only.",
+      "fr": "Les sociétés immatriculées hors d'Afrique du Sud ne sont pas embarquées, et les services sont prévus pour l'Afrique du Sud seulement."
+    },
     "source": "legal-main-terms"
   }
 ]

@@ -6,7 +6,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -16,7 +19,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -26,7 +32,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -36,7 +45,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -46,7 +58,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["MGA"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -56,7 +71,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["BWP"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -66,7 +84,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["GNF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -76,7 +97,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   },
   {
@@ -86,7 +110,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+    "note": {
+      "en": "Listed on both the API overview and its FAQ. The overview also names DR Congo and the Central African Republic, and the FAQ names Liberia; those three are left out until the sources agree.",
+      "fr": "Cité à la fois sur la présentation de l’API et dans sa FAQ. La présentation nomme aussi la RD Congo et la Centrafrique, la FAQ le Liberia ; ces trois pays sont écartés tant que les sources ne concordent pas."
+    },
     "source": "overview"
   }
 ]

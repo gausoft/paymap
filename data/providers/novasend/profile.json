@@ -3,18 +3,27 @@
     "public_docs": {
       "value": true,
       "source": "docs-intro",
-      "note": "The API docs list operator codes for Cote d'Ivoire and Cameroon only."
+      "note": {
+        "en": "The API docs list operator codes for Cote d'Ivoire and Cameroon only.",
+        "fr": "La documentation de l’API ne donne de codes opérateurs que pour la Côte d’Ivoire et le Cameroun."
+      }
     },
     "sandbox": {
       "value": "self_serve",
       "source": "developers",
-      "note": "Free test account. API keys are reserved to portal administrators."
+      "note": {
+        "en": "Free test account. API keys are reserved to portal administrators.",
+        "fr": "Compte test gratuit. Les clés d’API sont réservées aux administrateurs du portail."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["Node.js", "Go", "React"],
       "source": "docs-sdk-node",
-      "note": "The docs mark the PHP SDK as not yet published."
+      "note": {
+        "en": "The docs mark the PHP SDK as not yet published.",
+        "fr": "La documentation indique que le SDK PHP n’est pas encore publié."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing-ci"},
     "docs_url": "https://docs.novasend.app/fr/docs/introduction"
@@ -23,25 +32,43 @@
     "signup": {
       "value": "online",
       "source": "developers",
-      "note": "Production access follows a review of the company file."
+      "note": {
+        "en": "Production access follows a review of the company file.",
+        "fr": "L’accès en production suit l’examen du dossier de l’entreprise."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["CI"],
       "source": "terms-ci",
-      "note": "Through the NovaSend Mobile app. Companies use the business offer."
+      "note": {
+        "en": "Through the NovaSend Mobile app. Companies use the business offer.",
+        "fr": "Via l’application NovaSend Mobile. Les entreprises passent par l’offre Business."
+      }
     },
     "documents": {
       "value": [
-        "Trade register extract (RCCM)",
-        "National identification number (Id. Nat.)",
-        "Tax identification number (NIF)",
-        "Articles of association",
-        "Identity document of the legal representative",
-        "Beneficial owners identification"
+        {"en": "Trade register extract (RCCM)", "fr": "Extrait du registre du commerce (RCCM)"},
+        {
+          "en": "National identification number (Id. Nat.)",
+          "fr": "Numéro d’identification nationale (Id. Nat.)"
+        },
+        {"en": "Tax identification number (NIF)", "fr": "Numéro d’identification fiscale (NIF)"},
+        {"en": "Articles of association", "fr": "Statuts"},
+        {
+          "en": "Identity document of the legal representative",
+          "fr": "Pièce d’identité du représentant légal"
+        },
+        {
+          "en": "Beneficial owners identification",
+          "fr": "Identification des bénéficiaires effectifs"
+        }
       ],
       "source": "terms-rdc",
-      "note": "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents."
+      "note": {
+        "en": "Listed by the DR Congo terms, and in close terms by the Cameroon ones, which add a description of the activity and proof of the origin of funds. The Cote d'Ivoire terms list no company documents.",
+        "fr": "Liste des conditions de la RD Congo, reprise en des termes proches par celles du Cameroun, qui ajoutent une description de l’activité et un justificatif de l’origine des fonds. Les conditions de Côte d’Ivoire ne listent aucun document d’entreprise."
+      }
     }
   },
   "capabilities": [

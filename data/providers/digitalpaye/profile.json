@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-concepts",
-      "note": "The documentation says the sandbox is available at once, without verification; real money needs the business verification (KYB). Not tried."
+      "note": {
+        "en": "The documentation says the sandbox is available at once, without verification; real money needs the business verification (KYB). Not tried.",
+        "fr": "La documentation dit que le bac à sable est disponible immédiatement, sans vérification ; l'argent réel exige la vérification de l'entreprise (KYB). Non essayé."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA256 of the raw body, with a timestamped version (version 2) and an older signature kept for compatibility."
+      "note": {
+        "en": "HMAC-SHA256 of the raw body, with a timestamped version (version 2) and an older signature kept for compatibility.",
+        "fr": "HMAC-SHA256 du corps brut, avec une version horodatée (version 2) et une ancienne signature conservée pour la compatibilité."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "PHP", "Flutter", "JavaScript", "React", "Android"],
       "source": "github-org",
-      "note": "Libraries in the GitHub organisation linked from the site, last pushed on 2026-07-08. The documentation pages of the Node.js, PHP and Flutter libraries say that the generic operator code and the country, introduced by the December 2026 changelog, must be sent, and tell the reader to check that the installed version sends them. The documentation describes the Node.js, PHP, Flutter and React / JavaScript libraries; the Android one appears only on GitHub. A Swift repository also exists with the description of the Android one; it is not listed."
+      "note": {
+        "en": "Libraries in the GitHub organisation linked from the site, last pushed on 2026-07-08. The documentation pages of the Node.js, PHP and Flutter libraries say that the generic operator code and the country, introduced by the December 2026 changelog, must be sent, and tell the reader to check that the installed version sends them. The documentation describes the Node.js, PHP, Flutter and React / JavaScript libraries; the Android one appears only on GitHub. A Swift repository also exists with the description of the Android one; it is not listed.",
+        "fr": "Bibliothèques de l'organisation GitHub liée depuis le site, dernier envoi le 08/07/2026. Les pages de documentation des bibliothèques Node.js, PHP et Flutter disent que le code opérateur générique et le pays, introduits par le journal des changements de décembre 2026, doivent être envoyés, et invitent à vérifier que la version installée les envoie. La documentation décrit les bibliothèques Node.js, PHP, Flutter et React / JavaScript ; celle d'Android ne figure que sur GitHub. Un dépôt Swift existe aussi avec la description de celui d'Android ; il n'est donc pas listé."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://digitalpaye.gitbook.io/docs"
@@ -23,23 +32,35 @@
     "signup": {
       "value": "online",
       "source": "signup",
-      "note": "The page offers account creation online, starting with an e-mail address; not submitted. The documentation says that real money needs the business verification (KYB)."
+      "note": {
+        "en": "The page offers account creation online, starting with an e-mail address; not submitted. The documentation says that real money needs the business verification (KYB).",
+        "fr": "La page propose la création d'un compte en ligne, à commencer par une adresse e-mail ; non soumise. La documentation dit que l'argent réel exige la vérification de l'entreprise (KYB)."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-concepts",
-      "note": "Successful collections credit a balance per currency; withdrawals to an account of the merchant are made from the dashboard. No delay is stated."
+      "note": {
+        "en": "Successful collections credit a balance per currency; withdrawals to an account of the merchant are made from the dashboard. No delay is stated.",
+        "fr": "Les encaissements réussis créditent un solde par devise ; les retraits vers un compte du marchand se font depuis le tableau de bord. Aucun délai n'est indiqué."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "PrestaShop", "WordPress Donate", "PrestaShop Donate"],
       "source": "github-org",
-      "note": "Repositories of the organisation, last pushed on 2026-07-08; the documentation describes the WooCommerce plugin and the WordPress donation plugin. The PrestaShop Donate repository is described as a module to accept donations."
+      "note": {
+        "en": "Repositories of the organisation, last pushed on 2026-07-08; the documentation describes the WooCommerce plugin and the WordPress donation plugin. The PrestaShop Donate repository is described as a module to accept donations.",
+        "fr": "Dépôts de l'organisation, dernier envoi le 08/07/2026 ; la documentation décrit l'extension WooCommerce et l'extension WordPress de dons. Le dépôt PrestaShop Donate est décrit comme un module pour accepter des dons."
+      }
     },
     "payout_requirements": {
       "value": [
-        "A balance that covers the amount and the fees, which are debited when the payout is requested"
+        {
+          "en": "A balance that covers the amount and the fees, which are debited when the payout is requested",
+          "fr": "Un solde qui couvre le montant et les frais, débités au moment de la demande de versement"
+        }
       ],
       "source": "docs-payouts"
     }

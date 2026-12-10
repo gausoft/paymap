@@ -6,7 +6,10 @@
     "max": 72,
     "unit": "hours",
     "source": "help-payout",
-    "note": "The sales of a day are grouped and sent to the Axa Zara Wallet within 72 hours, counting from the date of the sale."
+    "note": {
+      "en": "The sales of a day are grouped and sent to the Axa Zara Wallet within 72 hours, counting from the date of the sale.",
+      "fr": "Les ventes d’une journée sont regroupées et envoyées au portefeuille Axa Zara sous 72 heures, à compter de la date de la vente."
+    }
   },
   {
     "destination": "mobile_money",
@@ -15,7 +18,10 @@
     "max": 72,
     "unit": "hours",
     "source": "help-payout",
-    "note": "Withdrawal to mobile money on request, usually approved within a few hours and at most 72 hours. Minimum withdrawal 1 USD. Needs identity verification."
+    "note": {
+      "en": "Withdrawal to mobile money on request, usually approved within a few hours and at most 72 hours. Minimum withdrawal 1 USD. Needs identity verification.",
+      "fr": "Retrait vers le mobile money sur demande, généralement approuvé en quelques heures et au plus en 72 heures. Retrait minimum : 1 USD. La vérification d’identité est nécessaire."
+    }
   },
   {
     "conditional": true,
@@ -24,6 +30,9 @@
     "max": 7,
     "unit": "business_days",
     "source": "faq",
-    "note": "The FAQ says payments typically arrive within 2 to 7 business days, depending on location and payment method. This contradicts the 72 hours stated on the pricing page, in the terms and in the help centre."
+    "note": {
+      "en": "The FAQ says payments typically arrive within 2 to 7 business days, depending on location and payment method. This contradicts the 72 hours stated on the pricing page, in the terms and in the help centre.",
+      "fr": "La FAQ indique que les paiements arrivent généralement sous 2 à 7 jours ouvrés, selon le lieu et le moyen de paiement. Cela contredit les 72 heures indiquées sur la page de tarifs, dans les conditions et dans le centre d’aide."
+    }
   }
 ]

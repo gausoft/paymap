@@ -16,18 +16,26 @@
       "source": "docs-woocommerce"
     },
     "payout_requirements": {
-      "value": ["Server IP address allowlisted before calling the payouts API"],
+      "value": [
+        {
+          "en": "Server IP address allowlisted before calling the payouts API",
+          "fr": "Adresse IP du serveur à faire autoriser avant d’appeler l’API d’envoi"
+        }
+      ],
       "source": "docs-payouts"
     },
     "prohibited_activities": {
       "value": [
-        "Sports betting",
-        "Gambling, casinos and lotteries",
-        "Sale or resale of VPN services",
-        "Sale or resale of IPTV services"
+        {"en": "Sports betting", "fr": "Paris sportifs"},
+        {"en": "Gambling, casinos and lotteries", "fr": "Jeux d’argent, casinos et loteries"},
+        {"en": "Sale or resale of VPN services", "fr": "Vente ou revente de services VPN"},
+        {"en": "Sale or resale of IPTV services", "fr": "Vente ou revente de services IPTV"}
       ],
       "source": "terms",
-      "note": "Applies to every payment method, even where the activity is legal in the country."
+      "note": {
+        "en": "Applies to every payment method, even where the activity is legal in the country.",
+        "fr": "S’applique à tous les moyens de paiement, même là où l’activité est autorisée dans le pays."
+      }
     }
   }
 }

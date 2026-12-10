@@ -7,7 +7,10 @@
     "percent": 1.2,
     "cap": {"amount": 1500, "currency": "NGN"},
     "source": "site-pricing",
-    "note": "Payment link, local transaction: 1.2% per transaction, no setup cost, capped at 1,500 NGN. It does not say whether tax is included."
+    "note": {
+      "en": "Payment link, local transaction: 1.2% per transaction, no setup cost, capped at 1,500 NGN. It does not say whether tax is included.",
+      "fr": "Lien de paiement, transaction locale : 1,2 % par transaction, sans frais d'installation, plafonné à 1 500 NGN. La page ne dit pas si les taxes sont comprises."
+    }
   },
   {
     "country": "NG",
@@ -16,7 +19,10 @@
     "percent": 1.2,
     "cap": {"amount": 1500, "currency": "NGN"},
     "source": "site-pricing",
-    "note": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer."
+    "note": {
+      "en": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer.",
+      "fr": "La page des tarifs donne un seul taux local pour Mastercard, Visa, USSD et virement bancaire."
+    }
   },
   {
     "country": "NG",
@@ -25,7 +31,10 @@
     "percent": 1.2,
     "cap": {"amount": 1500, "currency": "NGN"},
     "source": "site-pricing",
-    "note": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer."
+    "note": {
+      "en": "The pricing page gives one local rate for Mastercard, Visa, USSD and bank transfer.",
+      "fr": "La page des tarifs donne un seul taux local pour Mastercard, Visa, USSD et virement bancaire."
+    }
   },
   {
     "country": "NG",
@@ -37,7 +46,10 @@
       "to": {"amount": 50, "currency": "USD"}
     },
     "source": "site-pricing",
-    "note": "Payment link, international transaction below 50 USD."
+    "note": {
+      "en": "Payment link, international transaction below 50 USD.",
+      "fr": "Lien de paiement, transaction internationale de moins de 50 USD."
+    }
   },
   {
     "country": "NG",
@@ -50,7 +62,10 @@
       "to": {"amount": 120, "currency": "USD"}
     },
     "source": "site-pricing",
-    "note": "Payment link, international transaction between 50 and 120 USD."
+    "note": {
+      "en": "Payment link, international transaction between 50 and 120 USD.",
+      "fr": "Lien de paiement, transaction internationale entre 50 et 120 USD."
+    }
   },
   {
     "country": "NG",
@@ -62,7 +77,10 @@
       "from": {"amount": 120, "currency": "USD"}
     },
     "source": "site-pricing",
-    "note": "Payment link, international transaction over 120 USD."
+    "note": {
+      "en": "Payment link, international transaction over 120 USD.",
+      "fr": "Lien de paiement, transaction internationale de plus de 120 USD."
+    }
   },
   {
     "country": "NG",
@@ -72,7 +90,10 @@
     "percent": 1.2,
     "fixed": {"amount": 50, "currency": "NGN"},
     "source": "site-terms",
-    "note": "The general terms (article 1.2) give 1.2% plus 50 NGN as merchant fee and mention no cap, which differs from the pricing page. Rates for travel and entertainment merchants are agreed separately."
+    "note": {
+      "en": "The general terms (article 1.2) give 1.2% plus 50 NGN as merchant fee and mention no cap, which differs from the pricing page. Rates for travel and entertainment merchants are agreed separately.",
+      "fr": "Les conditions générales (article 1.2) donnent 1,2 % plus 50 NGN de frais marchand et ne mentionnent aucun plafond, ce qui diffère de la page des tarifs. Les taux des marchands du voyage et du divertissement sont convenus séparément."
+    }
   },
   {
     "country": "NG",
@@ -81,7 +102,10 @@
     "card_origin": "international",
     "percent": 3.7,
     "source": "site-terms",
-    "note": "The general terms (article 1.2) give a flat 3.7% for international cards, which differs from the tiers of the pricing page."
+    "note": {
+      "en": "The general terms (article 1.2) give a flat 3.7% for international cards, which differs from the tiers of the pricing page.",
+      "fr": "Les conditions générales (article 1.2) donnent 3,7 % forfaitaires pour les cartes internationales, ce qui diffère des paliers de la page des tarifs."
+    }
   },
   {
     "country": "NG",
@@ -90,7 +114,10 @@
     "percent": 0.25,
     "cap": {"amount": 1000, "currency": "NGN"},
     "source": "site-pricing",
-    "note": "Virtual account: 0.25% per transaction, no setup cost, capped at 1,000 NGN per transaction."
+    "note": {
+      "en": "Virtual account: 0.25% per transaction, no setup cost, capped at 1,000 NGN per transaction.",
+      "fr": "Compte virtuel : 0,25 % par transaction, sans frais d'installation, plafonné à 1 000 NGN par transaction."
+    }
   },
   {
     "country": "NG",
@@ -99,6 +126,9 @@
     "fixed": {"amount": 8, "currency": "NGN"},
     "starting_rate": true,
     "source": "site-pricing",
-    "note": "Transfer service: \"From ₦8 - ₦40\" to any financial institution in Nigeria, no setup cost. The page does not say what sets the amount between 8 and 40 NGN."
+    "note": {
+      "en": "Transfer service: \"From ₦8 - ₦40\" to any financial institution in Nigeria, no setup cost. The page does not say what sets the amount between 8 and 40 NGN.",
+      "fr": "Service de virement : « From ₦8 - ₦40 » vers toute institution financière du Nigeria, sans frais d'installation. La page ne dit pas ce qui fixe le montant entre 8 et 40 NGN."
+    }
   }
 ]

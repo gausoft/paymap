@@ -5,5 +5,8 @@
   "verified_at": "2026-12-08",
   "families": ["aggregator"],
   "website": "https://bictorys.com",
-  "summary": "Payment aggregator, listed as a payment institution in Senegal. One integration collects by mobile money and card and pays out to mobile money, into a Bictorys balance. Sign-up offers six countries; the March 2026 test guide shows Senegal and Côte d'Ivoire working."
+  "summary": {
+    "en": "Payment aggregator, listed as a payment institution in Senegal. One integration collects by mobile money and card and pays out to mobile money, into a Bictorys balance. Sign-up offers six countries; the March 2026 test guide shows Senegal and Côte d'Ivoire working.",
+    "fr": "Agrégateur de paiement, inscrit comme établissement de paiement au Sénégal. Une seule intégration encaisse par mobile money et par carte et verse vers du mobile money, dans un solde chez Bictorys. L'inscription propose six pays ; le guide de test de mars 2026 montre le Sénégal et la Côte d'Ivoire en fonctionnement."
+  }
 }

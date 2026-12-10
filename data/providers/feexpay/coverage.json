@@ -11,7 +11,10 @@
       {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
-    "note": "Five networks for collection and payout, on the pricing page and in the documentation.",
+    "note": {
+      "en": "Five networks for collection and payout, on the pricing page and in the documentation.",
+      "fr": "Cinq réseaux pour l’encaissement et l’envoi, sur la page des tarifs et dans la documentation."
+    },
     "source": "pricing"
   },
   {
@@ -25,7 +28,10 @@
       {"kind": "wallet", "brand": "coris-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Collection networks as listed on the pricing page; Celtiis payout appears only in the documentation, and a B-MO network is listed without a matching brand.",
+    "note": {
+      "en": "Collection networks as listed on the pricing page; Celtiis payout appears only in the documentation, and a B-MO network is listed without a matching brand.",
+      "fr": "Réseaux d’encaissement selon la page des tarifs ; l’envoi vers Celtiis n’apparaît que dans la documentation, et un réseau B-MO est cité sans marque correspondante."
+    },
     "source": "pricing"
   },
   {
@@ -34,7 +40,10 @@
     "payout": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "Togocom and Moov Togo, as listed on the pricing page and in the documentation.",
+    "note": {
+      "en": "Togocom and Moov Togo, as listed on the pricing page and in the documentation.",
+      "fr": "Togocom et Moov Togo, selon la page des tarifs et la documentation."
+    },
     "source": "pricing"
   },
   {
@@ -46,7 +55,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "Orange, Wave and Free Money, as listed on the pricing page and in the documentation.",
+    "note": {
+      "en": "Orange, Wave and Free Money, as listed on the pricing page and in the documentation.",
+      "fr": "Orange, Wave et Free Money, selon la page des tarifs et la documentation."
+    },
     "source": "pricing"
   },
   {
@@ -57,7 +69,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["XAF"],
-    "note": "MTN, as listed on the pricing page and in the documentation. The sandbox mentions the XAF currency for this country.",
+    "note": {
+      "en": "MTN, as listed on the pricing page and in the documentation. The sandbox mentions the XAF currency for this country.",
+      "fr": "MTN, selon la page des tarifs et la documentation. Le bac à sable mentionne la devise XAF pour ce pays."
+    },
     "source": "pricing"
   },
   {
@@ -69,7 +84,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The pricing page lists Orange, Wave and Moby Cash; the documentation lists Moov, Orange and Wave.",
+    "note": {
+      "en": "The pricing page lists Orange, Wave and Moby Cash; the documentation lists Moov, Orange and Wave.",
+      "fr": "La page des tarifs cite Orange, Wave et Moby Cash ; la documentation cite Moov, Orange et Wave."
+    },
     "source": "pricing"
   },
   {
@@ -80,7 +98,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Documentation only: bank transfer collection and payout in naira. The home page, the pricing page and the footer do not list this country.",
+    "note": {
+      "en": "Documentation only: bank transfer collection and payout in naira. The home page, the pricing page and the footer do not list this country.",
+      "fr": "Documentation seulement : encaissement et envoi par virement bancaire en nairas. L’accueil, la page des tarifs et le pied de page ne citent pas ce pays."
+    },
     "source": "docs"
   }
 ]

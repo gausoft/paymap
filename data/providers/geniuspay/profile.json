@@ -5,7 +5,10 @@
     "official_sdks": {
       "value": ["Laravel", "React", "Flutter", "Django", "Spring Boot"],
       "source": "docs-sdk",
-      "note": "As listed by GeniusPay. Nothing found for Spring Boot on Maven Central on 2026-12-05; its page says to install it locally."
+      "note": {
+        "en": "As listed by GeniusPay. Nothing found for Spring Boot on Maven Central on 2026-12-05; its page says to install it locally.",
+        "fr": "Liste donnée par GeniusPay. Rien trouvé pour Spring Boot sur Maven Central au 05/12/2026 ; sa page demande de l’installer en local."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "status_page": {"value": "https://geniuspay.ci/status", "source": "status"},
@@ -15,19 +18,28 @@
     "signup": {
       "value": "on_request",
       "source": "signup",
-      "note": "Application form, with supervised access to production. The documentation describes account creation as free with immediate activation."
+      "note": {
+        "en": "Application form, with supervised access to production. The documentation describes account creation as free with immediate activation.",
+        "fr": "Formulaire de candidature, avec un accès à la production supervisé. La documentation présente la création de compte comme gratuite, avec activation immédiate."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "source": "terms",
-      "note": "Adults running a lawful commercial activity."
+      "note": {
+        "en": "Adults running a lawful commercial activity.",
+        "fr": "Personnes majeures exerçant une activité commerciale licite."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-api",
-      "note": "Withdrawals are made on request. The pages read do not say who holds the money."
+      "note": {
+        "en": "Withdrawals are made on request. The pages read do not say who holds the money.",
+        "fr": "Les retraits se font sur demande. Les pages lues ne disent pas qui garde l’argent."
+      }
     },
     "transaction_limits": {
       "value": [
@@ -40,7 +52,7 @@
     "recurring_payments": {
       "value": true,
       "source": "docs-subscriptions",
-      "note": "Cards only, through Stripe."
+      "note": {"en": "Cards only, through Stripe.", "fr": "Par carte uniquement, via Stripe."}
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
@@ -48,12 +60,18 @@
     },
     "prohibited_activities": {
       "value": [
-        "Activities that are illegal, fraudulent or contrary to public order",
-        "Unauthorised gambling",
-        "Counterfeit or stolen goods",
-        "Pornography, weapons or drugs",
-        "Money laundering or terrorist financing",
-        "Ponzi schemes and similar fraud"
+        {
+          "en": "Activities that are illegal, fraudulent or contrary to public order",
+          "fr": "Activités illégales, frauduleuses ou contraires à l’ordre public"
+        },
+        {"en": "Unauthorised gambling", "fr": "Jeux d’argent non autorisés"},
+        {"en": "Counterfeit or stolen goods", "fr": "Produits contrefaits ou volés"},
+        {"en": "Pornography, weapons or drugs", "fr": "Pornographie, armes ou drogues"},
+        {
+          "en": "Money laundering or terrorist financing",
+          "fr": "Blanchiment d’argent ou financement du terrorisme"
+        },
+        {"en": "Ponzi schemes and similar fraud", "fr": "Pyramides de Ponzi et fraudes similaires"}
       ],
       "source": "terms"
     }

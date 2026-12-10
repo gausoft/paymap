@@ -93,7 +93,7 @@ function loadProviders(ctx: LoadContext): ProviderFile[] {
   const providers: ProviderFile[] = [];
 
   for (const entry of listProviderEntries(ctx)) {
-    const provider = entry.folder ? parseFolder(ctx, entry.path) : parseFile(ctx, entry.path, providerSchema);
+    const provider = entry.folder ? parseFolder(ctx, entry.path) : parseSingleFile(ctx, entry.path);
 
     if (provider !== undefined) {
       providers.push({ file: entry.path, provider });
@@ -101,6 +101,18 @@ function loadProviders(ctx: LoadContext): ProviderFile[] {
   }
 
   return providers;
+}
+
+/** A sheet written as one file is a draft: a verified sheet is a folder, where each text is checked in every language. */
+function parseSingleFile(ctx: LoadContext, file: string): Provider | undefined {
+  const provider = parseFile(ctx, file, providerSchema);
+
+  if (provider?.status === 'verified') {
+    ctx.issues.push({ file, path: 'status', message: 'A verified sheet must be a folder (data/providers/<slug>/): its texts are checked in each language there' });
+    return undefined;
+  }
+
+  return provider;
 }
 
 function parseFolder(ctx: LoadContext, dir: string): Provider | undefined {

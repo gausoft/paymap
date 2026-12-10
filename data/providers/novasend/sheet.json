@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://novasend.app",
   "headquarters": {"value": "CI", "source": "legal-ci"},
-  "summary": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume."
+  "summary": {
+    "en": "Mobile money and card payments in Cote d'Ivoire, Cameroon and DR Congo: collection, bulk and API payouts, hosted checkout, sandbox, signed webhooks, SDKs and e-commerce plugins. Rates fall with monthly volume.",
+    "fr": "Paiements mobile money et carte en Côte d’Ivoire, au Cameroun et en RD Congo : encaissement, paiements de masse et par API, page de paiement hébergée, mode test, webhooks signés, SDK et extensions e-commerce. Les taux baissent avec le volume mensuel."
+  }
 }

@@ -6,9 +6,15 @@
   "families": ["aggregator"],
   "website": "https://payplus.africa",
   "headquarters": {"value": "BJ", "source": "site-home"},
-  "summary": "Payment gateway based in Benin. Collects mobile money and card payments through an API.",
+  "summary": {
+    "en": "Payment gateway based in Benin. Collects mobile money and card payments through an API.",
+    "fr": "Passerelle de paiement basée au Bénin. Encaisse le mobile money et les cartes par API."
+  },
   "notice": {
-    "value": "On 9 December 2026, PayPlus sign-up, test and payment addresses refused connections, in a test from one network.",
+    "value": {
+      "en": "On 9 December 2026, PayPlus sign-up, test and payment addresses refused connections, in a test from one network.",
+      "fr": "Le 9 décembre 2026, les adresses d'inscription, de test et de paiement de PayPlus refusaient la connexion, lors d'un essai depuis un seul réseau."
+    },
     "source": "portal-check"
   }
 }

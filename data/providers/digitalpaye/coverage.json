@@ -13,7 +13,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here. The documentation adds payouts by bank transfer in Côte d'Ivoire, which the pricing page does not list.",
+    "note": {
+      "en": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here. The documentation adds payouts by bank transfer in Côte d'Ivoire, which the pricing page does not list.",
+      "fr": "La page indique la devise XOF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici. La documentation ajoute des versements par virement bancaire en Côte d'Ivoire, que la page des tarifs ne liste pas."
+    },
     "source": "pricing-ci"
   },
   {
@@ -28,7 +31,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "note": {
+      "en": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+      "fr": "La page indique la devise XOF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici."
+    },
     "source": "pricing-bj"
   },
   {
@@ -43,7 +49,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "note": {
+      "en": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+      "fr": "La page indique la devise XOF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici."
+    },
     "source": "pricing-bf"
   },
   {
@@ -56,7 +65,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XAF"],
-    "note": "The page states the currency XAF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "note": {
+      "en": "The page states the currency XAF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+      "fr": "La page indique la devise XAF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici."
+    },
     "source": "pricing-cg"
   },
   {
@@ -71,7 +83,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "note": {
+      "en": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+      "fr": "La page indique la devise XOF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici."
+    },
     "source": "pricing-sn"
   },
   {
@@ -85,7 +100,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+    "note": {
+      "en": "The page states the currency XOF for the country. It also lists a cryptocurrency (USDT) for collection and payout, which is not entered here.",
+      "fr": "La page indique la devise XOF pour le pays. Elle liste aussi une cryptomonnaie (USDT) à l'encaissement et au versement, non saisie ici."
+    },
     "source": "pricing-tg"
   }
 ]

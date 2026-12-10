@@ -12,7 +12,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["NGN"],
-    "note": "The page groups local cards, bank transfer, USSD, bank account and QR under one rate and names no card network; Visa, Mastercard and Verve come from the documentation, a match the page does not state. An Enterprise offer is priced on request.",
+    "note": {
+      "en": "The page groups local cards, bank transfer, USSD, bank account and QR under one rate and names no card network; Visa, Mastercard and Verve come from the documentation, a match the page does not state. An Enterprise offer is priced on request.",
+      "fr": "La page regroupe cartes locales, virement, USSD, compte bancaire et QR sous un seul taux et ne nomme aucun réseau de cartes ; Visa, Mastercard et Verve viennent de la documentation, un rapprochement que la page n'énonce pas. Une offre Enterprise est chiffrée sur demande."
+    },
     "source": "site-pricing"
   },
   {
@@ -24,7 +27,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["GHS"],
-    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom); no mobile money line is shown. The currency is the one the documentation lists for Ghana.",
+    "note": {
+      "en": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom); no mobile money line is shown. The currency is the one the documentation lists for Ghana.",
+      "fr": "La page des tarifs liste des noms de réseaux de mobile money qui n'opèrent pas dans ce pays (exemples : Vodacom) ; aucune ligne mobile money n'est affichée. La devise est celle que la documentation cite pour le Ghana."
+    },
     "source": "site-pricing"
   },
   {
@@ -38,7 +44,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["KES"],
-    "note": "The page also names Equitel and Telkom for mobile money; they have no brand in the reference list and are not shown. The currency is the one the documentation lists for Kenya.",
+    "note": {
+      "en": "The page also names Equitel and Telkom for mobile money; they have no brand in the reference list and are not shown. The currency is the one the documentation lists for Kenya.",
+      "fr": "La page nomme aussi Equitel et Telkom pour le mobile money ; ils n'ont pas de marque dans la liste de référence et ne sont pas affichés. La devise est celle que la documentation cite pour le Kenya."
+    },
     "source": "site-pricing"
   },
   {
@@ -55,7 +64,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["XOF"],
-    "note": "The page shows Wave among the mobile money networks. The currency is the one the documentation lists for Senegal.",
+    "note": {
+      "en": "The page shows Wave among the mobile money networks. The currency is the one the documentation lists for Senegal.",
+      "fr": "La page place Wave parmi les réseaux de mobile money. La devise est celle que la documentation cite pour le Sénégal."
+    },
     "source": "site-pricing"
   },
   {
@@ -68,7 +80,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "The page also names Mobi Casha and Yup for mobile money; they have no brand in the reference list and are not shown. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+    "note": {
+      "en": "The page also names Mobi Casha and Yup for mobile money; they have no brand in the reference list and are not shown. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+      "fr": "La page nomme aussi Mobi Casha et Yup pour le mobile money ; ils n'ont pas de marque dans la liste de référence et ne sont pas affichés. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée. Le tableau des règlements de la documentation n'a aucune ligne pour ce pays."
+    },
     "source": "site-pricing"
   },
   {
@@ -80,7 +95,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["TZS"],
-    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Zamtel and AirtelTigo); no mobile money line is shown. The currency is the one the documentation lists for Tanzania.",
+    "note": {
+      "en": "The pricing page lists mobile money network names that do not operate in this country (examples: Zamtel and AirtelTigo); no mobile money line is shown. The currency is the one the documentation lists for Tanzania.",
+      "fr": "La page des tarifs liste des noms de réseaux de mobile money qui n'opèrent pas dans ce pays (exemples : Zamtel et AirtelTigo) ; aucune ligne mobile money n'est affichée. La devise est celle que la documentation cite pour la Tanzanie."
+    },
     "source": "site-pricing"
   },
   {
@@ -92,7 +110,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["UGX"],
-    "note": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom and AirtelTigo); no mobile money line is shown. No page states a currency for this country; the local currency is assumed.",
+    "note": {
+      "en": "The pricing page lists mobile money network names that do not operate in this country (examples: Vodacom and AirtelTigo); no mobile money line is shown. No page states a currency for this country; the local currency is assumed.",
+      "fr": "La page des tarifs liste des noms de réseaux de mobile money qui n'opèrent pas dans ce pays (exemples : Vodacom et AirtelTigo) ; aucune ligne mobile money n'est affichée. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée."
+    },
     "source": "site-pricing"
   },
   {
@@ -108,7 +129,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "The page also names Yup for mobile money; it has no brand in the reference list and is not shown. No page states a currency for this country; the local currency is assumed. The country page for Côte d'Ivoire mentions only cards, while the pricing page publishes mobile money.",
+    "note": {
+      "en": "The page also names Yup for mobile money; it has no brand in the reference list and is not shown. No page states a currency for this country; the local currency is assumed. The country page for Côte d'Ivoire mentions only cards, while the pricing page publishes mobile money.",
+      "fr": "La page nomme aussi Yup pour le mobile money ; il n'a pas de marque dans la liste de référence et n'est pas affiché. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée. La page du pays pour la Côte d'Ivoire ne mentionne que les cartes, alors que la page des tarifs publie du mobile money."
+    },
     "source": "site-pricing"
   },
   {
@@ -121,7 +145,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["ZAR"],
-    "note": "The page groups local cards, EFT and QR under one rate and names no card network; Visa and Mastercard come from the documentation, a match the page does not state. The page names no mobile money for South Africa. An Enterprise offer is priced on request. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+    "note": {
+      "en": "The page groups local cards, EFT and QR under one rate and names no card network; Visa and Mastercard come from the documentation, a match the page does not state. The page names no mobile money for South Africa. An Enterprise offer is priced on request. No page states a currency for this country; the local currency is assumed. The settlement table of the documentation has no line for this country.",
+      "fr": "La page regroupe cartes locales, EFT et QR sous un seul taux et ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de la documentation, un rapprochement que la page n'énonce pas. La page ne nomme aucun mobile money pour l'Afrique du Sud. Une offre Enterprise est chiffrée sur demande. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée. Le tableau des règlements de la documentation n'a aucune ligne pour ce pays."
+    },
     "source": "site-pricing"
   }
 ]

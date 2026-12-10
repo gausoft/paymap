@@ -19,7 +19,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -34,7 +37,10 @@
       {"kind": "wallet", "brand": "djamo"}
     ],
     "currencies": ["XOF"],
-    "note": "Networks and payouts listed in the pricing table of the merchant dashboard.",
+    "note": {
+      "en": "Networks and payouts listed in the pricing table of the merchant dashboard.",
+      "fr": "Réseaux et reversements listés dans la grille tarifaire du tableau de bord marchand."
+    },
     "source": "dashboard"
   },
   {
@@ -57,7 +63,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -78,7 +87,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -100,7 +112,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -121,7 +136,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -142,7 +160,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -164,7 +185,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -175,7 +199,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -186,7 +213,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -208,7 +238,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -228,7 +261,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -250,7 +286,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -273,7 +312,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -294,7 +336,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -315,7 +360,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -337,7 +385,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -348,7 +399,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -359,7 +413,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -370,7 +427,10 @@
       {"kind": "mobile_money", "brand": "e-mola"}
     ],
     "currencies": ["MZN"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -381,7 +441,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -402,7 +465,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -412,7 +478,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["LSL"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -423,7 +492,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -433,7 +505,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -444,7 +519,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -455,7 +533,10 @@
       {"kind": "mobile_money", "brand": "telebirr"}
     ],
     "currencies": ["ETB"],
-    "note": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
     "source": "home"
   },
   {
@@ -466,7 +547,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["USD"],
-    "note": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
     "source": "docs-networks"
   },
   {
@@ -476,7 +560,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
     "source": "docs-networks"
   },
   {
@@ -486,7 +573,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["GNF"],
-    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
     "source": "docs-networks"
   },
   {
@@ -498,7 +588,10 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "note": "Listed in the network catalogue of the docs, not on the home page.",
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
     "source": "docs-networks"
   }
 ]

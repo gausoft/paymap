@@ -39,7 +39,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names Mixx by Yas by its former name, Free Money.",
+    "note": {
+      "en": "The page names Mixx by Yas by its former name, Free Money.",
+      "fr": "La page nomme Mixx by Yas par son ancien nom, Free Money."
+    },
     "source": "pricing-en"
   },
   {

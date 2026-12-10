@@ -4,13 +4,19 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-payment-modal",
-      "note": "The documentation asks to create a free sandbox account to get test keys; no account was created."
+      "note": {
+        "en": "The documentation asks to create a free sandbox account to get test keys; no account was created.",
+        "fr": "La documentation demande de créer un compte bac à sable gratuit pour obtenir des clés de test ; aucun compte n'a été créé."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhook-signature"},
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "The pricing page and the general terms give different local and international card rates."
+      "note": {
+        "en": "The pricing page and the general terms give different local and international card rates.",
+        "fr": "La page des tarifs et les conditions générales donnent des taux différents pour les cartes locales et internationales."
+      }
     },
     "docs_url": "https://docs.squadco.com/"
   },
@@ -18,11 +24,20 @@
     "signup": {"value": "online", "source": "site-home"},
     "documents": {
       "value": [
-        "Bank Verification Number and/or National Identification Number",
-        "Corporate Affairs Commission documents for a registered business"
+        {
+          "en": "Bank Verification Number and/or National Identification Number",
+          "fr": "Numéro de vérification bancaire (BVN) et/ou numéro d'identification nationale (NIN)"
+        },
+        {
+          "en": "Corporate Affairs Commission documents for a registered business",
+          "fr": "Documents de la Corporate Affairs Commission pour une entreprise immatriculée"
+        }
       ],
       "source": "site-home",
-      "note": "The about page says an account can be used without a registered business."
+      "note": {
+        "en": "The about page says an account can be used without a registered business.",
+        "fr": "La page « À propos » dit qu'on peut utiliser un compte sans entreprise immatriculée."
+      }
     }
   },
   "operations": {
@@ -30,7 +45,10 @@
     "recurring_payments": {
       "value": true,
       "source": "docs-initiate-payment",
-      "note": "A card can be tokenised with the is_recurring flag and charged again later."
+      "note": {
+        "en": "A card can be tokenised with the is_recurring flag and charged again later.",
+        "fr": "Une carte peut être tokenisée avec l'option is_recurring puis débitée de nouveau plus tard."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],

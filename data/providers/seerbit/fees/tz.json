@@ -1,0 +1,50 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

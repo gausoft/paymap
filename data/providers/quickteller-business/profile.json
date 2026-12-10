@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-intro",
-      "note": "A new account starts in test mode; live mode comes after the KYC review and approval by Interswitch."
+      "note": {
+        "en": "A new account starts in test mode; live mode comes after the KYC review and approval by Interswitch.",
+        "fr": "Un nouveau compte démarre en mode test ; le mode réel vient après l'examen KYC et l'approbation par Interswitch."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
@@ -18,18 +21,30 @@
     "signup": {
       "value": "online",
       "source": "docs-intro",
-      "note": "The sign-up page of the site is a JavaScript application that stays empty when read, so the form was not seen; the documentation describes it."
+      "note": {
+        "en": "The sign-up page of the site is a JavaScript application that stays empty when read, so the form was not seen; the documentation describes it.",
+        "fr": "La page d'inscription du site est une application JavaScript qui reste vide à la lecture, le formulaire n'a donc pas été vu ; la documentation le décrit."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "source": "docs-kyc",
       "countries": ["NG"],
-      "note": "An Individual Business account type exists, verified with a BVN. An individual business is settled up to 500k; the page gives no currency for that amount."
+      "note": {
+        "en": "An Individual Business account type exists, verified with a BVN. An individual business is settled up to 500k; the page gives no currency for that amount.",
+        "fr": "Un type de compte Individual Business existe, vérifié avec un BVN. Une entreprise individuelle est réglée jusqu'à 500k ; la page n'indique pas de devise pour ce montant."
+      }
     },
     "documents": {
       "value": [
-        "BVN and an identification document (individual business)",
-        "Business registration documents and Tax Identification Number (registered business)"
+        {
+          "en": "BVN and an identification document (individual business)",
+          "fr": "BVN et pièce d'identité (entreprise individuelle)"
+        },
+        {
+          "en": "Business registration documents and Tax Identification Number (registered business)",
+          "fr": "Documents d'immatriculation de l'entreprise et numéro d'identification fiscale (entreprise enregistrée)"
+        }
       ],
       "source": "docs-kyc"
     }

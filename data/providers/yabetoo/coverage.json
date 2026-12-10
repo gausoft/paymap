@@ -8,7 +8,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The FAQ says Yabetoo operates in Congo-Brazzaville with these two networks, and that the franc CFA (XAF) is the supported currency. The pricing page (https://yabetoo.com/tarifs) says cards are not accepted today, while the terms of use list cards and bank transfers among the services; no card or bank method is entered. The documentation says the disbursement API is open to partner accounts only. Another documentation page (https://docs.yabetoopay.com/fr/platforms/wordpress) lists MTN Mobile Money for Congo, Cameroon and Ivory Coast and Orange Money for Cameroon and Ivory Coast, while the FAQ, the pricing page and the getting started page name Congo only; only Congo is entered.",
+    "note": {
+      "en": "The FAQ says Yabetoo operates in Congo-Brazzaville with these two networks, and that the franc CFA (XAF) is the supported currency. The pricing page (https://yabetoo.com/tarifs) says cards are not accepted today, while the terms of use list cards and bank transfers among the services; no card or bank method is entered. The documentation says the disbursement API is open to partner accounts only. Another documentation page (https://docs.yabetoopay.com/fr/platforms/wordpress) lists MTN Mobile Money for Congo, Cameroon and Ivory Coast and Orange Money for Cameroon and Ivory Coast, while the FAQ, the pricing page and the getting started page name Congo only; only Congo is entered.",
+      "fr": "La FAQ dit que Yabetoo opère au Congo-Brazzaville avec ces deux réseaux, et que le franc CFA (XAF) est la devise prise en charge. La page des tarifs (https://yabetoo.com/tarifs) dit que les cartes ne sont pas acceptées aujourd'hui, alors que les conditions d'utilisation citent les cartes et les virements bancaires parmi les services ; aucun moyen carte ou bancaire n'est saisi. La documentation dit que l'API de décaissement est ouverte aux seuls comptes partenaires. Une autre page de la documentation (https://docs.yabetoopay.com/fr/platforms/wordpress) liste MTN Mobile Money pour le Congo, le Cameroun et la Côte d'Ivoire et Orange Money pour le Cameroun et la Côte d'Ivoire, alors que la FAQ, la page des tarifs et la page de démarrage nomment le Congo seul ; seul le Congo est saisi."
+    },
     "source": "docs-faq"
   }
 ]

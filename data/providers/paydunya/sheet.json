@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://paydunya.com",
   "headquarters": {"value": "SN", "source": "terms"},
-  "summary": "Senegal-based payment gateway for online collection and bulk disbursement in six UEMOA countries, by mobile money and, for merchants in Senegal, Cote d'Ivoire and Benin, by card. On 2026-12-01 its sign-up page stated that new registrations were temporarily closed."
+  "summary": {
+    "en": "Senegal-based payment gateway for online collection and bulk disbursement in six UEMOA countries, by mobile money and, for merchants in Senegal, Cote d'Ivoire and Benin, by card. On 2026-12-01 its sign-up page stated that new registrations were temporarily closed.",
+    "fr": "Passerelle de paiement basée au Sénégal, pour l’encaissement en ligne et les envois groupés dans six pays de l’UEMOA, par mobile money et, pour les marchands installés au Sénégal, en Côte d’Ivoire et au Bénin, par carte. Le 01/12/2026, sa page d’inscription indiquait que les nouvelles inscriptions étaient temporairement fermées."
+  }
 }

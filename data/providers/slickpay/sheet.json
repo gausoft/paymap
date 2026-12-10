@@ -10,5 +10,8 @@
     "source": "site-company",
     "note": "The page gives an address in Dely Ibrahim, Algiers."
   },
-  "summary": "Wallet and payment gateway in Algeria. Businesses collect CIB and Edahabia card payments through payment links, invoices, QR codes and an API, in Algerian dinars, with payout plans from 1.4% to 2%."
+  "summary": {
+    "en": "Wallet and payment gateway in Algeria. Businesses collect CIB and Edahabia card payments through payment links, invoices, QR codes and an API, in Algerian dinars, with payout plans from 1.4% to 2%.",
+    "fr": "Portefeuille et passerelle de paiement en Algérie. Les entreprises encaissent des paiements par cartes CIB et Edahabia via des liens de paiement, des factures, des codes QR et une API, en dinars algériens, avec des offres de versement de 1,4 % à 2 %."
+  }
 }

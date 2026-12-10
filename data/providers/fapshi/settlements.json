@@ -6,7 +6,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "MTN MoMo and Orange Money withdrawals are \"instantaneous\", any time, with no waiting period. The time collected money takes to reach the merchant's balance is not published: the terms say the payout schedule is shown on the merchant's dashboard and may be changed.",
+    "note": {
+      "en": "MTN MoMo and Orange Money withdrawals are \"instantaneous\", any time, with no waiting period. The time collected money takes to reach the merchant's balance is not published: the terms say the payout schedule is shown on the merchant's dashboard and may be changed.",
+      "fr": "Les retraits vers MTN MoMo et Orange Money sont « instantanés », à toute heure, sans délai d'attente. Le délai pour que l'argent encaissé arrive dans le solde du marchand n'est pas publié : les conditions disent que le calendrier de versement est affiché sur le tableau de bord du marchand et peut être modifié."
+    },
     "source": "site-faq"
   },
   {
@@ -16,7 +19,10 @@
     "min": 1,
     "max": 2,
     "unit": "business_days",
-    "note": "Bank payout requests are processed within 1 to 2 working days, depending on the bank and its location. The FAQ says \"a maximum of two working days\".",
+    "note": {
+      "en": "Bank payout requests are processed within 1 to 2 working days, depending on the bank and its location. The FAQ says \"a maximum of two working days\".",
+      "fr": "Les demandes de versement vers une banque sont traitées sous 1 à 2 jours ouvrés, selon la banque et sa localisation. La FAQ dit « un maximum de deux jours ouvrés »."
+    },
     "source": "site-wallet"
   }
 ]

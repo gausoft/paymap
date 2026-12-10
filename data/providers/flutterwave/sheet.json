@@ -5,5 +5,8 @@
   "verified_at": "2026-11-27",
   "families": ["aggregator"],
   "website": "https://flutterwave.com",
-  "summary": "Payment gateway with public pricing for 12 African countries, including Nigeria, Ghana, Kenya, South Africa, Cameroon, Cote d'Ivoire and Senegal. Accepts cards, bank transfers and mobile money, and sends transfers to bank and mobile money accounts."
+  "summary": {
+    "en": "Payment gateway with public pricing for 12 African countries, including Nigeria, Ghana, Kenya, South Africa, Cameroon, Cote d'Ivoire and Senegal. Accepts cards, bank transfers and mobile money, and sends transfers to bank and mobile money accounts.",
+    "fr": "Passerelle de paiement aux tarifs publics dans 12 pays africains, dont le Nigeria, le Ghana, le Kenya, l’Afrique du Sud, le Cameroun, la Côte d’Ivoire et le Sénégal. Accepte les cartes, les virements bancaires et le mobile money, et envoie des fonds vers des comptes bancaires et mobile money."
+  }
 }

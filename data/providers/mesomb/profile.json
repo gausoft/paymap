@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-activate",
-      "note": "Test mode is available as soon as the account is created and moves no real money; real payments need a go-live review by MeSomb. Not tried."
+      "note": {
+        "en": "Test mode is available as soon as the account is created and moves no real money; real payments need a go-live review by MeSomb. Not tried.",
+        "fr": "Le mode test est disponible dès la création du compte et ne déplace pas d'argent réel ; les paiements réels exigent une validation de mise en production par MeSomb. Non essayé."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "PHP", "Python", "Dart", "Java", "Kotlin"],
@@ -13,7 +16,10 @@
     "public_pricing": {
       "value": false,
       "source": "docs-fees",
-      "note": "The documentation says fees vary by country and operator and gives no rate. The pricing address of the site returned an error on 2026-12-08."
+      "note": {
+        "en": "The documentation says fees vary by country and operator and gives no rate. The pricing address of the site returned an error on 2026-12-08.",
+        "fr": "La documentation dit que les frais varient selon le pays et l'opérateur et ne donne aucun taux. L'adresse des tarifs du site renvoyait une erreur le 2026-12-08."
+      }
     },
     "docs_url": "https://docs.mesomb.com/"
   },
@@ -21,13 +27,25 @@
     "signup": {
       "value": "online",
       "source": "online-payments",
-      "note": "Free online sign-up, then a go-live request reviewed by MeSomb; the review time is not published."
+      "note": {
+        "en": "Free online sign-up, then a go-live request reviewed by MeSomb; the review time is not published.",
+        "fr": "Inscription gratuite en ligne, puis demande de mise en production examinée par MeSomb ; le délai d'examen n'est pas publié."
+      }
     },
     "documents": {
       "value": [
-        "Identity document (passport, driver's license or national ID card)",
-        "Commercial register extract or equivalent",
-        "Tax declaration of existence with the tax identification number"
+        {
+          "en": "Identity document (passport, driver's license or national ID card)",
+          "fr": "Pièce d'identité (passeport, permis de conduire ou carte nationale d'identité)"
+        },
+        {
+          "en": "Commercial register extract or equivalent",
+          "fr": "Extrait du registre du commerce ou équivalent"
+        },
+        {
+          "en": "Tax declaration of existence with the tax identification number",
+          "fr": "Déclaration fiscale d'existence avec le numéro d'identification fiscale"
+        }
       ],
       "source": "docs-verification-documents"
     }
@@ -36,17 +54,26 @@
     "merchant_balance": {
       "value": true,
       "source": "docs-how-it-works",
-      "note": "Collected money goes to the balance of the MeSomb application; the merchant then withdraws it, protected by a PIN. No processing time is published."
+      "note": {
+        "en": "Collected money goes to the balance of the MeSomb application; the merchant then withdraws it, protected by a PIN. No processing time is published.",
+        "fr": "L'argent encaissé arrive dans le solde de l'application MeSomb ; le marchand le retire ensuite, protégé par un code PIN. Aucun délai de traitement n'est publié."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "recurring-payments",
-      "note": "Scheduled payments to customers' mobile wallets, such as salaries or commissions."
+      "note": {
+        "en": "Scheduled payments to customers' mobile wallets, such as salaries or commissions.",
+        "fr": "Paiements programmés vers les portefeuilles mobiles des clients, par exemple des salaires ou des commissions."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "PrestaShop", "WHMCS", "Odoo", "GiveWP"],
       "source": "github-hachther",
-      "note": "Taken from the repository names of the publisher's GitHub organisation; their last updates range from 2020 to 2025."
+      "note": {
+        "en": "Taken from the repository names of the publisher's GitHub organisation; their last updates range from 2020 to 2025.",
+        "fr": "Tiré des noms de dépôts de l'organisation GitHub de l'éditeur ; leurs dernières mises à jour vont de 2020 à 2025."
+      }
     }
   },
   "capabilities": [

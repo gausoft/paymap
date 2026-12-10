@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "none",
       "source": "docs-operation-api",
-      "note": "A single production environment. The docs suggest a dedicated test store with small real amounts."
+      "note": {
+        "en": "A single production environment. The docs suggest a dedicated test store with small real amounts.",
+        "fr": "Un seul environnement, celui de production. La documentation conseille une boutique de test dédiée, avec de petits montants réels."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC-SHA256 of the raw body, hex, in the Jeko-Signature header."
+      "note": {
+        "en": "HMAC-SHA256 of the raw body, hex, in the Jeko-Signature header.",
+        "fr": "HMAC-SHA256 du corps brut, en hexadécimal, dans l’en-tête Jeko-Signature."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "docs_url": "https://developer.jeko.africa"
@@ -19,7 +25,10 @@
     "individuals_allowed": {
       "value": true,
       "source": "docs-compliance",
-      "note": "API access opens at the first level with no document, with a monthly collection cap of 200,000 XOF. Higher caps need an ID, then company documents."
+      "note": {
+        "en": "API access opens at the first level with no document, with a monthly collection cap of 200,000 XOF. Higher caps need an ID, then company documents.",
+        "fr": "L’accès à l’API s’ouvre dès le premier niveau, sans document, avec un plafond d’encaissement de 200 000 XOF par mois. Les plafonds supérieurs demandent une pièce d’identité, puis les documents de l’entreprise."
+      }
     }
   }
 }

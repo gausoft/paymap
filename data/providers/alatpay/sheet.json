@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://alatpay.ng",
   "headquarters": {"value": "NG", "source": "site-home"},
-  "summary": "Payment gateway for businesses in Nigeria. Collects cards, bank transfer, bank details, USSD, QR and static wallets through an API or a web plugin. Rates are published for Nigeria."
+  "summary": {
+    "en": "Payment gateway for businesses in Nigeria. Collects cards, bank transfer, bank details, USSD, QR and static wallets through an API or a web plugin. Rates are published for Nigeria.",
+    "fr": "Passerelle de paiement pour les entreprises au Nigeria. Encaisse les cartes, le virement bancaire, les coordonnées bancaires, l’USSD, le QR et les portefeuilles statiques par API ou par plugin web. Les tarifs sont publiés pour le Nigeria."
+  }
 }

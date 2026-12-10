@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://intasend.com",
   "headquarters": {"value": "KE", "source": "site-terms"},
-  "summary": "Payment gateway based in Kenya, with a REST API, SDKs and a sandbox. Mobile money is named for five countries. Only M-Pesa fees are published. No licence found in the Kenyan register."
+  "summary": {
+    "en": "Payment gateway based in Kenya, with a REST API, SDKs and a sandbox. Mobile money is named for five countries. Only M-Pesa fees are published. No licence found in the Kenyan register.",
+    "fr": "Passerelle de paiement basée au Kenya, avec une API REST, des SDK et un bac à sable. Le mobile money est nommé pour cinq pays. Seuls les tarifs M-Pesa sont publiés. Aucun agrément trouvé dans le registre kényan."
+  }
 }

@@ -6,5 +6,8 @@
   "verified_at": "2026-12-01",
   "families": ["operator_api"],
   "website": "https://yas.tg/mixx-by-yas/",
-  "summary": "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01."
+  "summary": {
+    "en": "Mobile money of the Yas operators in Togo, Senegal and Tanzania, run by a different company in each country. Businesses collect payments and pay out in bulk after contacting the operator. No public developer documentation was found on 2026-12-01.",
+    "fr": "Mobile money des opérateurs Yas au Togo, au Sénégal et en Tanzanie, géré par une société différente dans chaque pays. Les entreprises encaissent et paient en masse après avoir contacté l’opérateur. Aucune documentation développeur publique trouvée au 01/12/2026."
+  }
 }

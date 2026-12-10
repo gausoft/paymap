@@ -5,5 +5,8 @@
   "verified_at": "2026-12-09",
   "families": ["aggregator"],
   "website": "https://digitalpaye.com",
-  "summary": "Payment gateway that collects mobile money and card payments and sends payouts to mobile money wallets, with an API, official libraries and e-commerce plugins. Rates are published per country and method."
+  "summary": {
+    "en": "Payment gateway that collects mobile money and card payments and sends payouts to mobile money wallets, with an API, official libraries and e-commerce plugins. Rates are published per country and method.",
+    "fr": "Passerelle de paiement qui encaisse le mobile money et les cartes et envoie des versements vers des portefeuilles mobile money, avec une API, des bibliothèques officielles et des extensions e-commerce. Les tarifs sont publiés par pays et par moyen de paiement."
+  }
 }

@@ -10,7 +10,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
-    "note": "The pages name the networks Flooz and T-Money (the terms write TMoney); they are shown here under the brands Moov Money and Mixx by Yas of the reference list, a match the pages do not state. The home page says Togo is open to all accounts and that cards are activated on request; the terms still describe Visa as being integrated. No page names a currency; XOF is the currency of Togo. The home page also offers refunds and transfers to a mobile money account by API without naming countries or networks.",
+    "note": {
+      "en": "The pages name the networks Flooz and T-Money (the terms write TMoney); they are shown here under the brands Moov Money and Mixx by Yas of the reference list, a match the pages do not state. The home page says Togo is open to all accounts and that cards are activated on request; the terms still describe Visa as being integrated. No page names a currency; XOF is the currency of Togo. The home page also offers refunds and transfers to a mobile money account by API without naming countries or networks.",
+      "fr": "Les pages nomment les réseaux Flooz et T-Money (les conditions générales écrivent TMoney) ; ils sont affichés ici sous les marques Moov Money et Mixx by Yas de la liste de référence, un rapprochement que les pages n'énoncent pas. La page d'accueil dit que le Togo est ouvert à tous les comptes et que les cartes sont activées sur demande ; les conditions générales présentent encore Visa comme en cours d'intégration. Aucune page ne nomme de devise ; le XOF est la devise du Togo. La page d'accueil propose aussi des remboursements et des transferts vers un compte mobile money par API, sans nommer de pays ni de réseaux."
+    },
     "source": "site-home"
   }
 ]

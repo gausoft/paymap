@@ -26,7 +26,10 @@
     ],
     "currencies": ["XOF"],
     "source": "pricing",
-    "note": "The pricing page lists Wave for Cote d'Ivoire; the payment methods docs list MTN alone, for collections and for payouts (Depots), and Wave nowhere."
+    "note": {
+      "en": "The pricing page lists Wave for Cote d'Ivoire; the payment methods docs list MTN alone, for collections and for payouts (Depots), and Wave nowhere.",
+      "fr": "La page des tarifs liste Wave pour la Côte d’Ivoire ; la documentation des moyens de paiement ne liste que MTN, pour les encaissements comme pour les envois (Dépôts), et ne mentionne Wave nulle part."
+    }
   },
   {
     "country": "TG",

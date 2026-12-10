@@ -1,0 +1,249 @@
+[
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,00 % / 3,75 % / 3,50 % / 3,25 % / 3,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,00 % / 3,75 % / 3,50 % / 3,25 % / 3,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.00% / 3.75% / 3.50% / 3.25% / 3.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,00 % / 3,75 % / 3,50 % / 3,25 % / 3,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.75,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "card_origin": "local",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.75,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "card_origin": "local",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.75% / 3.70% / 3.65% / 3.60% / 3.50%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,75 % / 3,70 % / 3,65 % / 3,60 % / 3,50 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4.75,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "card_origin": "international",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4.75,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "card_origin": "international",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 4.75% / 4.70% / 4.65% / 4.60% / 4.50%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 4,75 % / 4,70 % / 4,65 % / 4,60 % / 4,50 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Rate by monthly volume (up to 10M, 10M to 25M, 25M to 50M, 50M to 100M, above 100M CDF): 3.00% / 2.75% / 2.50% / 2.25% / 2.00%. Each slice of volume is charged at its own tier rate.",
+      "fr": "Taux selon le volume mensuel (jusqu’à 10 M, 10 à 25 M, 25 à 50 M, 50 à 100 M, plus de 100 M CDF) : 3,00 % / 2,75 % / 2,50 % / 2,25 % / 2,00 %. Chaque tranche de volume est facturée au taux de son palier."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Goes down to 3% with monthly volume.",
+      "fr": "Dégressif jusqu’à 3 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Goes down to 2% with monthly volume.",
+      "fr": "Dégressif jusqu’à 2 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Goes down to 3% with monthly volume.",
+      "fr": "Dégressif jusqu’à 3 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Goes down to 2% with monthly volume.",
+      "fr": "Dégressif jusqu’à 2 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 4,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Goes down to 3% with monthly volume.",
+      "fr": "Dégressif jusqu’à 3 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 3,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Goes down to 2% with monthly volume.",
+      "fr": "Dégressif jusqu’à 2 % selon le volume mensuel."
+    }
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "NovaSend Mobile app", "fr": "Application NovaSend Mobile"},
+    "source": "pricing-rdc"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "plan": {"en": "Business", "fr": "Offre Business"},
+    "source": "pricing-rdc"
+  }
+]

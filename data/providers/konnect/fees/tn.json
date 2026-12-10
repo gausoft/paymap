@@ -1,0 +1,58 @@
+[
+  {
+    "country": "TN",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.3,
+    "note": {
+      "en": "The pricing page says no subscription and no setup fee, and calls the rates indicative, the contractual detail being in the terms of use. The terms of use say opening a payment account gives rise to a flat monthly fee; no amount is published.",
+      "fr": "La page des tarifs dit sans abonnement et sans frais d'installation, et appelle les tarifs indicatifs, le détail contractuel figurant dans les conditions d'utilisation. Les conditions d'utilisation disent que l'ouverture d'un compte de paiement donne lieu à une cotisation forfaitaire mensuelle ; aucun montant n'est publié."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "method": {"kind": "card", "brand": "e-dinar"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.3,
+    "note": {
+      "en": "La Poste e-dinar cards, listed apart from Visa and Mastercard cards issued in Tunisia.",
+      "fr": "Cartes e-dinar de La Poste, présentées à part des cartes Visa et Mastercard émises en Tunisie."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.9,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.9,
+    "source": "site-pricing"
+  },
+  {
+    "country": "TN",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "fixed": {"amount": 2, "currency": "TND"},
+    "note": {"en": "Charged per transfer received.", "fr": "Facturé par virement reçu."},
+    "source": "site-pricing"
+  }
+]

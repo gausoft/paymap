@@ -5,5 +5,8 @@
   "verified_at": "2026-12-09",
   "families": ["aggregator"],
   "website": "https://monime.io",
-  "summary": "Payment gateway for businesses in Sierra Leone. Collects mobile money, cards, bank payments and USSD codes through a hosted checkout and an API, and sends payouts to banks and mobile money."
+  "summary": {
+    "en": "Payment gateway for businesses in Sierra Leone. Collects mobile money, cards, bank payments and USSD codes through a hosted checkout and an API, and sends payouts to banks and mobile money.",
+    "fr": "Passerelle de paiement pour les entreprises en Sierra Leone. Encaisse le mobile money, les cartes, les paiements bancaires et les codes USSD par une page de paiement hébergée et une API, et effectue des versements vers des comptes bancaires et mobile money."
+  }
 }

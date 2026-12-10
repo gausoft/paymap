@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://moolre.com",
   "headquarters": {"value": "GH", "source": "site-about"},
-  "summary": "Payment platform based in Ghana. Collects mobile money and sends payouts to mobile money and bank accounts, one by one or in bulk, through an API, payment links and USSD. Rates are published on a pricing page."
+  "summary": {
+    "en": "Payment platform based in Ghana. Collects mobile money and sends payouts to mobile money and bank accounts, one by one or in bulk, through an API, payment links and USSD. Rates are published on a pricing page.",
+    "fr": "Plateforme de paiement basée au Ghana. Encaisse le mobile money et envoie des versements vers des comptes mobile money et bancaires, un par un ou en masse, par API, liens de paiement et USSD. Les tarifs sont publiés sur une page dédiée."
+  }
 }

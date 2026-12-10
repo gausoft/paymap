@@ -71,7 +71,10 @@
       {"kind": "apple_pay"}
     ],
     "currencies": ["XOF"],
-    "note": "Card networks are named on a help article (https://support.paystack.com/fr/articles/3384578, observed 2026-12-08) for businesses based in Cote d'Ivoire, not country by country; only Visa and Mastercard are listed here.",
+    "note": {
+      "en": "Card networks are named on a help article (https://support.paystack.com/fr/articles/3384578, observed 2026-12-08) for businesses based in Cote d'Ivoire, not country by country; only Visa and Mastercard are listed here.",
+      "fr": "Les réseaux de cartes sont nommés dans un article d’aide (https://support.paystack.com/fr/articles/3384578, relevé le 08/12/2026) pour les entreprises basées en Côte d’Ivoire, pas pays par pays ; seuls Visa et Mastercard sont retenus ici."
+    },
     "source": "fees"
   },
   {

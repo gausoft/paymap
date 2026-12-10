@@ -4,7 +4,10 @@
     "webhook_signature": {
       "value": "hmac",
       "source": "docs",
-      "note": "Every account is assigned a signing key; the signature header is described as present if configured."
+      "note": {
+        "en": "Every account is assigned a signing key; the signature header is described as present if configured.",
+        "fr": "Chaque compte reçoit une clé de signature ; l'en-tête de signature est décrit comme présent s'il est configuré."
+      }
     },
     "official_sdks": {
       "value": ["JavaScript", "Python", "PHP"],
@@ -13,7 +16,10 @@
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Rates by method are published. A separate offer exists for more than 500 million shillings in yearly sales, without a published rate."
+      "note": {
+        "en": "Rates by method are published. A separate offer exists for more than 500 million shillings in yearly sales, without a published rate.",
+        "fr": "Les tarifs par moyen de paiement sont publiés. Une offre distincte existe au-delà de 500 millions de shillings de ventes par an, sans taux publié."
+      }
     },
     "status_page": {"value": "https://snippe-status.instatus.com/", "source": "status-page"},
     "docs_url": "https://docs.snippe.sh"
@@ -22,18 +28,36 @@
     "signup": {"value": "online", "source": "site-home"},
     "documents": {
       "value": [
-        "National ID, driver's licence or passport",
-        "Tax identification number (TIN) and certificate",
-        "Business registration number and licence (registered business)",
-        "Registration certificate (non-profit organization)"
+        {
+          "en": "National ID, driver's licence or passport",
+          "fr": "Carte d'identité nationale, permis de conduire ou passeport"
+        },
+        {
+          "en": "Tax identification number (TIN) and certificate",
+          "fr": "Numéro d'identification fiscale (TIN) et certificat"
+        },
+        {
+          "en": "Business registration number and licence (registered business)",
+          "fr": "Numéro d'immatriculation et licence de l'entreprise (entreprise enregistrée)"
+        },
+        {
+          "en": "Registration certificate (non-profit organization)",
+          "fr": "Certificat d'enregistrement (organisation à but non lucratif)"
+        }
       ],
       "source": "site-kyc",
-      "note": "The documents depend on the business type: sole proprietor, registered business or non-profit organization. Identity is checked through an external verification provider, or by manual review of the documents."
+      "note": {
+        "en": "The documents depend on the business type: sole proprietor, registered business or non-profit organization. Identity is checked through an external verification provider, or by manual review of the documents.",
+        "fr": "Les documents dépendent du type d'activité : entrepreneur individuel, entreprise enregistrée ou organisation à but non lucratif. L'identité est vérifiée par un prestataire de vérification externe, ou par examen manuel des documents."
+      }
     },
     "days": {
       "value": {"min": 1, "max": 2},
       "source": "site-kyc",
-      "note": "The page says business document review usually takes 1 to 2 business days."
+      "note": {
+        "en": "The page says business document review usually takes 1 to 2 business days.",
+        "fr": "La page dit que l'examen des documents de l'entreprise prend en général 1 à 2 jours ouvrés."
+      }
     }
   },
   "operations": {
@@ -46,22 +70,33 @@
         }
       ],
       "source": "docs",
-      "note": "The documentation says the maximum varies by account type."
+      "note": {
+        "en": "The documentation says the maximum varies by account type.",
+        "fr": "La documentation dit que le maximum varie selon le type de compte."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "WHMCS"],
       "source": "docs"
     },
     "payout_requirements": {
-      "value": ["Enough balance in the Snippe account to cover the payout and its fee"],
+      "value": [
+        {
+          "en": "Enough balance in the Snippe account to cover the payout and its fee",
+          "fr": "Un solde suffisant sur le compte Snippe pour couvrir le versement et ses frais"
+        }
+      ],
       "source": "docs"
     },
     "prohibited_activities": {
       "value": [
-        "illegal activity",
-        "fraud",
-        "sale of prohibited goods",
-        "circumventing sanctions or transaction limits"
+        {"en": "illegal activity", "fr": "activité illégale"},
+        {"en": "fraud", "fr": "fraude"},
+        {"en": "sale of prohibited goods", "fr": "vente de biens interdits"},
+        {
+          "en": "circumventing sanctions or transaction limits",
+          "fr": "contournement des sanctions ou des plafonds de transaction"
+        }
       ],
       "source": "site-terms"
     }

@@ -5,7 +5,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Next working day as standard, to any Egyptian bank account. The pricing page adds that same-day and instant settlement are available.",
+    "note": {
+      "en": "Next working day as standard, to any Egyptian bank account. The pricing page adds that same-day and instant settlement are available.",
+      "fr": "Jour ouvré suivant en standard, vers tout compte bancaire égyptien. La page des tarifs ajoute que le règlement le jour même et instantané sont disponibles."
+    },
     "source": "site-pricing"
   },
   {
@@ -15,7 +18,10 @@
     "min": 0,
     "max": 2,
     "unit": "business_days",
-    "note": "The payment method pages say settlement can be instant, same-day, T+1 or T+2, on the schedule agreed for the account.",
+    "note": {
+      "en": "The payment method pages say settlement can be instant, same-day, T+1 or T+2, on the schedule agreed for the account.",
+      "fr": "Les pages des moyens de paiement disent que le règlement peut être instantané, le jour même, à J+1 ou J+2, selon le calendrier convenu pour le compte."
+    },
     "source": "site-cards"
   }
 ]

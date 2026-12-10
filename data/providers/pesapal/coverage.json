@@ -9,7 +9,10 @@
       {"kind": "google_pay"}
     ],
     "currencies": ["KES"],
-    "note": "The home page names M-Pesa (including M-PESA Tap to Pay and Scan to Pay), Visa, Mastercard, Google Pay and Fitbit Pay without tying them to a country; it carries the Kenyan address, telephone numbers and regulator. Fitbit Pay is not in the brand list of this directory. The online payments page speaks of \"10+ payment methods\" and names none. No page gives the currency; the country's own currency is assumed.",
+    "note": {
+      "en": "The home page names M-Pesa (including M-PESA Tap to Pay and Scan to Pay), Visa, Mastercard, Google Pay and Fitbit Pay without tying them to a country; it carries the Kenyan address, telephone numbers and regulator. Fitbit Pay is not in the brand list of this directory. The online payments page speaks of \"10+ payment methods\" and names none. No page gives the currency; the country's own currency is assumed.",
+      "fr": "La page d'accueil nomme M-Pesa (dont M-PESA Tap to Pay et Scan to Pay), Visa, Mastercard, Google Pay et Fitbit Pay sans les rattacher à un pays ; elle porte l'adresse, les numéros de téléphone et le régulateur du Kenya. Fitbit Pay ne figure pas dans la liste des marques de cet annuaire. La page des paiements en ligne parle de « 10+ payment methods » sans en nommer aucun. Aucune page ne donne la devise ; la devise propre au pays est supposée."
+    },
     "source": "site-home"
   },
   {
@@ -21,7 +24,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["UGX", "USD"],
-    "note": "Announcement of 2022. It also names 3-D Secure and mobile money through the Pesapal Sabi POS, with no operator named.",
+    "note": {
+      "en": "Announcement of 2022. It also names 3-D Secure and mobile money through the Pesapal Sabi POS, with no operator named.",
+      "fr": "Annonce de 2022. Elle nomme aussi le 3-D Secure et le mobile money via le terminal Pesapal Sabi, sans opérateur nommé."
+    },
     "source": "blog-uganda-licence"
   },
   {
@@ -29,35 +35,50 @@
     "collection": true,
     "methods": [],
     "currencies": ["TZS"],
-    "note": "Announcement of 2022: online and POS payments, with no brand named. No page gives the currency; the country's own currency is assumed.",
+    "note": {
+      "en": "Announcement of 2022: online and POS payments, with no brand named. No page gives the currency; the country's own currency is assumed.",
+      "fr": "Annonce de 2022 : paiements en ligne et sur terminal, sans marque nommée. Aucune page ne donne la devise ; la devise propre au pays est supposée."
+    },
     "source": "blog-tanzania-licence"
   },
   {
     "country": "MW",
     "methods": [],
     "currencies": ["MWK"],
-    "note": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "note": {
+      "en": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+      "fr": "Listé dans le sélecteur de pays de la page d'accueil ; aucune page ne décrit ici le service, les marques ni la devise. La devise propre au pays est supposée."
+    },
     "source": "site-home"
   },
   {
     "country": "RW",
     "methods": [],
     "currencies": ["RWF"],
-    "note": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "note": {
+      "en": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+      "fr": "Listé dans le sélecteur de pays de la page d'accueil et cité par la page « À propos » parmi les banques centrales qui régulent la société ; aucun registre ni aucune annonce n'a été lu. Aucune page ne décrit ici le service, les marques ni la devise. La devise propre au pays est supposée."
+    },
     "source": "site-about"
   },
   {
     "country": "ZM",
     "methods": [],
     "currencies": ["ZMW"],
-    "note": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "note": {
+      "en": "Listed in the country selector of the home page and named by the About page among the central banks that regulate the company; no register or announcement was read. No page describes the service, the brands or the currency here. The country's own currency is assumed.",
+      "fr": "Listé dans le sélecteur de pays de la page d'accueil et cité par la page « À propos » parmi les banques centrales qui régulent la société ; aucun registre ni aucune annonce n'a été lu. Aucune page ne décrit ici le service, les marques ni la devise. La devise propre au pays est supposée."
+    },
     "source": "site-about"
   },
   {
     "country": "ZW",
     "methods": [],
     "currencies": ["ZWG"],
-    "note": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+    "note": {
+      "en": "Listed in the country selector of the home page; no page describes the service, the brands or the currency here. The country's own currency is assumed.",
+      "fr": "Listé dans le sélecteur de pays de la page d'accueil ; aucune page ne décrit ici le service, les marques ni la devise. La devise propre au pays est supposée."
+    },
     "source": "site-home"
   }
 ]

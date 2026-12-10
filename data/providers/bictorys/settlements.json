@@ -5,7 +5,10 @@
     "max": 0,
     "unit": "minutes",
     "source": "pricing",
-    "note": "The FAQ says payments are processed in real time. Settlements go to the Bictorys balance only, according to the mobile money page; no page says how long a withdrawal to a bank takes."
+    "note": {
+      "en": "The FAQ says payments are processed in real time. Settlements go to the Bictorys balance only, according to the mobile money page; no page says how long a withdrawal to a bank takes.",
+      "fr": "La FAQ dit que les paiements sont traités en temps réel. Les règlements vont uniquement vers le solde chez Bictorys, selon la page mobile money ; aucune page ne dit combien de temps prend un retrait vers une banque."
+    }
   },
   {
     "conditional": true,
@@ -14,6 +17,9 @@
     "max": 48,
     "unit": "hours",
     "source": "pricing",
-    "note": "The same FAQ says funds are available on the merchant account within 24 to 48 hours depending on the payment method. The two statements are not reconciled."
+    "note": {
+      "en": "The same FAQ says funds are available on the merchant account within 24 to 48 hours depending on the payment method. The two statements are not reconciled.",
+      "fr": "La même FAQ dit que les fonds sont disponibles sur le compte marchand sous 24 à 48 heures selon le moyen de paiement. Les deux affirmations ne sont pas conciliées."
+    }
   }
 ]

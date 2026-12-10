@@ -5,5 +5,8 @@
   "verified_at": "2026-11-27",
   "families": ["wallet"],
   "website": "https://www.wave.com",
-  "summary": "Payment wallet. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks."
+  "summary": {
+    "en": "Payment wallet. Wave Digital Finance is listed as an e-money institution in Senegal. Wave Business accepts merchant payments; its developer docs describe API access with a Wave Business account, a checkout API and webhooks.",
+    "fr": "Portefeuille de paiement. Wave Digital Finance figure comme établissement de monnaie électronique au Sénégal. Wave Business accepte les paiements marchands ; sa documentation développeur décrit un accès API avec un compte Wave Business, une API de paiement et des webhooks."
+  }
 }

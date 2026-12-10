@@ -6,5 +6,8 @@
   "verified_at": "2026-12-01",
   "families": ["operator_api"],
   "website": "https://momodeveloper.mtn.com",
-  "summary": "MTN's developer API for MTN Mobile Money: collections, disbursements and remittances, with a self-serve sandbox. Production access is granted per country after a signed contract and KYC review by the local MTN entity. Rates are negotiated."
+  "summary": {
+    "en": "MTN's developer API for MTN Mobile Money: collections, disbursements and remittances, with a self-serve sandbox. Production access is granted per country after a signed contract and KYC review by the local MTN entity. Rates are negotiated.",
+    "fr": "API développeurs de MTN pour MTN Mobile Money : encaissements, envois et transferts internationaux, avec un environnement de test en libre accès. La mise en production s’ouvre pays par pays, après un contrat signé et un contrôle des documents par la filiale MTN locale. Les tarifs se négocient."
+  }
 }

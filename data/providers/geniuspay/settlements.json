@@ -5,7 +5,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+    "note": {
+      "en": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+      "fr": "Annoncé comme instantané, 24 h/24 et 7 j/7. La page des tarifs dit les retraits gratuits ; les conditions disent que les opérateurs facturent des frais de retrait, sans commission pour GeniusPay."
+    },
     "source": "home"
   },
   {
@@ -14,7 +17,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+    "note": {
+      "en": "Announced as instant, around the clock. The pricing page calls withdrawals free; the terms say the operators charge withdrawal fees and GeniusPay takes no commission on them.",
+      "fr": "Annoncé comme instantané, 24 h/24 et 7 j/7. La page des tarifs dit les retraits gratuits ; les conditions disent que les opérateurs facturent des frais de retrait, sans commission pour GeniusPay."
+    },
     "source": "home"
   }
 ]

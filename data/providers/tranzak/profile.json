@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "after_kyc",
       "source": "docs",
-      "note": "The documentation says the developer portal account, with sandbox and production keys, is given once the organization has been onboarded. Not tried."
+      "note": {
+        "en": "The documentation says the developer portal account, with sandbox and production keys, is given once the organization has been onboarded. Not tried.",
+        "fr": "La documentation dit que le compte du portail développeur, avec clés de bac à sable et de production, est donné une fois l'organisation intégrée. Non essayé."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://docs.developer.tranzak.me/"
@@ -13,18 +16,27 @@
     "signup": {
       "value": "on_request",
       "source": "biz-signup",
-      "note": "The page asks businesses to contact the support team by e-mail or WhatsApp, and says the portal is for registered businesses only."
+      "note": {
+        "en": "The page asks businesses to contact the support team by e-mail or WhatsApp, and says the portal is for registered businesses only.",
+        "fr": "La page demande aux entreprises de contacter le support par e-mail ou WhatsApp, et dit que le portail est réservé aux entreprises enregistrées."
+      }
     },
     "security_deposit": {
       "value": true,
       "source": "partner-agreement",
-      "note": "From the partner service agreement, a contract dated 2022. Clause 12.1 provides a 180-day rolling reserve \"where applicable\", linked to the accumulation of the Risk Deposit Amount; clause 12.2 sets it at \"10% of all the transactions from the Partner's Customers during the calendar month\". Clause 6.1 point 26 describes a 10% rolling reserve from daily settlement for 180 days without that condition. Clause 13.1 says that, where applicable, Tranzak may require a deposit, rolling reserve, guarantee or indemnity and may unilaterally increase the level held. The texts do not establish that every partner is subject to a systematic withholding."
+      "note": {
+        "en": "From the partner service agreement, a contract dated 2022. Clause 12.1 provides a 180-day rolling reserve \"where applicable\", linked to the accumulation of the Risk Deposit Amount; clause 12.2 sets it at \"10% of all the transactions from the Partner's Customers during the calendar month\". Clause 6.1 point 26 describes a 10% rolling reserve from daily settlement for 180 days without that condition. Clause 13.1 says that, where applicable, Tranzak may require a deposit, rolling reserve, guarantee or indemnity and may unilaterally increase the level held. The texts do not establish that every partner is subject to a systematic withholding.",
+        "fr": "Issu du contrat de service partenaire, daté de 2022. La clause 12.1 prévoit une réserve glissante de 180 jours « le cas échéant » (where applicable), liée à l'accumulation du Risk Deposit Amount ; la clause 12.2 la fixe à « 10 % de toutes les transactions des clients du partenaire pendant le mois civil » (10% of all the transactions from the Partner's Customers during the calendar month). La clause 6.1 point 26 décrit une réserve glissante de 10 % sur le reversement quotidien pendant 180 jours, sans cette condition. La clause 13.1 dit que, le cas échéant, Tranzak peut exiger un dépôt, une réserve glissante, une garantie ou une indemnité, et en augmenter unilatéralement le niveau. Les textes n'établissent pas que chaque partenaire subit une retenue systématique."
+      }
     }
   },
   "operations": {
     "payout_requirements": {
       "value": [
-        "Server IP addresses whitelisted on the account before payouts through the transfer API"
+        {
+          "en": "Server IP addresses whitelisted on the account before payouts through the transfer API",
+          "fr": "Adresses IP des serveurs déclarées sur le compte avant les versements par l'API de transfert"
+        }
       ],
       "source": "docs"
     }

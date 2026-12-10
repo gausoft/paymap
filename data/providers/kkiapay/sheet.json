@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://kkiapay.me",
   "headquarters": {"value": "BJ", "source": "headquarters"},
-  "summary": "Payment aggregator operated by Open SI, registered in Benin. Accepts mobile money and cards in XOF; its pricing page lists Benin, Togo, Cote d'Ivoire, Senegal, Niger and Burkina Faso, with rates that depend on the plan."
+  "summary": {
+    "en": "Payment aggregator operated by Open SI, registered in Benin. Accepts mobile money and cards in XOF; its pricing page lists Benin, Togo, Cote d'Ivoire, Senegal, Niger and Burkina Faso, with rates that depend on the plan.",
+    "fr": "Agrégateur de paiement exploité par Open SI, société immatriculée au Bénin. Accepte le mobile money et les cartes en XOF ; sa page de tarifs liste le Bénin, le Togo, la Côte d’Ivoire, le Sénégal, le Niger et le Burkina Faso, avec des taux qui dépendent de la formule."
+  }
 }

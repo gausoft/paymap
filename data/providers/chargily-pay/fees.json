@@ -4,8 +4,11 @@
     "method": {"kind": "card", "brand": "cib"},
     "direction": "collection",
     "percent": 0,
-    "plan": "Starter",
-    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Starter", "fr": "Starter"},
+    "note": {
+      "en": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+      "fr": "Offert à tout nouveau compte : il couvre 300 transactions ou un volume de 300 000 DZD, après quoi un forfait est choisi. La page ne donne ni minimum ni maximum pour ce forfait. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -13,8 +16,11 @@
     "method": {"kind": "card", "brand": "edahabia"},
     "direction": "collection",
     "percent": 0,
-    "plan": "Starter",
-    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Starter", "fr": "Starter"},
+    "note": {
+      "en": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+      "fr": "Offert à tout nouveau compte : il couvre 300 transactions ou un volume de 300 000 DZD, après quoi un forfait est choisi. La page ne donne ni minimum ni maximum pour ce forfait. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -22,8 +28,11 @@
     "method": {"kind": "qr"},
     "direction": "collection",
     "percent": 0,
-    "plan": "Starter",
-    "note": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Starter", "fr": "Starter"},
+    "note": {
+      "en": "Given to every new account: it covers 300 transactions or a volume of 300,000 DZD, after which a plan is chosen. The page gives no minimum or maximum for this plan. The page gives one rate per plan, not one per payment method.",
+      "fr": "Offert à tout nouveau compte : il couvre 300 transactions ou un volume de 300 000 DZD, après quoi un forfait est choisi. La page ne donne ni minimum ni maximum pour ce forfait. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -33,8 +42,11 @@
     "percent": 1.5,
     "minimum": {"amount": 15, "currency": "DZD"},
     "cap": {"amount": 1500, "currency": "DZD"},
-    "plan": "Comfort",
-    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Comfort", "fr": "Comfort"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 1 free 1 payout per month », lu comme un retrait gratuit par mois. Solde retenu 72 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -44,8 +56,11 @@
     "percent": 1.5,
     "minimum": {"amount": 15, "currency": "DZD"},
     "cap": {"amount": 1500, "currency": "DZD"},
-    "plan": "Comfort",
-    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Comfort", "fr": "Comfort"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 1 free 1 payout per month », lu comme un retrait gratuit par mois. Solde retenu 72 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -55,8 +70,11 @@
     "percent": 1.5,
     "minimum": {"amount": 15, "currency": "DZD"},
     "cap": {"amount": 1500, "currency": "DZD"},
-    "plan": "Comfort",
-    "note": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Comfort", "fr": "Comfort"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"1 free 1 payout per month\", read as one free withdrawal a month. Balance held for 72h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 1 free 1 payout per month », lu comme un retrait gratuit par mois. Solde retenu 72 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -66,8 +84,11 @@
     "percent": 3,
     "minimum": {"amount": 30, "currency": "DZD"},
     "cap": {"amount": 3000, "currency": "DZD"},
-    "plan": "Supreme",
-    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Supreme", "fr": "Supreme"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 2 free 1 payouts per month », lu comme deux retraits gratuits par mois. Solde retenu 48 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -77,8 +98,11 @@
     "percent": 3,
     "minimum": {"amount": 30, "currency": "DZD"},
     "cap": {"amount": 3000, "currency": "DZD"},
-    "plan": "Supreme",
-    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Supreme", "fr": "Supreme"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 2 free 1 payouts per month », lu comme deux retraits gratuits par mois. Solde retenu 48 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -88,8 +112,11 @@
     "percent": 3,
     "minimum": {"amount": 30, "currency": "DZD"},
     "cap": {"amount": 3000, "currency": "DZD"},
-    "plan": "Supreme",
-    "note": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Supreme", "fr": "Supreme"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"2 free 1 payouts per month\", read as two free withdrawals a month. Balance held for 48h. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 2 free 1 payouts per month », lu comme deux retraits gratuits par mois. Solde retenu 48 h. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -99,8 +126,11 @@
     "percent": 4.5,
     "minimum": {"amount": 45, "currency": "DZD"},
     "cap": {"amount": 4500, "currency": "DZD"},
-    "plan": "Elite",
-    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Elite", "fr": "Elite"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 4 free 1 payouts per month », lu comme quatre retraits gratuits par mois. Solde retenu 24 h. Le pourcentage augmente à chaque forfait (Comfort 1,5 %, Supreme 3 %, Elite 4,5 %), et la liste des fonctionnalités aussi. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -110,8 +140,11 @@
     "percent": 4.5,
     "minimum": {"amount": 45, "currency": "DZD"},
     "cap": {"amount": 4500, "currency": "DZD"},
-    "plan": "Elite",
-    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Elite", "fr": "Elite"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 4 free 1 payouts per month », lu comme quatre retraits gratuits par mois. Solde retenu 24 h. Le pourcentage augmente à chaque forfait (Comfort 1,5 %, Supreme 3 %, Elite 4,5 %), et la liste des fonctionnalités aussi. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -121,8 +154,11 @@
     "percent": 4.5,
     "minimum": {"amount": 45, "currency": "DZD"},
     "cap": {"amount": 4500, "currency": "DZD"},
-    "plan": "Elite",
-    "note": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+    "plan": {"en": "Elite", "fr": "Elite"},
+    "note": {
+      "en": "Unlimited amount and transactions. The page lists \"4 free 1 payouts per month\", read as four free withdrawals a month. Balance held for 24h. The percentage rises with each plan (Comfort 1.5%, Supreme 3%, Elite 4.5%), and so does the list of features. The page gives one rate per plan, not one per payment method.",
+      "fr": "Montant et transactions illimités. La page indique « 4 free 1 payouts per month », lu comme quatre retraits gratuits par mois. Solde retenu 24 h. Le pourcentage augmente à chaque forfait (Comfort 1,5 %, Supreme 3 %, Elite 4,5 %), et la liste des fonctionnalités aussi. La page donne un taux par forfait, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -131,8 +167,11 @@
     "direction": "collection",
     "percent": 0,
     "payer": "configurable",
-    "plan": "First month",
-    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "plan": {"en": "First month", "fr": "Premier mois"},
+    "note": {
+      "en": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+      "fr": "La documentation indique 0 % sur toutes les transactions pendant le premier mois, puis un forfait à choisir, et que le marchand peut payer les frais ou les répercuter sur le client. La page des tarifs présente le forfait Starter comme gratuit pour 300 transactions ou 300 000 DZD et n'indique aucune durée."
+    },
     "source": "docs-fees"
   },
   {
@@ -141,8 +180,11 @@
     "direction": "collection",
     "percent": 0,
     "payer": "configurable",
-    "plan": "First month",
-    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "plan": {"en": "First month", "fr": "Premier mois"},
+    "note": {
+      "en": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+      "fr": "La documentation indique 0 % sur toutes les transactions pendant le premier mois, puis un forfait à choisir, et que le marchand peut payer les frais ou les répercuter sur le client. La page des tarifs présente le forfait Starter comme gratuit pour 300 transactions ou 300 000 DZD et n'indique aucune durée."
+    },
     "source": "docs-fees"
   },
   {
@@ -151,8 +193,11 @@
     "direction": "collection",
     "percent": 0,
     "payer": "configurable",
-    "plan": "First month",
-    "note": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+    "plan": {"en": "First month", "fr": "Premier mois"},
+    "note": {
+      "en": "The documentation says 0% on all transactions during the first month, then a plan to choose, and that the merchant can pay the fees or pass them to the customer. The pricing page gives the Starter plan as free for 300 transactions or 300,000 DZD and states no duration.",
+      "fr": "La documentation indique 0 % sur toutes les transactions pendant le premier mois, puis un forfait à choisir, et que le marchand peut payer les frais ou les répercuter sur le client. La page des tarifs présente le forfait Starter comme gratuit pour 300 transactions ou 300 000 DZD et n'indique aucune durée."
+    },
     "source": "docs-fees"
   },
   {
@@ -161,7 +206,10 @@
     "direction": "withdrawal",
     "percent": 1.5,
     "minimum": {"amount": 150, "currency": "DZD"},
-    "note": "Applies when the number of free withdrawals included in the plan per calendar month is exceeded. The page does not say where a withdrawal is paid.",
+    "note": {
+      "en": "Applies when the number of free withdrawals included in the plan per calendar month is exceeded. The page does not say where a withdrawal is paid.",
+      "fr": "S'applique quand le nombre de retraits gratuits inclus dans le forfait par mois civil est dépassé. La page ne dit pas où le retrait est versé."
+    },
     "source": "site-pricing"
   },
   {
@@ -171,7 +219,10 @@
     "percent": 2,
     "minimum": {"amount": 20, "currency": "DZD"},
     "cap": {"amount": 2000, "currency": "DZD"},
-    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "note": {
+      "en": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+      "fr": "Tous les remboursements, sur chaque forfait. La page donne un seul taux pour tous les remboursements, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -181,7 +232,10 @@
     "percent": 2,
     "minimum": {"amount": 20, "currency": "DZD"},
     "cap": {"amount": 2000, "currency": "DZD"},
-    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "note": {
+      "en": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+      "fr": "Tous les remboursements, sur chaque forfait. La page donne un seul taux pour tous les remboursements, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   },
   {
@@ -191,7 +245,10 @@
     "percent": 2,
     "minimum": {"amount": 20, "currency": "DZD"},
     "cap": {"amount": 2000, "currency": "DZD"},
-    "note": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+    "note": {
+      "en": "All refund transactions, on every plan. The page gives one rate for all refunds, not one per payment method.",
+      "fr": "Tous les remboursements, sur chaque forfait. La page donne un seul taux pour tous les remboursements, pas un par moyen de paiement."
+    },
     "source": "site-pricing"
   }
 ]

@@ -6,7 +6,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The terms say collections, send-money and bank transfers settle to the relevant wallet instantly upon completion. The card guide says card collections are credited to the card wallet and held first (see the card entries).",
+    "note": {
+      "en": "The terms say collections, send-money and bank transfers settle to the relevant wallet instantly upon completion. The card guide says card collections are credited to the card wallet and held first (see the card entries).",
+      "fr": "Les conditions disent que les encaissements, envois d'argent et virements bancaires sont réglés sur le portefeuille concerné instantanément à l'achèvement. Le guide des cartes dit que les encaissements par carte sont crédités sur le portefeuille carte puis bloqués d'abord (voir les lignes cartes)."
+    },
     "source": "terms"
   },
   {
@@ -15,7 +18,10 @@
     "min": 0,
     "max": 1,
     "unit": "minutes",
-    "note": "Target of MarzPay's own systems, not a guarantee: wallet credit and webhook within 60 seconds after cleared funds are received from the partner provider. The commitment document says the time taken by partner providers, banks and payers is outside the target.",
+    "note": {
+      "en": "Target of MarzPay's own systems, not a guarantee: wallet credit and webhook within 60 seconds after cleared funds are received from the partner provider. The commitment document says the time taken by partner providers, banks and payers is outside the target.",
+      "fr": "Objectif des systèmes de MarzPay, pas une garantie : crédit du portefeuille et webhook en 60 secondes après réception des fonds compensés du prestataire partenaire. Le document d'engagement dit que le temps pris par les prestataires partenaires, les banques et les payeurs est hors objectif."
+    },
     "source": "service-availability"
   },
   {
@@ -25,7 +31,10 @@
     "min": 7,
     "max": 7,
     "unit": "days",
-    "note": "Card collections only. The net amount is credited to the card wallet at once, then held for the settlement hold, 7 days by default for businesses, and becomes available on the card wallet after it. Held funds cannot be transferred, sent or banked until they mature. The home page of the provider promises instant settlement for cards; the card guide gives this hold.",
+    "note": {
+      "en": "Card collections only. The net amount is credited to the card wallet at once, then held for the settlement hold, 7 days by default for businesses, and becomes available on the card wallet after it. Held funds cannot be transferred, sent or banked until they mature. The home page of the provider promises instant settlement for cards; the card guide gives this hold.",
+      "fr": "Encaissements par carte seulement. Le montant net est crédité aussitôt sur le portefeuille carte, puis bloqué pendant la durée de blocage, 7 jours par défaut pour les entreprises, et devient disponible sur le portefeuille carte ensuite. Les fonds bloqués ne peuvent être ni transférés, ni envoyés, ni virés avant leur échéance."
+    },
     "source": "docs-card-payments"
   },
   {
@@ -35,7 +44,10 @@
     "min": 30,
     "max": 30,
     "unit": "days",
-    "note": "Card collections only. Same hold as above, 30 days by default for individual accounts.",
+    "note": {
+      "en": "Card collections only. Same hold as above, 30 days by default for individual accounts.",
+      "fr": "Encaissements par carte seulement. Même blocage que ci-dessus, 30 jours par défaut pour les comptes de particuliers."
+    },
     "source": "docs-card-payments"
   },
   {
@@ -43,7 +55,10 @@
     "min": 1,
     "max": 5,
     "unit": "minutes",
-    "note": "Payouts from the wallet to a mobile money account: the FAQ says typically 1 to 5 minutes.",
+    "note": {
+      "en": "Payouts from the wallet to a mobile money account: the FAQ says typically 1 to 5 minutes.",
+      "fr": "Reversements du portefeuille vers un compte mobile money : la FAQ dit généralement 1 à 5 minutes."
+    },
     "source": "docs-faq"
   },
   {
@@ -51,7 +66,10 @@
     "min": 1,
     "max": 3,
     "unit": "business_days",
-    "note": "Bank transfers from the wallet: the FAQ says they take 1 to 3 business days.",
+    "note": {
+      "en": "Bank transfers from the wallet: the FAQ says they take 1 to 3 business days.",
+      "fr": "Virements du portefeuille vers une banque : la FAQ dit qu'ils prennent 1 à 3 jours ouvrés."
+    },
     "source": "docs-faq"
   }
 ]

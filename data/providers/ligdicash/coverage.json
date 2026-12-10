@@ -9,7 +9,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Moov Africa and MTN Mobile Money, both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Moov Africa and MTN Mobile Money, both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Moov Africa et MTN Mobile Money, tous deux validés par USSD push, minimum 100 XOF chacun. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -22,7 +25,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money (OTP USSD, minimum 10 XOF) and Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money (OTP USSD, minimum 10 XOF) and Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Orange Money (OTP USSD, minimum 10 XOF) et Moov Africa (USSD push, avec repli sur un USSD guidé, minimum 100 XOF). Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -36,7 +42,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money (operator redirection, minimum 10 XOF), Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF) and MTN Mobile Money (guided USSD, minimum 10 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money (operator redirection, minimum 10 XOF), Moov Africa (USSD push, with a guided USSD fallback, minimum 100 XOF) and MTN Mobile Money (guided USSD, minimum 10 XOF). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Orange Money (redirection opérateur, minimum 10 XOF), Moov Africa (USSD push, avec repli sur un USSD guidé, minimum 100 XOF) et MTN Mobile Money (USSD guidé, minimum 10 XOF). Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -49,14 +58,20 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money and MTN Mobile Money, both through the LigdiCash redirection, minimum 200 XOF each. Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money and MTN Mobile Money, both through the LigdiCash redirection, minimum 200 XOF each. Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Orange Money et MTN Mobile Money, tous deux par la redirection LigdiCash, minimum 200 XOF chacun. Les montants passent en XOF et la documentation dit que la conversion est faite en interne. Aucun registre de la banque centrale de ce pays n'a été lu : non vérifié. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
     "country": "GN",
     "methods": [],
     "currencies": ["XOF"],
-    "note": "The Google Play and App Store descriptions of the wallet app list eight countries, without Guinea; the other pages count nine. The currency is the one of the main table.",
+    "note": {
+      "en": "The Google Play and App Store descriptions of the wallet app list eight countries, without Guinea; the other pages count nine. The currency is the one of the main table.",
+      "fr": "Les descriptions Google Play et App Store de l'application portefeuille listent huit pays, sans la Guinée ; les autres pages en comptent neuf. La devise est celle du tableau principal."
+    },
     "source": "app-store"
   },
   {
@@ -68,7 +83,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money only, with operator redirection, minimum 100 XOF. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money only, with operator redirection, minimum 100 XOF. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation ne nomme qu'Orange Money, avec redirection opérateur, minimum 100 XOF. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -82,7 +100,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Airtel (USSD push, minimum 10 XOF), Zamani (guided USSD, minimum 10 XOF; its technical name is Orange/Zamani Niger) and Moov Africa (USSD push, no minimum given). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Airtel (USSD push, minimum 10 XOF), Zamani (guided USSD, minimum 10 XOF; its technical name is Orange/Zamani Niger) and Moov Africa (USSD push, no minimum given). The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Airtel (USSD push, minimum 10 XOF), Zamani (USSD guidé, minimum 10 XOF ; son nom technique est Orange/Zamani Niger) et Moov Africa (USSD push, aucun minimum indiqué). Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -97,7 +118,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money (LigdiCash redirection, minimum 10 XOF), Vodacom M-Pesa (USSD push, minimum 10 XOF), Airtel Money (USSD push, minimum 10 XOF) and Africell Money (USSD push, minimum 100 XOF). Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money (LigdiCash redirection, minimum 10 XOF), Vodacom M-Pesa (USSD push, minimum 10 XOF), Airtel Money (USSD push, minimum 10 XOF) and Africell Money (USSD push, minimum 100 XOF). Amounts go through in XOF and the documentation says the conversion is made internally. No register of the central bank of this country was read: not verified. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Orange Money (redirection LigdiCash, minimum 10 XOF), Vodacom M-Pesa (USSD push, minimum 10 XOF), Airtel Money (USSD push, minimum 10 XOF) et Africell Money (USSD push, minimum 100 XOF). Les montants passent en XOF et la documentation dit que la conversion est faite en interne. Aucun registre de la banque centrale de ce pays n'a été lu : non vérifié. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -111,7 +135,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Orange Money, Wave and Free, all through the LigdiCash redirection, with no minimum given. The documentation calls the third one only Free; the brand is read as Free Money. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Orange Money, Wave and Free, all through the LigdiCash redirection, with no minimum given. The documentation calls the third one only Free; the brand is read as Free Money. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Orange Money, Wave et Free, tous par la redirection LigdiCash, sans minimum indiqué. La documentation appelle le troisième seulement Free ; la marque est lue comme Free Money. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   },
   {
@@ -124,7 +151,10 @@
       {"kind": "card", "brand": "visa"}
     ],
     "currencies": ["XOF"],
-    "note": "Documentation names Moov Africa and YAS (Mixx by Yas), both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+    "note": {
+      "en": "Documentation names Moov Africa and YAS (Mixx by Yas), both validated by USSD push, minimum 100 XOF each. The wallet and the card line carry no country in the table: they are listed for every country. The table also announces MasterCard and AmEx, and the home page says Visa/Mastercard, but the card documentation names Visa only and describes no flow for the other brands, so they are not listed. The currencies page says XOF only.",
+      "fr": "La documentation nomme Moov Africa et YAS (Mixx by Yas), tous deux validés par USSD push, minimum 100 XOF chacun. Le portefeuille et la ligne de cartes n'ont pas de pays dans le tableau : ils sont listés pour chaque pays. Le tableau annonce aussi MasterCard et AmEx, et la page d'accueil dit Visa/Mastercard, mais la documentation des cartes ne nomme que Visa et ne décrit aucun flux pour les autres marques : elles ne sont donc pas listées. La page des devises dit XOF uniquement."
+    },
     "source": "docs-supported-operators"
   }
 ]

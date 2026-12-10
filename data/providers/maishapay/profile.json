@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "site-faq",
-      "note": "The FAQ says a new account opens on the test environment at once; going live needs a successful test transaction and the identity checks."
+      "note": {
+        "en": "The FAQ says a new account opens on the test environment at once; going live needs a successful test transaction and the identity checks.",
+        "fr": "La FAQ dit qu'un nouveau compte ouvre aussitôt sur l'environnement de test ; le passage en réel demande une transaction de test réussie et les vérifications d'identité."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "site-faq",
-      "note": "The FAQ describes an HMAC-SHA256 signature in a header. The documentation page on webhooks is marked as under construction."
+      "note": {
+        "en": "The FAQ describes an HMAC-SHA256 signature in a header. The documentation page on webhooks is marked as under construction.",
+        "fr": "La FAQ décrit une signature HMAC-SHA256 dans un en-tête. La page de la documentation sur les webhooks est indiquée en cours de construction."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "docs_url": "https://docs.maishapay.net/"
@@ -18,39 +24,72 @@
     "signup": {"value": "online", "source": "site-faq"},
     "documents": {
       "value": [
-        "Valid identity document of the manager or legal representative",
-        "Trade and personal property credit register extract (RCCM)",
-        "National identification number (Id. Nat) or tax number (NIF)",
-        "Proof of company address or commercial lease",
-        "Bank details (RIB) for settlements"
+        {
+          "en": "Valid identity document of the manager or legal representative",
+          "fr": "Pièce d'identité valide du gérant ou du mandataire légal"
+        },
+        {
+          "en": "Trade and personal property credit register extract (RCCM)",
+          "fr": "Extrait du registre du commerce et du crédit mobilier (RCCM)"
+        },
+        {
+          "en": "National identification number (Id. Nat) or tax number (NIF)",
+          "fr": "Numéro d'identification nationale (Id. Nat) ou numéro d'impôt (NIF)"
+        },
+        {
+          "en": "Proof of company address or commercial lease",
+          "fr": "Justificatif d'adresse de l'entreprise ou bail commercial"
+        },
+        {
+          "en": "Bank details (RIB) for settlements",
+          "fr": "Relevé d'identité bancaire (RIB) pour les règlements"
+        }
       ],
       "source": "site-faq",
-      "note": "Required to switch the account to production and receive settlements."
+      "note": {
+        "en": "Required to switch the account to production and receive settlements.",
+        "fr": "Requis pour passer le compte en production et recevoir les reversements."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-faq",
-      "note": "Transactions are credited to a merchant balance, withdrawn to a bank account or a mobile money wallet."
+      "note": {
+        "en": "Transactions are credited to a merchant balance, withdrawn to a bank account or a mobile money wallet.",
+        "fr": "Les transactions sont créditées sur un solde marchand, retiré vers un compte bancaire ou un portefeuille mobile money."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
       "source": "wordpress-plugin",
-      "note": "The documentation also names PrestaShop and Magento plugins, and a Shopify one marked as coming soon."
+      "note": {
+        "en": "The documentation also names PrestaShop and Magento plugins, and a Shopify one marked as coming soon.",
+        "fr": "La documentation cite aussi des extensions PrestaShop et Magento, et une extension Shopify indiquée « bientôt »."
+      }
     },
     "payout_requirements": {
       "value": [
-        "Activation of the payout option by the account manager",
-        "Fixed server IP addresses on an allowlist"
+        {
+          "en": "Activation of the payout option by the account manager",
+          "fr": "Activation de l'option de versement par le chargé de compte"
+        },
+        {
+          "en": "Fixed server IP addresses on an allowlist",
+          "fr": "Adresses IP fixes du serveur sur liste autorisée"
+        }
       ],
       "source": "site-faq"
     },
     "prohibited_activities": {
       "value": [
-        "Fraudulent transactions",
-        "Selling illegal products or prohibited services",
-        "Infringing the rights of third parties"
+        {"en": "Fraudulent transactions", "fr": "Transactions frauduleuses"},
+        {
+          "en": "Selling illegal products or prohibited services",
+          "fr": "Vente de produits illicites ou de services interdits"
+        },
+        {"en": "Infringing the rights of third parties", "fr": "Atteinte aux droits de tiers"}
       ],
       "source": "site-terms"
     }

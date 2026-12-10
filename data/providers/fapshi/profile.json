@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "after_kyc",
       "source": "docs-activate",
-      "note": "The documentation publishes a sandbox with test numbers for MTN Cameroon and Orange Cameroon, but says the API can no longer be tested in test mode without activating the account, which needs identity documents. Not tried."
+      "note": {
+        "en": "The documentation publishes a sandbox with test numbers for MTN Cameroon and Orange Cameroon, but says the API can no longer be tested in test mode without activating the account, which needs identity documents. Not tried.",
+        "fr": "La documentation publie un bac à sable avec des numéros de test pour MTN Cameroun et Orange Cameroun, mais dit qu'on ne peut plus tester l'API en mode test sans activer le compte, ce qui exige des pièces d'identité. Non essayé."
+      }
     },
     "webhook_signature": {
       "value": "shared_secret",
       "source": "docs-webhook",
-      "note": "A static secret set on the dashboard is sent in a header; it is not computed from the request. Webhooks are sent once per event and not retried automatically."
+      "note": {
+        "en": "A static secret set on the dashboard is sent in a header; it is not computed from the request. Webhooks are sent once per event and not retried automatically.",
+        "fr": "Un secret statique défini sur le tableau de bord est envoyé dans un en-tête ; il n'est pas calculé à partir de la requête. Les webhooks sont envoyés une seule fois par événement et ne sont pas renvoyés automatiquement."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "PHP", "Python"],
@@ -22,33 +28,54 @@
     "signup": {
       "value": "online",
       "source": "docs-activate",
-      "note": "Free sign-up, then an activation request reviewed by Fapshi."
+      "note": {
+        "en": "Free sign-up, then an activation request reviewed by Fapshi.",
+        "fr": "Inscription gratuite, puis demande d'activation examinée par Fapshi."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "countries": ["CM"],
       "source": "site-faq",
-      "note": "The FAQ says real money can be collected \"from as early as the idea stage\" and offers a \"Not Legally Registered\" option, while the documentation requires a Cameroonian identity document to activate any account, even to test. The documentation also says an owner without one needs a Cameroonian resident representative."
+      "note": {
+        "en": "The FAQ says real money can be collected \"from as early as the idea stage\" and offers a \"Not Legally Registered\" option, while the documentation requires a Cameroonian identity document to activate any account, even to test. The documentation also says an owner without one needs a Cameroonian resident representative.",
+        "fr": "La FAQ dit qu'on peut encaisser de l'argent réel « dès le stade de l'idée » et propose l'option « Not Legally Registered » (non enregistrée légalement), alors que la documentation exige une pièce d'identité camerounaise pour activer tout compte, même pour tester. La documentation dit aussi qu'un propriétaire sans pièce camerounaise a besoin d'un représentant résident au Cameroun."
+      }
     },
     "documents": {
       "value": [
-        "Business name, address and description of the activity",
-        "Front and back of a Cameroonian national ID card, passport or ID card receipt, with a selfie holding the document",
-        "For a registered business: certificate of registration, articles of association and declaration of business entity in one PDF"
+        {
+          "en": "Business name, address and description of the activity",
+          "fr": "Nom de l'entreprise, adresse et description de l'activité"
+        },
+        {
+          "en": "Front and back of a Cameroonian national ID card, passport or ID card receipt, with a selfie holding the document",
+          "fr": "Recto et verso d'une carte nationale d'identité camerounaise, d'un passeport ou d'un récépissé de carte, avec un selfie tenant la pièce"
+        },
+        {
+          "en": "For a registered business: certificate of registration, articles of association and declaration of business entity in one PDF",
+          "fr": "Pour une entreprise enregistrée : certificat d'immatriculation, statuts et déclaration d'entité en un seul PDF"
+        }
       ],
       "source": "site-faq"
     },
     "days": {
       "value": {"min": 0, "max": 2},
       "source": "docs-activate",
-      "note": "Activation is \"usually completed within 48 hours or less\". The home page says \"Go live in 10 minutes\"."
+      "note": {
+        "en": "Activation is \"usually completed within 48 hours or less\". The home page says \"Go live in 10 minutes\".",
+        "fr": "L'activation est « généralement terminée sous 48 heures ou moins ». La page d'accueil dit « Go live in 10 minutes » (en ligne en 10 minutes)."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "site-terms",
-      "note": "The terms say settlement funds are \"held in a deposit account at Fapshi pending Payouts\". The site names no partner bank or financial institution. Each service of an account has its own balance."
+      "note": {
+        "en": "The terms say settlement funds are \"held in a deposit account at Fapshi pending Payouts\". The site names no partner bank or financial institution. Each service of an account has its own balance.",
+        "fr": "Les conditions disent que les fonds réglés sont « held in a deposit account at Fapshi pending Payouts » (conservés dans un compte de dépôt chez Fapshi en attendant les versements). Le site ne nomme aucune banque partenaire ni établissement financier. Chaque service d'un compte a son propre solde."
+      }
     },
     "transaction_limits": {
       "value": [
@@ -59,7 +86,10 @@
         }
       ],
       "source": "docs-getting-started",
-      "note": "Limit of each API transaction, collection or payout; there is no limit on the total. Withdrawals from the dashboard are capped at 500 XAF by default for an account not activated and 100,000 XAF for an activated one."
+      "note": {
+        "en": "Limit of each API transaction, collection or payout; there is no limit on the total. Withdrawals from the dashboard are capped at 500 XAF by default for an account not activated and 100,000 XAF for an activated one.",
+        "fr": "Limite de chaque transaction par l'API, encaissement ou paiement sortant ; il n'y a pas de limite sur le total. Les retraits depuis le tableau de bord sont plafonnés par défaut à 500 XAF pour un compte non activé et à 100 000 XAF pour un compte activé."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "GiveWP"],
@@ -67,28 +97,70 @@
     },
     "payout_requirements": {
       "value": [
-        "A whitelisted server IP address to create transactions through the API",
-        "A separate payout service, funded by a transfer from the collections service or by a top-up, since the API cannot move money between services"
+        {
+          "en": "A whitelisted server IP address to create transactions through the API",
+          "fr": "Une adresse IP de serveur autorisée pour créer des transactions par l'API"
+        },
+        {
+          "en": "A separate payout service, funded by a transfer from the collections service or by a top-up, since the API cannot move money between services",
+          "fr": "Un service de paiements sortants distinct, alimenté par un transfert depuis le service d'encaissement ou par une recharge, car l'API ne peut pas déplacer d'argent entre services"
+        }
       ],
       "source": "docs-llms"
     },
     "prohibited_activities": {
       "value": [
-        "Banned narcotics, steroids, certain controlled substances or other products that present a risk to the consumer's safety",
-        "Counterfeit items",
-        "Illegal drugs and drug paraphernalia",
-        "Firearms, firearm parts or accessories, ammunition, or weapons",
-        "Lottery tickets, sweepstakes entries or slot machines without the required license",
-        "Unlicensed financial services, stocks, or other securities",
-        "Sales of currency without BDC license, cryptocurrency operators",
-        "Investment products or services, including forex trading, cryptocurrency or other trading/investment schemes, and unlicensed fund or portfolio management",
-        "The sale, resale or redistribution of data bundles or airtime",
-        "Pyramid or ponzi schemes, matrix programs, other \"get rich quick\" schemes or certain multi-level marketing programs",
-        "Gambling, gaming and/or any other activity with an entry fee and a prize, unless the operator has obtained prior approval from Fapshi and the operator and customers are located exclusively in jurisdictions where such activities are permitted by law",
-        "Operating as a payment aggregator, meaning sharing, reselling or redistributing Fapshi API keys or account access to other merchants or businesses"
+        {
+          "en": "Banned narcotics, steroids, certain controlled substances or other products that present a risk to the consumer's safety",
+          "fr": "Stupéfiants interdits, stéroïdes, certaines substances contrôlées ou autres produits présentant un risque pour la sécurité du consommateur"
+        },
+        {"en": "Counterfeit items", "fr": "Articles contrefaits"},
+        {
+          "en": "Illegal drugs and drug paraphernalia",
+          "fr": "Drogues illégales et accessoires pour drogues"
+        },
+        {
+          "en": "Firearms, firearm parts or accessories, ammunition, or weapons",
+          "fr": "Armes à feu, pièces ou accessoires d'armes à feu, munitions ou armes"
+        },
+        {
+          "en": "Lottery tickets, sweepstakes entries or slot machines without the required license",
+          "fr": "Billets de loterie, bulletins de tirage ou machines à sous sans la licence requise"
+        },
+        {
+          "en": "Unlicensed financial services, stocks, or other securities",
+          "fr": "Services financiers, actions ou autres titres sans licence"
+        },
+        {
+          "en": "Sales of currency without BDC license, cryptocurrency operators",
+          "fr": "Vente de devises sans licence de bureau de change, opérateurs de cryptomonnaies"
+        },
+        {
+          "en": "Investment products or services, including forex trading, cryptocurrency or other trading/investment schemes, and unlicensed fund or portfolio management",
+          "fr": "Produits ou services d'investissement, y compris le trading de forex, de cryptomonnaies ou autres schémas de trading ou d'investissement, et la gestion de fonds ou de portefeuilles sans licence"
+        },
+        {
+          "en": "The sale, resale or redistribution of data bundles or airtime",
+          "fr": "La vente, la revente ou la redistribution de forfaits de données ou de crédit de communication"
+        },
+        {
+          "en": "Pyramid or ponzi schemes, matrix programs, other \"get rich quick\" schemes or certain multi-level marketing programs",
+          "fr": "Schémas pyramidaux ou de Ponzi, programmes matriciels, autres schémas « pour s'enrichir vite » ou certains programmes de marketing multiniveau"
+        },
+        {
+          "en": "Gambling, gaming and/or any other activity with an entry fee and a prize, unless the operator has obtained prior approval from Fapshi and the operator and customers are located exclusively in jurisdictions where such activities are permitted by law",
+          "fr": "Jeux d'argent, jeux et toute autre activité avec un droit d'entrée et un prix, sauf si l'opérateur a obtenu l'accord préalable de Fapshi et que l'opérateur et les clients se trouvent exclusivement dans des juridictions où ces activités sont légales"
+        },
+        {
+          "en": "Operating as a payment aggregator, meaning sharing, reselling or redistributing Fapshi API keys or account access to other merchants or businesses",
+          "fr": "Opérer comme agrégateur de paiement, c'est-à-dire partager, revendre ou redistribuer ses clés d'API ou l'accès à son compte Fapshi à d'autres marchands ou entreprises"
+        }
       ],
       "source": "site-terms",
-      "note": "A selection of the categories of the terms, in their words; the list also covers offensive material, adult content, stolen property, infringing items and others."
+      "note": {
+        "en": "A selection of the categories of the terms, in their words; the list also covers offensive material, adult content, stolen property, infringing items and others.",
+        "fr": "Une sélection des catégories des conditions, dans leurs mots ; la liste couvre aussi le matériel offensant, le contenu pour adultes, les biens volés, les articles contrefaisant des droits et d'autres."
+      }
     }
   },
   "capabilities": [

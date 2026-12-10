@@ -4,9 +4,12 @@
     "method": {"kind": "mobile_money", "brand": "ligdicash"},
     "direction": "collection",
     "percent": 0,
-    "plan": "Consumer wallet",
+    "plan": {"en": "Consumer wallet", "fr": "Portefeuille grand public"},
     "restricted_to": "segment",
-    "note": "Wallet page, \"Deposit: top up your wallet\": 0%. A consumer rate, not a merchant rate; it does not say whether tax is included.",
+    "note": {
+      "en": "Wallet page, \"Deposit: top up your wallet\": 0%. A consumer rate, not a merchant rate; it does not say whether tax is included.",
+      "fr": "Page du portefeuille, « Dépôt : rechargez votre portefeuille » : 0 %. Un tarif grand public, pas un tarif marchand ; la page ne dit pas si la taxe est incluse."
+    },
     "source": "site-wallet"
   },
   {
@@ -14,9 +17,12 @@
     "method": {"kind": "mobile_money", "brand": "ligdicash"},
     "direction": "payout",
     "percent": 0,
-    "plan": "Consumer wallet",
+    "plan": {"en": "Consumer wallet", "fr": "Portefeuille grand public"},
     "restricted_to": "segment",
-    "note": "Wallet page, \"C2C transfer: send to another LigdiCash wallet\": 0%. A consumer rate, not a merchant rate.",
+    "note": {
+      "en": "Wallet page, \"C2C transfer: send to another LigdiCash wallet\": 0%. A consumer rate, not a merchant rate.",
+      "fr": "Page du portefeuille, « Transfert C2C : envoyez vers un autre portefeuille LigdiCash » : 0 %. Un tarif grand public, pas un tarif marchand."
+    },
     "source": "site-wallet"
   },
   {
@@ -24,9 +30,12 @@
     "method": {"kind": "mobile_money", "brand": "ligdicash"},
     "direction": "withdrawal",
     "percent": 1,
-    "plan": "Consumer wallet",
+    "plan": {"en": "Consumer wallet", "fr": "Portefeuille grand public"},
     "restricted_to": "segment",
-    "note": "Wallet page, \"Withdrawal: withdraw at an agency\": 1%. A consumer rate, not a merchant rate.",
+    "note": {
+      "en": "Wallet page, \"Withdrawal: withdraw at an agency\": 1%. A consumer rate, not a merchant rate.",
+      "fr": "Page du portefeuille, « Retrait : retirez en agence » : 1 %. Un tarif grand public, pas un tarif marchand."
+    },
     "source": "site-wallet"
   }
 ]

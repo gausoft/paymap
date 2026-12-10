@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://jeko.africa",
   "headquarters": {"value": "CI", "source": "tos"},
-  "summary": "Payment platform for businesses in Côte d'Ivoire, with an in-store terminal, online checkout, payment links and a public API for collections and payouts."
+  "summary": {
+    "en": "Payment platform for businesses in Côte d'Ivoire, with an in-store terminal, online checkout, payment links and a public API for collections and payouts.",
+    "fr": "Plateforme de paiement pour les entreprises en Côte d’Ivoire : terminal en magasin, paiement en ligne, liens de paiement et API publique pour encaisser et envoyer de l’argent."
+  }
 }

@@ -4,7 +4,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 2,
-    "note": "Default rate; the page says it can be negotiated.",
+    "note": {
+      "en": "Default rate; the page says it can be negotiated.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+    },
     "source": "fees-gh-collection"
   },
   {
@@ -19,7 +22,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 1.5,
-    "note": "Default rate; the page says it can be negotiated.",
+    "note": {
+      "en": "Default rate; the page says it can be negotiated.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+    },
     "source": "fees-ng-collection"
   },
   {
@@ -34,7 +40,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 2,
-    "note": "Default rate; the page says it can be negotiated.",
+    "note": {
+      "en": "Default rate; the page says it can be negotiated.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+    },
     "source": "fees-lr-collection"
   },
   {
@@ -42,7 +51,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "collection",
     "percent": 3,
-    "note": "Published rate; the same page says the percentage is set after negotiation.",
+    "note": {
+      "en": "Published rate; the same page says the percentage is set after negotiation.",
+      "fr": "Taux publié ; la même page précise que le pourcentage est fixé après négociation."
+    },
     "source": "fees-ci-collection"
   },
   {
@@ -50,7 +62,7 @@
     "method": {"kind": "mobile_money"},
     "direction": "payout",
     "percent": 0,
-    "note": "Bulk payments.",
+    "note": {"en": "Bulk payments.", "fr": "Paiements groupés."},
     "source": "fees-ci-disbursement"
   },
   {

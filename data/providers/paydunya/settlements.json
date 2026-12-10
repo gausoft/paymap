@@ -5,7 +5,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.",
+    "note": {
+      "en": "Terms of service: in general no more than 24 hours after the withdrawal request. The same limit applies to cash withdrawals.",
+      "fr": "Conditions d’utilisation : en général pas plus de 24 heures après la demande de retrait. La même limite vaut pour les retraits en espèces."
+    },
     "source": "terms-settlement"
   },
   {
@@ -14,7 +17,10 @@
     "min": 0,
     "max": 72,
     "unit": "hours",
-    "note": "Terms of service: in general no more than 72 hours after the withdrawal request, for a bank account in the UEMOA zone.",
+    "note": {
+      "en": "Terms of service: in general no more than 72 hours after the withdrawal request, for a bank account in the UEMOA zone.",
+      "fr": "Conditions d’utilisation : en général pas plus de 72 heures après la demande de retrait, vers un compte bancaire de la zone UEMOA."
+    },
     "source": "terms-settlement"
   }
 ]

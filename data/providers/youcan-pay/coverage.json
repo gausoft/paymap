@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["MAD"],
-    "note": "The FAQ says the service is available to everyone living in Morocco, foreigners included, and exclusively in Morocco on 2026-12-09. The FAQ gives its fee examples in MAD.",
+    "note": {
+      "en": "The FAQ says the service is available to everyone living in Morocco, foreigners included, and exclusively in Morocco on 2026-12-09. The FAQ gives its fee examples in MAD.",
+      "fr": "La FAQ dit que le service est ouvert à toute personne vivant au Maroc, étrangers compris, et exclusivement au Maroc au 09/12/2026. La FAQ donne ses exemples de frais en MAD."
+    },
     "source": "site-faq"
   },
   {
@@ -15,7 +18,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["MAD"],
-    "note": "The FAQ names Visa, Mastercard and American Express \"..etc.\", for bank cards of various types. American Express is not listed here because the reference list has no American Express for Morocco. The FAQ gives its fee examples in MAD.",
+    "note": {
+      "en": "The FAQ names Visa, Mastercard and American Express \"..etc.\", for bank cards of various types. American Express is not listed here because the reference list has no American Express for Morocco. The FAQ gives its fee examples in MAD.",
+      "fr": "La FAQ nomme Visa, Mastercard et American Express « ..etc. », pour des cartes bancaires de types variés. American Express n'est pas listé ici car la liste de référence n'a pas d'American Express pour le Maroc. La FAQ donne ses exemples de frais en MAD."
+    },
     "source": "site-faq"
   },
   {
@@ -25,7 +31,10 @@
       {"kind": "cash"}
     ],
     "currencies": ["MAD"],
-    "note": "The page describes payments made in cash at CashPlus agencies, in the local currency without naming it; the Moroccan dirham is assumed. The reference list has no CashPlus brand, so the method is shown as cash.",
+    "note": {
+      "en": "The page describes payments made in cash at CashPlus agencies, in the local currency without naming it; the Moroccan dirham is assumed. The reference list has no CashPlus brand, so the method is shown as cash.",
+      "fr": "La page décrit des paiements en espèces dans les agences CashPlus, en monnaie locale sans la nommer ; le dirham marocain est supposé. La liste de référence n'a pas de marque CashPlus, le moyen est donc affiché comme espèces."
+    },
     "source": "site-home"
   },
   {
@@ -35,7 +44,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["MAD"],
-    "note": "The page describes a payment interface based on QR codes. It does not say which payment methods the QR code gives access to, and the currency is not stated; the Moroccan dirham is assumed. The documentation lists card and CashPlus as the payment gateways.",
+    "note": {
+      "en": "The page describes a payment interface based on QR codes. It does not say which payment methods the QR code gives access to, and the currency is not stated; the Moroccan dirham is assumed. The documentation lists card and CashPlus as the payment gateways.",
+      "fr": "La page décrit une interface de paiement fondée sur des codes QR. Elle ne dit pas à quels moyens de paiement le code QR donne accès, et la devise n'est pas indiquée ; le dirham marocain est supposé. La documentation liste la carte et CashPlus comme passerelles de paiement."
+    },
     "source": "site-home"
   }
 ]

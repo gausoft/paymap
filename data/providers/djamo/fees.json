@@ -4,73 +4,97 @@
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "QR code",
+    "plan": {"en": "QR code", "fr": "Code QR"},
     "source": "pricing",
     "restricted_to": "in_person",
-    "note": "The collection page says \"0 F Free QR code\" while this page prices collection by QR code at 1%. The page does not say which fee the 0 F refers to. The page does not say who pays the fee or whether tax is included."
+    "note": {
+      "en": "The collection page says \"0 F Free QR code\" while this page prices collection by QR code at 1%. The page does not say which fee the 0 F refers to. The page does not say who pays the fee or whether tax is included.",
+      "fr": "La page encaissement affiche « 0 F, QR code gratuit » alors que cette page facture l’encaissement par QR code à 1 %. La page ne précise pas à quel frais le 0 F se rapporte. La page ne dit pas qui paie les frais ni si la taxe est incluse."
+    }
   },
   {
     "country": "CI",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "Payment link",
+    "plan": {"en": "Payment link", "fr": "Lien de paiement"},
     "source": "pricing",
-    "note": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work."
+    "note": {
+      "en": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work.",
+      "fr": "La page encaissement indique qu’un client peut payer un lien depuis Wave, Orange Money, MTN, Moov ou Djamo, alors que la documentation de l’API n’accepte que les paiements entre comptes Djamo. Réseaux acceptés non vérifiés."
+    }
   },
   {
     "country": "CI",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "API",
+    "plan": {"en": "API", "fr": "API"},
     "source": "pricing",
-    "note": "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon."
+    "note": {
+      "en": "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon.",
+      "fr": "L’API n’accepte que les paiements entre comptes Djamo ; le Mobile Money est annoncé comme « bientôt »."
+    }
   },
   {
     "country": "CI",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "payout",
     "percent": 0.5,
-    "plan": "API transfer, single or mass",
+    "plan": {"en": "API transfer, single or mass", "fr": "Virement par API, unique ou de masse"},
     "source": "pricing",
-    "note": "The page does not say who pays the fee or whether tax is included."
+    "note": {
+      "en": "The page does not say who pays the fee or whether tax is included.",
+      "fr": "La page ne dit pas qui paie les frais ni si la taxe est incluse."
+    }
   },
   {
     "country": "SN",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "QR code",
+    "plan": {"en": "QR code", "fr": "Code QR"},
     "source": "pricing-sn",
     "restricted_to": "in_person",
-    "note": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
+    "note": {
+      "en": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.",
+      "fr": "La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre."
+    }
   },
   {
     "country": "SN",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "Payment link",
+    "plan": {"en": "Payment link", "fr": "Lien de paiement"},
     "source": "pricing-sn",
-    "note": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
+    "note": {
+      "en": "The collection page says a customer can pay a link from Wave, Orange Money, MTN, Moov or Djamo, while the API documentation accepts payments between Djamo accounts only. Not verified which networks work. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.",
+      "fr": "La page encaissement indique qu’un client peut payer un lien depuis Wave, Orange Money, MTN, Moov ou Djamo, alors que la documentation de l’API n’accepte que les paiements entre comptes Djamo. Réseaux acceptés non vérifiés. La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre."
+    }
   },
   {
     "country": "SN",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "collection",
     "percent": 1,
-    "plan": "API",
+    "plan": {"en": "API", "fr": "API"},
     "source": "pricing-sn",
-    "note": "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
+    "note": {
+      "en": "The API accepts payments between Djamo accounts only; Mobile Money is announced as coming soon. The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.",
+      "fr": "L’API n’accepte que les paiements entre comptes Djamo ; le Mobile Money est annoncé comme « bientôt ». La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre."
+    }
   },
   {
     "country": "SN",
     "method": {"kind": "wallet", "brand": "djamo"},
     "direction": "payout",
     "percent": 0.5,
-    "plan": "API transfer, single or mass",
+    "plan": {"en": "API transfer, single or mass", "fr": "Virement par API, unique ou de masse"},
     "source": "pricing-sn",
-    "note": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure."
+    "note": {
+      "en": "The Senegal page, read from an archived copy of 2026-06-09, shows the same figure.",
+      "fr": "La page du Sénégal, lue sur une copie archivée du 09/06/2026, affiche le même chiffre."
+    }
   }
 ]

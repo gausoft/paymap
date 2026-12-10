@@ -1,0 +1,74 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "The page names this method \"Flooz money\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+      "fr": "La page nomme ce moyen « Flooz money » ; la documentation dit que le code opérateur FLOOZ est Moov Money (anciennement Flooz), un rapprochement que la page des tarifs n'énonce pas."
+    },
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "The page names this method \"Flooz money\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+      "fr": "La page nomme ce moyen « Flooz money » ; la documentation dit que le code opérateur FLOOZ est Moov Money (anciennement Flooz), un rapprochement que la page des tarifs n'énonce pas."
+    },
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "The page names this method \"Carte bancaire\" without a network; Visa and Mastercard come from the documentation page on countries and operators, which describes the card as a Visa / Mastercard card, a match the pricing page does not state. Payout by card is shown as not available.",
+      "fr": "La page nomme ce moyen « Carte bancaire » sans citer de réseau ; Visa et Mastercard viennent de la page de la documentation sur les pays et opérateurs, qui décrit la carte comme une carte Visa / Mastercard, un rapprochement que la page des tarifs n'énonce pas. Le versement par carte est indiqué comme non disponible."
+    },
+    "source": "pricing-bj"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "Same rate as the Visa row, with the same reading of the page.",
+      "fr": "Même taux que la ligne Visa, avec la même lecture de la page."
+    },
+    "source": "pricing-bj"
+  }
+]

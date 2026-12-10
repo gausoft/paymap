@@ -15,7 +15,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+    "note": {
+      "en": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "fr": "La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays."
+    },
     "source": "docs-payout"
   },
   {
@@ -34,7 +37,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+    "note": {
+      "en": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "fr": "La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays."
+    },
     "source": "docs-payout"
   },
   {
@@ -53,7 +59,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+    "note": {
+      "en": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "fr": "La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays."
+    },
     "source": "docs-payout"
   },
   {
@@ -72,7 +81,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+    "note": {
+      "en": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "fr": "La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays."
+    },
     "source": "docs-payout"
   },
   {
@@ -91,7 +103,10 @@
       {"kind": "wallet", "brand": "wave"}
     ],
     "currencies": ["XOF"],
-    "note": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+    "note": {
+      "en": "The payout docs require the business wallet and the recipient to be in the same country, and do not list the countries.",
+      "fr": "La documentation des envois exige que le compte marchand et le bénéficiaire soient dans le même pays, sans lister les pays."
+    },
     "source": "docs-payout"
   }
 ]

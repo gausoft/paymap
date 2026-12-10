@@ -11,7 +11,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["TZS"],
-    "note": "The reference calls Mixx by Yas by its former name, Tigo. Bank transfers name CRDB and NMB only, with a one-time code the customer generates. The reference does not state a currency; the pricing page uses TZS.",
+    "note": {
+      "en": "The reference calls Mixx by Yas by its former name, Tigo. Bank transfers name CRDB and NMB only, with a one-time code the customer generates. The reference does not state a currency; the pricing page uses TZS.",
+      "fr": "La référence nomme Mixx by Yas par son ancien nom, Tigo. Les virements bancaires ne citent que CRDB et NMB, avec un code à usage unique que le client génère. La référence n'indique aucune devise ; la page des tarifs utilise le TZS."
+    },
     "source": "docs-tanzania-api"
   },
   {
@@ -23,7 +26,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["TZS"],
-    "note": "The reference lists only these three networks for payouts; HaloPesa and M-Pesa are absent from that list, and banks are not mentioned. It calls Mixx by Yas by its former name, Tigo.",
+    "note": {
+      "en": "The reference lists only these three networks for payouts; HaloPesa and M-Pesa are absent from that list, and banks are not mentioned. It calls Mixx by Yas by its former name, Tigo.",
+      "fr": "La référence ne liste que ces trois réseaux pour les versements ; HaloPesa et M-Pesa sont absents de cette liste, et les banques ne sont pas mentionnées. Elle nomme Mixx by Yas par son ancien nom, Tigo."
+    },
     "source": "docs-tanzania-api"
   },
   {
@@ -37,7 +43,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["TZS"],
-    "note": "The page covers Tanzania and Rwanda together and names banks NMB, CRDB and NBC \"and more\". It calls Mixx by Yas by its former name, Tigo Pesa, and does not list AzamPesa.",
+    "note": {
+      "en": "The page covers Tanzania and Rwanda together and names banks NMB, CRDB and NBC \"and more\". It calls Mixx by Yas by its former name, Tigo Pesa, and does not list AzamPesa.",
+      "fr": "La page traite la Tanzanie et le Rwanda ensemble et cite les banques NMB, CRDB et NBC « et plus ». Elle nomme Mixx by Yas par son ancien nom, Tigo Pesa, et ne liste pas AzamPesa."
+    },
     "source": "site-disbursement"
   },
   {
@@ -49,7 +58,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["TZS"],
-    "note": "This page names three operators; the home page and the API reference also name AzamPesa and HaloPesa. It calls Mixx by Yas by its former name, Tigo Pesa.",
+    "note": {
+      "en": "This page names three operators; the home page and the API reference also name AzamPesa and HaloPesa. It calls Mixx by Yas by its former name, Tigo Pesa.",
+      "fr": "Cette page cite trois opérateurs ; la page d'accueil et la référence de l'API citent aussi AzamPesa et HaloPesa. Elle nomme Mixx by Yas par son ancien nom, Tigo Pesa."
+    },
     "source": "site-tanzania-mobile-money"
   },
   {
@@ -63,7 +75,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["TZS"],
-    "note": "The home page names no country and also names Halotel, the operator of HaloPesa, and cards without naming a card network. It calls Mixx by Yas by its former name, Tigo Pesa.",
+    "note": {
+      "en": "The home page names no country and also names Halotel, the operator of HaloPesa, and cards without naming a card network. It calls Mixx by Yas by its former name, Tigo Pesa.",
+      "fr": "La page d'accueil ne nomme aucun pays ; elle cite aussi Halotel, l'opérateur de HaloPesa, et les cartes sans nommer de réseau de cartes. Elle nomme Mixx by Yas par son ancien nom, Tigo Pesa."
+    },
     "source": "home"
   },
   {
@@ -74,7 +89,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["TZS"],
-    "note": "The pricing page names no country and states TZS only on the payout line. The API reference for Tanzania has no card route, so how cards are taken is not documented.",
+    "note": {
+      "en": "The pricing page names no country and states TZS only on the payout line. The API reference for Tanzania has no card route, so how cards are taken is not documented.",
+      "fr": "La page des tarifs ne nomme aucun pays et n'indique le TZS que sur la ligne des versements. La référence de l'API pour la Tanzanie n'a aucune route carte : la façon d'encaisser par carte n'est pas documentée."
+    },
     "source": "pricing"
   },
   {
@@ -87,7 +105,10 @@
       {"kind": "card", "brand": "unionpay"}
     ],
     "currencies": ["TZS"],
-    "note": "The checkout page names no country; the pricing page names only Visa and Mastercard. The API reference for Tanzania has no card route.",
+    "note": {
+      "en": "The checkout page names no country; the pricing page names only Visa and Mastercard. The API reference for Tanzania has no card route.",
+      "fr": "La page du paiement en ligne ne nomme aucun pays ; la page des tarifs ne cite que Visa et Mastercard. La référence de l'API pour la Tanzanie n'a aucune route carte."
+    },
     "source": "site-checkout"
   },
   {
@@ -99,7 +120,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["RWF"],
-    "note": "Sandbox reference: production hosts are given once an account is open. Banks named for collection are GTBank and Equity. The Rwanda page of the site says Airtel Money is coming soon.",
+    "note": {
+      "en": "Sandbox reference: production hosts are given once an account is open. Banks named for collection are GTBank and Equity. The Rwanda page of the site says Airtel Money is coming soon.",
+      "fr": "Référence du bac à sable : les adresses de production sont fournies une fois le compte ouvert. Les banques citées pour l'encaissement sont GTBank et Equity. La page Rwanda du site dit qu'Airtel Money arrive bientôt."
+    },
     "source": "docs-rwanda-api"
   },
   {
@@ -111,7 +135,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["RWF"],
-    "note": "Sandbox reference. Bank payouts name twelve banks and institutions, among them Bank of Kigali, Equity and I&M. The Rwanda page of the site says bank transfer payouts are coming soon.",
+    "note": {
+      "en": "Sandbox reference. Bank payouts name twelve banks and institutions, among them Bank of Kigali, Equity and I&M. The Rwanda page of the site says bank transfer payouts are coming soon.",
+      "fr": "Référence du bac à sable. Les versements bancaires citent douze banques et institutions, dont Bank of Kigali, Equity et I&M. La page Rwanda du site dit que les versements par virement bancaire arrivent bientôt."
+    },
     "source": "docs-rwanda-api"
   },
   {
@@ -122,7 +149,10 @@
       {"kind": "mobile_money", "brand": "mtn-momo"}
     ],
     "currencies": ["RWF"],
-    "note": "The page marks MTN Mobile Money as live. Airtel Money, cards and bank transfer payouts are marked coming soon. It does not name the networks of its payout price.",
+    "note": {
+      "en": "The page marks MTN Mobile Money as live. Airtel Money, cards and bank transfer payouts are marked coming soon. It does not name the networks of its payout price.",
+      "fr": "La page indique MTN Mobile Money comme disponible. Airtel Money, les cartes et les versements par virement bancaire sont indiqués comme à venir. Elle ne nomme pas les réseaux de son tarif de versement."
+    },
     "source": "site-rwanda"
   }
 ]

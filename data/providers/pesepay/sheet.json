@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://pesepay.com",
   "headquarters": {"value": "ZW", "source": "site-contact"},
-  "summary": "Payment gateway for businesses in Zimbabwe. Collects mobile money, wallets and bank cards in US dollars and Zimbabwe Gold (ZiG, code ZWG) through a hosted checkout page or an API."
+  "summary": {
+    "en": "Payment gateway for businesses in Zimbabwe. Collects mobile money, wallets and bank cards in US dollars and Zimbabwe Gold (ZiG, code ZWG) through a hosted checkout page or an API.",
+    "fr": "Passerelle de paiement pour les entreprises au Zimbabwe. Encaisse mobile money, portefeuilles et cartes bancaires en dollars américains et en ZiG, par page de paiement hébergée ou par API."
+  }
 }

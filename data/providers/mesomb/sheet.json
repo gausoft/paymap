@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://mesomb.com",
   "headquarters": {"value": "CM", "source": "privacy"},
-  "summary": "Payment aggregator with a REST API, libraries in six languages and a free test mode. Mobile money brands are named for Cameroon and Niger only. No fees are published."
+  "summary": {
+    "en": "Payment aggregator with a REST API, libraries in six languages and a free test mode. Mobile money brands are named for Cameroon and Niger only. No fees are published.",
+    "fr": "Agrégateur de paiement avec une API REST, des bibliothèques dans six langages et un mode test gratuit. Les marques de mobile money ne sont nommées que pour le Cameroun et le Niger. Aucun tarif n'est publié."
+  }
 }

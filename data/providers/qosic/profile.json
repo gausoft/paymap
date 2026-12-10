@@ -4,23 +4,35 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-test",
-      "note": "The docs publish test credentials for MTN and Moov in Benin only, none for Togo, and no payout test. The API key is taken from the dashboard after subscribing."
+      "note": {
+        "en": "The docs publish test credentials for MTN and Moov in Benin only, none for Togo, and no payout test. The API key is taken from the dashboard after subscribing.",
+        "fr": "La documentation publie des identifiants de test pour MTN et Moov au Bénin seulement, aucun pour le Togo, et aucun test de versement. La clé API se récupère dans le tableau de bord après abonnement."
+      }
     },
     "webhook_signature": {
       "value": "none",
       "source": "docs-callback",
-      "note": "The documentation lists the fields of the callback and describes no signature, secret or control header."
+      "note": {
+        "en": "The documentation lists the fields of the callback and describes no signature, secret or control header.",
+        "fr": "La documentation liste les champs du rappel et ne décrit aucune signature, aucun secret ni en-tête de contrôle."
+      }
     },
     "official_sdks": {
       "value": ["PHP"],
       "source": "docs-libraries",
-      "note": "The PHP library is on the company GitHub, last updated in April 2023. A Python SDK is linked as a community project."
+      "note": {
+        "en": "The PHP library is on the company GitHub, last updated in April 2023. A Python SDK is linked as a community project.",
+        "fr": "La bibliothèque PHP est sur le GitHub de la société, mise à jour pour la dernière fois en avril 2023. Un SDK Python est présenté comme un projet communautaire."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "status_page": {
       "value": null,
       "source": "home",
-      "note": "The footer link named status points to the transaction status page of the documentation, not to a service status page."
+      "note": {
+        "en": "The footer link named status points to the transaction status page of the documentation, not to a service status page.",
+        "fr": "Le lien « statut » du pied de page mène à la page de statut d’une transaction de la documentation, pas à une page d’état du service."
+      }
     },
     "docs_url": "https://docs.qosic.com/"
   },
@@ -29,23 +41,35 @@
     "security_deposit": {
       "value": true,
       "source": "merchant-agreement",
-      "note": "Clause 14 says a 10% rolling reserve is held for 180 days \"where applicable\"; clause 7.1.26 states the same reserve without that condition."
+      "note": {
+        "en": "Clause 14 says a 10% rolling reserve is held for 180 days \"where applicable\"; clause 7.1.26 states the same reserve without that condition.",
+        "fr": "La clause 14 dit qu’une réserve glissante de 10 % est retenue 180 jours « le cas échéant » ; la clause 7.1.26 énonce la même réserve sans cette condition."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "pricing",
-      "note": "\"Settlement to your QOS account\", then withdrawal to the registered account on request."
+      "note": {
+        "en": "\"Settlement to your QOS account\", then withdrawal to the registered account on request.",
+        "fr": "« Règlement sur votre compte QOS », puis retrait vers le compte enregistré sur demande."
+      }
     },
     "ecommerce_plugins": {
       "value": [],
       "source": "docs-wordpress",
-      "note": "The documentation still presents a WordPress and WooCommerce plugin, but WordPress.org closed it on 2025-12-03."
+      "note": {
+        "en": "The documentation still presents a WordPress and WooCommerce plugin, but WordPress.org closed it on 2025-12-03.",
+        "fr": "La documentation présente toujours une extension WordPress et WooCommerce, mais WordPress.org l’a fermée le 03/12/2025."
+      }
     },
     "payout_requirements": {
       "value": [
-        "Two-factor authentication and a withdrawal authorisation activated by the support before withdrawing from the dashboard"
+        {
+          "en": "Two-factor authentication and a withdrawal authorisation activated by the support before withdrawing from the dashboard",
+          "fr": "Double authentification et autorisation de retrait activée par le support avant de retirer depuis le tableau de bord"
+        }
       ],
       "source": "docs-withdrawal"
     }

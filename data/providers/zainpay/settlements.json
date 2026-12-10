@@ -6,7 +6,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Schedule T1, daily, described as 'transaction plus one working day'. The merchant sets one or several destination bank accounts with a percentage each, and a Zainbox has one type of settlement at a time. The FAQ also says the merchant can transfer the money manually. The home page says 'Instant Settlement' with no figure or condition.",
+    "note": {
+      "en": "Schedule T1, daily, described as 'transaction plus one working day'. The merchant sets one or several destination bank accounts with a percentage each, and a Zainbox has one type of settlement at a time. The FAQ also says the merchant can transfer the money manually. The home page says 'Instant Settlement' with no figure or condition.",
+      "fr": "Calendrier T1, quotidien, décrit comme « transaction plus un jour ouvré ». Le marchand définit un ou plusieurs comptes bancaires de destination avec un pourcentage chacun, et une Zainbox n'a qu'un type de règlement à la fois. La FAQ dit aussi que le marchand peut transférer l'argent manuellement. La page d'accueil dit « Instant Settlement » sans chiffre ni condition."
+    },
     "source": "docs-settlements"
   },
   {
@@ -16,7 +19,10 @@
     "min": 7,
     "max": 7,
     "unit": "days",
-    "note": "Schedule T7, weekly, described as 'transaction plus 7 days', on the day of the week the merchant chooses. A Zainbox has one type of settlement at a time.",
+    "note": {
+      "en": "Schedule T7, weekly, described as 'transaction plus 7 days', on the day of the week the merchant chooses. A Zainbox has one type of settlement at a time.",
+      "fr": "Calendrier T7, hebdomadaire, décrit comme « transaction plus 7 jours », le jour de la semaine choisi par le marchand. Une Zainbox n'a qu'un type de règlement à la fois."
+    },
     "source": "docs-settlements"
   },
   {
@@ -26,7 +32,10 @@
     "min": 30,
     "max": 30,
     "unit": "days",
-    "note": "Schedule T30, monthly, described as 'transaction plus 30 days', on a day from 1 to 31 or the last day of the month. A Zainbox has one type of settlement at a time.",
+    "note": {
+      "en": "Schedule T30, monthly, described as 'transaction plus 30 days', on a day from 1 to 31 or the last day of the month. A Zainbox has one type of settlement at a time.",
+      "fr": "Calendrier T30, mensuel, décrit comme « transaction plus 30 jours », un jour de 1 à 31 ou le dernier jour du mois. Une Zainbox n'a qu'un type de règlement à la fois."
+    },
     "source": "docs-settlements"
   }
 ]

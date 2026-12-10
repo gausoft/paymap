@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://zainpay.ng",
   "headquarters": {"value": "NG", "source": "site-home"},
-  "summary": "Payment platform based in Nigeria. Collects card payments and bank transfers through virtual accounts, and pays out to Nigerian bank accounts, with an API. Rates are published."
+  "summary": {
+    "en": "Payment platform based in Nigeria. Collects card payments and bank transfers through virtual accounts, and pays out to Nigerian bank accounts, with an API. Rates are published.",
+    "fr": "Plateforme de paiement basée au Nigeria. Encaisse les paiements par carte et les virements bancaires via des comptes virtuels, et verse vers des comptes bancaires nigérians, avec une API. Les tarifs sont publiés."
+  }
 }

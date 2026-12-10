@@ -4,7 +4,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "The FAQ says money is credited to the merchant wallet within 24 hours after payment. The general terms leave the frequency to the services application and exclude Sundays and public holidays.",
+    "note": {
+      "en": "The FAQ says money is credited to the merchant wallet within 24 hours after payment. The general terms leave the frequency to the services application and exclude Sundays and public holidays.",
+      "fr": "La FAQ dit que l'argent est crédité sur le portefeuille du marchand dans les 24 heures suivant le paiement. Les conditions générales laissent la fréquence au formulaire de service et excluent les dimanches et jours fériés."
+    },
     "source": "site-about"
   },
   {
@@ -12,7 +15,10 @@
     "min": 0,
     "max": 24,
     "unit": "hours",
-    "note": "The home page says payouts and settlements are made within 24 hours or upon request.",
+    "note": {
+      "en": "The home page says payouts and settlements are made within 24 hours or upon request.",
+      "fr": "La page d'accueil indique que les versements et règlements se font sous 24 heures ou sur demande."
+    },
     "source": "site-home"
   }
 ]

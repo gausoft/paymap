@@ -4,18 +4,27 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-onboarding",
-      "note": "The page says sandbox keys come with each application and that the sandbox can be used while the account review is pending. The sandbox covers US dollars with EcoCash, Visa and Mastercard only."
+      "note": {
+        "en": "The page says sandbox keys come with each application and that the sandbox can be used while the account review is pending. The sandbox covers US dollars with EcoCash, Visa and Mastercard only.",
+        "fr": "La page dit que les clés du bac à sable sont fournies avec chaque application et que le bac à sable peut être utilisé pendant que la vérification du compte est en cours. Le bac à sable couvre seulement les dollars américains avec EcoCash, Visa et Mastercard."
+      }
     },
     "webhook_signature": {"value": "none", "source": "docs-callbacks"},
     "official_sdks": {
       "value": ["Node.js", "Python", "PHP", "Java"],
       "source": "docs-sdks",
-      "note": "The page's list also links a Ruby library from the same GitHub organisation, not named in its description of the official libraries. All of them call the production API only."
+      "note": {
+        "en": "The page's list also links a Ruby library from the same GitHub organisation, not named in its description of the official libraries. All of them call the production API only.",
+        "fr": "La liste de la page renvoie aussi vers une bibliothèque Ruby de la même organisation GitHub, non nommée dans sa description des bibliothèques officielles. Toutes appellent uniquement l'API de production."
+      }
     },
     "public_pricing": {
       "value": true,
       "source": "site-pricing",
-      "note": "Four rates are published: Mobile Money, ZimSwitch, Visa and Mastercard. Volume discounts are mentioned without figures."
+      "note": {
+        "en": "Four rates are published: Mobile Money, ZimSwitch, Visa and Mastercard. Volume discounts are mentioned without figures.",
+        "fr": "Quatre tarifs sont publiés : Mobile Money, ZimSwitch, Visa et Mastercard. Des remises de volume sont mentionnées sans chiffres."
+      }
     },
     "docs_url": "https://developers.pesepay.com/"
   },
@@ -24,24 +33,39 @@
     "individuals_allowed": {
       "value": true,
       "source": "docs-onboarding",
-      "note": "The documentation offers registration as Personal (individual or sole trader) or Corporate (registered company)."
+      "note": {
+        "en": "The documentation offers registration as Personal (individual or sole trader) or Corporate (registered company).",
+        "fr": "La documentation propose l'inscription comme particulier (personne physique ou entrepreneur individuel) ou comme entreprise (société enregistrée)."
+      }
     },
     "documents": {
       "value": [
-        "Proof of address",
-        "Government-issued ID of each owner",
-        "CR14 (company accounts)",
-        "Proof of bank account in the company's name"
+        {"en": "Proof of address", "fr": "Justificatif d’adresse"},
+        {
+          "en": "Government-issued ID of each owner",
+          "fr": "Pièce d'identité officielle de chaque propriétaire"
+        },
+        {"en": "CR14 (company accounts)", "fr": "CR14 (comptes de société)"},
+        {
+          "en": "Proof of bank account in the company's name",
+          "fr": "Justificatif de compte bancaire au nom de l'entreprise"
+        }
       ],
       "source": "site-approvals",
-      "note": "The documentation lists them differently: ID or passport and proof of address for a personal account; CR14 or deed of trust, certificate of incorporation and directors' identification for a corporate account; bank statement uploaded per payout account. It also asks for a signed merchant agreement."
+      "note": {
+        "en": "The documentation lists them differently: ID or passport and proof of address for a personal account; CR14 or deed of trust, certificate of incorporation and directors' identification for a corporate account; bank statement uploaded per payout account. It also asks for a signed merchant agreement.",
+        "fr": "La documentation les liste autrement : pièce d'identité ou passeport et justificatif de domicile pour un compte personnel ; CR14 ou acte de fiducie, certificat de constitution et identification des dirigeants pour un compte entreprise ; relevé bancaire déposé par compte de versement. Elle demande aussi un contrat marchand signé."
+      }
     }
   },
   "operations": {
     "recurring_payments": {
       "value": true,
       "source": "site-recurring",
-      "note": "The page describes recurring direct debit payments set up with partners. The API documentation lists no recurring or subscription endpoint."
+      "note": {
+        "en": "The page describes recurring direct debit payments set up with partners. The API documentation lists no recurring or subscription endpoint.",
+        "fr": "La page décrit des paiements récurrents par prélèvement, mis en place avec des partenaires. La documentation de l'API ne liste aucun point d'accès pour les paiements récurrents ou les abonnements."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "PrestaShop", "Moodle", "WHMCS"],
@@ -49,22 +73,58 @@
     },
     "prohibited_activities": {
       "value": [
-        "Adult Entertainment (Sexually Oriented)",
-        "Drug Paraphernalia",
-        "Currency exchange",
-        "Firearms, Ammunition, High Capacity Magazines, Weapons (Swords, Knives, etc.)",
-        "Gambling, including Lotteries, etc",
-        "Pyramid schemes (income potential oriented)",
-        "Illegal and Potentially Illegal Products/Services including products that promote or facilitate illegal activity",
-        "Branded / Trademark protected products in the absence of reseller rights",
-        "Images, logos, designs of existing protected intellectual property",
-        "Non-Accredited Certification Test Exams, Academic Degrees, or Diplomas",
-        "Pre-Adult Content- Pictures, Videos, etc. of individuals under the age of 18",
-        "Sites that promote Hatred, Racism, or Religious Persecution",
-        "Sell of malware and including, but not limited to, computer viruses, worms, trojan horses, spyware, dishonest adware, crimeware, unauthorized rootkits, and other malicious and unsolicited software"
+        {
+          "en": "Adult Entertainment (Sexually Oriented)",
+          "fr": "Divertissement pour adultes (à caractère sexuel)"
+        },
+        {"en": "Drug Paraphernalia", "fr": "Accessoires de consommation de drogue"},
+        {"en": "Currency exchange", "fr": "Change de devises"},
+        {
+          "en": "Firearms, Ammunition, High Capacity Magazines, Weapons (Swords, Knives, etc.)",
+          "fr": "Armes à feu, munitions, chargeurs grande capacité, armes (épées, couteaux, etc.)"
+        },
+        {
+          "en": "Gambling, including Lotteries, etc",
+          "fr": "Jeux d'argent, y compris loteries, etc."
+        },
+        {
+          "en": "Pyramid schemes (income potential oriented)",
+          "fr": "Systèmes pyramidaux (axés sur le potentiel de revenus)"
+        },
+        {
+          "en": "Illegal and Potentially Illegal Products/Services including products that promote or facilitate illegal activity",
+          "fr": "Produits ou services illégaux et potentiellement illégaux, y compris les produits qui promeuvent ou facilitent une activité illégale"
+        },
+        {
+          "en": "Branded / Trademark protected products in the absence of reseller rights",
+          "fr": "Produits de marque ou protégés par une marque sans droits de revendeur"
+        },
+        {
+          "en": "Images, logos, designs of existing protected intellectual property",
+          "fr": "Images, logos et dessins de propriété intellectuelle protégée existante"
+        },
+        {
+          "en": "Non-Accredited Certification Test Exams, Academic Degrees, or Diplomas",
+          "fr": "Examens de certification, diplômes et titres universitaires non accrédités"
+        },
+        {
+          "en": "Pre-Adult Content- Pictures, Videos, etc. of individuals under the age of 18",
+          "fr": "Contenu pré-adulte : images, vidéos, etc. de personnes de moins de 18 ans"
+        },
+        {
+          "en": "Sites that promote Hatred, Racism, or Religious Persecution",
+          "fr": "Sites qui promeuvent la haine, le racisme ou la persécution religieuse"
+        },
+        {
+          "en": "Sell of malware and including, but not limited to, computer viruses, worms, trojan horses, spyware, dishonest adware, crimeware, unauthorized rootkits, and other malicious and unsolicited software",
+          "fr": "Vente de logiciels malveillants, y compris, sans s'y limiter, virus informatiques, vers, chevaux de Troie, logiciels espions, logiciels publicitaires malhonnêtes, crimeware, rootkits non autorisés et autres logiciels malveillants non sollicités"
+        }
       ],
       "source": "site-terms",
-      "note": "The page says the list is representative, not exhaustive, and that Pesepay may change it without notice."
+      "note": {
+        "en": "The page says the list is representative, not exhaustive, and that Pesepay may change it without notice.",
+        "fr": "La page dit que la liste est représentative et non exhaustive, et que Pesepay peut la modifier sans préavis."
+      }
     }
   }
 }

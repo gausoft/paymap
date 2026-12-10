@@ -9,7 +9,10 @@
       {"kind": "mobile_money", "brand": "celtiis-cash"}
     ],
     "currencies": ["XOF"],
-    "note": "Networks as listed for payment requests in the documentation. MTN and Moov are priced on the pricing page; Celtiis has no rate there. Funds reach the QOS account within 48 hours according to one answer of the pricing page, 24 hours according to another.",
+    "note": {
+      "en": "Networks as listed for payment requests in the documentation. MTN and Moov are priced on the pricing page; Celtiis has no rate there. Funds reach the QOS account within 48 hours according to one answer of the pricing page, 24 hours according to another.",
+      "fr": "Réseaux tels que la documentation les liste pour les demandes de paiement. MTN et Moov sont chiffrés sur la page de tarifs ; Celtiis n’y a aucun taux. Les fonds arrivent sur le compte QOS sous 48 heures selon une réponse de la page de tarifs, 24 heures selon une autre."
+    },
     "source": "docs-payment"
   },
   {
@@ -21,7 +24,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "Networks as named by Qosic: TOGOCOM (Togocel in the documentation) and MOOV (Moov Togo). Shown here under the operators' current brands. No sandbox credentials are published for Togo.",
+    "note": {
+      "en": "Networks as named by Qosic: TOGOCOM (Togocel in the documentation) and MOOV (Moov Togo). Shown here under the operators' current brands. No sandbox credentials are published for Togo.",
+      "fr": "Réseaux tels que Qosic les nomme : TOGOCOM (Togocel dans la documentation) et MOOV (Moov Togo). Affichés ici sous les marques actuelles des opérateurs. Aucun identifiant de test n’est publié pour le Togo."
+    },
     "source": "docs-payment"
   },
   {
@@ -30,7 +36,10 @@
     "payout": true,
     "methods": [],
     "currencies": ["XOF"],
-    "note": "The pricing page lists a single mobile money line named HUBCI and names no operator; the documentation names none for this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+    "note": {
+      "en": "The pricing page lists a single mobile money line named HUBCI and names no operator; the documentation names none for this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "La page des tarifs liste une seule ligne de mobile money nommée HUBCI, sans opérateur ; la documentation n’en nomme aucun pour ce pays. La documentation ne dit pas quels réseaux de cartes ni quels opérateurs de mobile money sont ouverts dans ce pays."
+    },
     "source": "pricing"
   }
 ]

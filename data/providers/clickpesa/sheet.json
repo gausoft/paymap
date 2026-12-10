@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://clickpesa.com",
   "headquarters": {"value": "TZ", "source": "payment-gateway"},
-  "summary": "Payment gateway based in Tanzania. It collects by mobile money, card, QR code and CRDB bank channels and pays out to mobile money and banks, with fees published by amount band."
+  "summary": {
+    "en": "Payment gateway based in Tanzania. It collects by mobile money, card, QR code and CRDB bank channels and pays out to mobile money and banks, with fees published by amount band.",
+    "fr": "Passerelle de paiement basée en Tanzanie. Elle encaisse par mobile money, par carte, par code QR et par les canaux bancaires de CRDB, et verse vers du mobile money et des banques, avec des frais publiés par tranche de montant."
+  }
 }

@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-create-account",
-      "note": "Test mode is available right after sign-up."
+      "note": {
+        "en": "Test mode is available right after sign-up.",
+        "fr": "Le mode test est disponible dès l’inscription."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "Signature in the X-FEDAPAY-SIGNATURE header, checked with a per-endpoint secret key. The algorithm is not named in the docs."
+      "note": {
+        "en": "Signature in the X-FEDAPAY-SIGNATURE header, checked with a per-endpoint secret key. The algorithm is not named in the docs.",
+        "fr": "Signature dans l’en-tête X-FEDAPAY-SIGNATURE, vérifiée avec une clé secrète propre à chaque point de terminaison. La documentation ne nomme pas l’algorithme."
+      }
     },
     "official_sdks": {
       "value": ["PHP", "Node.js", "Ruby", "React", "Angular"],
@@ -19,7 +25,10 @@
     "status_page": {
       "value": "https://status.fedapay.com",
       "source": "pricing",
-      "note": "Linked from the pricing page footer."
+      "note": {
+        "en": "Linked from the pricing page footer.",
+        "fr": "Liée depuis le pied de page de la page des tarifs."
+      }
     },
     "docs_url": "https://docs.fedapay.com"
   },
@@ -27,17 +36,32 @@
     "individuals_allowed": {
       "value": true,
       "source": "docs-account-types",
-      "note": "Freelancer account, limited to 10 transactions a week of 100 to 300,000 XOF, and requires an IFU tax number."
+      "note": {
+        "en": "Freelancer account, limited to 10 transactions a week of 100 to 300,000 XOF, and requires an IFU tax number.",
+        "fr": "Compte freelance, limité à 10 transactions par semaine de 100 à 300 000 XOF, et exige un numéro fiscal IFU."
+      }
     },
     "documents": {
       "value": [
-        "Company registration number (RCCM) and its official document",
-        "Manager name",
-        "Identity document of the founder, manager or director",
-        "IFU tax number and its supporting document"
+        {
+          "en": "Company registration number (RCCM) and its official document",
+          "fr": "Numéro d’immatriculation de l’entreprise (RCCM) et son justificatif officiel"
+        },
+        {"en": "Manager name", "fr": "Nom du dirigeant"},
+        {
+          "en": "Identity document of the founder, manager or director",
+          "fr": "Pièce d’identité du fondateur, du gérant ou du dirigeant"
+        },
+        {
+          "en": "IFU tax number and its supporting document",
+          "fr": "Numéro fiscal IFU et son justificatif"
+        }
       ],
       "source": "docs-account-types",
-      "note": "Business account requirements."
+      "note": {
+        "en": "Business account requirements.",
+        "fr": "Conditions pour un compte entreprise."
+      }
     }
   }
 }

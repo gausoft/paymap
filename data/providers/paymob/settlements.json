@@ -6,7 +6,10 @@
     "min": 0,
     "max": 48,
     "unit": "business_hours",
-    "note": "The site FAQ says the money is transferred to the bank account within 48 business hours. Other pages give other delays.",
+    "note": {
+      "en": "The site FAQ says the money is transferred to the bank account within 48 business hours. Other pages give other delays.",
+      "fr": "La FAQ du site dit que l'argent est transféré sur le compte bancaire sous 48 heures ouvrées. D'autres pages donnent d'autres délais."
+    },
     "source": "site-faq"
   },
   {
@@ -16,7 +19,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Terms for Egypt: proceeds are paid on the next business day after the card network gives Paymob the details of the transaction, to the bank account at the settlement frequency chosen in the merchant application form. A business day excludes Friday, Saturday and legal holidays in Egypt. Other pages give other delays.",
+    "note": {
+      "en": "Terms for Egypt: proceeds are paid on the next business day after the card network gives Paymob the details of the transaction, to the bank account at the settlement frequency chosen in the merchant application form. A business day excludes Friday, Saturday and legal holidays in Egypt. Other pages give other delays.",
+      "fr": "Conditions pour l'Égypte : les fonds sont versés le jour ouvré suivant, une fois que le réseau de cartes a transmis à Paymob le détail de la transaction, sur le compte bancaire à la fréquence choisie dans le formulaire de demande du marchand. Un jour ouvré exclut le vendredi, le samedi et les jours fériés légaux en Égypte. D'autres pages donnent d'autres délais."
+    },
     "source": "site-terms"
   },
   {
@@ -26,7 +32,10 @@
     "min": 1,
     "max": 1,
     "unit": "business_days",
-    "note": "Paymob listing on a marketplace of a third party: settlement within one business day for most payment methods. The listing names five countries and not the one this applies to. Other pages give other delays.",
+    "note": {
+      "en": "Paymob listing on a marketplace of a third party: settlement within one business day for most payment methods. The listing names five countries and not the one this applies to. Other pages give other delays.",
+      "fr": "Fiche de Paymob sur la place de marché d'un tiers : règlement sous un jour ouvré pour la plupart des moyens de paiement. La fiche cite cinq pays sans dire auquel cela s'applique. D'autres pages donnent d'autres délais."
+    },
     "source": "woocommerce-listing"
   },
   {
@@ -37,7 +46,10 @@
     "min": 7,
     "max": 7,
     "unit": "days",
-    "note": "A third-party comparison says the Paymob Egypt pricing page states weekly settlement; that page returned an error when read here, so the claim is not confirmed. Other pages give other delays.",
+    "note": {
+      "en": "A third-party comparison says the Paymob Egypt pricing page states weekly settlement; that page returned an error when read here, so the claim is not confirmed. Other pages give other delays.",
+      "fr": "Un comparatif tiers dit que la page des tarifs Égypte de Paymob indique un règlement hebdomadaire ; cette page renvoyait une erreur à la lecture, l'affirmation n'est donc pas confirmée. D'autres pages donnent d'autres délais."
+    },
     "source": "startupik-egypt"
   }
 ]

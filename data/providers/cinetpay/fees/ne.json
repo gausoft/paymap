@@ -1,0 +1,14 @@
+[
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {
+      "en": "Collect, Payment Links and School Fees tables show the same rate.",
+      "fr": "Les grilles Collect, Payment Links et School Fees affichent le même taux."
+    },
+    "source": "pricing"
+  }
+]

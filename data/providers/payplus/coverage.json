@@ -10,7 +10,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["XOF"],
-    "note": "The page lists card payments apart from the countries and names no country for them.",
+    "note": {
+      "en": "The page lists card payments apart from the countries and names no country for them.",
+      "fr": "La page présente les cartes à part des pays et n'en nomme aucun pour elles."
+    },
     "source": "site-home"
   },
   {
@@ -36,7 +39,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["XOF"],
-    "note": "The page names Onatel, shown here under the Moov Money brand of the reference list, a match the page does not state.",
+    "note": {
+      "en": "The page names Onatel, shown here under the Moov Money brand of the reference list, a match the page does not state.",
+      "fr": "La page nomme Onatel, affiché ici sous la marque Moov Money de la liste de référence, un rapprochement que la page n'énonce pas."
+    },
     "source": "site-home"
   },
   {

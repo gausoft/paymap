@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://nomba.com",
   "headquarters": {"value": "NG", "source": "site-home"},
-  "summary": "Payment aggregator and business account provider based in Nigeria. Hosted checkout, payment links and card terminals; collects in Nigeria and DR Congo, and pays out to bank accounts and mobile money in several African countries."
+  "summary": {
+    "en": "Payment aggregator and business account provider based in Nigeria. Hosted checkout, payment links and card terminals; collects in Nigeria and DR Congo, and pays out to bank accounts and mobile money in several African countries.",
+    "fr": "Agrégateur de paiement et fournisseur de comptes pour entreprises, basé au Nigeria. Page de paiement hébergée, liens de paiement et terminaux de cartes ; encaisse au Nigeria et en RDC, et verse vers des comptes bancaires et du mobile money dans plusieurs pays d'Afrique."
+  }
 }

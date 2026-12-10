@@ -6,5 +6,8 @@
   "families": ["aggregator", "wallet"],
   "website": "https://youcanpay.com",
   "headquarters": {"value": "MA", "source": "site-terms"},
-  "summary": "Online payment gateway and wallet for sellers. Collects cards and CashPlus cash payments through an API and e-commerce plugins, and holds the money on a balance the seller withdraws."
+  "summary": {
+    "en": "Online payment gateway and wallet for sellers. Collects cards and CashPlus cash payments through an API and e-commerce plugins, and holds the money on a balance the seller withdraws.",
+    "fr": "Passerelle de paiement en ligne et portefeuille pour vendeurs. Encaisse les cartes et les paiements en espèces CashPlus par API et extensions e-commerce, et garde l'argent sur un solde que le vendeur retire."
+  }
 }

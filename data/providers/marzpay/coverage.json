@@ -8,7 +8,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["UGX"],
-    "note": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. Rates are on the pricing page.",
+    "note": {
+      "en": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. Rates are on the pricing page.",
+      "fr": "Le guide nomme MTN et Airtel ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Les tarifs sont sur la page des tarifs."
+    },
     "source": "docs-uganda"
   },
   {
@@ -19,7 +22,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["UGX", "USD"],
-    "note": "The card guide names no network: Visa and Mastercard are entered without a network named by the guide. The guide says MarzPay must enable card payments on the account, in UGX, USD or both, and that USD cards credit a USD settlement wallet, not the Uganda wallet.",
+    "note": {
+      "en": "The card guide names no network: Visa and Mastercard are entered without a network named by the guide. The guide says MarzPay must enable card payments on the account, in UGX, USD or both, and that USD cards credit a USD settlement wallet, not the Uganda wallet.",
+      "fr": "Le guide des cartes ne nomme aucun réseau : Visa et Mastercard sont saisis sans réseau nommé par le guide. Le guide dit que MarzPay doit activer les paiements par carte sur le compte, en UGX, en USD ou les deux, et que les cartes en USD créditent un portefeuille de règlement en USD, pas le portefeuille ougandais."
+    },
     "source": "docs-card-payments"
   },
   {
@@ -29,7 +35,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["UGX"],
-    "note": "The pricing page lists transfers from the wallet to a bank account. The documentation home says bank transfers are live in Uganda only.",
+    "note": {
+      "en": "The pricing page lists transfers from the wallet to a bank account. The documentation home says bank transfers are live in Uganda only.",
+      "fr": "La page des tarifs liste les virements du portefeuille vers un compte bancaire . L'accueil de la documentation dit que les virements bancaires ne sont ouverts qu'en Ouganda."
+    },
     "source": "site-pricing"
   },
   {
@@ -40,7 +49,10 @@
       {"kind": "mobile_money", "brand": "mpesa"}
     ],
     "currencies": ["KES"],
-    "note": "The guide names M-Pesa; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names M-Pesa; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme M-Pesa ; il est saisi sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-kenya"
   },
   {
@@ -52,7 +64,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["RWF"],
-    "note": "The guide names MTN Rwanda and Airtel Rwanda; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN Rwanda and Airtel Rwanda; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN Rwanda et Airtel Rwanda ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-rwanda"
   },
   {
@@ -65,7 +80,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["CDF", "USD"],
-    "note": "The guide names Vodacom DRC, Airtel DRC and Orange DRC; they are entered under the mobile money brand of the same operator, a match the guide does not state. Vodacom is shown under the M-Pesa brand, a match the guide does not state. The guide says DRC has two wallets, CDF and USD, and that the currency is sent on every collection and payout. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names Vodacom DRC, Airtel DRC and Orange DRC; they are entered under the mobile money brand of the same operator, a match the guide does not state. Vodacom is shown under the M-Pesa brand, a match the guide does not state. The guide says DRC has two wallets, CDF and USD, and that the currency is sent on every collection and payout. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme Vodacom DRC, Airtel DRC et Orange DRC ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Vodacom est affiché sous la marque M-Pesa, un rapprochement que le guide n'énonce pas. Le guide dit que la RDC a deux portefeuilles, CDF et USD, et que la devise est envoyée à chaque encaissement et reversement. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-drc"
   },
   {
@@ -78,7 +96,10 @@
       {"kind": "mobile_money", "brand": "zamtel-kwacha"}
     ],
     "currencies": ["ZMW"],
-    "note": "The guide names MTN Zambia, Airtel Zambia and Zamtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN Zambia, Airtel Zambia and Zamtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN Zambia, Airtel Zambia et Zamtel ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-zambia"
   },
   {
@@ -90,7 +111,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The guide names MTN Cameroon and Orange Cameroon; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN Cameroon and Orange Cameroon; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN Cameroun et Orange Cameroun ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-cameroon"
   },
   {
@@ -102,7 +126,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The guide names MTN and Moov; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN and Moov; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN et Moov ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   },
   {
@@ -114,7 +141,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The guide names MTN and Orange; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN and Orange; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN et Orange ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   },
   {
@@ -125,7 +155,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The guide names Airtel; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names Airtel; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme Airtel ; il est saisi sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   },
   {
@@ -137,7 +170,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names MTN and Airtel; they are entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme MTN et Airtel ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   },
   {
@@ -149,7 +185,10 @@
       {"kind": "mobile_money", "brand": "free-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The guide names Orange and Free; they are entered under the mobile money brand of the same operator, a match the guide does not state. Free is shown under the Free Money brand, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names Orange and Free; they are entered under the mobile money brand of the same operator, a match the guide does not state. Free is shown under the Free Money brand, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme Orange et Free ; ils sont saisis sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Free est affiché sous la marque Free Money, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   },
   {
@@ -160,7 +199,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["SLE"],
-    "note": "The guide names Orange; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+    "note": {
+      "en": "The guide names Orange; it is entered under the mobile money brand of the same operator, a match the guide does not state. No rate was read for this country in the archived pricing page; the market selector was not used.",
+      "fr": "Le guide nomme Orange ; il est saisi sous la marque mobile money du même opérateur, un rapprochement que le guide n'énonce pas. Aucun tarif n'a été lu pour ce pays dans la page de tarifs archivée ; le sélecteur de marché n'a pas été utilisé."
+    },
     "source": "docs-west-africa"
   }
 ]

@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://www.seerbit.com",
   "headquarters": {"value": "NG", "source": "site-privacy"},
-  "summary": "Payment gateway based in Nigeria. Collects cards, bank transfer, USSD, QR and mobile money through an API. Rates are published for nine countries."
+  "summary": {
+    "en": "Payment gateway based in Nigeria. Collects cards, bank transfer, USSD, QR and mobile money through an API. Rates are published for nine countries.",
+    "fr": "Passerelle de paiement basée au Nigeria. Encaisse les cartes, le virement, l'USSD, le QR et le mobile money par API. Les tarifs sont publiés pour neuf pays."
+  }
 }

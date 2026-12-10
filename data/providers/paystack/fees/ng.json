@@ -1,0 +1,192 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.5,
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "note": {
+      "en": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
+      "fr": "Tous les canaux locaux. Plafonné à 2 000 NGN ; les frais fixes de 100 NGN ne s’appliquent pas aux transactions de moins de 2 500 NGN."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "note": {
+      "en": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
+      "fr": "Tous les canaux locaux. Plafonné à 2 000 NGN ; les frais fixes de 100 NGN ne s’appliquent pas aux transactions de moins de 2 500 NGN."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "note": {
+      "en": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
+      "fr": "Tous les canaux locaux. Plafonné à 2 000 NGN ; les frais fixes de 100 NGN ne s’appliquent pas aux transactions de moins de 2 500 NGN."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "direct_debit"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "note": {
+      "en": "All local channels. Capped at NGN 2,000; the NGN 100 fee is waived for transactions under NGN 2,500.",
+      "fr": "Tous les canaux locaux. Plafonné à 2 000 NGN ; les frais fixes de 100 NGN ne s’appliquent pas aux transactions de moins de 2 500 NGN."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.9,
+    "fixed": {"amount": 100, "currency": "NGN"},
+    "note": {"en": "Mastercard, Visa and Verve cards.", "fr": "Cartes Mastercard, Visa et Verve."},
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.5,
+    "note": {"en": "American Express cards.", "fr": "Cartes American Express."},
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.9,
+    "note": {
+      "en": "USD transactions, via Mastercard, Visa and Verve cards.",
+      "fr": "Transactions en USD, par cartes Mastercard, Visa et Verve."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 4.5,
+    "note": {
+      "en": "USD transactions, via American Express cards.",
+      "fr": "Transactions en USD, par cartes American Express."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 300, "currency": "NGN"},
+    "note": {"en": "Dedicated Virtual Accounts.", "fr": "Comptes virtuels dédiés."},
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 0.7,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "plan": {"en": "Educational institutions", "fr": "Établissements d’enseignement"},
+    "restricted_to": "segment",
+    "note": {
+      "en": "Schools and school management platforms, after notifying Paystack.",
+      "fr": "Écoles et plateformes de gestion scolaire, après en avoir informé Paystack."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "fixed": {"amount": 300, "currency": "NGN"},
+    "plan": {"en": "Educational institutions", "fr": "Établissements d’enseignement"},
+    "restricted_to": "segment",
+    "note": {
+      "en": "Flat fee for all payment methods other than local cards.",
+      "fr": "Frais fixes pour tous les moyens de paiement autres que les cartes locales."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "fixed": {"amount": 300, "currency": "NGN"},
+    "plan": {"en": "Educational institutions", "fr": "Établissements d’enseignement"},
+    "restricted_to": "segment",
+    "note": {
+      "en": "Flat fee for all payment methods other than local cards.",
+      "fr": "Frais fixes pour tous les moyens de paiement autres que les cartes locales."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "direct_debit"},
+    "direction": "collection",
+    "fixed": {"amount": 300, "currency": "NGN"},
+    "plan": {"en": "Educational institutions", "fr": "Établissements d’enseignement"},
+    "restricted_to": "segment",
+    "note": {
+      "en": "Flat fee for all payment methods other than local cards.",
+      "fr": "Frais fixes pour tous les moyens de paiement autres que les cartes locales."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "NGN"},
+    "note": {
+      "en": "Per successful transfer, band NGN 5,000 and below. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.",
+      "fr": "Par envoi réussi, tranche jusqu’à 5 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus."
+    },
+    "source": "transfers"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 25, "currency": "NGN"},
+    "note": {
+      "en": "Per successful transfer, band NGN 5,001 to NGN 50,000. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.",
+      "fr": "Par envoi réussi, tranche de 5 001 à 50 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus."
+    },
+    "source": "transfers"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "note": {
+      "en": "Per successful transfer, band above NGN 50,000. A NGN 50 stamp duty applies to transfers of NGN 10,000 and above.",
+      "fr": "Par envoi réussi, tranche au-delà de 50 000 NGN. Un droit de timbre de 50 NGN s’applique aux envois de 10 000 NGN et plus."
+    },
+    "source": "transfers"
+  }
+]

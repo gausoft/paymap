@@ -1,16 +1,19 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
+import { resolveTexts, type TextPart } from './load-texts';
 import type { LoadContext } from './load-types';
-import { FEES_DIR, FEES_PART_FILE, PROVIDER_PARTS, SHEET_PART } from './provider-parts';
+import { FEES_DIR, FEES_LAYOUT, FEES_PART_FILE, PROVIDER_PARTS, SHEET_PART, wrapPart } from './provider-parts';
 
 /**
  * A provider sheet written as a folder, put back together as the one object the schema describes.
+ * Each text written in several languages is replaced by its English text before the schema is applied.
  * Problems (unreadable file, unknown file, a key written twice) are reported against the file concerned.
  */
 export function readProviderFolder(ctx: LoadContext, dir: string): Record<string, unknown> | undefined {
   const names = readdirSync(join(ctx.root, dir)).filter((name) => name.endsWith('.json')).sort();
   const sheet: Record<string, unknown> = {};
+  const verified = isVerified(ctx, dir);
   let complete = names.includes(SHEET_PART);
 
   if (!complete) {
@@ -26,19 +29,7 @@ export function readProviderFolder(ctx: LoadContext, dir: string): Record<string
       continue;
     }
 
-    const value = readPart(ctx, `${dir}/${name}`);
-
-    if (value === undefined) {
-      complete = false;
-      continue;
-    }
-
-    if (layout.kind === 'translations') {
-      complete = isTranslationTable(ctx, `${dir}/${name}`, value.value) && complete;
-      continue;
-    }
-
-    const entries = layout.kind === 'value' ? { [layout.key]: value.value } : keysOf(ctx, `${dir}/${name}`, value.value, layout.keys);
+    const entries = readPart(ctx, { file: `${dir}/${name}`, layout, verified });
 
     if (entries === undefined) {
       complete = false;
@@ -51,15 +42,15 @@ export function readProviderFolder(ctx: LoadContext, dir: string): Record<string
   }
 
   if (existsSync(join(ctx.root, dir, FEES_DIR))) {
-    complete = readFeesByCountry(ctx, dir, sheet) && complete;
+    complete = readFeesByCountry(ctx, { dir, verified }, sheet) && complete;
   }
 
   return complete ? sheet : undefined;
 }
 
-/** The fees of a sheet written as `fees/<COUNTRY>.json` files, one array of rows each, put back in country order. */
-function readFeesByCountry(ctx: LoadContext, dir: string, sheet: Record<string, unknown>): boolean {
-  const feesDir = `${dir}/${FEES_DIR}`;
+/** The fees of a sheet written as `fees/<country>.json` files (`fees/ci.json`), one array of rows each, put back in country order. */
+function readFeesByCountry(ctx: LoadContext, folder: { dir: string; verified: boolean }, sheet: Record<string, unknown>): boolean {
+  const feesDir = `${folder.dir}/${FEES_DIR}`;
   let complete = true;
 
   if (sheet['fees'] !== undefined) {
@@ -68,7 +59,7 @@ function readFeesByCountry(ctx: LoadContext, dir: string, sheet: Record<string, 
   }
 
   if (!statSync(join(ctx.root, feesDir)).isDirectory()) {
-    ctx.issues.push({ file: feesDir, path: '', message: 'Must be a folder of <COUNTRY>.json files' });
+    ctx.issues.push({ file: feesDir, path: '', message: 'Must be a folder of <country>.json files' });
     return false;
   }
 
@@ -76,20 +67,22 @@ function readFeesByCountry(ctx: LoadContext, dir: string, sheet: Record<string, 
 
   for (const name of readdirSync(join(ctx.root, feesDir)).sort()) {
     if (!FEES_PART_FILE.test(name)) {
-      ctx.issues.push({ file: `${feesDir}/${name}`, path: '', message: 'Unknown file: the fees folder holds only <COUNTRY>.json files (two capital letters)' });
+      ctx.issues.push({ file: `${feesDir}/${name}`, path: '', message: 'Unknown file: the fees folder holds only <country>.json files (two lowercase letters, as ci.json)' });
       complete = false;
       continue;
     }
 
-    const value = readPart(ctx, `${feesDir}/${name}`);
+    const file = `${feesDir}/${name}`;
+    const list = readPart(ctx, { file, layout: FEES_LAYOUT, verified: folder.verified })?.['fees'];
 
-    if (value === undefined || !Array.isArray(value.value)) {
-      if (value !== undefined) ctx.issues.push({ file: `${feesDir}/${name}`, path: '', message: 'Must be a list of fee rows' });
+    if (!Array.isArray(list)) {
+      if (list !== undefined) ctx.issues.push({ file, path: '', message: 'Must be a list of fee rows' });
       complete = false;
       continue;
     }
 
-    rows.push(...value.value);
+    complete = rowsMatchCountry(ctx, file, list) && complete;
+    rows.push(...list);
   }
 
   sheet['fees'] = rows;
@@ -97,8 +90,49 @@ function readFeesByCountry(ctx: LoadContext, dir: string, sheet: Record<string, 
   return complete;
 }
 
+/** The rows of `fees/ci.json` are for the country `CI`. */
+function rowsMatchCountry(ctx: LoadContext, file: string, rows: unknown[]): boolean {
+  const country = (file.split('/').slice(-1)[0] as string).slice(0, 2).toUpperCase();
+  let ok = true;
+
+  rows.forEach((row, i) => {
+    const written = (row as { country?: unknown } | null)?.country;
+
+    if (typeof written === 'string' && written !== country) {
+      ctx.issues.push({ file, path: `${i}.country`, message: `The file is for ${country}, the row says ${written}` });
+      ok = false;
+    }
+  });
+
+  return ok;
+}
+
+/** A data file as the keys of the sheet it holds, its texts resolved to English. Undefined when something is reported. */
+function readPart(ctx: LoadContext, part: TextPart): Record<string, unknown> | undefined {
+  const content = readJson(ctx, part.file);
+
+  if (content === undefined) {
+    return undefined;
+  }
+
+  const entries = part.layout.kind === 'value' ? wrapPart(part.layout, content.value) : keysOf(ctx, part.file, content.value, part.layout.keys);
+
+  return entries !== undefined && resolveTexts(ctx, part, entries) ? entries : undefined;
+}
+
+/** Whether `sheet.json` says the sheet is verified, which decides how its texts are written. */
+function isVerified(ctx: LoadContext, dir: string): boolean {
+  try {
+    const sheet: unknown = JSON.parse(readFileSync(join(ctx.root, dir, SHEET_PART), 'utf8'));
+
+    return typeof sheet === 'object' && sheet !== null && (sheet as { status?: unknown }).status === 'verified';
+  } catch {
+    return false;
+  }
+}
+
 /** The parsed JSON wrapped in an object, so a file holding `null` is not mistaken for a failure. */
-function readPart(ctx: LoadContext, file: string): { value: unknown } | undefined {
+function readJson(ctx: LoadContext, file: string): { value: unknown } | undefined {
   try {
     return { value: JSON.parse(readFileSync(join(ctx.root, file), 'utf8')) };
   } catch (error) {
@@ -121,20 +155,4 @@ function keysOf(ctx: LoadContext, file: string, value: unknown, allowed: readonl
   }
 
   return stray.length === 0 ? (value as Record<string, unknown>) : undefined;
-}
-
-/** A translation file is an object of English text to non-empty French text. */
-function isTranslationTable(ctx: LoadContext, file: string, value: unknown): boolean {
-  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
-    ctx.issues.push({ file, path: '', message: 'Must be an object of English text to French text' });
-    return false;
-  }
-
-  const empty = Object.entries(value).filter(([, french]) => typeof french !== 'string' || french.trim() === '');
-
-  for (const [english] of empty) {
-    ctx.issues.push({ file, path: english, message: 'The French text must be a non-empty string' });
-  }
-
-  return empty.length === 0;
 }

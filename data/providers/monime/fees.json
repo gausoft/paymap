@@ -5,7 +5,10 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": false,
-    "note": "The page gives 1.5% per transaction for local transactions, which it says include mobile money, banks and wallets, and adds that transaction fees are subject to 15% GST. The brand match comes from the documentation, not from the pricing page. No setup fee. The page carries no date.",
+    "note": {
+      "en": "The page gives 1.5% per transaction for local transactions, which it says include mobile money, banks and wallets, and adds that transaction fees are subject to 15% GST. The brand match comes from the documentation, not from the pricing page. No setup fee. The page carries no date.",
+      "fr": "La page donne 1,5 % par transaction pour les transactions locales, qui incluent selon elle le mobile money, les banques et les portefeuilles, et ajoute que les frais de transaction sont soumis à 15 % de GST. Le rapprochement avec la marque vient de la documentation, pas de la page des tarifs. Pas de frais d'installation. La page n'est pas datée."
+    },
     "source": "site-pricing"
   },
   {
@@ -14,7 +17,10 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": false,
-    "note": "Same local rate and GST line as Orange Money.",
+    "note": {
+      "en": "Same local rate and GST line as Orange Money.",
+      "fr": "Mêmes tarif local et ligne GST qu'Orange Money."
+    },
     "source": "site-pricing"
   },
   {
@@ -23,7 +29,10 @@
     "direction": "collection",
     "percent": 1.5,
     "vat_included": false,
-    "note": "Same local rate and GST line; the page lists banks among local payment methods.",
+    "note": {
+      "en": "Same local rate and GST line; the page lists banks among local payment methods.",
+      "fr": "Mêmes tarif local et ligne GST ; la page liste les banques parmi les moyens de paiement locaux."
+    },
     "source": "site-pricing"
   },
   {
@@ -31,7 +40,10 @@
     "method": {"kind": "card", "brand": "visa"},
     "direction": "collection",
     "percent": 2.8,
-    "note": "The page gives 2.8% per transaction for international transactions, which it says include Visa and Mastercard payments. The GST line is written under the local rate; the page does not say whether it applies here.",
+    "note": {
+      "en": "The page gives 2.8% per transaction for international transactions, which it says include Visa and Mastercard payments. The GST line is written under the local rate; the page does not say whether it applies here.",
+      "fr": "La page donne 2,8 % par transaction pour les transactions internationales, qui incluent selon elle les paiements Visa et Mastercard. La ligne GST est écrite sous le tarif local ; la page ne dit pas si elle s'applique ici."
+    },
     "source": "site-pricing"
   },
   {
@@ -39,7 +51,7 @@
     "method": {"kind": "card", "brand": "mastercard"},
     "direction": "collection",
     "percent": 2.8,
-    "note": "Same rate and reading as Visa.",
+    "note": {"en": "Same rate and reading as Visa.", "fr": "Même tarif et même lecture que Visa."},
     "source": "site-pricing"
   },
   {
@@ -47,7 +59,10 @@
     "method": {"kind": "bank_transfer"},
     "direction": "withdrawal",
     "percent": 0,
-    "note": "The home page says there are no charges when settling funds from the Monime account to a linked bank account. This covers settlement to a linked bank account only. No fee is published for payouts sent from the account.",
+    "note": {
+      "en": "The home page says there are no charges when settling funds from the Monime account to a linked bank account. This covers settlement to a linked bank account only. No fee is published for payouts sent from the account.",
+      "fr": "La page d'accueil dit qu'il n'y a pas de frais lors du règlement des fonds du compte Monime vers un compte bancaire lié. Cela ne vise que le règlement vers un compte bancaire lié. Aucun tarif n'est publié pour les versements envoyés depuis le compte."
+    },
     "source": "site-home"
   }
 ]

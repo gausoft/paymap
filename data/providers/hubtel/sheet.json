@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://hubtel.com",
   "headquarters": {"value": "GH", "source": "terms"},
-  "summary": "Payment platform based in Ghana. Collects mobile money, card, QR and wallet payments and pays out to mobile money and bank accounts, with an API. Rates are published."
+  "summary": {
+    "en": "Payment platform based in Ghana. Collects mobile money, card, QR and wallet payments and pays out to mobile money and bank accounts, with an API. Rates are published.",
+    "fr": "Plateforme de paiement basée au Ghana. Encaisse le mobile money, les cartes, le QR et les portefeuilles, et verse vers des comptes mobile money et bancaires, avec une API. Les tarifs sont publiés."
+  }
 }

@@ -6,7 +6,7 @@
     "percent": 2.5,
     "fixed": {"amount": 200, "currency": "XOF"},
     "vat_included": false,
-    "plan": "Fixed",
+    "plan": {"en": "Fixed", "fr": "Fixe"},
     "source": "pricing"
   },
   {
@@ -16,8 +16,11 @@
     "percent": 4.5,
     "fixed": {"amount": 250, "currency": "XOF"},
     "vat_included": false,
-    "plan": "Fixed",
-    "note": "Same rate for Apple Pay and Google Pay, in every country listed. International cards add 2%.",
+    "plan": {"en": "Fixed", "fr": "Fixe"},
+    "note": {
+      "en": "Same rate for Apple Pay and Google Pay, in every country listed. International cards add 2%.",
+      "fr": "Même taux pour Apple Pay et Google Pay, dans tous les pays listés. Les cartes internationales ajoutent 2 %."
+    },
     "source": "pricing"
   },
   {
@@ -26,8 +29,11 @@
     "direction": "subscription",
     "percent": 0.5,
     "vat_included": false,
-    "plan": "Fixed",
-    "note": "Added to the card rate on subscription payments.",
+    "plan": {"en": "Fixed", "fr": "Fixe"},
+    "note": {
+      "en": "Added to the card rate on subscription payments.",
+      "fr": "S’ajoute au taux carte sur les paiements d’abonnement."
+    },
     "source": "pricing"
   },
   {
@@ -36,7 +42,10 @@
     "direction": "payout",
     "percent": 2,
     "vat_included": false,
-    "note": "Payments to third-party beneficiaries, by mobile money or bank.",
+    "note": {
+      "en": "Payments to third-party beneficiaries, by mobile money or bank.",
+      "fr": "Paiements vers des bénéficiaires tiers, par mobile money ou par banque."
+    },
     "source": "pricing"
   },
   {
@@ -44,7 +53,10 @@
     "method": {"kind": "mobile_money"},
     "direction": "withdrawal",
     "percent": 0,
-    "note": "Withdrawal to the merchant's own mobile money wallet. Wave keeps its own 1%.",
+    "note": {
+      "en": "Withdrawal to the merchant's own mobile money wallet. Wave keeps its own 1%.",
+      "fr": "Retrait vers le propre portefeuille mobile money du marchand. Wave garde ses propres 1 %."
+    },
     "source": "pricing"
   },
   {
@@ -52,7 +64,10 @@
     "method": {"kind": "card"},
     "direction": "refund",
     "percent": 2,
-    "note": "Partial refunds only, on the refunded amount. Full refunds are free.",
+    "note": {
+      "en": "Partial refunds only, on the refunded amount. Full refunds are free.",
+      "fr": "Remboursements partiels uniquement, sur le montant remboursé. Les remboursements totaux sont gratuits."
+    },
     "source": "pricing"
   },
   {
@@ -60,7 +75,10 @@
     "method": {"kind": "card"},
     "direction": "chargeback",
     "fixed": {"amount": 10000, "currency": "XOF"},
-    "note": "Per dispute, whatever the outcome.",
+    "note": {
+      "en": "Per dispute, whatever the outcome.",
+      "fr": "Par litige, quelle qu’en soit l’issue."
+    },
     "source": "pricing"
   }
 ]

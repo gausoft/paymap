@@ -4,13 +4,19 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-testing",
-      "note": "Test keys are available immediately in the Yoco app, so a Yoco account is needed; none was created."
+      "note": {
+        "en": "Test keys are available immediately in the Yoco app, so a Yoco account is needed; none was created.",
+        "fr": "Les clés de test sont disponibles immédiatement dans l'application Yoco, donc un compte Yoco est nécessaire ; aucun n'a été créé."
+      }
     },
     "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
     "official_sdks": {
       "value": ["iOS", "Android"],
       "source": "docs-sdks",
-      "note": "The payment SDKs drive a Yoco card machine from a point-of-sale app; access is limited to approved partners."
+      "note": {
+        "en": "The payment SDKs drive a Yoco card machine from a point-of-sale app; access is limited to approved partners.",
+        "fr": "Les kits de paiement pilotent un terminal Yoco depuis une application de caisse ; l'accès est limité aux partenaires approuvés."
+      }
     },
     "public_pricing": {"value": true, "source": "site-pricing"},
     "status_page": {"value": "https://status.yoco.com/", "source": "help-home"},
@@ -20,7 +26,10 @@
     "signup": {
       "value": "online",
       "source": "help-signup-online",
-      "note": "Sign-up can take as little as five minutes; the profile is verified before the first payment. The duration of the verification is not published."
+      "note": {
+        "en": "Sign-up can take as little as five minutes; the profile is verified before the first payment. The duration of the verification is not published.",
+        "fr": "L'inscription peut prendre cinq minutes ; le profil est vérifié avant le premier paiement. La durée de la vérification n'est pas publiée."
+      }
     },
     "individuals_allowed": {
       "value": true,
@@ -29,14 +38,32 @@
     },
     "documents": {
       "value": [
-        "Identity document: South African ID card, ID book or passport, or a passport with a work permit or visa for foreign nationals",
-        "Live selfie taken with a phone or device camera",
-        "Email address and South African mobile number not linked to another Yoco profile",
-        "South African bank account in the name of the right account holder",
-        "Bank confirmation letter under 3 months old, only if the bank account cannot be verified automatically"
+        {
+          "en": "Identity document: South African ID card, ID book or passport, or a passport with a work permit or visa for foreign nationals",
+          "fr": "Pièce d'identité : carte d'identité, livret d'identité ou passeport sud-africain, ou passeport avec permis de travail ou visa pour les étrangers"
+        },
+        {
+          "en": "Live selfie taken with a phone or device camera",
+          "fr": "Selfie en direct pris avec la caméra d'un téléphone ou d'un appareil"
+        },
+        {
+          "en": "Email address and South African mobile number not linked to another Yoco profile",
+          "fr": "Adresse e-mail et numéro de mobile sud-africain non liés à un autre profil Yoco"
+        },
+        {
+          "en": "South African bank account in the name of the right account holder",
+          "fr": "Compte bancaire sud-africain au nom du bon titulaire"
+        },
+        {
+          "en": "Bank confirmation letter under 3 months old, only if the bank account cannot be verified automatically",
+          "fr": "Lettre de confirmation de la banque de moins de 3 mois, seulement si le compte bancaire ne peut pas être vérifié automatiquement"
+        }
       ],
       "source": "help-verification",
-      "note": "Who is verified depends on the business type: for a private company, the applicant, every other director and every owner of 25% or more."
+      "note": {
+        "en": "Who is verified depends on the business type: for a private company, the applicant, every other director and every owner of 25% or more.",
+        "fr": "Les personnes vérifiées dépendent du type d'entreprise : pour une société privée, le demandeur, chaque autre administrateur et chaque propriétaire de 25 % ou plus."
+      }
     }
   },
   "operations": {
@@ -48,7 +75,10 @@
         }
       ],
       "source": "docs-testing",
-      "note": "Minimum for a payment through the Checkout API."
+      "note": {
+        "en": "Minimum for a payment through the Checkout API.",
+        "fr": "Minimum pour un paiement par l'API de paiement hébergée."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce", "Wix", "Shopify"],

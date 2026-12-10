@@ -4,17 +4,26 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs",
-      "note": "Test keys are generated from the sandbox dashboard. The site's own guide gives another address for the sandbox dashboard than the documentation."
+      "note": {
+        "en": "Test keys are generated from the sandbox dashboard. The site's own guide gives another address for the sandbox dashboard than the documentation.",
+        "fr": "Les clés de test se génèrent depuis le tableau de bord du bac à sable. Le guide du site donne une autre adresse pour ce tableau de bord que la documentation."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "Webhooks are signed with HMAC-SHA256. Requests to the API itself carry no signature outside the sandbox."
+      "note": {
+        "en": "Webhooks are signed with HMAC-SHA256. Requests to the API itself carry no signature outside the sandbox.",
+        "fr": "Les webhooks sont signés en HMAC-SHA256. Les requêtes vers l’API elle-même ne portent aucune signature en dehors du bac à sable."
+      }
     },
     "official_sdks": {
       "value": [],
       "source": "docs",
-      "note": "No SDK found on npm, Packagist or GitHub on 2026-12-07. The documentation points to the OpenAPI contract."
+      "note": {
+        "en": "No SDK found on npm, Packagist or GitHub on 2026-12-07. The documentation points to the OpenAPI contract.",
+        "fr": "Aucun SDK trouvé sur npm, Packagist ni GitHub au 07/12/2026. La documentation renvoie au contrat OpenAPI."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "status_page": {"value": "https://status.joonapay.com/", "source": "status"},
@@ -25,29 +34,41 @@
     "individuals_allowed": {
       "value": false,
       "source": "terms",
-      "note": "The terms reserve access to legal entities registered in the UEMOA. The About page says the service is for companies and registered independents, and the documentation lists sole proprietor among the legal forms."
+      "note": {
+        "en": "The terms reserve access to legal entities registered in the UEMOA. The About page says the service is for companies and registered independents, and the documentation lists sole proprietor among the legal forms.",
+        "fr": "Les conditions réservent l’accès aux personnes morales immatriculées dans l’UEMOA. La page À propos parle d’entreprises et d’indépendants immatriculés, et la documentation cite l’auto-entrepreneur parmi les formes juridiques."
+      }
     },
     "documents": {
       "value": [
-        "Trade register (RCCM)",
-        "Tax identifier",
-        "Proof of address",
-        "Identity document of the representative"
+        {"en": "Trade register (RCCM)", "fr": "Registre du commerce (RCCM)"},
+        {"en": "Tax identifier", "fr": "Identifiant fiscal"},
+        {"en": "Proof of address", "fr": "Justificatif d’adresse"},
+        {"en": "Identity document of the representative", "fr": "Pièce d’identité du représentant"}
       ],
       "source": "start-guide",
-      "note": "The collection page lists the RCCM, the tax certificate, the articles of association and the bank details instead."
+      "note": {
+        "en": "The collection page lists the RCCM, the tax certificate, the articles of association and the bank details instead.",
+        "fr": "La page d’encaissement liste à la place le RCCM, l’attestation fiscale, les statuts et le RIB."
+      }
     },
     "days": {
       "value": {"min": 2, "max": 2},
       "source": "coverage",
-      "note": "48 working hours after the documents are sent."
+      "note": {
+        "en": "48 working hours after the documents are sent.",
+        "fr": "48 heures ouvrées après l’envoi des documents."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "start-guide",
-      "note": "The guide says money arrives in a Collection balance and is withdrawn from the Disbursement side. The collection page says JoonaPay does not take funds on deposit and credits the merchant's own bank account."
+      "note": {
+        "en": "The guide says money arrives in a Collection balance and is withdrawn from the Disbursement side. The collection page says JoonaPay does not take funds on deposit and credits the merchant's own bank account.",
+        "fr": "Le guide dit que l’argent arrive dans un solde Collecte et se retire depuis le côté Décaissement. La page d’encaissement dit que JoonaPay ne prend pas les fonds en dépôt et crédite le compte bancaire du marchand."
+      }
     },
     "ecommerce_plugins": {
       "value": [
@@ -61,15 +82,26 @@
         "Vendure"
       ],
       "source": "plugins",
-      "note": "Downloaded from the JoonaPay site, with no dedicated page in the developer documentation. Wix and BigCommerce are marked pending approval."
+      "note": {
+        "en": "Downloaded from the JoonaPay site, with no dedicated page in the developer documentation. Wix and BigCommerce are marked pending approval.",
+        "fr": "Téléchargeables sur le site de JoonaPay, sans page dédiée dans la documentation développeur. Wix et BigCommerce sont indiqués en attente d’agrément."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "coverage",
-      "note": "Announced on the collection page for Wave, Orange Money and MTN; the API contract and the documentation describe no recurring debit."
+      "note": {
+        "en": "Announced on the collection page for Wave, Orange Money and MTN; the API contract and the documentation describe no recurring debit.",
+        "fr": "Annoncés sur la page d’encaissement pour Wave, Orange Money et MTN ; le contrat d’API et la documentation ne décrivent aucun prélèvement récurrent."
+      }
     },
     "payout_requirements": {
-      "value": ["A sufficient payout balance for the country"],
+      "value": [
+        {
+          "en": "A sufficient payout balance for the country",
+          "fr": "Un solde de versement suffisant pour le pays concerné"
+        }
+      ],
       "source": "docs-payouts"
     }
   },

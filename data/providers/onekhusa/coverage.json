@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["MWK"],
-    "note": "The about page says OneKhusa is licensed as a payment system operator by the Reserve Bank of Malawi. No licence number is published, and the central bank Payment Systems page, read on 2026-12-09, links no list of payment system operators. The pricing pages state every amount in Malawi kwacha. The home page also names Rwanda and Mozambique with no fees or page of their own; they are not published here.",
+    "note": {
+      "en": "The about page says OneKhusa is licensed as a payment system operator by the Reserve Bank of Malawi. No licence number is published, and the central bank Payment Systems page, read on 2026-12-09, links no list of payment system operators. The pricing pages state every amount in Malawi kwacha. The home page also names Rwanda and Mozambique with no fees or page of their own; they are not published here.",
+      "fr": "La page à propos dit qu'OneKhusa est agréée comme opérateur de système de paiement par la Reserve Bank of Malawi. Aucun numéro d'agrément n'est publié, et la page Payment Systems de la banque centrale, lue le 09/12/2026, ne renvoie vers aucune liste d'opérateurs de système de paiement. Les pages de tarifs donnent tous les montants en kwacha malawien. L'accueil nomme aussi le Rwanda et le Mozambique, sans tarifs ni page propre ; ils ne sont pas publiés ici."
+    },
     "source": "site-about"
   },
   {
@@ -14,7 +17,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["MWK"],
-    "note": "Pay in through the national switch. The customer pays from a bank app or USSD with a OneKhusa reference, with no push prompt on the phone.",
+    "note": {
+      "en": "Pay in through the national switch. The customer pays from a bank app or USSD with a OneKhusa reference, with no push prompt on the phone.",
+      "fr": "Encaissement par le switch national. Le client paie depuis une application bancaire ou en USSD avec une référence OneKhusa, sans invite de paiement sur le téléphone."
+    },
     "source": "site-pricing"
   },
   {
@@ -26,7 +32,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["MWK"],
-    "note": "The how-to-pay page lists the steps for Airtel Money, TNM Mpamba and six banks (Centenary Bank, National Bank of Malawi, CDH Investment Bank, FDH Bank, First Capital Bank, NBS Bank). It does not say which rail each channel uses; they are shown here as the national switch rail, a match the page does not state.",
+    "note": {
+      "en": "The how-to-pay page lists the steps for Airtel Money, TNM Mpamba and six banks (Centenary Bank, National Bank of Malawi, CDH Investment Bank, FDH Bank, First Capital Bank, NBS Bank). It does not say which rail each channel uses; they are shown here as the national switch rail, a match the page does not state.",
+      "fr": "La page « how to pay » liste les étapes pour Airtel Money, TNM Mpamba et six banques (Centenary Bank, National Bank of Malawi, CDH Investment Bank, FDH Bank, First Capital Bank, NBS Bank). Elle ne dit pas quel rail chaque canal utilise ; ils sont affichés ici comme rail du switch national, un rapprochement que la page n'énonce pas."
+    },
     "source": "site-how-to-pay"
   },
   {
@@ -37,7 +46,10 @@
       {"kind": "mobile_money", "brand": "tnm-mpamba"}
     ],
     "currencies": ["MWK"],
-    "note": "Direct mobile money rail: the customer receives a push prompt on the phone and enters a PIN. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+    "note": {
+      "en": "Direct mobile money rail: the customer receives a push prompt on the phone and enters a PIN. The pricing page does not name the networks; the push payment documentation gives Airtel Money and TNM Mpamba as examples of mobile money connectors.",
+      "fr": "Rail mobile money direct : le client reçoit une invite de paiement sur son téléphone et saisit son code PIN. La page des tarifs ne nomme pas les réseaux ; la documentation du paiement push donne Airtel Money et TNM Mpamba comme exemples de connecteurs mobile money."
+    },
     "source": "docs-direct-push"
   },
   {
@@ -48,7 +60,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["MWK"],
-    "note": "International card rail, pay in only. No page states a currency for this country; the local currency is assumed.",
+    "note": {
+      "en": "International card rail, pay in only. No page states a currency for this country; the local currency is assumed.",
+      "fr": "Rail carte internationale, encaissement seulement. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée."
+    },
     "source": "site-pricing"
   },
   {
@@ -59,7 +74,10 @@
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["MWK"],
-    "note": "The collections documentation lists Visa and Mastercard with 3D Secure, and also cites American Express, Discovery and local cards, which are not shown here. No page states a currency for this country; the local currency is assumed. The pricing page lists only Visa and Mastercard.",
+    "note": {
+      "en": "The collections documentation lists Visa and Mastercard with 3D Secure, and also cites American Express, Discovery and local cards, which are not shown here. No page states a currency for this country; the local currency is assumed. The pricing page lists only Visa and Mastercard.",
+      "fr": "La documentation des encaissements liste Visa et Mastercard avec 3D Secure, et cite aussi American Express, Discovery et des cartes locales, qui ne sont pas affichées ici. Aucune page n'indique de devise pour ce pays ; la devise locale est supposée. La page des tarifs liste seulement Visa et Mastercard."
+    },
     "source": "docs-collections"
   },
   {
@@ -71,7 +89,10 @@
       {"kind": "mobile_money", "brand": "tnm-mpamba"}
     ],
     "currencies": ["MWK"],
-    "note": "Payouts credit commercial bank accounts and mobile wallets. The documentation gives Airtel Money and TNM Mpamba as examples of wallets; the pricing page says only \"wallet\".",
+    "note": {
+      "en": "Payouts credit commercial bank accounts and mobile wallets. The documentation gives Airtel Money and TNM Mpamba as examples of wallets; the pricing page says only \"wallet\".",
+      "fr": "Les versements créditent des comptes bancaires commerciaux et des portefeuilles mobiles. La documentation donne Airtel Money et TNM Mpamba comme exemples de portefeuilles ; la page des tarifs dit seulement « wallet »."
+    },
     "source": "docs-payout-webhook"
   }
 ]

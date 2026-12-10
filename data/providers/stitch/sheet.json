@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://stitch.money",
   "headquarters": {"value": "ZA", "source": "site-express-pricing"},
-  "summary": "Payments platform for businesses in South Africa. Collects cards, wallets and bank payments online and in store, and sends payouts. Stitch Express is the self-serve offer; the direct API is sold through the sales team."
+  "summary": {
+    "en": "Payments platform for businesses in South Africa. Collects cards, wallets and bank payments online and in store, and sends payouts. Stitch Express is the self-serve offer; the direct API is sold through the sales team.",
+    "fr": "Plateforme de paiement pour les entreprises en Afrique du Sud. Encaisse cartes, portefeuilles et paiements bancaires en ligne et en magasin, et effectue des versements. Stitch Express est l'offre en libre-service ; l'API directe est vendue par l'équipe commerciale."
+  }
 }

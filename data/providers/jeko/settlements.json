@@ -6,7 +6,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "Credited to the Jèko balance instantly, every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.",
+    "note": {
+      "en": "Credited to the Jèko balance instantly, every day of the week, holidays included. The merchant then sends the money to a mobile money or bank account when they choose; the page gives no delay for that transfer.",
+      "fr": "Crédité instantanément sur le solde Jèko, tous les jours, jours fériés compris. Le marchand envoie ensuite l’argent vers un compte mobile money ou bancaire quand il le décide ; la page ne donne aucun délai pour ce transfert."
+    },
     "source": "pricing-settlement"
   }
 ]

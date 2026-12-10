@@ -6,7 +6,10 @@
     "percent": 2.5,
     "vat_included": false,
     "payer": "configurable",
-    "note": "MTN MoMo and Orange Money, per successful payment. The merchant can pass the fee on to the customer from the dashboard.",
+    "note": {
+      "en": "MTN MoMo and Orange Money, per successful payment. The merchant can pass the fee on to the customer from the dashboard.",
+      "fr": "MTN MoMo et Orange Money, par paiement réussi. Le marchand peut faire payer les frais au client depuis son tableau de bord."
+    },
     "source": "pricing"
   },
   {
@@ -15,7 +18,10 @@
     "direction": "payout",
     "percent": 1,
     "vat_included": false,
-    "note": "Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.",
+    "note": {
+      "en": "Per transfer or withdrawal from the balance to a mobile money account, debited on top of the amount sent. Minimum withdrawal 5,000 FCFA.",
+      "fr": "Par envoi ou retrait du solde vers un compte mobile money, prélevé en plus du montant envoyé. Retrait minimum de 5 000 FCFA."
+    },
     "source": "pricing"
   }
 ]

@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-sandbox",
-      "note": "Test keys and test payment methods, including Wave and MTN."
+      "note": {
+        "en": "Test keys and test payment methods, including Wave and MTN.",
+        "fr": "Clés de test et moyens de paiement de test, Wave et MTN compris."
+      }
     },
     "webhook_signature": {
       "value": "hmac",
       "source": "docs-webhooks",
-      "note": "HMAC of the raw body in the X-Lomi-Signature header."
+      "note": {
+        "en": "HMAC of the raw body in the X-Lomi-Signature header.",
+        "fr": "HMAC du corps brut dans l’en-tête X-Lomi-Signature."
+      }
     },
     "official_sdks": {
       "value": ["TypeScript", "Python", "Go", "PHP", "React Native"],
@@ -19,7 +25,7 @@
     "status_page": {
       "value": "https://status.lomi.africa",
       "source": "pricing",
-      "note": "Linked from the site footer."
+      "note": {"en": "Linked from the site footer.", "fr": "Lien en pied de page du site."}
     },
     "docs_url": "https://docs.lomi.africa"
   },
@@ -28,15 +34,21 @@
     "individuals_allowed": {
       "value": false,
       "source": "terms",
-      "note": "Businesses, registered professionals and organizations only, aged 18 or over."
+      "note": {
+        "en": "Businesses, registered professionals and organizations only, aged 18 or over.",
+        "fr": "Entreprises, professionnels enregistrés et organisations uniquement, 18 ans minimum."
+      }
     },
     "documents": {
       "value": [
-        "Business registration number (RCCM)",
-        "Tax identification number",
-        "Address",
-        "Beneficial owners holding 25% or more",
-        "Directors and authorized signatories"
+        {"en": "Business registration number (RCCM)", "fr": "Numéro d’immatriculation (RCCM)"},
+        {"en": "Tax identification number", "fr": "Numéro d’identification fiscale"},
+        {"en": "Address", "fr": "Adresse"},
+        {
+          "en": "Beneficial owners holding 25% or more",
+          "fr": "Bénéficiaires effectifs détenant 25 % ou plus"
+        },
+        {"en": "Directors and authorized signatories", "fr": "Dirigeants et signataires autorisés"}
       ],
       "source": "terms"
     }

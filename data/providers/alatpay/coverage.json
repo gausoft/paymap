@@ -8,7 +8,10 @@
       {"kind": "card", "brand": "verve"}
     ],
     "currencies": ["NGN", "USD"],
-    "note": "The web plugin page says cards accept NGN and USD, and the pricing page says international card payments are processed, charged and settled in USD by default. Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the web plugin page does not state. The card page says a direct integration with the card API needs PCI DSS compliance and the ALATPay Premium Tier.",
+    "note": {
+      "en": "The web plugin page says cards accept NGN and USD, and the pricing page says international card payments are processed, charged and settled in USD by default. Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the web plugin page does not state. The card page says a direct integration with the card API needs PCI DSS compliance and the ALATPay Premium Tier.",
+      "fr": "La page du plugin web dit que les cartes acceptent le NGN et l’USD, et la page des tarifs dit que les paiements par carte internationale sont traités, facturés et réglés en USD par défaut. Mastercard, Visa et Verve viennent de la page du plugin WooCommerce, un rapprochement que la page du plugin web n’énonce pas. La page des cartes dit qu’une intégration directe de l’API cartes exige la conformité PCI DSS et l’offre ALATPay Premium Tier."
+    },
     "source": "docs-web-plugin"
   },
   {
@@ -18,7 +21,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["NGN"],
-    "note": "Paid to a virtual account valid for 24 hours. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+    "note": {
+      "en": "Paid to a virtual account valid for 24 hours. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+      "fr": "Payé sur un compte virtuel valable 24 heures. La page ne nomme aucune devise ; ses exemples de requête utilisent le NGN et la page du plugin web dit que seul le NGN est accepté pour les moyens autres que les cartes."
+    },
     "source": "docs-bank-transfer"
   },
   {
@@ -28,7 +34,10 @@
       {"kind": "direct_debit"}
     ],
     "currencies": ["NGN"],
-    "note": "The pricing page says 'Bank Details'; the documentation describes a direct debit request on a Wema Bank account number, confirmed by a one-time password. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+    "note": {
+      "en": "The pricing page says 'Bank Details'; the documentation describes a direct debit request on a Wema Bank account number, confirmed by a one-time password. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+      "fr": "La page des tarifs dit « Bank Details » ; la documentation décrit une demande de prélèvement sur un numéro de compte Wema Bank, confirmée par un mot de passe à usage unique. La page ne nomme aucune devise ; ses exemples de requête utilisent le NGN et la page du plugin web dit que seul le NGN est accepté pour les moyens autres que les cartes."
+    },
     "source": "docs-bank-details"
   },
   {
@@ -38,7 +47,10 @@
       {"kind": "ussd"}
     ],
     "currencies": ["NGN"],
-    "note": "The pricing page says 'Pay by Phone'; the documentation calls it 'Pay with Phone (USSD)' and says the customer must be profiled on USSD with their bank. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+    "note": {
+      "en": "The pricing page says 'Pay by Phone'; the documentation calls it 'Pay with Phone (USSD)' and says the customer must be profiled on USSD with their bank. The page names no currency; its request examples use NGN and the web plugin page says only NGN is accepted for methods other than cards.",
+      "fr": "La page des tarifs dit « Pay by Phone » ; la documentation l’appelle « Pay with Phone (USSD) » et dit que le client doit être enregistré à l’USSD auprès de sa banque. La page ne nomme aucune devise ; ses exemples de requête utilisent le NGN et la page du plugin web dit que seul le NGN est accepté pour les moyens autres que les cartes."
+    },
     "source": "docs-phone-number"
   },
   {
@@ -48,7 +60,10 @@
       {"kind": "qr"}
     ],
     "currencies": ["NGN"],
-    "note": "The pricing page lists QR code in the same rate line as bank details and phone. The documentation lists QR code among the payment methods of the onboarding request and gives payment links a QR code, but has no QR payment page. No page states a currency for QR; the web plugin page says only NGN is accepted for methods other than cards.",
+    "note": {
+      "en": "The pricing page lists QR code in the same rate line as bank details and phone. The documentation lists QR code among the payment methods of the onboarding request and gives payment links a QR code, but has no QR payment page. No page states a currency for QR; the web plugin page says only NGN is accepted for methods other than cards.",
+      "fr": "La page des tarifs liste le QR code dans la même ligne de taux que les coordonnées bancaires et le téléphone. La documentation liste le QR code parmi les moyens de paiement de la requête d’inscription et donne un QR code aux liens de paiement, mais n’a pas de page de paiement par QR. Aucune page n’indique de devise pour le QR ; la page du plugin web dit que seul le NGN est accepté pour les moyens autres que les cartes."
+    },
     "source": "site-pricing"
   },
   {
@@ -58,7 +73,10 @@
       {"kind": "virtual_account"}
     ],
     "currencies": ["NGN"],
-    "note": "Permanent accounts, listed as 'Static Wallet' on the pricing page. The page names no currency; the web plugin page says only NGN is accepted for methods other than cards.",
+    "note": {
+      "en": "Permanent accounts, listed as 'Static Wallet' on the pricing page. The page names no currency; the web plugin page says only NGN is accepted for methods other than cards.",
+      "fr": "Comptes permanents, listés comme « Static Wallet » sur la page des tarifs. La page ne nomme aucune devise ; la page du plugin web dit que seul le NGN est accepté pour les moyens autres que les cartes."
+    },
     "source": "docs-static-wallet"
   }
 ]

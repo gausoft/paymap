@@ -1,0 +1,57 @@
+[
+  {
+    "country": "ZW",
+    "method": {"kind": "mobile_money", "brand": "ecocash"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "The pricing page lists \"Mobile Money\" at 2% without naming a wallet. The EcoCash documentation page calls EcoCash a mobile money network, so the rate is shown for it here; this attribution comes from the documentation, not from the pricing page. No rate is shown for InnBucks and PayGo, which the documentation describes as wallets. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+      "fr": "La page des tarifs liste « Mobile Money » à 2 % sans nommer de portefeuille. La page de documentation d'EcoCash appelle EcoCash un réseau de mobile money, le taux est donc affiché ici pour lui ; ce rattachement vient de la documentation, non de la page des tarifs. Aucun taux n'est affiché pour InnBucks et PayGo, que la documentation décrit comme des portefeuilles. La page n'indique aucune devise et ne dit pas si la TVA s'ajoute ni qui supporte les frais. Elle ajoute que des remises de volume sont disponibles."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "mobile_money", "brand": "omari"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "The pricing page lists \"Mobile Money\" at 2% without naming a wallet. The Omari documentation page calls Omari a mobile money wallet, so the rate is shown for it here; this attribution comes from the documentation, not from the pricing page. No rate is shown for InnBucks and PayGo, which the documentation describes as wallets. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+      "fr": "La page des tarifs liste « Mobile Money » à 2 % sans nommer de portefeuille. La page de documentation d'Omari appelle Omari un portefeuille de mobile money, le taux est donc affiché ici pour lui ; ce rattachement vient de la documentation, non de la page des tarifs. Aucun taux n'est affiché pour InnBucks et PayGo, que la documentation décrit comme des portefeuilles. La page n'indique aucune devise et ne dit pas si la TVA s'ajoute ni qui supporte les frais. Elle ajoute que des remises de volume sont disponibles."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "zimswitch"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "Listed on the pricing page as ZimSwitch. The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available.",
+      "fr": "Listé sur la page des tarifs sous le nom ZimSwitch. La page n'indique aucune devise et ne dit pas si la TVA s'ajoute ni qui supporte les frais. Elle ajoute que des remises de volume sont disponibles."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available. The documentation says Visa is accepted in US dollars.",
+      "fr": "La page n'indique aucune devise et ne dit pas si la TVA s'ajoute ni qui supporte les frais. Elle ajoute que des remises de volume sont disponibles. La documentation dit que Visa est acceptée en dollars américains."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZW",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The page names no currency and does not say whether VAT is added or who bears the fee. It adds that volume discounts are available. The documentation says Mastercard is accepted in US dollars.",
+      "fr": "La page n'indique aucune devise et ne dit pas si la TVA s'ajoute ni qui supporte les frais. Elle ajoute que des remises de volume sont disponibles. La documentation dit que Mastercard est acceptée en dollars américains."
+    },
+    "source": "site-pricing"
+  }
+]

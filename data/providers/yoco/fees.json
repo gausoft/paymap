@@ -5,8 +5,11 @@
     "direction": "subscription",
     "fixed": {"amount": 0, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core",
-    "note": "Monthly fee per location; no subscription on the Core plan.",
+    "plan": {"en": "Core", "fr": "Core"},
+    "note": {
+      "en": "Monthly fee per location; no subscription on the Core plan.",
+      "fr": "Frais mensuels par lieu ; pas d'abonnement sur le plan Core."
+    },
     "source": "site-pricing"
   },
   {
@@ -15,8 +18,11 @@
     "direction": "subscription",
     "fixed": {"amount": 249, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Plus",
-    "note": "Monthly fee per location, with a free 30-day trial. The Plus plan is on the help centre only; the pricing page lists Core and Pro.",
+    "plan": {"en": "Plus", "fr": "Plus"},
+    "note": {
+      "en": "Monthly fee per location, with a free 30-day trial. The Plus plan is on the help centre only; the pricing page lists Core and Pro.",
+      "fr": "Frais mensuels par lieu, avec 30 jours d'essai gratuit. Le plan Plus figure seulement dans le centre d'aide ; la page des tarifs liste Core et Pro."
+    },
     "source": "help-plans"
   },
   {
@@ -25,8 +31,11 @@
     "direction": "subscription",
     "fixed": {"amount": 499, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro",
-    "note": "Monthly fee per location, with a free 30-day trial.",
+    "plan": {"en": "Pro", "fr": "Pro"},
+    "note": {
+      "en": "Monthly fee per location, with a free 30-day trial.",
+      "fr": "Frais mensuels par lieu, avec 30 jours d'essai gratuit."
+    },
     "source": "site-pricing"
   },
   {
@@ -35,7 +44,10 @@
     "direction": "setup",
     "fixed": {"amount": 199, "currency": "ZAR"},
     "vat_included": false,
-    "note": "Once-off and non-refundable, for merchants who do not use a Yoco card machine; it covers the review and verification of the account and does not guarantee approval.",
+    "note": {
+      "en": "Once-off and non-refundable, for merchants who do not use a Yoco card machine; it covers the review and verification of the account and does not guarantee approval.",
+      "fr": "Frais uniques et non remboursables, pour les marchands qui n'utilisent pas de terminal Yoco ; ils couvrent l'examen et la vérification du compte et ne garantissent pas l'acceptation."
+    },
     "source": "help-signup-online"
   },
   {
@@ -45,9 +57,12 @@
     "card_origin": "local",
     "percent": 2.3,
     "vat_included": false,
-    "plan": "Core, up to 50,000 ZAR a month",
+    "plan": {"en": "Core, up to 50,000 ZAR a month", "fr": "Core, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de débit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -57,9 +72,15 @@
     "card_origin": "local",
     "percent": 1.35,
     "vat_included": false,
-    "plan": "Core, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Core, 50,000 to 200,000 ZAR a month",
+      "fr": "Core, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de débit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -69,9 +90,12 @@
     "card_origin": "local",
     "percent": 2.3,
     "vat_included": false,
-    "plan": "Core, up to 200,000 ZAR a month",
+    "plan": {"en": "Core, up to 200,000 ZAR a month", "fr": "Core, jusqu'à 200 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local credit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local credit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de crédit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -81,9 +105,12 @@
     "card_origin": "international",
     "percent": 3.2,
     "vat_included": false,
-    "plan": "Core, up to 50,000 ZAR a month",
+    "plan": {"en": "Core, up to 50,000 ZAR a month", "fr": "Core, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte internationale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -93,9 +120,15 @@
     "card_origin": "international",
     "percent": 2.75,
     "vat_included": false,
-    "plan": "Core, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Core, 50,000 to 200,000 ZAR a month",
+      "fr": "Core, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte internationale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -104,9 +137,12 @@
     "direction": "collection",
     "percent": 3.4,
     "vat_included": false,
-    "plan": "Core, up to 50,000 ZAR a month",
+    "plan": {"en": "Core, up to 50,000 ZAR a month", "fr": "Core, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte Amex, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -115,9 +151,15 @@
     "direction": "collection",
     "percent": 3,
     "vat_included": false,
-    "plan": "Core, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Core, 50,000 to 200,000 ZAR a month",
+      "fr": "Core, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte Amex, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -127,9 +169,12 @@
     "card_origin": "local",
     "percent": 1.95,
     "vat_included": false,
-    "plan": "Pro, up to 50,000 ZAR a month",
+    "plan": {"en": "Pro, up to 50,000 ZAR a month", "fr": "Pro, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de débit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -139,9 +184,15 @@
     "card_origin": "local",
     "percent": 1.2,
     "vat_included": false,
-    "plan": "Pro, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Pro, 50,000 to 200,000 ZAR a month",
+      "fr": "Pro, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local debit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de débit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -151,9 +202,12 @@
     "card_origin": "local",
     "percent": 2.15,
     "vat_included": false,
-    "plan": "Pro, up to 200,000 ZAR a month",
+    "plan": {"en": "Pro, up to 200,000 ZAR a month", "fr": "Pro, jusqu'à 200 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local credit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, local credit card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte de crédit locale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -163,9 +217,12 @@
     "card_origin": "international",
     "percent": 3.05,
     "vat_included": false,
-    "plan": "Pro, up to 50,000 ZAR a month",
+    "plan": {"en": "Pro, up to 50,000 ZAR a month", "fr": "Pro, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte internationale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -175,9 +232,15 @@
     "card_origin": "international",
     "percent": 2.6,
     "vat_included": false,
-    "plan": "Pro, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Pro, 50,000 to 200,000 ZAR a month",
+      "fr": "Pro, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, international card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte internationale, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -186,9 +249,12 @@
     "direction": "collection",
     "percent": 3.25,
     "vat_included": false,
-    "plan": "Pro, up to 50,000 ZAR a month",
+    "plan": {"en": "Pro, up to 50,000 ZAR a month", "fr": "Pro, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte Amex, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -197,9 +263,15 @@
     "direction": "collection",
     "percent": 2.85,
     "vat_included": false,
-    "plan": "Pro, 50,000 to 200,000 ZAR a month",
+    "plan": {
+      "en": "Pro, 50,000 to 200,000 ZAR a month",
+      "fr": "Pro, de 50 000 à 200 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "note": {
+      "en": "In person, Amex card, with the monthly card sales shown. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En magasin, carte Amex, avec les ventes mensuelles par carte indiquées. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -210,9 +282,12 @@
     "percent": 2.1,
     "starting_rate": true,
     "vat_included": false,
-    "plan": "Plus",
+    "plan": {"en": "Plus", "fr": "Plus"},
     "restricted_to": "in_person",
-    "note": "In person, local debit card. The help centre gives 2.10% as the starting rate for local in-person cards on the Plus plan; the pricing page does not list this plan.",
+    "note": {
+      "en": "In person, local debit card. The help centre gives 2.10% as the starting rate for local in-person cards on the Plus plan; the pricing page does not list this plan.",
+      "fr": "En magasin, carte de débit locale. Le centre d'aide donne 2,10 % comme taux de départ des cartes locales en magasin sur le plan Plus ; la page des tarifs ne liste pas ce plan."
+    },
     "source": "help-plans"
   },
   {
@@ -222,9 +297,12 @@
     "card_origin": "local",
     "percent": 2.3,
     "vat_included": false,
-    "plan": "Core, up to 50,000 ZAR a month",
+    "plan": {"en": "Core, up to 50,000 ZAR a month", "fr": "Core, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+    "note": {
+      "en": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+      "fr": "En magasin, carte de débit locale, selon la page des tarifs des terminaux. La page des tarifs donne d'autres taux pour le même plan et les mêmes ventes : cette page est gardée à côté, et elle dit que ses taux ont été vérifiés en août 2026."
+    },
     "source": "site-terminal-pricing"
   },
   {
@@ -234,9 +312,15 @@
     "card_origin": "local",
     "percent": 1.73,
     "vat_included": false,
-    "plan": "Core, 50,000 to 100,000 ZAR a month",
+    "plan": {
+      "en": "Core, 50,000 to 100,000 ZAR a month",
+      "fr": "Core, de 50 000 à 100 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+    "note": {
+      "en": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+      "fr": "En magasin, carte de débit locale, selon la page des tarifs des terminaux. La page des tarifs donne d'autres taux pour le même plan et les mêmes ventes : cette page est gardée à côté, et elle dit que ses taux ont été vérifiés en août 2026."
+    },
     "source": "site-terminal-pricing"
   },
   {
@@ -246,9 +330,12 @@
     "card_origin": "local",
     "percent": 2.03,
     "vat_included": false,
-    "plan": "Pro, up to 50,000 ZAR a month",
+    "plan": {"en": "Pro, up to 50,000 ZAR a month", "fr": "Pro, jusqu'à 50 000 ZAR par mois"},
     "restricted_to": "in_person",
-    "note": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+    "note": {
+      "en": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+      "fr": "En magasin, carte de débit locale, selon la page des tarifs des terminaux. La page des tarifs donne d'autres taux pour le même plan et les mêmes ventes : cette page est gardée à côté, et elle dit que ses taux ont été vérifiés en août 2026."
+    },
     "source": "site-terminal-pricing"
   },
   {
@@ -258,9 +345,15 @@
     "card_origin": "local",
     "percent": 1.58,
     "vat_included": false,
-    "plan": "Pro, 50,000 to 100,000 ZAR a month",
+    "plan": {
+      "en": "Pro, 50,000 to 100,000 ZAR a month",
+      "fr": "Pro, de 50 000 à 100 000 ZAR par mois"
+    },
     "restricted_to": "in_person",
-    "note": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+    "note": {
+      "en": "In person, local debit card, as given on the card machine pricing page. The pricing page gives different rates for the same plan and sales: this page is kept beside it, and it says its rates were checked in August 2026.",
+      "fr": "En magasin, carte de débit locale, selon la page des tarifs des terminaux. La page des tarifs donne d'autres taux pour le même plan et les mêmes ventes : cette page est gardée à côté, et elle dit que ses taux ont été vérifiés en août 2026."
+    },
     "source": "site-terminal-pricing"
   },
   {
@@ -271,8 +364,11 @@
     "percent": 2.95,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core, up to 50,000 ZAR a month",
-    "note": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom. Apple Pay and Google Pay pay the same fees as all online payments, according to the help centre.",
+    "plan": {"en": "Core, up to 50,000 ZAR a month", "fr": "Core, jusqu'à 50 000 ZAR par mois"},
+    "note": {
+      "en": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom. Apple Pay and Google Pay pay the same fees as all online payments, according to the help centre.",
+      "fr": "En ligne, cartes locales de débit et de crédit, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure. Apple Pay et Google Pay paient les mêmes frais que tous les paiements en ligne, selon le centre d'aide."
+    },
     "source": "site-pricing"
   },
   {
@@ -283,8 +379,14 @@
     "percent": 2.75,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core, 50,000 to 200,000 ZAR a month",
-    "note": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {
+      "en": "Core, 50,000 to 200,000 ZAR a month",
+      "fr": "Core, de 50 000 à 200 000 ZAR par mois"
+    },
+    "note": {
+      "en": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes locales de débit et de crédit, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -295,8 +397,11 @@
     "percent": 3.5,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core, up to 200,000 ZAR a month",
-    "note": "Online, international cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {"en": "Core, up to 200,000 ZAR a month", "fr": "Core, jusqu'à 200 000 ZAR par mois"},
+    "note": {
+      "en": "Online, international cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes internationales, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -306,8 +411,11 @@
     "percent": 3.5,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core, up to 200,000 ZAR a month",
-    "note": "Online, Amex cards, plus 2.00 ZAR per transaction; the pricing page groups international cards and Amex in one line. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {"en": "Core, up to 200,000 ZAR a month", "fr": "Core, jusqu'à 200 000 ZAR par mois"},
+    "note": {
+      "en": "Online, Amex cards, plus 2.00 ZAR per transaction; the pricing page groups international cards and Amex in one line. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes Amex, plus 2,00 ZAR par transaction ; la page des tarifs regroupe les cartes internationales et Amex sur une seule ligne. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -318,8 +426,11 @@
     "percent": 2.8,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro, up to 50,000 ZAR a month",
-    "note": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom. Apple Pay and Google Pay pay the same fees as all online payments, according to the help centre.",
+    "plan": {"en": "Pro, up to 50,000 ZAR a month", "fr": "Pro, jusqu'à 50 000 ZAR par mois"},
+    "note": {
+      "en": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom. Apple Pay and Google Pay pay the same fees as all online payments, according to the help centre.",
+      "fr": "En ligne, cartes locales de débit et de crédit, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure. Apple Pay et Google Pay paient les mêmes frais que tous les paiements en ligne, selon le centre d'aide."
+    },
     "source": "site-pricing"
   },
   {
@@ -330,8 +441,14 @@
     "percent": 2.6,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro, 50,000 to 200,000 ZAR a month",
-    "note": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {
+      "en": "Pro, 50,000 to 200,000 ZAR a month",
+      "fr": "Pro, de 50 000 à 200 000 ZAR par mois"
+    },
+    "note": {
+      "en": "Online, local debit and credit cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes locales de débit et de crédit, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -342,8 +459,11 @@
     "percent": 3.35,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro, up to 200,000 ZAR a month",
-    "note": "Online, international cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {"en": "Pro, up to 200,000 ZAR a month", "fr": "Pro, jusqu'à 200 000 ZAR par mois"},
+    "note": {
+      "en": "Online, international cards, plus 2.00 ZAR per transaction. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes internationales, plus 2,00 ZAR par transaction. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -353,8 +473,11 @@
     "percent": 3.35,
     "fixed": {"amount": 2, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro, up to 200,000 ZAR a month",
-    "note": "Online, Amex cards, plus 2.00 ZAR per transaction; the pricing page groups international cards and Amex in one line. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+    "plan": {"en": "Pro, up to 200,000 ZAR a month", "fr": "Pro, jusqu'à 200 000 ZAR par mois"},
+    "note": {
+      "en": "Online, Amex cards, plus 2.00 ZAR per transaction; the pricing page groups international cards and Amex in one line. Monthly card sales are the card machine and online sales added together. Above 200,000 ZAR a month the rate is custom.",
+      "fr": "En ligne, cartes Amex, plus 2,00 ZAR par transaction ; la page des tarifs regroupe les cartes internationales et Amex sur une seule ligne. Les ventes mensuelles par carte additionnent le terminal et le paiement en ligne. Au-delà de 200 000 ZAR par mois, le taux est sur mesure."
+    },
     "source": "site-pricing"
   },
   {
@@ -364,7 +487,10 @@
     "percent": 5.25,
     "fixed": {"amount": 5, "currency": "ZAR"},
     "vat_included": false,
-    "note": "Online, buy now pay later, on every plan and up to 200,000 ZAR a month: 5.25% plus 5.00 ZAR per transaction. The pricing page says \"Buy now, pay later\" without naming a provider; the help centre table names Payflex and Happy Pay on this line, and the pages of each say their fees are charged on top of the online payment fees.",
+    "note": {
+      "en": "Online, buy now pay later, on every plan and up to 200,000 ZAR a month: 5.25% plus 5.00 ZAR per transaction. The pricing page says \"Buy now, pay later\" without naming a provider; the help centre table names Payflex and Happy Pay on this line, and the pages of each say their fees are charged on top of the online payment fees.",
+      "fr": "En ligne, achat maintenant et paiement plus tard, sur tous les plans et jusqu'à 200 000 ZAR par mois : 5,25 % plus 5,00 ZAR par transaction. La page des tarifs dit « Buy now, pay later » sans nommer de prestataire ; le tableau du centre d'aide nomme Payflex et Happy Pay sur cette ligne, et la page de chacun dit que ses frais s'ajoutent aux frais de paiement en ligne."
+    },
     "source": "site-pricing"
   },
   {
@@ -374,8 +500,11 @@
     "percent": 0.75,
     "minimum": {"amount": 7.5, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core",
-    "note": "Fast payout, by 8am the next day, every day. Per payout; standard and weekly payouts are free.",
+    "plan": {"en": "Core", "fr": "Core"},
+    "note": {
+      "en": "Fast payout, by 8am the next day, every day. Per payout; standard and weekly payouts are free.",
+      "fr": "Versement rapide, avant 8h le lendemain, tous les jours. Par versement ; les versements standard et hebdomadaires sont gratuits."
+    },
     "source": "site-pricing"
   },
   {
@@ -385,8 +514,11 @@
     "percent": 1.5,
     "minimum": {"amount": 15, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Core",
-    "note": "Instant payout, in minutes. Per payout; standard and weekly payouts are free.",
+    "plan": {"en": "Core", "fr": "Core"},
+    "note": {
+      "en": "Instant payout, in minutes. Per payout; standard and weekly payouts are free.",
+      "fr": "Versement instantané, en quelques minutes. Par versement ; les versements standard et hebdomadaires sont gratuits."
+    },
     "source": "site-pricing"
   },
   {
@@ -395,8 +527,11 @@
     "direction": "withdrawal",
     "percent": 0,
     "vat_included": false,
-    "plan": "Pro",
-    "note": "Fast payout, by 8am the next day, every day. Free on the Pro plan. Per payout; standard and weekly payouts are free.",
+    "plan": {"en": "Pro", "fr": "Pro"},
+    "note": {
+      "en": "Fast payout, by 8am the next day, every day. Free on the Pro plan. Per payout; standard and weekly payouts are free.",
+      "fr": "Versement rapide, avant 8h le lendemain, tous les jours. Gratuit sur le plan Pro. Par versement ; les versements standard et hebdomadaires sont gratuits."
+    },
     "source": "site-pricing"
   },
   {
@@ -406,8 +541,11 @@
     "percent": 1,
     "minimum": {"amount": 10, "currency": "ZAR"},
     "vat_included": false,
-    "plan": "Pro",
-    "note": "Instant payout, in minutes. Per payout; standard and weekly payouts are free.",
+    "plan": {"en": "Pro", "fr": "Pro"},
+    "note": {
+      "en": "Instant payout, in minutes. Per payout; standard and weekly payouts are free.",
+      "fr": "Versement instantané, en quelques minutes. Par versement ; les versements standard et hebdomadaires sont gratuits."
+    },
     "source": "site-pricing"
   }
 ]

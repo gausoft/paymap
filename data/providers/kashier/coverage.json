@@ -4,7 +4,10 @@
     "merchant_onboarding": true,
     "methods": [],
     "currencies": ["EGP"],
-    "note": "The trust center says Kashier operates in Egypt and that availability in other markets is confirmed per account. Collected money is settled in Egyptian pounds. Kashier states that it is licensed by the Central Bank of Egypt; no licence number is published and the central bank register was not consulted: the central bank site rejected the automated request on 2026-12-09.",
+    "note": {
+      "en": "The trust center says Kashier operates in Egypt and that availability in other markets is confirmed per account. Collected money is settled in Egyptian pounds. Kashier states that it is licensed by the Central Bank of Egypt; no licence number is published and the central bank register was not consulted: the central bank site rejected the automated request on 2026-12-09.",
+      "fr": "Le centre de confiance dit que Kashier opère en Égypte et que la disponibilité dans d'autres marchés est confirmée compte par compte. L'argent encaissé est réglé en livres égyptiennes. Kashier déclare être agréée par la Banque centrale d'Égypte ; aucun numéro d'agrément n'est publié et le registre de la banque centrale n'a pas été consulté : le site de la banque centrale a rejeté la requête automatisée le 09/12/2026."
+    },
     "source": "site-trust"
   },
   {
@@ -17,7 +20,10 @@
       {"kind": "card", "brand": "american-express"}
     ],
     "currencies": ["EGP"],
-    "note": "The page says cards from any country are accepted in any currency and settled in Egyptian pounds. The documentation says payment sessions accept EGP, USD, GBP and EUR only.",
+    "note": {
+      "en": "The page says cards from any country are accepted in any currency and settled in Egyptian pounds. The documentation says payment sessions accept EGP, USD, GBP and EUR only.",
+      "fr": "La page dit que les cartes de tous pays sont acceptées dans toute devise et réglées en livres égyptiennes. La documentation dit que les sessions de paiement acceptent seulement EGP, USD, GBP et EUR."
+    },
     "source": "site-cards"
   },
   {
@@ -27,7 +33,10 @@
       {"kind": "mobile_money", "brand": "vodafone-cash"}
     ],
     "currencies": ["EGP"],
-    "note": "The page names Vodafone Cash and adds \"other mobile wallets\" without naming them. Settled in Egyptian pounds.",
+    "note": {
+      "en": "The page names Vodafone Cash and adds \"other mobile wallets\" without naming them. Settled in Egyptian pounds.",
+      "fr": "La page nomme Vodafone Cash et ajoute « d'autres portefeuilles mobiles » sans les nommer. Réglé en livres égyptiennes."
+    },
     "source": "site-wallets"
   },
   {
@@ -37,7 +46,7 @@
       {"kind": "apple_pay"}
     ],
     "currencies": ["EGP"],
-    "note": "Settled in Egyptian pounds.",
+    "note": {"en": "Settled in Egyptian pounds.", "fr": "Réglé en livres égyptiennes."},
     "source": "site-apple-pay"
   },
   {
@@ -53,7 +62,10 @@
       {"kind": "wallet", "brand": "tru"}
     ],
     "currencies": ["EGP"],
-    "note": "Installment and buy now, pay later partners named by the page, plus bank installment programs with no bank named in the text. The reference list files these partners as wallets, a match the page does not state. Settled in Egyptian pounds.",
+    "note": {
+      "en": "Installment and buy now, pay later partners named by the page, plus bank installment programs with no bank named in the text. The reference list files these partners as wallets, a match the page does not state. Settled in Egyptian pounds.",
+      "fr": "Partenaires de paiement échelonné et d'achat maintenant, paiement plus tard nommés par la page, plus des programmes d'échelonnement bancaires sans banque nommée dans le texte. La liste de référence classe ces partenaires comme portefeuilles, un rapprochement que la page n'énonce pas. Réglé en livres égyptiennes."
+    },
     "source": "site-installments"
   },
   {
@@ -63,7 +75,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["EGP"],
-    "note": "The FAQ names InstaPay among the methods. It is shown here as a bank transfer, a match the page does not state.",
+    "note": {
+      "en": "The FAQ names InstaPay among the methods. It is shown here as a bank transfer, a match the page does not state.",
+      "fr": "La FAQ nomme InstaPay parmi les moyens. Il est affiché ici comme virement bancaire, un rapprochement que la page n'énonce pas."
+    },
     "source": "site-faq"
   },
   {
@@ -73,7 +88,10 @@
       {"kind": "cash"}
     ],
     "currencies": ["EGP"],
-    "note": "The pricing page names \"Basata kiosk\", not cash; the cash match comes from the documentation, which lists Basata, Aman and Cash as kiosk and cash methods. Octo and Erada Finance appear on the pricing page only as logos and are left out for lack of text.",
+    "note": {
+      "en": "The pricing page names \"Basata kiosk\", not cash; the cash match comes from the documentation, which lists Basata, Aman and Cash as kiosk and cash methods. Octo and Erada Finance appear on the pricing page only as logos and are left out for lack of text.",
+      "fr": "La page des tarifs nomme « Basata kiosk », pas les espèces ; le rapprochement avec les espèces vient de la documentation, qui liste Basata, Aman et Cash parmi les moyens de borne et d'espèces. Octo et Erada Finance apparaissent sur la page des tarifs uniquement comme logos et sont écartés faute de texte."
+    },
     "source": "site-pricing"
   },
   {
@@ -84,7 +102,10 @@
       {"kind": "mobile_money", "brand": "vodafone-cash"}
     ],
     "currencies": ["EGP"],
-    "note": "Payouts go to bank accounts, to mobile wallets (the page names Vodafone Cash) and to cards in Egypt, which are not named here as no network is given. The payouts page says the money comes from the merchant's own business bank account and that there is no Kashier balance to fund; the documentation says funds are sent from the Kashier balance.",
+    "note": {
+      "en": "Payouts go to bank accounts, to mobile wallets (the page names Vodafone Cash) and to cards in Egypt, which are not named here as no network is given. The payouts page says the money comes from the merchant's own business bank account and that there is no Kashier balance to fund; the documentation says funds are sent from the Kashier balance.",
+      "fr": "Les versements vont vers des comptes bancaires, des portefeuilles mobiles (la page nomme Vodafone Cash) et des cartes en Égypte, non nommées ici faute de réseau indiqué. La page des versements dit que l'argent vient du compte bancaire de l'entreprise du marchand et qu'il n'y a pas de solde Kashier à alimenter ; la documentation dit que les fonds partent du solde Kashier."
+    },
     "source": "site-payouts"
   }
 ]

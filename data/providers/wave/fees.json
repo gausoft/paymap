@@ -5,9 +5,12 @@
     "direction": "collection",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Wave Business app",
+    "plan": {"en": "Wave Business app", "fr": "Appli Wave Business"},
     "restricted_to": "merchant_app",
-    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "note": {
+      "en": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -16,8 +19,11 @@
     "direction": "payout",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Bulk payments",
-    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "plan": {"en": "Bulk payments", "fr": "Paiements en masse"},
+    "note": {
+      "en": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -26,9 +32,12 @@
     "direction": "collection",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Wave Business app",
+    "plan": {"en": "Wave Business app", "fr": "Appli Wave Business"},
     "restricted_to": "merchant_app",
-    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "note": {
+      "en": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -37,8 +46,11 @@
     "direction": "payout",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Bulk payments",
-    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "plan": {"en": "Bulk payments", "fr": "Paiements en masse"},
+    "note": {
+      "en": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -47,9 +59,12 @@
     "direction": "collection",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Wave Business app",
+    "plan": {"en": "Wave Business app", "fr": "Appli Wave Business"},
     "restricted_to": "merchant_app",
-    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "note": {
+      "en": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -58,8 +73,11 @@
     "direction": "payout",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Bulk payments",
-    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "plan": {"en": "Bulk payments", "fr": "Paiements en masse"},
+    "note": {
+      "en": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -68,9 +86,12 @@
     "direction": "collection",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Wave Business app",
+    "plan": {"en": "Wave Business app", "fr": "Appli Wave Business"},
     "restricted_to": "merchant_app",
-    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "note": {
+      "en": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -79,8 +100,11 @@
     "direction": "payout",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Bulk payments",
-    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "plan": {"en": "Bulk payments", "fr": "Paiements en masse"},
+    "note": {
+      "en": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -89,9 +113,12 @@
     "direction": "collection",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Wave Business app",
+    "plan": {"en": "Wave Business app", "fr": "Appli Wave Business"},
     "restricted_to": "merchant_app",
-    "note": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+    "note": {
+      "en": "The first 20,000 CFA of payments received each day are free. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Les 20 000 premiers CFA de paiements reçus chaque jour sont gratuits. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   },
   {
@@ -100,8 +127,11 @@
     "direction": "payout",
     "percent": 1,
     "payer": "merchant",
-    "plan": "Bulk payments",
-    "note": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+    "plan": {"en": "Bulk payments", "fr": "Paiements en masse"},
+    "note": {
+      "en": "Free for the recipient. The Wave Business page does not name the country this rate applies to.",
+      "fr": "Gratuit pour le bénéficiaire. La page Wave Business ne précise pas dans quel pays ce taux s’applique."
+    },
     "source": "business-page"
   }
 ]

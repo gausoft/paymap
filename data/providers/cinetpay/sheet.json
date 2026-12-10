@@ -5,5 +5,8 @@
   "verified_at": "2026-12-01",
   "families": ["aggregator"],
   "website": "https://cinetpay.com",
-  "summary": "Payment aggregator licensed by the BCEAO as CINETPAY AFRICA (Cote d'Ivoire). On 2026-12-01 its pricing page listed mobile money and card collection in 10 West and Central African countries, with bulk payout in 9 of them."
+  "summary": {
+    "en": "Payment aggregator licensed by the BCEAO as CINETPAY AFRICA (Cote d'Ivoire). On 2026-12-01 its pricing page listed mobile money and card collection in 10 West and Central African countries, with bulk payout in 9 of them.",
+    "fr": "Agrégateur de paiement agréé par la BCEAO sous le nom CINETPAY AFRICA (Côte d’Ivoire). Le 01/12/2026, sa page de tarifs listait l’encaissement par mobile money et par carte dans 10 pays d’Afrique de l’Ouest et centrale, et l’envoi en masse dans 9 d’entre eux."
+  }
 }

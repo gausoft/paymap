@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-authentication",
-      "note": "Test and live modes are switched from the dashboard settings."
+      "note": {
+        "en": "Test and live modes are switched from the dashboard settings.",
+        "fr": "Le passage entre mode test et mode réel se fait dans les réglages du tableau de bord."
+      }
     },
     "official_sdks": {
       "value": ["Node.js", "PHP", "Java", "React", "Vue", "iOS", "React Native"],
@@ -14,7 +17,10 @@
     "status_page": {
       "value": "https://status.flutterwave.com",
       "source": "pricing-ng",
-      "note": "Linked as API Status from the pricing page."
+      "note": {
+        "en": "Linked as API Status from the pricing page.",
+        "fr": "Liée sous le nom « API Status » depuis la page des tarifs."
+      }
     },
     "docs_url": "https://developer.flutterwave.com/docs"
   }

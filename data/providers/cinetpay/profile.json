@@ -3,7 +3,10 @@
     "public_docs": {
       "value": false,
       "source": "api-direct",
-      "note": "The documentation is in the merchant account. The older public docs site no longer resolved on 2026-11-19."
+      "note": {
+        "en": "The documentation is in the merchant account. The older public docs site no longer resolved on 2026-11-19.",
+        "fr": "La documentation se trouve dans le compte marchand. L’ancien site public de documentation ne répondait plus le 19/11/2026."
+      }
     },
     "official_sdks": {
       "value": ["PHP", "Python", "JavaScript", "Android", "Flutter"],
@@ -15,19 +18,31 @@
     "signup": {
       "value": "online",
       "source": "service-terms",
-      "note": "Sign-up form on the site, then KYC documents."
+      "note": {
+        "en": "Sign-up form on the site, then KYC documents.",
+        "fr": "Formulaire d’inscription sur le site, puis pièces KYC."
+      }
     },
     "individuals_allowed": {
       "value": true,
       "source": "service-terms",
-      "note": "An individual with an identity document only starts at 400,000 / 700,000 / 1,000,000 FCFA a day / week / month, funds available for payout 7 days after collection. For individuals, 45% of card collections is held as a rolling reserve for 180 days."
+      "note": {
+        "en": "An individual with an identity document only starts at 400,000 / 700,000 / 1,000,000 FCFA a day / week / month, funds available for payout 7 days after collection. For individuals, 45% of card collections is held as a rolling reserve for 180 days.",
+        "fr": "Un particulier qui ne fournit qu’une pièce d’identité démarre à 400 000 / 700 000 / 1 000 000 FCFA par jour / semaine / mois, avec des fonds disponibles 7 jours après l’encaissement. Pour les particuliers, 45 % des encaissements par carte sont retenus en réserve roulante pendant 180 jours."
+      }
     },
     "documents": {
       "value": [
-        "Identity card, passport or consular card (individual with identity document only)"
+        {
+          "en": "Identity card, passport or consular card (individual with identity document only)",
+          "fr": "Carte d’identité, passeport ou carte consulaire (particulier avec pièce d’identité seule)"
+        }
       ],
       "source": "service-terms",
-      "note": "Other documents are requested at account opening; the terms do not list them."
+      "note": {
+        "en": "Other documents are requested at account opening; the terms do not list them.",
+        "fr": "D’autres pièces sont demandées à l’ouverture du compte ; les conditions ne les listent pas."
+      }
     }
   },
   "capabilities": [

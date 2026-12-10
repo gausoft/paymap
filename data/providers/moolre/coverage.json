@@ -8,7 +8,10 @@
       {"kind": "mobile_money", "brand": "at-money"}
     ],
     "currencies": ["GHS"],
-    "note": "The supported-channels page lists collections on MTN, Telecel and AT only, and lists BANK for transfers and bulk payouts only. The pricing page lists bank transfer among its collection channels with a fixed bank fee of GHS 5; the supported-channels page lists BANK for transfers and payouts only. Other pages of the documentation mention wallets in NGN, but no page gives a price list or a country page for Nigeria. The pricing page lists no card channel, although some marketing text on the home page mentions cards.",
+    "note": {
+      "en": "The supported-channels page lists collections on MTN, Telecel and AT only, and lists BANK for transfers and bulk payouts only. The pricing page lists bank transfer among its collection channels with a fixed bank fee of GHS 5; the supported-channels page lists BANK for transfers and payouts only. Other pages of the documentation mention wallets in NGN, but no page gives a price list or a country page for Nigeria. The pricing page lists no card channel, although some marketing text on the home page mentions cards.",
+      "fr": "La page des canaux pris en charge cite les encaissements sur MTN, Telecel et AT seulement, et cite BANK pour les transferts et les versements en masse seulement. La page des tarifs cite le virement bancaire parmi ses canaux d'encaissement avec des frais bancaires fixes de 5 GHS ; la page des canaux pris en charge cite BANK pour les transferts et les versements seulement. D'autres pages de la documentation mentionnent des portefeuilles en NGN, mais aucune page ne donne de tarifs ni de page pays pour le Nigeria. La page des tarifs ne liste aucun canal carte, bien que certains textes marketing de la page d'accueil évoquent les cartes."
+    },
     "source": "docs-channels"
   },
   {
@@ -21,7 +24,10 @@
       {"kind": "bank_transfer"}
     ],
     "currencies": ["GHS"],
-    "note": "The supported-channels page lists MTN, Telecel and AT, and BANK, for transfers and bulk payouts. The calculator of the pricing page shows GHS 10.00 for an amount of 1,000, which supports the GHS currency.",
+    "note": {
+      "en": "The supported-channels page lists MTN, Telecel and AT, and BANK, for transfers and bulk payouts. The calculator of the pricing page shows GHS 10.00 for an amount of 1,000, which supports the GHS currency.",
+      "fr": "La page des canaux pris en charge cite MTN, Telecel et AT, et BANK, pour les transferts et les versements en masse. Le calculateur de la page des tarifs affiche 10,00 GHS pour un montant de 1 000, ce qui appuie la devise GHS."
+    },
     "source": "docs-channels"
   }
 ]

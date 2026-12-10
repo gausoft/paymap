@@ -1,0 +1,72 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.1,
+    "note": {
+      "en": "One rate of 1.10% for local cards, EFT and QR. The page says local card fees are capped at NGN 2000, an amount in naira that is not entered here. The page names no card network; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "Un seul taux de 1,10 % pour les cartes locales, l'EFT et le QR. La page dit que les frais des cartes locales sont plafonnés à 2 000 NGN, un montant en nairas qui n'est pas saisi ici. La page ne nomme aucun réseau de cartes ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.1,
+    "note": {
+      "en": "One rate of 1.10% for local cards, EFT and QR. The page says local card fees are capped at NGN 2000, an amount in naira that is not entered here. The page names no card network; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "Un seul taux de 1,10 % pour les cartes locales, l'EFT et le QR. La page dit que les frais des cartes locales sont plafonnés à 2 000 NGN, un montant en nairas qui n'est pas saisi ici. La page ne nomme aucun réseau de cartes ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.1,
+    "note": {
+      "en": "One rate of 1.10% for local cards, EFT and QR. The page says EFT; shown as bank transfer.",
+      "fr": "Un seul taux de 1,10 % pour les cartes locales, l'EFT et le QR. La page dit EFT ; affiché comme virement bancaire."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1.1,
+    "note": {
+      "en": "One rate of 1.10% for local cards, EFT and QR.",
+      "fr": "Un seul taux de 1,10 % pour les cartes locales, l'EFT et le QR."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.6,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.6,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

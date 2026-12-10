@@ -5,7 +5,10 @@
     "official_sdks": {
       "value": ["Python", "Node.js"],
       "source": "site-home",
-      "note": "The official documentation says there is no official SDK to install. The SDKs announced on the home page (Python, Node.js 'and other languages') predate API v2 (Python package published 2025-06-22, Node.js last activity 2025-12-03); compatibility with v2 was not checked."
+      "note": {
+        "en": "The official documentation says there is no official SDK to install. The SDKs announced on the home page (Python, Node.js 'and other languages') predate API v2 (Python package published 2025-06-22, Node.js last activity 2025-12-03); compatibility with v2 was not checked.",
+        "fr": "La documentation officielle dit qu'il n'y a pas de SDK officiel à installer. Les SDK annoncés sur la page d'accueil (Python, Node.js « et d'autres langages ») datent d'avant l'API v2 (paquet Python publié le 22/06/2025, dernière activité Node.js le 03/12/2025) ; la compatibilité avec la v2 n'a pas été vérifiée."
+      }
     },
     "public_pricing": {"value": true, "source": "site-home"},
     "docs_url": "https://docs.naboopay.com/"
@@ -14,19 +17,28 @@
     "signup": {
       "value": "online",
       "source": "site-verify-wave",
-      "note": "Account opening asks for a 10 FCFA payment through Wave, refunded at once, to confirm the identity (a Wave account is therefore needed), then the company details. The terms ask for a legally constituted company, a minimum age of 18 and an identity check, and name no documents. The documentation caps an organisation not yet verified at 200,000 XOF per month; the terms set a daily cap of 1,000,000 FCFA."
+      "note": {
+        "en": "Account opening asks for a 10 FCFA payment through Wave, refunded at once, to confirm the identity (a Wave account is therefore needed), then the company details. The terms ask for a legally constituted company, a minimum age of 18 and an identity check, and name no documents. The documentation caps an organisation not yet verified at 200,000 XOF per month; the terms set a daily cap of 1,000,000 FCFA.",
+        "fr": "L'ouverture du compte demande un paiement de 10 FCFA par Wave, remboursé aussitôt, pour confirmer l'identité (un compte Wave est donc nécessaire), puis les informations de l'entreprise. Les conditions demandent une société légalement constituée, un âge minimum de 18 ans et une vérification d'identité, et ne nomment aucune pièce. La documentation plafonne à 200 000 XOF par mois une organisation non encore vérifiée ; les conditions fixent un plafond journalier de 1 000 000 FCFA."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-skill",
-      "note": "Payments are credited to the account named main, from which payouts and refunds are debited. A payout above 2,000,000 XOF waits for a manual review."
+      "note": {
+        "en": "Payments are credited to the account named main, from which payouts and refunds are debited. A payout above 2,000,000 XOF waits for a manual review.",
+        "fr": "Les paiements sont crédités sur le compte nommé main, sur lequel les transferts et les remboursements sont débités. Un transfert de plus de 2 000 000 XOF attend une revue manuelle."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
       "source": "site-home",
-      "note": "A plugin is announced on the home page and a GitHub repository exists, but no extension was found on wordpress.org."
+      "note": {
+        "en": "A plugin is announced on the home page and a GitHub repository exists, but no extension was found on wordpress.org.",
+        "fr": "Un plugin est annoncé sur la page d'accueil et un dépôt GitHub existe, mais aucune extension n'a été trouvée sur wordpress.org."
+      }
     }
   },
   "capabilities": [

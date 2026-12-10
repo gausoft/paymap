@@ -4,7 +4,10 @@
     "sandbox": {
       "value": "none",
       "source": "docs-sandbox",
-      "note": "The company says it provides no sandbox: every API call, including from its API explorer, runs in production and moves real funds. The API is closed until the KYC is approved."
+      "note": {
+        "en": "The company says it provides no sandbox: every API call, including from its API explorer, runs in production and moves real funds. The API is closed until the KYC is approved.",
+        "fr": "La société dit ne fournir aucun bac à sable : tout appel d'API, y compris depuis son explorateur d'API, tourne en production et déplace de l'argent réel. L'API reste fermée tant que le KYC n'est pas approuvé."
+      }
     },
     "public_pricing": {"value": true, "source": "pricing"},
     "docs_url": "https://docs.clickpesa.com/"
@@ -13,14 +16,20 @@
     "signup": {
       "value": "online",
       "source": "docs-onboarding",
-      "note": "The guide says registered businesses (individuals and organisations) in Tanzania can open an account, that sign-up takes under 3 minutes, and that the option \"not registered / individual\" is no longer offered. Before the KYC is approved, the account is limited to 100,000 TZS in total and has no API access. A non-refundable KYC search fee of 25,000 TZS is listed on the pricing page."
+      "note": {
+        "en": "The guide says registered businesses (individuals and organisations) in Tanzania can open an account, that sign-up takes under 3 minutes, and that the option \"not registered / individual\" is no longer offered. Before the KYC is approved, the account is limited to 100,000 TZS in total and has no API access. A non-refundable KYC search fee of 25,000 TZS is listed on the pricing page.",
+        "fr": "Le guide dit que les entreprises enregistrées (particuliers et organisations) en Tanzanie peuvent ouvrir un compte, que l'inscription prend moins de 3 minutes et que l'option « non enregistré / particulier » n'est plus proposée. Tant que le KYC n'est pas approuvé, le compte est limité à 100 000 TZS au total et n'a pas d'accès à l'API. Des frais de recherche KYC non remboursables de 25 000 TZS figurent sur la page des tarifs."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "docs-withdraws",
-      "note": "The account holds a balance in TZS and in USD, withdrawn to a settlement bank account."
+      "note": {
+        "en": "The account holds a balance in TZS and in USD, withdrawn to a settlement bank account.",
+        "fr": "Le compte tient un solde en TZS et en USD, retiré vers un compte bancaire de règlement."
+      }
     },
     "ecommerce_plugins": {
       "value": ["WooCommerce"],
@@ -28,7 +37,10 @@
     },
     "payout_requirements": {
       "value": [
-        "A whitelisted server IP address: payout calls through the API are denied without one"
+        {
+          "en": "A whitelisted server IP address: payout calls through the API are denied without one",
+          "fr": "Une adresse IP de serveur déclarée : les appels de versement par l'API sont refusés sans elle"
+        }
       ],
       "source": "docs-whitelist-ip"
     }

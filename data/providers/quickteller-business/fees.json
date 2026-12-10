@@ -6,8 +6,11 @@
     "percent": 1.5,
     "cap": {"amount": 2000, "currency": "NGN"},
     "vat_included": false,
-    "plan": "Integrated",
-    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "plan": {"en": "Integrated", "fr": "Integrated"},
+    "note": {
+      "en": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+      "fr": "Listé comme « local payments » à 1,5 %, avec des frais locaux plafonnés à 2 000 NGN. La page ne nomme ni carte ni autre moyen pour ce tarif : Verve, Visa et Mastercard sont les cartes que la documentation nomme, un rapprochement que la page n'énonce pas, aucune origine de carte n'est donc indiquée. La page dit que les frais sont soumis à une taxe commerciale de 7,5 % : elle l'appelle taxe commerciale et n'emploie pas le mot TVA. Une formule Customized est chiffrée sur contact."
+    },
     "source": "site-pricing"
   },
   {
@@ -17,8 +20,11 @@
     "percent": 1.5,
     "cap": {"amount": 2000, "currency": "NGN"},
     "vat_included": false,
-    "plan": "Integrated",
-    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "plan": {"en": "Integrated", "fr": "Integrated"},
+    "note": {
+      "en": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+      "fr": "Listé comme « local payments » à 1,5 %, avec des frais locaux plafonnés à 2 000 NGN. La page ne nomme ni carte ni autre moyen pour ce tarif : Verve, Visa et Mastercard sont les cartes que la documentation nomme, un rapprochement que la page n'énonce pas, aucune origine de carte n'est donc indiquée. La page dit que les frais sont soumis à une taxe commerciale de 7,5 % : elle l'appelle taxe commerciale et n'emploie pas le mot TVA. Une formule Customized est chiffrée sur contact."
+    },
     "source": "site-pricing"
   },
   {
@@ -28,8 +34,11 @@
     "percent": 1.5,
     "cap": {"amount": 2000, "currency": "NGN"},
     "vat_included": false,
-    "plan": "Integrated",
-    "note": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+    "plan": {"en": "Integrated", "fr": "Integrated"},
+    "note": {
+      "en": "Listed as 'local payments' at 1.5%, with local transaction fees capped at NGN 2,000. The page names no card and no other method for it: Verve, Visa and Mastercard are the cards the documentation names, a match the page does not state, so no card origin is set. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT. A Customized plan is priced on contact.",
+      "fr": "Listé comme « local payments » à 1,5 %, avec des frais locaux plafonnés à 2 000 NGN. La page ne nomme ni carte ni autre moyen pour ce tarif : Verve, Visa et Mastercard sont les cartes que la documentation nomme, un rapprochement que la page n'énonce pas, aucune origine de carte n'est donc indiquée. La page dit que les frais sont soumis à une taxe commerciale de 7,5 % : elle l'appelle taxe commerciale et n'emploie pas le mot TVA. Une formule Customized est chiffrée sur contact."
+    },
     "source": "site-pricing"
   },
   {
@@ -39,7 +48,10 @@
     "percent": 1.5,
     "cap": {"amount": 2000, "currency": "NGN"},
     "vat_included": false,
-    "note": "Listed as 'QR Payments'. The page writes the cap NGN 2.000, read as 2,000 like the cap stated elsewhere on the page. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+    "note": {
+      "en": "Listed as 'QR Payments'. The page writes the cap NGN 2.000, read as 2,000 like the cap stated elsewhere on the page. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+      "fr": "Listé comme « QR Payments ». La page écrit le plafond NGN 2.000, lu comme 2 000 comme le plafond indiqué ailleurs sur la page. La page dit que les frais sont soumis à une taxe commerciale de 7,5 % : elle l'appelle taxe commerciale et n'emploie pas le mot TVA."
+    },
     "source": "site-pricing"
   },
   {
@@ -49,7 +61,10 @@
     "percent": 1.5,
     "cap": {"amount": 2000, "currency": "NGN"},
     "vat_included": false,
-    "note": "Listed as 'USSD Payments'. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+    "note": {
+      "en": "Listed as 'USSD Payments'. The page says fees are subject to a 7.5% commercial tax: it calls it a commercial tax and does not use the word VAT.",
+      "fr": "Listé comme « USSD Payments ». La page dit que les frais sont soumis à une taxe commerciale de 7,5 % : elle l'appelle taxe commerciale et n'emploie pas le mot TVA."
+    },
     "source": "site-pricing"
   }
 ]

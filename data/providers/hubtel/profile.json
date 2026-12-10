@@ -4,12 +4,18 @@
     "sandbox": {
       "value": "self_serve",
       "source": "docs-signup",
-      "note": "The page lets anyone create a developer account with a mobile number and a security check, and says no real payments or messages are sent. Account creation not tried."
+      "note": {
+        "en": "The page lets anyone create a developer account with a mobile number and a security check, and says no real payments or messages are sent. Account creation not tried.",
+        "fr": "La page permet à toute personne de créer un compte développeur avec un numéro mobile et un contrôle de sécurité, et dit qu'aucun paiement ni message réel n'est envoyé. Création de compte non essayée."
+      }
     },
     "webhook_signature": {
       "value": "ip_allowlist",
       "source": "docs-webhooks",
-      "note": "The guide says the published v1 contract defines no callback signature to verify and tells merchants to allow the published Hubtel callback addresses, then confirm the status through the status check. The sandbox adds a signature header the guide says not to rely on in production."
+      "note": {
+        "en": "The guide says the published v1 contract defines no callback signature to verify and tells merchants to allow the published Hubtel callback addresses, then confirm the status through the status check. The sandbox adds a signature header the guide says not to rely on in production.",
+        "fr": "Le guide dit que le contrat v1 publié ne définit aucune signature de rappel à vérifier et demande aux marchands d'autoriser les adresses de rappel Hubtel publiées, puis de confirmer le statut par la vérification de statut. Le bac à sable ajoute un en-tête de signature sur lequel le guide dit de ne pas compter en production."
+      }
     },
     "official_sdks": {
       "value": ["Android", "iOS", "Flutter", "JavaScript"],
@@ -22,31 +28,52 @@
     "signup": {
       "value": "online",
       "source": "docs-go-live",
-      "note": "The guide says to register the business at the business sign-up address with the business registration documents ready, and that an account manager then contacts the business to finish the setup. The sign-up page, opened without logging in, shows a login button only. Not tried."
+      "note": {
+        "en": "The guide says to register the business at the business sign-up address with the business registration documents ready, and that an account manager then contacts the business to finish the setup. The sign-up page, opened without logging in, shows a login button only. Not tried.",
+        "fr": "Le guide dit d'inscrire l'entreprise à l'adresse d'inscription professionnelle avec les documents d'enregistrement de l'entreprise prêts, puis qu'un gestionnaire de compte contacte l'entreprise pour finir la mise en place. La page d'inscription, ouverte sans connexion, ne montre qu'un bouton de connexion. Non essayé."
+      }
     },
     "documents": {
       "value": [
-        "Identification of the owner(s) of the business, for example a passport, tax identification number or driver's licence",
-        "A licence from the regulatory authority for specialised activities such as betting and lottery"
+        {
+          "en": "Identification of the owner(s) of the business, for example a passport, tax identification number or driver's licence",
+          "fr": "Pièce d'identité du ou des propriétaires de l'entreprise, par exemple un passeport, un numéro d'identification fiscale ou un permis de conduire"
+        },
+        {
+          "en": "A licence from the regulatory authority for specialised activities such as betting and lottery",
+          "fr": "Une licence de l'autorité de régulation pour les activités spécialisées comme les paris et la loterie"
+        }
       ],
       "source": "aml",
-      "note": "From the general requirements for merchants. The go-live guide of the developer documentation also asks for the business registration documents."
+      "note": {
+        "en": "From the general requirements for merchants. The go-live guide of the developer documentation also asks for the business registration documents.",
+        "fr": "Tiré des exigences générales pour les marchands. Le guide de mise en production de la documentation développeur demande aussi les documents d'enregistrement de l'entreprise."
+      }
     }
   },
   "operations": {
     "merchant_balance": {
       "value": true,
       "source": "terms",
-      "note": "The terms describe the merchant account as an electronic money account in Ghana cedis and say the merchant may withdraw funds at any time, after an identity check where required."
+      "note": {
+        "en": "The terms describe the merchant account as an electronic money account in Ghana cedis and say the merchant may withdraw funds at any time, after an identity check where required.",
+        "fr": "Les conditions décrivent le compte marchand comme un compte de monnaie électronique en cedis ghanéens et disent que le marchand peut retirer ses fonds à tout moment, après une vérification d'identité si nécessaire."
+      }
     },
     "recurring_payments": {
       "value": true,
       "source": "docs-recurring-invoice",
-      "note": "Mobile money only, for MTN Ghana and Telecel Ghana wallets; the subtitle of the guide also says card payments."
+      "note": {
+        "en": "Mobile money only, for MTN Ghana and Telecel Ghana wallets; the subtitle of the guide also says card payments.",
+        "fr": "Mobile money uniquement, pour les portefeuilles MTN Ghana et Telecel Ghana ; le sous-titre du guide parle aussi de paiements par carte."
+      }
     },
     "payout_requirements": {
       "value": [
-        "Server IPv4 addresses allowlisted by Hubtel, up to 4 per service; requests from other addresses get 403 Forbidden or time out"
+        {
+          "en": "Server IPv4 addresses allowlisted by Hubtel, up to 4 per service; requests from other addresses get 403 Forbidden or time out",
+          "fr": "Adresses IPv4 de serveur autorisées par Hubtel, jusqu'à 4 par service ; les requêtes d'autres adresses reçoivent 403 Forbidden ou expirent"
+        }
       ],
       "source": "docs-networking"
     }

@@ -4,7 +4,10 @@
     "min": 0,
     "max": 0,
     "unit": "days",
-    "note": "The pricing page says same-day settlements are available, without saying where the money goes, in which country, or whether this is the default.",
+    "note": {
+      "en": "The pricing page says same-day settlements are available, without saying where the money goes, in which country, or whether this is the default.",
+      "fr": "La page des tarifs dit que le règlement le jour même est disponible, sans dire où va l'argent, dans quel pays, ni si c'est le cas par défaut."
+    },
     "source": "pricing"
   },
   {
@@ -13,7 +16,10 @@
     "min": 0,
     "max": 0,
     "unit": "minutes",
-    "note": "The payment link page promises that mobile money payments are received the moment a buyer pays. It names no country.",
+    "note": {
+      "en": "The payment link page promises that mobile money payments are received the moment a buyer pays. It names no country.",
+      "fr": "La page des liens de paiement promet que les paiements par mobile money sont reçus dès que l'acheteur paie. Elle ne nomme aucun pays."
+    },
     "source": "site-lipia-link"
   }
 ]

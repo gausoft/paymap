@@ -6,5 +6,8 @@
   "families": ["aggregator"],
   "website": "https://ozow.com",
   "headquarters": {"value": "ZA", "source": "site-contact"},
-  "summary": "Payment provider in South Africa built around pay-by-bank (instant EFT) payments. Also collects cards, PayShap Request, buy now pay later and crypto, and sends payouts and refunds."
+  "summary": {
+    "en": "Payment provider in South Africa built around pay-by-bank (instant EFT) payments. Also collects cards, PayShap Request, buy now pay later and crypto, and sends payouts and refunds.",
+    "fr": "Prestataire de paiement en Afrique du Sud, centré sur le paiement par la banque (EFT instantané). Encaisse aussi les cartes, PayShap Request, l'achat maintenant paiement plus tard et la crypto, et effectue des versements et des remboursements."
+  }
 }

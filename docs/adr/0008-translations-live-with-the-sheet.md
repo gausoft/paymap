@@ -1,7 +1,7 @@
 # 0008. French versions of a sheet live in its folder
 
 Date: 2026-12-08
-Status: accepted
+Status: superseded by [0010](0010-languages-in-the-row.md)
 
 ## Context
 

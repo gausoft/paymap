@@ -7,7 +7,10 @@
       {"kind": "mobile_money", "brand": "orange-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The coverage guide also lists CARD for Cameroon, a bank card payment through a redirect, on activation of the account. It names no card network, so no card line is shown.",
+    "note": {
+      "en": "The coverage guide also lists CARD for Cameroon, a bank card payment through a redirect, on activation of the account. It names no card network, so no card line is shown.",
+      "fr": "Le guide de couverture liste aussi CARD pour le Cameroun, un paiement par carte bancaire avec redirection, sur activation du compte. Il ne nomme aucun réseau de carte, donc aucune ligne carte n'est affichée."
+    },
     "source": "docs-coverage"
   },
   {
@@ -38,7 +41,10 @@
       {"kind": "mobile_money", "brand": "airtel-money"}
     ],
     "currencies": ["XAF"],
-    "note": "The home page says Congo-Brazzaville; the guides say Congo.",
+    "note": {
+      "en": "The home page says Congo-Brazzaville; the guides say Congo.",
+      "fr": "La page d'accueil dit Congo-Brazzaville ; les guides disent Congo."
+    },
     "source": "docs-coverage"
   },
   {
@@ -57,7 +63,10 @@
       {"kind": "mobile_money", "brand": "muni-dinero"}
     ],
     "currencies": ["XAF"],
-    "note": "The coverage guide lists the code MUNI_DINERO and the test numbers name Muni Dinero.",
+    "note": {
+      "en": "The coverage guide lists the code MUNI_DINERO and the test numbers name Muni Dinero.",
+      "fr": "Le guide de couverture liste le code MUNI_DINERO et les numéros de test nomment Muni Dinero."
+    },
     "source": "docs-coverage"
   },
   {
@@ -81,7 +90,10 @@
       {"kind": "mobile_money", "brand": "free-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The guide lists the operator codes ORANGE and FREE. It calls the second one only FREE; the brand is read as Free Money.",
+    "note": {
+      "en": "The guide lists the operator codes ORANGE and FREE. It calls the second one only FREE; the brand is read as Free Money.",
+      "fr": "Le guide liste les codes opérateur ORANGE et FREE. Il nomme le second seulement FREE ; la marque est lue comme Free Money."
+    },
     "source": "docs-coverage"
   },
   {
@@ -102,7 +114,10 @@
       {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
-    "note": "The guide lists the operator codes TMONEY and MOOV, and the test numbers name TMoney. The reference file lists T-Money as a former name of Mixx by Yas, so it is shown under that brand.",
+    "note": {
+      "en": "The guide lists the operator codes TMONEY and MOOV, and the test numbers name TMoney. The reference file lists T-Money as a former name of Mixx by Yas, so it is shown under that brand.",
+      "fr": "Le guide liste les codes opérateur TMONEY et MOOV, et les numéros de test nomment TMoney. Le fichier de référence liste T-Money comme ancien nom de Mixx by Yas, il est donc affiché sous cette marque."
+    },
     "source": "docs-coverage"
   },
   {

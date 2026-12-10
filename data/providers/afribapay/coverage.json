@@ -12,7 +12,10 @@
     ],
     "currencies": ["XOF"],
     "source": "docs",
-    "note": "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only."
+    "note": {
+      "en": "The docs call their list indicative and name 14 countries; the site announces more than 20. Cote d'Ivoire: Djamo is described for collection only.",
+      "fr": "La documentation dit sa liste indicative et nomme 14 pays ; le site en annonce plus de 20. Côte d’Ivoire : Djamo est décrit pour l’encaissement seulement."
+    }
   },
   {
     "country": "BF",
@@ -50,7 +53,10 @@
     ],
     "currencies": ["XOF"],
     "source": "docs",
-    "note": "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only."
+    "note": {
+      "en": "Senegal: the docs list Mixx by Yas under its former name, Free, and Expresso. Djamo is described for collection only.",
+      "fr": "Sénégal : la documentation liste Mixx by Yas sous son ancien nom, Free, ainsi qu’Expresso. Djamo est décrit pour l’encaissement seulement."
+    }
   },
   {
     "country": "TG",
@@ -62,7 +68,10 @@
     ],
     "currencies": ["XOF"],
     "source": "docs",
-    "note": "Togo: the docs list Mixx by Yas under its former name, T-Money."
+    "note": {
+      "en": "Togo: the docs list Mixx by Yas under its former name, T-Money.",
+      "fr": "Togo : la documentation liste Mixx by Yas sous son ancien nom, T-Money."
+    }
   },
   {
     "country": "GN",
@@ -109,7 +118,10 @@
     ],
     "currencies": ["CDF"],
     "source": "docs",
-    "note": "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD."
+    "note": {
+      "en": "DR Congo: the table gives CDF only. A sample response of the same docs also shows USD.",
+      "fr": "Congo-Kinshasa : le tableau indique seulement le CDF. Un exemple de réponse de la même documentation montre aussi l’USD."
+    }
   },
   {
     "country": "NE",
@@ -153,7 +165,10 @@
     ],
     "currencies": ["XAF"],
     "source": "docs",
-    "note": "Central African Republic: the docs list Orange and Telecel, whose mobile money is called Telecel Money (https://telecel-rca.com/?p=177, observed 2026-12-03)."
+    "note": {
+      "en": "Central African Republic: the docs list Orange and Telecel, whose mobile money is called Telecel Money (https://telecel-rca.com/?p=177, observed 2026-12-03).",
+      "fr": "République centrafricaine : la documentation liste Orange et Telecel, dont le mobile money s’appelle Telecel Money (https://telecel-rca.com/?p=177, consulté le 2026-12-03)."
+    }
   },
   {
     "country": "GA",
