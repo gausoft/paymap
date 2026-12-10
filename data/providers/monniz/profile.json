@@ -16,7 +16,7 @@
       }
     },
     "public_pricing": {"value": true, "source": "pricing"},
-    "docs_url": "https://api.monniz.shop/docs"
+    "docs_url": "https://monniz.shop/developers/payments"
   },
   "onboarding": {
     "signup": {"value": "online", "source": "home"},

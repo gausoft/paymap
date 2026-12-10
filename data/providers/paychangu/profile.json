@@ -15,8 +15,7 @@
         "en": "Collection rates are on the pricing page and payout rates on the payouts page. The page says fees can be negotiated once volumes have grown, and offers custom pricing to large businesses.",
         "fr": "Les tarifs d'encaissement sont sur la page des tarifs et ceux des versements sur la page des versements. La page dit que les frais peuvent être négociés une fois les volumes accrus, et propose des tarifs sur mesure aux grandes entreprises."
       }
-    },
-    "docs_url": "https://developer.paychangu.com/docs/welcome"
+    }
   },
   "onboarding": {
     "signup": {"value": "online", "source": "help-getting-started"},

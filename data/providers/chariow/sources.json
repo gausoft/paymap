@@ -14,8 +14,8 @@
   "coverage": {
     "url": "https://chariow.com/en/coverage",
     "kind": "official_page",
-    "observed_at": "2026-12-07",
-    "note": "Coverage page: card and four cryptocurrencies in every listed country, plus local methods in 26 African countries. The list is loaded by the page from the public API (api.chariow.com/utils/payment/countries), read on 2026-12-07."
+    "observed_at": "2026-12-10",
+    "note": "Coverage page, read in a browser on 2026-12-10: one line per country with its currency and the logos of the payment methods offered to buyers (local operators by name, card, four cryptocurrencies). Local methods appear in 26 African countries; every other country lists card and cryptocurrencies only."
   },
   "faq": {
     "url": "https://chariow.com/en/faq",
@@ -76,11 +76,5 @@
     "kind": "regulator_register",
     "observed_at": "2026-12-07",
     "note": "UMOA list of licensed payment institutions, as of 2026-08-31. No entry for Chariow, Axa Zara or MiMo Global."
-  },
-  "api-payment-countries": {
-    "url": "https://api.chariow.com/utils/payment/countries",
-    "kind": "official_page",
-    "observed_at": "2026-12-07",
-    "note": "Public API behind the coverage page: lists, per country, the payment methods offered to buyers, with names of local operators."
   }
 }

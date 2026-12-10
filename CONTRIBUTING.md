@@ -57,6 +57,9 @@ From strongest to weakest:
 Always give the exact URL and the date you looked at it. An archived copy
 (web.archive.org) is a plus.
 
+A source is the page a person reads, never a machine file: no `.md`, `.txt`, `.json`, `.xml`, `.yaml`, `.csv`, no `llms`, `openapi` or `swagger` path, no `api.` host (PDFs are fine).
+`npm run verify` refuses such a link, in a source or in any other link of a sheet.
+
 ## Writing rules
 
 - **Describe, never judge.** No "best", "good", "bad", "reliable", "scam".
