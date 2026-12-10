@@ -42,21 +42,21 @@
     "note": "List of restricted activities. The page is dated 01 June 2022."
   },
   "docs-sdks": {
-    "url": "https://docs.youcan.shop/youcan-pay/integrations.md",
+    "url": "https://docs.youcan.shop/youcan-pay/integrations",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "SDK page of the developer documentation: lists a PHP SDK only."
   },
   "docs-webhooks": {
-    "url": "https://docs.youcan.shop/youcan-pay/webhooks.md",
+    "url": "https://docs.youcan.shop/youcan-pay/webhooks",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Notifications signed with an HMAC-SHA256 digest."
   },
   "docs-refunds": {
-    "url": "https://docs.youcan.shop/youcan-pay/refunds/create.md",
+    "url": "https://docs.youcan.shop/youcan-pay/refunds/create",
     "kind": "official_docs",
-    "observed_at": "2026-12-09",
+    "observed_at": "2026-12-10",
     "note": "Refund endpoint, full or partial."
   }
 }
