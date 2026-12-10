@@ -5,8 +5,8 @@
       "value": "none",
       "source": "docs-environments",
       "note": {
-        "en": "The environments page says there is no sandbox but a temporary real account for the tests, provided during integration. The FAQ of the documentation (https://developers.ligdicash.com/ressources/faq.md) says tests are made in production with real transactions. Both versions are kept.",
-        "fr": "La page des environnements dit qu'il n'y a pas de bac à sable mais un compte réel temporaire pour les tests, fourni pendant l'intégration. La FAQ de la documentation (https://developers.ligdicash.com/ressources/faq.md) dit que les tests se font en production avec de vraies transactions. Les deux versions sont gardées."
+        "en": "The environments page says there is no sandbox but a temporary real account for the tests, provided during integration. The FAQ of the documentation (https://developers.ligdicash.com/ressources/faq) says tests are made in production with real transactions. Both versions are kept.",
+        "fr": "La page des environnements dit qu'il n'y a pas de bac à sable mais un compte réel temporaire pour les tests, fourni pendant l'intégration. La FAQ de la documentation (https://developers.ligdicash.com/ressources/faq) dit que les tests se font en production avec de vraies transactions. Les deux versions sont gardées."
       }
     },
     "webhook_signature": {

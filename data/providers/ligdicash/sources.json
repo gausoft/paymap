@@ -66,51 +66,51 @@
     "note": "Documentation home, in French, with a page index for tools and agents."
   },
   "docs-supported-operators": {
-    "url": "https://developers.ligdicash.com/reference/operateurs-supportes.md",
+    "url": "https://developers.ligdicash.com/reference/operateurs-supportes",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Master table of supported operators: 9 countries, validation mode and minimum amount in XOF for each operator, the LigdiCash wallet and bank cards."
   },
   "docs-environments": {
-    "url": "https://developers.ligdicash.com/concepts/environnements.md",
+    "url": "https://developers.ligdicash.com/concepts/environnements",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Integration environments: no sandbox, a temporary real account for the tests during integration, one base URL."
   },
   "docs-integration-protocol": {
-    "url": "https://developers.ligdicash.com/essentials/protocole-integration.md",
+    "url": "https://developers.ligdicash.com/essentials/protocole-integration",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Integration protocol: contact with a partner manager, KYC, rate negotiation and contract, integration account, tests, signed completion report, then production."
   },
   "docs-callback-security": {
-    "url": "https://developers.ligdicash.com/api-paiement/callback/securisation.md",
+    "url": "https://developers.ligdicash.com/api-paiement/callback/securisation",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Callback security: the notification is not signed; the merchant must check the status again with the stored token."
   },
   "docs-sdk-overview": {
-    "url": "https://developers.ligdicash.com/sdk/vue-ensemble.md",
+    "url": "https://developers.ligdicash.com/sdk/vue-ensemble",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Official SDKs: Python, JavaScript or TypeScript, PHP and Dart or Flutter, and a WordPress plugin."
   },
   "docs-sdk-woocommerce": {
-    "url": "https://developers.ligdicash.com/sdk/wordpress-woocommerce.md",
+    "url": "https://developers.ligdicash.com/sdk/wordpress-woocommerce",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "WordPress and WooCommerce plugin."
   },
   "docs-merchant-account": {
-    "url": "https://developers.ligdicash.com/concepts/compte-marchand.md",
+    "url": "https://developers.ligdicash.com/concepts/compte-marchand",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Merchant account: one sub-account per operator, with withdrawals from the dashboard or a bank transfer."
   },
   "docs-payout-mobile-money": {
-    "url": "https://developers.ligdicash.com/api-paiement/payout/vers-mobile-money.md",
+    "url": "https://developers.ligdicash.com/api-paiement/payout/vers-mobile-money",
     "kind": "official_docs",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-10",
     "note": "Payout to a mobile money number: needs the payout to be activated, server addresses allowed by LigdiCash and a funded operator sub-account."
   }
 }
