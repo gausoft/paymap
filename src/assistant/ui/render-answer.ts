@@ -1,7 +1,7 @@
 import type { Criteria, Findings, Placement } from '../types';
 import type { RenderContext } from './chat-types';
 import { escapeHtml, listLabel } from './format';
-import { GO_ICON, recapChips } from './render-ask';
+import { GO_ICON } from './render-ask';
 import { feeCellHtml, feesHtml, methodName } from './render-fees';
 import { logoHtml, provider } from './render-logo';
 import { inCountry } from './in-country';
@@ -13,7 +13,7 @@ const CLASSES = { yes: 'ok', no: 'no', partial: 'part', unknown: 'unk' } as cons
 /** The answer: what was found, the fees on the amount, the services in three groups, what to check. */
 export function answerHtml(context: RenderContext, criteria: Criteria, findings: Findings): { inner: string; block: string } {
   const placements = [...findings.all, ...findings.toConfirm, ...findings.partial];
-  const inner = `<p>${escapeHtml(introText(context, findings, criteria))}</p><div class="recap">${recapChips(context, criteria)}</div>`;
+  const inner = `<p>${escapeHtml(introText(context, findings, criteria))}</p>`;
 
   if (placements.length === 0) return { inner, block: '' };
 

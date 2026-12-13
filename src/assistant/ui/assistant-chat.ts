@@ -23,7 +23,7 @@ import { SideQuestions } from './side-questions';
 import { Understanding } from './understanding';
 import { questionView } from './question-view';
 import { answerHtml } from './render-answer';
-import { askHtml, botHtml, foundHtml, gotHtml, meHtml } from './render-ask';
+import { askHtml, botHtml, foundHtml, meHtml } from './render-ask';
 import { Reveal } from './reveal';
 import { thinkingLines, type Work } from './thinking-lines';
 
@@ -113,7 +113,7 @@ export class AssistantChat {
 
     thread.insertAdjacentHTML('beforeend', meHtml(message, this.now()));
 
-    const { reading, model } = await this.understanding.of(message, this.criteria.country, kept);
+    const { reading, model } = await this.understanding.of(message, this.criteria.country, kept, this.pending !== null);
     const free = this.side.answer(reading, model, this.criteria);
 
     // A side question: answered, and the question waiting stays where it is.
@@ -148,7 +148,8 @@ export class AssistantChat {
       return model;
     }
 
-    const intro = learnt ? (!waiting && !this.done ? `<p>${this.context.t.noted}</p>${gotHtml(this.context, this.criteria)}` : '') : `<p>${this.context.t.notRead}</p>`;
+    // What was understood is not repeated: the next question follows at once.
+    const intro = learnt ? '' : `<p>${this.context.t.notRead}</p>`;
 
     await this.advance(intro, 'message');
 
@@ -166,11 +167,9 @@ export class AssistantChat {
     }
 
     const view = questionView(this.context, this.path, { criteria: this.criteria, asked: this.asked, question });
-    const { index } = view;
-    const last = view.index === view.total;
     const bubble = await this.say(botHtml(intro, this.now(), askHtml(this.context, view)), work);
 
-    this.pending = { question, bubble, index, last };
+    this.pending = { question, bubble, last: view.last };
     bubble.querySelector<HTMLElement>('.opt')?.focus({ preventScroll: true });
   }
 
@@ -266,10 +265,9 @@ export class AssistantChat {
   private async answer(): Promise<void> {
     const findings = findServices(this.context.payload.services, this.criteria);
     const { inner, block } = answerHtml(this.context, this.criteria, findings);
-    const after = `<div class="after"><button class="sug" type="button" data-action="reset">${this.context.t.newChat}</button></div>`;
 
     this.done = true;
-    await this.say(botHtml(inner, this.now(), block, after), 'answer');
+    await this.say(botHtml(inner, this.now(), block), 'answer');
     this.screen.focusInput();
   }
 

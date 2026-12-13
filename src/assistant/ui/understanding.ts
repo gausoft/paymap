@@ -1,6 +1,7 @@
 import type { ModelReading } from '../model-types';
 import { readMessage } from '../read-message';
 import type { MessageReading } from '../read-types';
+import { smallTalk } from '../small-talk';
 import { bareAmount, completed, needsModel } from '../understood';
 import type { RenderContext } from './chat-types';
 import { ModelClient } from './model-client';
@@ -11,7 +12,7 @@ export interface Understood {
   readonly model: ModelReading | null;
 }
 
-/** Reads a message: its words, and the model when one is set up and the message is a sentence. */
+/** Reads a message: its words, and the model when one is set up and the words are not enough. */
 export class Understanding {
   /** Absent while no model is set up: the words are then read alone. */
   private readonly client: ModelClient | null;
@@ -27,11 +28,12 @@ export class Understanding {
   }
 
   /** `kept` is what the model read the first time; `undefined` lets it be asked. */
-  async of(message: string, known: string | null, kept: ModelReading | null | undefined): Promise<Understood> {
+  async of(message: string, known: string | null, kept: ModelReading | null | undefined, waiting: boolean): Promise<Understood> {
     const { reference } = this.context.payload;
     const words = readMessage(message, reference, known);
-    const ask = kept === undefined && needsModel(message);
-    const model = ask ? await this.ask(message) : (kept ?? null);
+    const polite = kept === undefined ? smallTalk(message, waiting) : null;
+    const ask = kept === undefined && polite === null && needsModel(message, words, waiting);
+    const model = polite ?? (ask ? await this.ask(message) : (kept ?? null));
 
     if (model === null) return { reading: words, model };
 

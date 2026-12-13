@@ -6,5 +6,5 @@ export function closeQuestion(context: RenderContext, pending: Pending, answered
   const block = pending.bubble.querySelector<HTMLElement>('[data-block]');
 
   if (!answered) block?.remove();
-  else if (block !== null) block.outerHTML = doneHtml(context, pending.index, pending.question);
+  else if (block !== null) block.outerHTML = doneHtml(context, pending.question);
 }

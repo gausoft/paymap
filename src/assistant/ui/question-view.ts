@@ -11,7 +11,7 @@ interface Progress {
   readonly question: QuestionId;
 }
 
-/** A question as it will be drawn: its choices, its place among those left, its buttons. */
+/** A question as it will be drawn: its choices, its buttons. */
 export function questionView(context: RenderContext, path: AssistantPath, { criteria, asked, question }: Progress): AskView {
   const { t, payload } = context;
   const remaining = QUESTION_ORDER[path].filter((id) => !asked.includes(id) && !isSettled(id, criteria)).length;
@@ -21,8 +21,7 @@ export function questionView(context: RenderContext, path: AssistantPath, { crit
     question,
     options: optionsFor(context, question, criteria),
     multiple: question === 'methods',
-    index: asked.length + 1,
-    total: asked.length + remaining,
+    last,
     confirm: last ? t.showAnswer(findServices(payload.services, criteria).candidates) : t.confirm(0),
     skip: question === 'country' ? '' : last ? t.showAnyway : t.skip,
   };

@@ -2,6 +2,8 @@ import type { ConditionId } from '../assistant/types';
 
 /** Answers to questions that are not "which service can collect for me". */
 export interface FreeAnswerStrings {
+  /** One paragraph per line. */
+  readonly smallTalk: Readonly<Record<'greet' | 'thank' | 'bye' | 'help', readonly string[]>>;
   readonly offTopic: string;
   readonly unknown: string;
   readonly unknownService: (name: string) => string;

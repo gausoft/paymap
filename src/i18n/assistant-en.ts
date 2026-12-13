@@ -25,7 +25,6 @@ export const assistantEn: AssistantStrings = {
     dismiss: 'Hide the invitation',
     close: 'Close',
     fullScreen: 'Open full screen',
-    fullScreenOn: 'Open full screen on ai.paymap.africa',
     sourced: 'Answers drawn from Paymap’s verified sheets, with the source of every figure.',
     placeholder: 'Write your question…',
     loading: 'One moment…',
@@ -33,7 +32,6 @@ export const assistantEn: AssistantStrings = {
   },
   newChat: 'New conversation',
   verifiedOn: (date) => `Sheets verified up to ${date}`,
-  questionDone: (index, title) => `Question ${index} · ${title}`,
   today: 'Today',
   history: {
     label: 'Your conversations',
@@ -43,7 +41,6 @@ export const assistantEn: AssistantStrings = {
     show: 'Conversations',
     remove: (title) => `Delete “${title}”`,
   },
-  noted: 'Got it. A few questions and I will show you the services that fit.',
   notRead: 'I did not recognise a country or a payment method yet. I will ask one question at a time.',
   nothingNew: 'I did not recognise anything new. Name a country, a payment method, an amount or a condition.',
   thinking: {
@@ -52,8 +49,6 @@ export const assistantEn: AssistantStrings = {
     fees: (amount) => `Working out the fees on ${amount}…`,
     compare: 'Comparing the conditions of each service…',
   },
-  step: (index, total) => `Question ${index} of ${total}`,
-  lastStep: 'Last question',
   questions: {
     country: { title: 'Which country do you sell in?' },
     methods: { title: 'How will your customers pay?' },

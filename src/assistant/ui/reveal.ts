@@ -77,7 +77,7 @@ export class Reveal {
     if (this.instant || still()) return;
 
     const texts = textNodes(bubble.querySelectorAll(':scope > .bub > p'));
-    const blocks = [...bubble.querySelectorAll<HTMLElement>(':scope > .bub > :not(p):not(.blk), :scope > .bub > .blk > *, :scope > .after')];
+    const blocks = [...bubble.querySelectorAll<HTMLElement>(':scope > .bub > :not(p):not(.blk), :scope > .bub > .blk > *')];
     const full = texts.map((node) => node.textContent ?? '');
     const words = full.map((text) => text.match(/\S+\s*|\s+/gu) ?? []);
 

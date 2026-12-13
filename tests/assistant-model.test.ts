@@ -4,6 +4,7 @@ import { decode } from '../service/assistant/decode';
 import { openSession, sessionId } from '../service/assistant/session';
 import { assistantPayload } from '../src/assistant/payload';
 import { readMessage } from '../src/assistant/read-message';
+import { smallTalk } from '../src/assistant/small-talk';
 import type { ModelReading } from '../src/assistant/model-types';
 import { bareAmount, completed, needsModel } from '../src/assistant/understood';
 import { previews } from '../src/assistant/ui/gate';
@@ -18,9 +19,16 @@ const answer = (content: string): unknown => ({ choices: [{ message: { content }
 
 describe('when the model is asked', () => {
   it('reads sentences, not short answers nor walls of text', () => {
-    expect(needsModel('c’est quoi KYC')).toBe(true);
-    expect(needsModel('10 000 F')).toBe(false);
-    expect(needsModel('a '.repeat(300))).toBe(false);
+    const asks = (message: string): boolean => needsModel(message, readMessage(message, reference));
+
+    expect(asks('c’est quoi KYC')).toBe(true);
+    expect(asks('agrégateur ?')).toBe(true);
+    expect(asks('Togo')).toBe(false);
+    expect(asks('10 000 F')).toBe(false);
+    expect(asks('25k')).toBe(false);
+    expect(asks('3DS ?')).toBe(true);
+    expect(needsModel('peu importe', readMessage('peu importe', reference), true)).toBe(false);
+    expect(asks('a '.repeat(300))).toBe(false);
   });
 });
 
@@ -81,5 +89,17 @@ describe('an amount written without its currency', () => {
     expect(bareAmount('si un client paie 50000 au Sénégal', 'SN', reference)).toEqual({ amount: 50000, currency: 'XOF' });
     expect(bareAmount('entre 500 et 2000', 'SN', reference)).toBeNull();
     expect(bareAmount('mes 30 clients', 'SN', reference)).toBeNull();
+  });
+});
+
+describe('a message that asks for nothing', () => {
+  it('is recognised without the model, only when it is the whole message', () => {
+    const intents = ['Bonjour', 'salut 👋', 'Bonsoir, comment ça va ?', 'merci beaucoup !', 'au revoir', 'tu es qui ?', 'what can you do'].map((message) => smallTalk(message)?.intent);
+
+    expect(intents).toEqual(['greet', 'greet', 'greet', 'thank', 'bye', 'help', 'help']);
+    expect(smallTalk('bonjour, je vends au Togo')).toBeNull();
+    expect(smallTalk('merci de me dire les frais')).toBeNull();
+    expect(smallTalk('non')?.intent).toBe('help');
+    expect(smallTalk('non', true)).toBeNull();
   });
 });

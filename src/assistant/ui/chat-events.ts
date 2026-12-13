@@ -1,5 +1,6 @@
 import { need } from '../../contribute/dom';
 import type { ChatActions } from './chat-types';
+import { fitField } from './field-size';
 
 /** Wires the page to the chat: both inputs, Enter to send, and every button by its data attribute. */
 export function bindChat(root: HTMLElement, actions: ChatActions): void {
@@ -11,7 +12,9 @@ export function bindChat(root: HTMLElement, actions: ChatActions): void {
       if (actions.isBusy()) return;
       actions.send(field.value);
       field.value = '';
+      fitField(field);
     });
+    field.addEventListener('input', () => fitField(field));
     field.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
         event.preventDefault();
