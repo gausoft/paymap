@@ -25,5 +25,5 @@ against the account's quota.
    and `SESSION_KEY` (any long random string).
 4. `wrangler deploy` with that copy. Deploy the service before the site.
 
-The floating button stays hidden until the site is built with
-`PUBLIC_ASSISTANT=open`. `?assistant=on` shows it in one browser.
+The floating button is shown to everyone. To close it again, build the site with
+`PUBLIC_ASSISTANT=closed`: `?assistant=on` then shows it in one browser.
