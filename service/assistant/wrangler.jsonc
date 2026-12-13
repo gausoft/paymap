@@ -1,0 +1,14 @@
+{
+  // Reads the assistant's messages with a model. Deployed apart from the site, which stays static.
+  "name": "paymap-assistant",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "paymap.africa/api/assistant", "zone_name": "paymap.africa" }],
+  "triggers": { "crons": ["23 3 * * *"] },
+  "ai": { "binding": "AI" },
+  "vars": { "CHALLENGE_HOST": "paymap.africa" },
+  // The deployed copy, wrangler.production.jsonc, adds the database id. It is not versioned. Secrets: TURNSTILE_SECRET, SESSION_KEY.
+  "d1_databases": [{ "binding": "DB", "database_name": "paymap-assistant", "migrations_dir": "migrations" }]
+}

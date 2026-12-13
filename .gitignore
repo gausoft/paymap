@@ -8,3 +8,4 @@ dist/
 .cache/
 .wrangler/
 service/wrangler.production.jsonc
+service/assistant/wrangler.production.jsonc
