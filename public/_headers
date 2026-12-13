@@ -18,3 +18,7 @@
 # Preview copies of the site (workers.dev) must never be indexed; the production host is paymap.africa.
 https://:name.:account.workers.dev/*
   X-Robots-Tag: noindex
+
+# A piece of page fetched by the assistant button, not a page to index.
+/:locale/assistant-panel
+  X-Robots-Tag: noindex

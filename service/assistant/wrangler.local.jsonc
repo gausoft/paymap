@@ -1,0 +1,11 @@
+{
+  // The built site and the assistant service on one local address. The model itself runs on the account.
+  "name": "paymap-assistant-local",
+  "main": "worker.local.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "../../dist", "binding": "ASSETS", "html_handling": "drop-trailing-slash", "not_found_handling": "404-page", "run_worker_first": true },
+  "ai": { "binding": "AI" },
+  // Public test secret of Turnstile: it always passes, and always answers for example.com.
+  "vars": { "CHALLENGE_HOST": "example.com", "TURNSTILE_SECRET": "1x0000000000000000000000000000000AA", "SESSION_KEY": "local-only" },
+  "d1_databases": [{ "binding": "DB", "database_name": "paymap-assistant-local", "database_id": "local", "migrations_dir": "migrations" }]
+}

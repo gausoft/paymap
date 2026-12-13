@@ -1,0 +1,15 @@
+---
+import AssistantPanel from '../../components/assistant/AssistantPanel.astro';
+import { LOCALES, type Locale } from '../../i18n/locales';
+
+/** A piece of page, not a page: the floating button fetches it on first opening, so other pages stay light. */
+export const partial = true;
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+---
+
+<AssistantPanel locale={locale} />

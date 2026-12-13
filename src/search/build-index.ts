@@ -60,7 +60,7 @@ function zoneEntities({ reference: { countries }, locale }: SearchIndexInput): S
 }
 
 function brandEntities({ reference: { brands } }: SearchIndexInput): SearchEntity[] {
-  return brands.map((brand) => named('brand', brand.id, brand.name, [brand.name, brand.id], brand.former_names ?? []));
+  return brands.map((brand) => named('brand', brand.id, brand.name, [brand.name, brand.id], [...(brand.former_names ?? []), ...(brand.nicknames ?? [])]));
 }
 
 function methodEntities(locale: Locale): SearchEntity[] {

@@ -9,4 +9,7 @@ export interface PrivacyStrings {
   readonly measuredTitle: string;
   /** Paragraphs of the section, in reading order. */
   readonly measured: readonly string[];
+  /** Shown only while the assistant may send a message to a language model. */
+  readonly assistantTitle: string;
+  readonly assistant: string;
 }

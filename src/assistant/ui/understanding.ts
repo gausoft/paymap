@@ -1,0 +1,53 @@
+import type { ModelReading } from '../model-types';
+import { readMessage } from '../read-message';
+import type { MessageReading } from '../read-types';
+import { bareAmount, completed, needsModel } from '../understood';
+import type { RenderContext } from './chat-types';
+import { ModelClient } from './model-client';
+import type { Reveal } from './reveal';
+
+export interface Understood {
+  readonly reading: MessageReading;
+  readonly model: ModelReading | null;
+}
+
+/** Reads a message: its words, and the model when one is set up and the message is a sentence. */
+export class Understanding {
+  /** Absent while no model is set up: the words are then read alone. */
+  private readonly client: ModelClient | null;
+
+  constructor(
+    root: HTMLElement,
+    private readonly context: RenderContext,
+    private readonly reveal: Reveal,
+  ) {
+    const check = root.querySelector<HTMLElement>('[data-challenge]');
+
+    this.client = check === null || (check.dataset['challenge'] ?? '') === '' ? null : new ModelClient(check, context.locale);
+  }
+
+  /** `kept` is what the model read the first time; `undefined` lets it be asked. */
+  async of(message: string, known: string | null, kept: ModelReading | null | undefined): Promise<Understood> {
+    const { reference } = this.context.payload;
+    const words = readMessage(message, reference, known);
+    const ask = kept === undefined && needsModel(message);
+    const model = ask ? await this.ask(message) : (kept ?? null);
+
+    if (model === null) return { reading: words, model };
+
+    // Read again with the country found, so that an amount gets its currency.
+    const reading = completed(readMessage(message, reference, model.country ?? known), model, reference);
+    const amount = reading.amount ?? (model.intent === 'price' ? bareAmount(message, reading.country ?? known, reference) : null);
+
+    return { reading: { ...reading, amount }, model };
+  }
+
+  /** Shows the assistant at work while the model reads. */
+  private async ask(message: string): Promise<ModelReading | null> {
+    if (this.client === null) return null;
+
+    const [model] = await Promise.all([this.client.read(message), this.reveal.think([this.context.t.thinking.read])]);
+
+    return model;
+  }
+}

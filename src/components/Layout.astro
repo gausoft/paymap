@@ -9,6 +9,7 @@ import { inlineJson } from '../lib/inline-json';
 import { markdownPath } from '../lib/markdown-path';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 import type { StructuredData } from '../lib/structured-data-types';
+import AssistantLauncher from './assistant/AssistantLauncher.astro';
 import SiteFooter from './SiteFooter.astro';
 import SiteHeader from './SiteHeader.astro';
 
@@ -104,6 +105,7 @@ const hasMarkdown = !noindex && !/\/contribute(\/|$)/.test(Astro.url.pathname);
       <slot />
     </main>
     <SiteFooter locale={locale} />
+    <AssistantLauncher locale={locale} />
     <script>
       import { listenToLinks } from '../lib/analytics-links';
       import { bindTooltipDismiss } from '../lib/tooltips';
