@@ -1,7 +1,7 @@
 import type { ConditionId } from './types';
 
 /** What a visitor is after. */
-export const INTENTS = ['find', 'price', 'ability', 'list', 'define', 'unknown', 'off_topic'] as const;
+export const INTENTS = ['find', 'price', 'ability', 'list', 'define', 'unknown', 'off_topic', 'greet', 'thank', 'bye', 'help'] as const;
 
 export type Intent = (typeof INTENTS)[number];
 

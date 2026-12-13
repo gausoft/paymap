@@ -12,6 +12,12 @@ const CONDITION: Readonly<Record<string, Readonly<Record<'yes' | 'no' | 'partial
 const count = (n: number): string => `${n} ${n > 1 ? 'services vérifiés encaissent' : 'service vérifié encaisse'}`;
 
 export const FREE_ANSWER_FR: FreeAnswerStrings = {
+  smallTalk: {
+    greet: ['Bonjour ! Je vous aide à choisir un service de paiement en Afrique : qui encaisse où, par quels moyens et à quels frais.', 'Dites-moi ce que vous vendez et dans quel pays, ou posez-moi une question.'],
+    thank: ['Avec plaisir. Une autre question sur les paiements en ligne ?'],
+    bye: ['À bientôt, et bonnes ventes !'],
+    help: ['Je réponds à partir de fiches vérifiées sur les services de paiement en Afrique. Vous pouvez écrire par exemple :', '« Je vends au Togo et mes clients paient par Mixx »', '« CinetPay ou FedaPay, lequel est moins cher au Bénin ? »', '« C’est quoi un agrégateur ? »'],
+  },
   offTopic: 'Je réponds seulement aux questions sur les paiements en ligne en Afrique : qui peut encaisser, où, à quel prix et à quelles conditions.',
   unknown: 'Nos fiches ne répondent pas à cette question. Elles disent ce que les services publient : pays, moyens de paiement, frais, conditions.',
   unknownService: (name) => `Je n’ai pas de fiche vérifiée pour ${name}.`,

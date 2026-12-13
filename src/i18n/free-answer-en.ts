@@ -12,6 +12,12 @@ const CONDITION: Readonly<Record<string, Readonly<Record<'yes' | 'no' | 'partial
 const count = (n: number): string => `${n} verified ${n > 1 ? 'services collect' : 'service collects'}`;
 
 export const FREE_ANSWER_EN: FreeAnswerStrings = {
+  smallTalk: {
+    greet: ['Hello! I help you choose a payment service in Africa: who collects where, by which methods and at what fees.', 'Tell me what you sell and in which country, or ask me a question.'],
+    thank: ['You are welcome. Another question about online payments?'],
+    bye: ['See you soon, and good sales!'],
+    help: ['I answer from verified sheets about payment services in Africa. You can write for example:', '“I sell in Togo and my customers pay with Mixx”', '“CinetPay or FedaPay, which is cheaper in Benin?”', '“What is an aggregator?”'],
+  },
   offTopic: 'I only answer questions about online payments in Africa: who can collect, where, at what price and on what terms.',
   unknown: 'Our sheets do not answer this question. They say what services publish: countries, payment methods, fees, terms.',
   unknownService: (name) => `I have no verified sheet for ${name}.`,

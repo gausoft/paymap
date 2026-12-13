@@ -21,6 +21,12 @@ export function freeAnswer(render: RenderContext, question: FreeQuestion): FreeA
   switch (reading.intent) {
     case 'find':
       return null;
+    case 'greet':
+    case 'thank':
+    case 'bye':
+    case 'help':
+      // A greeting that also states a country or a way to pay is a search.
+      return saysNothing(said) ? answer(strings.smallTalk[reading.intent].map(paragraph).join('')) : null;
     case 'off_topic':
       return answer(paragraph(strings.offTopic));
     case 'unknown':
@@ -34,6 +40,10 @@ export function freeAnswer(render: RenderContext, question: FreeQuestion): FreeA
     case 'ability':
       return aboutServices(context, question);
   }
+}
+
+function saysNothing(said: FreeQuestion['said']): boolean {
+  return said.country === null && said.methods.length === 0 && said.amount === null && said.wanted.length === 0;
 }
 
 function aboutServices(context: FreeContext, question: FreeQuestion): FreeAnswer | null {

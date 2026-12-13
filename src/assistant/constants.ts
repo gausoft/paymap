@@ -1,7 +1,7 @@
 /** Address of the service that reads a message with a model. */
 export const ASSISTANT_URL = '/api/assistant';
 
-/** A shorter message is an answer or a name: the model is not asked about it. */
+/** A shorter message is asked about only when nothing in it was recognised. */
 export const MODEL_MIN_WORDS = 3;
 
 /** Longest message sent to the model, in characters. */

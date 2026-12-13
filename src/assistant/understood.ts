@@ -5,17 +5,28 @@ import { MODEL_MAX_TEXT, MODEL_MIN_WORDS } from './constants';
 import type { ModelReading } from './model-types';
 import type { MessageReading, ReadingReference } from './read-types';
 
+/** Figures, with or without a unit: an amount waiting for its country. */
+const AMOUNT_ALONE = /^(?:[\d.,\s\u00a0\u202f]+(?:k|mille|f|fcfa|cfa|xof|xaf|francs?)?\s*)+$/iu;
+
 /** A figure of three digits or more, with or without thousands separators. */
 const BARE_AMOUNT = /(?<![\d.,])(?:\d{1,3}(?:[ \u00a0\u202f.,]\d{3})+|\d{3,})(?![\d.,%])/gu;
 
-/** Whether a message is a sentence to understand, not a short answer such as an amount. */
-export function needsModel(message: string): boolean {
+/**
+ * Whether to ask the model: for a sentence, or for a few words in which nothing was recognised
+ * ("agrégateur ?"). Never for figures alone nor walls of text. While a question is on screen, a few
+ * words answer it ("peu importe") and stay here.
+ */
+export function needsModel(message: string, read: MessageReading, waiting = false): boolean {
   const text = message.trim();
 
   // Figures are not words: "10 000 F" is an amount.
   const words = text.split(/[\s’']+/u).filter((word) => /\p{L}/u.test(word));
 
-  return text.length <= MODEL_MAX_TEXT && words.length >= MODEL_MIN_WORDS;
+  const nothing = read.country === null && read.methods.length === 0 && read.amount === null && read.wanted.length === 0;
+  const short = !waiting && nothing && words.length > 0 && !AMOUNT_ALONE.test(text);
+  const enough = words.length >= MODEL_MIN_WORDS || short;
+
+  return text.length <= MODEL_MAX_TEXT && enough;
 }
 
 /** What the words said, completed by the model. The model never replaces what was read. */

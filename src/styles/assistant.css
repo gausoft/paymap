@@ -1,6 +1,9 @@
 /* Assistant: the chat of the home page and of the floating button. Tokens scoped to it. */
 .as{container:as / inline-size;--sable:#F6F1E7;--creux:#EFE8DA;--surface:#FFFCF6;--ink:#14110F;--ink2:#5E574C;--ink3:#71665A;--lagune:#0E6B66;--deep:#0A3B39;--l50:#E2EEEB;--glow:#5FC7BE;--safran:#F2B33D;--s50:#F8EBC9;--stext:#7A4F00;--ok:#2E6B1F;--okbg:#E3EED8;--bad:#9A2F1F;--badbg:#F6E1DA;--night:#072826;--line:#E2D9C8;--sh:0 1px 2px rgba(20,17,15,.05),0 10px 28px rgba(20,17,15,.07);--shp:0 1px 2px rgba(20,17,15,.05),0 6px 16px rgba(20,17,15,.07);--shf:0 1px 2px rgba(20,17,15,.06),0 24px 60px rgba(8,40,38,.18);color:var(--ink);font-family:var(--ui)}
 .as *{box-sizing:border-box}
+/* Long texts scroll without a bar, as in a messaging app. */
+.as *,.asl *{scrollbar-width:none}
+.as ::-webkit-scrollbar,.asl ::-webkit-scrollbar{display:none}
 .as button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
 .as a{color:inherit;text-decoration:none}
 .as .serif{font-family:var(--display)}
@@ -53,7 +56,7 @@
 .as .srcbtn .stack .lm{margin-left:-6px;box-shadow:0 0 0 2px var(--creux)}
 .as .srcbtn .stack .lm:first-child{margin-left:0}
 .as .srcbtn .sites{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;color:var(--ink2)}
-.as .me{align-self:flex-end;max-width:440px;padding:13px 18px;border-radius:22px 22px 6px 22px;background:var(--lagune);color:var(--sable);font-size:15.5px;line-height:23px}
+.as .me{align-self:flex-end;white-space:pre-wrap;overflow-wrap:anywhere;max-width:440px;padding:13px 18px;border-radius:22px 22px 6px 22px;background:var(--lagune);color:var(--sable);font-size:15.5px;line-height:23px}
 .as .sug{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:var(--shp);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
 .as .sug img{width:20px;height:20px;border-radius:50%}
 .as .sug.alt{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink2)}
@@ -90,14 +93,7 @@
 .as .msug img{width:18px;height:18px;border-radius:50%}
 /* Questions and answers by conditions */
 .as .blk{display:flex;flex-direction:column;gap:14px;margin-top:6px}
-.as .got{display:flex;flex-wrap:wrap;gap:8px}
-.as .got span{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:#E2EEEB;color:#0A3B39;font-size:13px;font-weight:600;white-space:nowrap}
-.as .got span img{width:16px;height:16px;border-radius:50%}
-.as .got a{font-size:13px;font-weight:600;color:#0E6B66;text-decoration:none;align-self:center;margin-left:4px}
 .as .qhead{display:flex;flex-direction:column;gap:8px}
-.as .step{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5E574C}
-.as .step .bar{display:inline-flex;width:72px;height:6px;border-radius:999px;background:#E2EEEB;overflow:hidden}
-.as .step .bar i{display:block;height:100%;border-radius:999px;background:#F2B33D}
 .as .qhead h4{margin:0;font-family:var(--display);font-weight:500;font-size:26px;line-height:30px;letter-spacing:-.02em;color:#14110F}
 .as .qhead p{margin:0;font-size:14px;line-height:20px;color:#5E574C}
 .as .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -119,10 +115,6 @@
 .as .found .stack{display:inline-flex;margin-left:auto;flex:none}
 .as .found .stack img{width:26px;height:26px;border-radius:50%;background:#FFFFFF;box-shadow:0 0 0 2px #E2EEEB;object-fit:contain;margin-left:-7px}
 .as .found .stack img:first-child{margin-left:0}
-.as .recap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:#5E574C}
-.as .recap span{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:#E2EEEB;color:#0A3B39;font-weight:600;white-space:nowrap}
-.as .recap span img{width:16px;height:16px;border-radius:50%}
-.as .recap a{font-weight:600;color:#0E6B66;text-decoration:none;margin-left:2px}
 .as .hero{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:16px;padding:20px 22px;border-radius:24px;background:#0A3B39;color:#F6F1E7;text-decoration:none;box-shadow:0 1px 2px rgba(20,17,15,.05),0 10px 28px rgba(8,40,38,.20)}
 .as .hero .eb{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#A9C9C4}
 .as .hero .eb i{width:8px;height:8px;border-radius:50%;background:#F2B33D}
@@ -209,7 +201,7 @@
 .as .compose textarea.in{flex:1;width:100%;border:0;outline:0;resize:none;background:transparent;font:inherit;color:var(--ink)}
 .as .compose textarea.in::placeholder{color:var(--ink3)}
 .as .as-big{width:min(760px,100%);margin-top:36px;padding:14px 14px 14px 24px;flex-direction:column;align-items:stretch;gap:14px;border-radius:28px}
-.as .as-big .in{min-height:52px;font-size:17px;line-height:26px}
+.as .as-big .in{min-height:52px;max-height:240px;font-size:17px;line-height:26px}
 .as .as-row{display:flex;align-items:center;justify-content:flex-end;gap:8px}
 .as .as-big .send{width:48px;height:48px}
 .as .as-sugs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;max-width:820px;margin-top:22px}
@@ -239,14 +231,13 @@
 .as .as-top b{min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .as .as-verified{margin-left:auto;flex:none;font-size:11.5px;color:var(--ink3)}
 .as .as-new-m{display:none}
-.as .as-scroll{position:relative;flex:1;min-height:0;overflow-y:auto;display:flex;justify-content:center;padding:24px 0 0}
+.as .as-scroll{position:relative;flex:1;min-height:0;overflow-y:auto;display:flex;justify-content:center;align-items:flex-start;padding:24px 0 0}
 .as .as-col{width:min(780px,calc(100% - 48px));display:flex;flex-direction:column;gap:22px;padding-bottom:32px;scroll-margin-top:24px}
 .as .as-col>*{scroll-margin-top:16px}
 .as .as-bottom{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 0;border-top:1px solid var(--line);background:var(--sable)}
-.as .as-small{width:min(780px,calc(100% - 48px));align-items:center}
-.as .as-small .in{min-height:24px;max-height:120px}
+.as .as-small{width:min(780px,calc(100% - 48px))}
+.as .as-small .in{min-height:38px;max-height:200px;padding:7.5px 0}
 .as .chat.in .bub{margin-left:36px}
-.as .after{margin:8px 0 0 36px;display:flex;gap:10px;flex-wrap:wrap}
 .as .skip{font-size:15px;font-weight:600;color:var(--lagune)}
 .as .okbtn:disabled{opacity:.45;cursor:default;box-shadow:none}
 .as .opt .lbl{min-width:0;overflow:hidden;text-overflow:ellipsis}
@@ -257,7 +248,6 @@
 .as .svc .logo .ini,.as .lm .ini{font-family:var(--display);font-size:20px;color:var(--lagune)}
 .as .bub .check{font-weight:600;margin-top:6px}
 .as .bub .card.fees{width:100%}
-.as .got{display:flex;flex-wrap:wrap;gap:8px}
 @container as (max-width:640px){
 .as .as-title{font-size:40px;line-height:42px}
 .as .as-sub{font-size:16px;line-height:24px}
@@ -277,11 +267,10 @@
 .as .as-resume{max-width:300px;font-size:13.5px}
 .as .as-col{width:calc(100% - 32px);gap:16px}
 .as .as-bottom{padding:10px 12px 16px}
-.as .as-small{width:100%;align-items:center;padding:6px 6px 6px 16px;border-radius:22px}
+.as .as-small{width:100%;padding:6px 6px 6px 16px;border-radius:22px}
 .as .as-small .send{width:38px;height:38px}
 .as .chat.in .bub{margin-left:0}
 .as .chat.thinking .doing{margin-left:0;font-size:13.5px}
-.as .after{margin-left:0}
 .as .opts,.as .opts.two{grid-template-columns:1fr;gap:8px}
 .as .opt{height:52px}
 .as .askfoot{flex-direction:column-reverse;align-items:stretch;gap:14px}

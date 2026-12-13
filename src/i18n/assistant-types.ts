@@ -40,7 +40,6 @@ export interface AssistantStrings {
     readonly dismiss: string;
     readonly close: string;
     readonly fullScreen: string;
-    readonly fullScreenOn: string;
     readonly sourced: string;
     readonly placeholder: string;
     readonly loading: string;
@@ -48,7 +47,6 @@ export interface AssistantStrings {
   };
   readonly newChat: string;
   readonly verifiedOn: (date: string) => string;
-  readonly questionDone: (index: number, title: string) => string;
   readonly today: string;
   /** The conversations kept in the visitor's browser. */
   readonly history: {
@@ -59,7 +57,6 @@ export interface AssistantStrings {
     readonly show: string;
     readonly remove: (title: string) => string;
   };
-  readonly noted: string;
   readonly notRead: string;
   /** A message after the answer that changes nothing. */
   readonly nothingNew: string;
@@ -70,8 +67,6 @@ export interface AssistantStrings {
     readonly fees: (amount: string) => string;
     readonly compare: string;
   };
-  readonly step: (index: number, total: number) => string;
-  readonly lastStep: string;
   readonly questions: Readonly<Record<QuestionId, QuestionStrings>>;
   readonly options: {
     readonly individual: string;

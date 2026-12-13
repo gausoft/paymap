@@ -33,6 +33,11 @@ describe('questions that are not a search', () => {
     expect(said({ intent: 'ability', services: ['Bitpay'] })).toContain('pas de fiche vérifiée pour Bitpay');
   });
 
+  it('greets back, unless the greeting came with a request', () => {
+    expect(said({ intent: 'greet' })).toContain('Bonjour !');
+    expect(said({ intent: 'greet' }, { country: 'TG' })).toBeNull();
+  });
+
   it('defines a word with the glossary', () => {
     expect(said({ intent: 'define', terms: ['aggregator'] })).toContain('<b>');
     expect(said({ intent: 'define', terms: [] })).toContain('ne répondent pas');
