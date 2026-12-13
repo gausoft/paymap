@@ -16,7 +16,7 @@ export const SECTIONS: readonly SectionDeclaration[] = [
 /** Words for a payment method, beside its label. */
 export const METHOD_WORDS: Readonly<Partial<Record<MethodKind, readonly string[]>>> = {
   card: ['carte', 'carte bancaire', 'cb', 'card', 'bank card', 'credit card', 'debit card'],
-  mobile_money: ['mobile money', 'momo', 'argent mobile', 'paiement mobile'],
+  mobile_money: ['mobile money', 'momo', 'argent mobile', 'paiement mobile', 'paiements mobiles', 'mobile payment', 'mobile payments'],
   wallet: ['portefeuille électronique', 'e-wallet'],
   bank_transfer: ['virement', 'virement bancaire', 'bank transfer'],
   ussd: ['ussd'],
