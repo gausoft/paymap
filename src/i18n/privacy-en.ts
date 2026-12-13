@@ -12,4 +12,6 @@ export const PRIVACY_EN: PrivacyStrings = {
     'No cookie is set. We do not identify you and we do not build any profile. If your browser sends the "Do Not Track" signal, nothing is measured.',
     'These figures are stored on a server we run ourselves, with no third-party analytics service, and are used only to improve Paymap.',
   ],
+  assistantTitle: 'The assistant',
+  assistant: 'Your conversations stay in your browser. Each sentence you write to the assistant may be sent to an artificial intelligence model hosted by Cloudflare to be understood; we do not keep it. To prevent abuse, Cloudflare checks that you are a person, and we keep a keyed digest of your network address for two days at most. Do not write personal information.',
 };

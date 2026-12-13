@@ -1,0 +1,59 @@
+---
+import AssistantConversation from './AssistantConversation.astro';
+import { assistantPayload } from '../../assistant/payload';
+import { assistantStrings } from '../../i18n/assistant';
+import type { Locale } from '../../i18n/locales';
+import { inlineJson } from '../../lib/inline-json';
+import { methodBadgeHtml } from '../../lib/method-badge';
+import { currentSite } from '../../lib/site-data';
+import { flagUrl } from '../../lib/site-format';
+
+/** The assistant inside the panel of the floating button, fetched when a visitor first opens it. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = assistantStrings(locale);
+const payload = assistantPayload(currentSite(), locale);
+const send = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14V4M5 8l4-4 4 4"/></svg>';
+const arrow = '<svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
+const prompts = t.suggestions.map((suggestion) => ({
+  text: suggestion.text,
+  icons: [
+    ...suggestion.countries.map((code) => `<img src="${flagUrl(code)}" alt="">`),
+    ...suggestion.methods.flatMap((key) => {
+      const method = payload.display.methods.find((entry) => entry.key === key);
+
+      return method === undefined ? [] : [methodBadgeHtml(method, 20)];
+    }),
+  ].join(''),
+}));
+---
+
+<div class="as" data-assistant>
+  <div class="as-check" data-challenge={import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] ?? ''}></div>
+  <script type="application/json" data-assistant-data set:html={inlineJson(payload)} />
+
+  <section class="asp-home" data-home>
+    <div class="asp-body">
+      <div class="asp-intro">
+        <span class="mk lg halo" aria-hidden="true"><i></i></span>
+        <h2 class="serif">{t.hero.lead} <em>{t.hero.accent}</em></h2>
+        <p>{t.launcher.sourced}</p>
+      </div>
+      <div class="asp-prompts">
+        {prompts.map(({ text, icons }) => <button class="asp-prompt" type="button" data-suggest={text}><span class="as-ico" set:html={icons} />{text}<span class="asp-go" set:html={arrow} /></button>)}
+      </div>
+      <nav class="as-recent" data-recent aria-label={t.history.label} hidden></nav>
+    </div>
+    <div class="asp-foot">
+      <form class="compose asp-compose" data-compose>
+        <textarea class="in" name="message" rows="1" placeholder={t.launcher.placeholder} aria-label={t.launcher.placeholder}></textarea>
+        <button class="send" type="submit" aria-label={t.send} set:html={send} />
+      </form>
+    </div>
+  </section>
+
+  <AssistantConversation locale={locale} verified="" />
+</div>

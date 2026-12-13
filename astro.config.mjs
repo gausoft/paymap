@@ -19,6 +19,9 @@ const isLanguagePicker = (page) => page === `${site}/`;
 /** The contribution forms are tools, not content: they are not indexed. */
 const isContributionForm = (page) => /\/contribute(\/|$)/.test(new URL(page).pathname);
 
+/** The assistant panel is a piece of page fetched by the floating button. */
+const isFragment = (page) => /\/assistant-panel$/.test(new URL(page).pathname);
+
 /** Dates come from the records, never from the build time: a page without a record date has no lastmod. */
 const { published, glossary } = loadSite(currentDataRoot());
 const lastmods = lastmodByUrl(site, ['en', 'fr'], published, glossary);
@@ -35,7 +38,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !isLanguagePicker(page) && !isContributionForm(page),
+      filter: (page) => !isLanguagePicker(page) && !isContributionForm(page) && !isFragment(page),
       serialize: (item) => {
         const lastmod = lastmods.get(item.url);
 

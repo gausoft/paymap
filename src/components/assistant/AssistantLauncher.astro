@@ -1,0 +1,59 @@
+---
+import '../../styles/assistant.css';
+import '../../styles/assistant-launcher.css';
+import { assistantStrings } from '../../i18n/assistant';
+import type { Locale } from '../../i18n/locales';
+import { localePath } from '../../i18n/translate';
+
+/** The floating button of every page, and the panel it opens. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = assistantStrings(locale).launcher;
+/** Closed by default: only a browser that asked for the preview shows it. */
+const open = import.meta.env['PUBLIC_ASSISTANT'] === 'open';
+const fullScreen = `https://ai.paymap.africa/${locale}`;
+const cross = (size: number): string => `<svg width="${size}" height="${size}" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7"/></svg>`;
+const expand = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg>';
+const arrow = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
+---
+
+<div class="asl" data-launcher hidden={!open} data-open={open ? '' : undefined} data-source={localePath(locale, '/assistant-panel')}>
+  <div class="asl-invite" data-invite hidden>
+    <button class="asl-invite-text" type="button" data-launch>{t.invite} <b>{t.inviteAction}</b></button>
+    <button class="asl-invite-x" type="button" data-dismiss aria-label={t.dismiss} set:html={cross(11)} />
+  </div>
+  <button class="asl-launch" type="button" data-launch aria-expanded="false" aria-controls="assistant-panel">
+    <span class="asl-mk" aria-hidden="true"><i></i></span>{t.open}<span class="asl-beta">{t.beta}</span>
+  </button>
+  <div class="asl-scrim" data-close hidden></div>
+  <section class="asl-panel" id="assistant-panel" role="dialog" aria-label={t.name} tabindex="-1" data-panel hidden>
+    <span class="asl-handle" aria-hidden="true"></span>
+    <header class="asl-head">
+      <b>{t.name}</b><span class="asl-beta">{t.beta}</span>
+      <a class="asl-round asl-first" href={fullScreen} title={t.fullScreen} aria-label={t.fullScreen} set:html={expand} />
+      <button class="asl-round" type="button" data-close aria-label={t.close} set:html={cross(13)} />
+    </header>
+    <div class="asl-body" data-body>
+      <p class="asl-wait" role="status" data-wait>{t.loading}</p>
+      <p class="asl-wait" role="alert" data-failed hidden>{t.failed}</p>
+    </div>
+    <a class="asl-full" href={fullScreen}>{t.fullScreenOn}<Fragment set:html={arrow} /></a>
+  </section>
+  <button class="asl-fab" type="button" data-fab data-close aria-label={t.close} set:html={cross(18)} hidden />
+</div>
+
+<script>
+  import { browserStorage } from '../../assistant/ui/browser-storage';
+  import { previews } from '../../assistant/ui/gate';
+  import { AssistantLauncher } from '../../assistant/ui/launcher';
+
+  document.querySelectorAll<HTMLElement>('[data-launcher]').forEach((root) => {
+    if (!('open' in root.dataset) && !previews(location.search, browserStorage())) return;
+
+    root.hidden = false;
+    new AssistantLauncher(root);
+  });
+</script>
