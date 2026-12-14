@@ -31,7 +31,7 @@ function onClick(event: MouseEvent, actions: ChatActions): void {
   const suggestion = target?.closest<HTMLElement>('[data-suggest]')?.dataset['suggest'];
   const option = target?.closest<HTMLButtonElement>('.opt');
   const removed = target?.closest<HTMLElement>('[data-delete]')?.dataset['delete'];
-  const opened = target?.closest<HTMLElement>('[data-open]')?.dataset['open'];
+  const opened = target?.closest<HTMLElement>('[data-conversation]')?.dataset['conversation'];
   const action = target?.closest<HTMLElement>('[data-action]')?.dataset['action'];
 
   if (actions.isBusy()) return;
