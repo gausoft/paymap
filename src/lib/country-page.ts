@@ -6,7 +6,7 @@ import type { CountryContext, CountryMethod, CountryRow, CountryService, Country
 import { quoteFee } from './fee-quote';
 import { heroData } from './hero-data';
 import type { HeroData, HeroMethod, HeroProvider } from './hero-types';
-import { offerKeys, parseMethodKey } from './offer-match';
+import { offerCountries, parseMethodKey } from './offer-match';
 import { ownLicences } from './own-licences';
 import { activeCountries } from './site-countries';
 import type { SiteData } from './site-types';
@@ -21,9 +21,7 @@ export const AMOUNTS: Readonly<Record<string, number>> = {
 
 /** Countries with a page: those where at least one verified provider collects. */
 export function countryPageCodes(providers: readonly Provider[]): string[] {
-  return activeCountries(providers)
-    .map(({ code }) => code)
-    .filter((code) => providers.some((provider) => offerKeys(provider).some((offer) => offer.startsWith(`${code}:`))));
+  return activeCountries(providers).map(({ code }) => code);
 }
 
 /** Address of a country page without language: `/countries/cote-d-ivoire`. The same slug in every language. */
@@ -47,7 +45,7 @@ export function countryView(code: string, site: SiteData, locale: Locale): Count
 
   if (amount === undefined) throw new Error(`${code}: no quoted amount for currency "${currency}"`);
 
-  const providers = data.providers.filter((provider) => provider.offers.some((offer) => offer.startsWith(`${code}:`)));
+  const providers = data.providers.filter((provider) => offerCountries(provider.offers).has(code));
   const records = site.published.filter((record) => providers.some((provider) => provider.slug === record.slug));
   const services = providers
     .map((provider) => countryService(code, provider, records))

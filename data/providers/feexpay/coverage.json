@@ -38,11 +38,14 @@
     "country": "TG",
     "collection": true,
     "payout": true,
-    "methods": [],
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
     "currencies": ["XOF"],
     "note": {
-      "en": "Togocom and Moov Togo, as listed on the pricing page and in the documentation.",
-      "fr": "Togocom et Moov Togo, selon la page des tarifs et la documentation."
+      "en": "Networks as named on the pricing page and in the documentation: Togocom and Moov Togo. Shown here under the operators' current brands.",
+      "fr": "Réseaux tels que nommés sur la page des tarifs et dans la documentation : Togocom et Moov Togo. Affichés ici sous les marques actuelles des opérateurs."
     },
     "source": "pricing"
   },

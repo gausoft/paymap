@@ -46,6 +46,11 @@ export function offerKeys(provider: Provider): string[] {
   return [...keys];
 }
 
+/** Countries an offer list collects in: the one rule behind country pages and every count of services. */
+export function offerCountries(offers: readonly string[]): Set<string> {
+  return new Set(offers.map((offer) => offer.slice(0, offer.indexOf(':'))));
+}
+
 /**
  * Whether a coverage entry can stand for collection. A "no" rules it out, and so does an entry
  * whose source only describes payouts: sending money by bank transfer says nothing about receiving it.
