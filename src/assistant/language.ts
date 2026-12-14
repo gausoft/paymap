@@ -6,7 +6,7 @@ const WORDS: Readonly<Record<Locale, ReadonlySet<string>>> = {
     'bonjour bonsoir salut coucou merci je j tu il ils elle elles nous vous est sont suis le la les un une des du au aux et mais pour par avec sans dans sur que qu qui quoi quel quelle quels combien comment mes mon ma ses son sa ce cette pas ne veux peux peut vends vendre paie paient payer encaisser recevoir frais entreprise'.split(' '),
   ),
   en: new Set(
-    'hello hi thanks thank the is are am do does can could i you my your we they it and but for with without of what which who how much many when does did want need sell selling pay paying get receive fees company'.split(' '),
+    'hello hi thanks thank the is are am do does can could i you my your we they it and but for with without of what which who how much many when does did want need sell selling paying get receive fees company'.split(' '),
   ),
 };
 

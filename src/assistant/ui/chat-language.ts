@@ -4,6 +4,9 @@ import { writtenIn } from '../language';
 import type { AssistantPayload } from '../payload-types';
 import type { RenderContext } from './chat-types';
 
+/** Past this wait, the answer goes out in the current language. */
+const LOAD_LIMIT = 4000;
+
 /**
  * Makes the assistant answer in the language the visitor writes in, whatever the page is in. The
  * context every piece draws with is rewritten in place; the buttons of the page keep their language.
@@ -39,7 +42,7 @@ export class ChatLanguage {
 /** The texts and sheets of a language, read from its panel page. */
 async function load(locale: Locale): Promise<RenderContext | null> {
   try {
-    const response = await fetch(`/${locale}/assistant-panel`);
+    const response = await fetch(`/${locale}/assistant-panel`, { signal: AbortSignal.timeout(LOAD_LIMIT) });
     if (!response.ok) return null;
 
     const data = new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('[data-assistant-data]');

@@ -12,6 +12,6 @@ describe('the language of a message', () => {
   });
 
   it('is left alone when the words do not tell', () => {
-    expect(['Wave', '10 000 F', 'Côte d’Ivoire', 'FedaPay KKiaPay'].map(writtenIn)).toEqual([null, null, null, null]);
+    expect(['Wave', '10 000 F', 'Côte d’Ivoire', 'FedaPay KKiaPay', 'MoMo Pay', 'Apple Pay'].map(writtenIn)).toEqual([null, null, null, null, null, null]);
   });
 });

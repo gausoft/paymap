@@ -6,6 +6,8 @@ import type { AssistantPayload } from '../payload-types';
 import { isSettled, nextQuestion } from '../questions';
 import type { AssistantPath, Criteria, QuestionId } from '../types';
 import { answered, merged } from './chat-criteria';
+import type { Locale } from '../../i18n/locales';
+import { writtenIn } from '../language';
 import { bindChat } from './chat-events';
 import { ChatLanguage } from './chat-language';
 import { ChatHistory } from './chat-history';
@@ -33,9 +35,7 @@ const EMPTY: Criteria = { country: null, methods: [], amount: null, wanted: [] }
 /** Questions whose answer belongs to one country: asked again when the country changes. */
 const BY_COUNTRY: readonly QuestionId[] = ['country', 'methods', 'amount'];
 
-/**
- * The assistant of one page: a first message, then one question at a time, ending on the services that fit. Answers are written in the browser from the sheets.
- */
+/** The assistant of one page: a first message, then one question at a time, ending on the services that fit. */
 export class AssistantChat {
   private readonly context: RenderContext;
   private readonly path: AssistantPath = 'seller';
@@ -112,8 +112,8 @@ export class AssistantChat {
     const first = thread.childElementCount === 0;
 
     if (first) this.screen.showChat(message);
+    thread.insertAdjacentHTML('beforeend', meHtml(message, this.now(writtenIn(message))));
     await this.language.follow(message);
-    thread.insertAdjacentHTML('beforeend', meHtml(message, this.now()));
 
     const { reading, model } = await this.understanding.of(message, this.criteria.country, kept, this.pending !== null);
     const free = this.side.answer(reading, model, this.criteria);
@@ -296,5 +296,5 @@ export class AssistantChat {
   }
 
   private thread = (): HTMLElement => this.screen.thread();
-  private now = (): string => clockLabel(this.context.locale, new Date(this.clock ?? Date.now()));
+  private now = (locale?: Locale | null): string => clockLabel(locale ?? this.context.locale, new Date(this.clock ?? Date.now()));
 }
