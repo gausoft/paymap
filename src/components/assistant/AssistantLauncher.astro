@@ -20,7 +20,7 @@ const expand = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stro
 const arrow = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
 ---
 
-<div class="asl" data-launcher hidden={!open} data-open={open ? '' : undefined} data-source={localePath(locale, '/assistant-panel')}>
+<div class="asl" data-launcher hidden={!open} data-public={open ? '' : undefined} data-source={localePath(locale, '/assistant-panel')}>
   <div class="asl-invite" data-invite hidden>
     <button class="asl-invite-text" type="button" data-launch>{t.invite} <b>{t.inviteAction}</b></button>
     <button class="asl-invite-x" type="button" data-dismiss aria-label={t.dismiss} set:html={cross(11)} />
@@ -51,7 +51,7 @@ const arrow = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" strok
   import { AssistantLauncher } from '../../assistant/ui/launcher';
 
   document.querySelectorAll<HTMLElement>('[data-launcher]').forEach((root) => {
-    if (!('open' in root.dataset) && !previews(location.search, browserStorage())) return;
+    if (!('public' in root.dataset) && !previews(location.search, browserStorage())) return;
 
     root.hidden = false;
     new AssistantLauncher(root);
