@@ -1,6 +1,7 @@
 import type { Findings, QuestionId } from '../types';
 import type { AskView, ChoiceOption, RenderContext } from './chat-types';
 import { escapeHtml } from './format';
+import { SHOWN_CHOICES } from './option-search';
 
 export const GO_ICON = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
 
@@ -31,21 +32,36 @@ export function askHtml(context: RenderContext, view: AskView): string {
   const { t } = context;
   const strings = t.questions[view.question];
   const hint = strings.hint === undefined ? '' : `<p>${escapeHtml(strings.hint)}</p>`;
-  const options = view.options.map((option) => optionHtml(option, view.multiple)).join('');
+  const shown = view.question === 'country' ? SHOWN_CHOICES : view.options.length;
+  const options = view.options.map((option, index) => optionHtml(option, view.multiple, index >= shown)).join('');
   const columns = view.options.length === 2 ? ' two' : '';
 
   return (
     `<div class="qhead"><h4>${escapeHtml(strings.title)}</h4>${hint}</div>` +
+    (view.question === 'country' ? searchHtml(context) : '') +
     `<div class="opts${columns}" role="group" aria-label="${escapeHtml(strings.title)}" data-multiple="${String(view.multiple)}">${options}</div>` +
-    `<div class="askfoot">${view.skip === '' ? '' : `<button class="skip" type="button" data-action="skip">${escapeHtml(view.skip)}</button>`}` +
-    `<button class="okbtn" type="button" data-action="confirm" data-label="${escapeHtml(view.confirm)}" disabled>${escapeHtml(view.confirm)} ${GO_ICON}</button></div>`
+    footHtml(view)
   );
 }
 
-function optionHtml(option: ChoiceOption, multiple: boolean): string {
+function searchHtml(context: RenderContext): string {
+  const { placeholder, none } = context.t.countrySearch;
+
+  return `<input class="optfind" type="search" data-find placeholder="${escapeHtml(placeholder)}" aria-label="${escapeHtml(placeholder)}" autocomplete="off"><p class="optnone" data-none hidden>${escapeHtml(none)}</p>`;
+}
+
+/** One choice answers on its own tap: only several choices need a Confirm. */
+function footHtml(view: AskView): string {
+  const skip = view.skip === '' ? '' : `<button class="skip" type="button" data-action="skip">${escapeHtml(view.skip)}</button>`;
+  const confirm = view.multiple ? `<button class="okbtn" type="button" data-action="confirm" data-label="${escapeHtml(view.confirm)}" disabled>${escapeHtml(view.confirm)} ${GO_ICON}</button>` : '';
+
+  return skip + confirm === '' ? '' : `<div class="askfoot${view.multiple ? ' stuck' : ''}">${skip}${confirm}</div>`;
+}
+
+function optionHtml(option: ChoiceOption, multiple: boolean, hidden: boolean): string {
   const icon = option.icon === '' ? '' : `<span class="ic">${option.icon}</span>`;
 
-  return `<button class="opt" type="button" aria-pressed="false" data-value="${escapeHtml(option.value)}" data-label="${escapeHtml(option.label)}">${icon}<span class="lbl">${escapeHtml(option.label)}</span><span class="box${multiple ? '' : ' rad'}">${TICK_ICON}</span></button>`;
+  return `<button class="opt" type="button"${hidden ? ' hidden' : ''} aria-pressed="false" data-value="${escapeHtml(option.value)}" data-label="${escapeHtml(option.label)}">${icon}<span class="lbl">${escapeHtml(option.label)}</span><span class="box${multiple ? '' : ' rad'}">${TICK_ICON}</span></button>`;
 }
 
 /** What a question becomes once answered or skipped. */

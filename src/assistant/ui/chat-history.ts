@@ -2,6 +2,7 @@ import type { AssistantStrings } from '../../i18n/assistant-types';
 import type { ConversationStore } from './conversation-store';
 import type { Conversation, Turn } from './history-types';
 import { historyHtml, recentHtml } from './render-history';
+import { rememberConversation, resumableId } from './resume';
 
 /**
  * The conversations of one page: the one open, the side list, the few offered on the home screen,
@@ -22,7 +23,13 @@ export class ChatHistory {
 
     this.current = { ...base, updated: turn.at, turns: [...base.turns, turn] };
     this.store.save(this.current);
+    rememberConversation(this.current.id);
     this.render();
+  }
+
+  /** The conversation the visitor left a moment ago, if any. */
+  resumable(): string | null {
+    return resumableId(this.store.all(), Date.now());
   }
 
   /** Makes a kept conversation the open one. One deleted meanwhile, in another tab, changes nothing. */
@@ -33,6 +40,7 @@ export class ChatHistory {
     if (found === undefined) return undefined;
 
     this.current = found;
+    rememberConversation(id);
     this.render();
 
     return found;
@@ -48,6 +56,7 @@ export class ChatHistory {
 
     this.store.remove(id);
     if (open) this.current = null;
+    if (open) rememberConversation(null);
     this.render();
 
     return open;
@@ -56,6 +65,7 @@ export class ChatHistory {
   /** No conversation open: the next message starts a new one. */
   close(): void {
     this.current = null;
+    rememberConversation(null);
     this.render();
   }
 

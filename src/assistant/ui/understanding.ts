@@ -4,6 +4,7 @@ import type { MessageReading } from '../read-types';
 import { smallTalk } from '../small-talk';
 import { bareAmount, completed, needsModel } from '../understood';
 import type { RenderContext } from './chat-types';
+import { HumanGate } from './human-gate';
 import { ModelClient } from './model-client';
 import type { Reveal } from './reveal';
 
@@ -22,9 +23,12 @@ export class Understanding {
     private readonly context: RenderContext,
     private readonly reveal: Reveal,
   ) {
-    const check = root.querySelector<HTMLElement>('[data-challenge]');
+    const holder = root.querySelector<HTMLElement>('[data-gate]');
+    const gate = holder === null ? null : new HumanGate(holder, context.locale);
 
-    this.client = check === null || (check.dataset['challenge'] ?? '') === '' ? null : new ModelClient(check, context.locale);
+    this.client = gate === null ? null : new ModelClient(gate);
+    // The visitor is checked on arrival, before they write anything.
+    void gate?.session();
   }
 
   /** `kept` is what the model read the first time; `undefined` lets it be asked. */

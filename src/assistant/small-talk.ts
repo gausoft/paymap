@@ -1,8 +1,16 @@
 import type { Intent, ModelReading } from './model-types';
 
+const HELLO = 'bonjour|bonsoir|bjr|salut|slt|coucou|cc|hello|hi|hey|yo|good (?:morning|afternoon|evening)';
+
+const TO_WHOM = 'a (?:tous|toi|vous)|there|paymap|boss|chef';
+
+const HOW = '(?:comment )?ca va(?: bien)?|cv|comment (?:allez vous|vous allez|vas tu|tu vas|tu te portes)|(?:tu vas|vous allez) bien|how are you(?: doing)?(?: today)?|how s it going';
+
+const GREETING = new RegExp(`^(?:(?:${HELLO})(?: (?:${TO_WHOM}))?(?: (?:${HOW}))?|${HOW})(?: (?:${TO_WHOM}))?$`);
+
 /** A whole message that only greets, thanks, leaves or asks what the assistant does, in French or English. */
 const SMALL_TALK: readonly (readonly [Intent, RegExp])[] = [
-  ['greet', /^(?:(?:bonjour|bonsoir|bjr|salut|slt|coucou|cc|hello|hi|hey|yo|good (?:morning|afternoon|evening))(?: (?:a (?:tous|toi|vous)|there|paymap))?(?: (?:(?:comment )?ca va|comment (?:allez vous|vas tu)|how are you))?|(?:comment )?ca va|how are you)$/],
+  ['greet', GREETING],
   ['thank', /^(?:(?:ok |super |parfait |great )?(?:merci(?: beaucoup| bien)?|thanks(?: a lot)?|thank you))$/],
   ['bye', /^(?:au revoir|a bientot|a plus|bonne (?:journee|soiree)|bye|goodbye|see you)$/],
   ['help', /^(?:aide|aidez moi|aide moi|help(?: me)?|test|menu|qui (?:es tu|etes vous)|(?:tu es|vous etes) qui|(?:que|qu est ce que) (?:peux tu|tu peux|pouvez vous|vous pouvez) faire|(?:tu fais|tu sais faire|vous faites) quoi|who are you|what (?:can|do) you do)$/],

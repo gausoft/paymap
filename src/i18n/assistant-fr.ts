@@ -30,6 +30,14 @@ export const assistantFr: AssistantStrings = {
     loading: 'Un instant…',
     failed: 'L’assistant ne s’est pas chargé. Fermez puis rouvrez pour réessayer.',
   },
+  gate: {
+    title: 'Avant de commencer',
+    text: 'Une vérification rapide, pour réserver l’assistant aux personnes.',
+    failed: 'La vérification n’a pas abouti.',
+    retry: 'Réessayer',
+    skip: 'Continuer sans',
+  },
+  countrySearch: { placeholder: 'Chercher un pays', none: 'Aucun pays de ce nom dans nos fiches.' },
   newChat: 'Nouvelle discussion',
   verifiedOn: (date) => `Fiches vérifiées au ${date}`,
   today: 'Aujourd’hui',
@@ -41,7 +49,7 @@ export const assistantFr: AssistantStrings = {
     show: 'Discussions',
     remove: (title) => `Supprimer «\u00a0${title}\u00a0»`,
   },
-  notRead: 'Je n’ai pas encore reconnu de pays ni de moyen de paiement. Je vous pose les questions une par une.',
+  notRead: 'Avec plaisir. Quelques questions rapides pour trouver les services qui vous conviennent.',
   nothingNew: 'Je n’ai rien reconnu de nouveau. Précisez un pays, un moyen de paiement, un montant ou une condition.',
   thinking: {
     read: 'Je lis votre message…',

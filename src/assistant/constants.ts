@@ -9,8 +9,16 @@ export const MODEL_MAX_TEXT = 400;
 
 export const MODEL_PATIENCE_MS = 12_000;
 
-/** Longest wait for the person check before going on without the model. */
-export const PROOF_PATIENCE_MS = 6000;
+/** Longest wait for the person check before offering to try again. */
+export const GATE_PATIENCE_MS = 120_000;
+
+/** After this wait, the gate also offers to go on without the check. */
+export const GATE_SLOW_MS = 10_000;
+
+/** Where the session of this tab is kept, and how long: a little less than the service accepts it. */
+export const SESSION_STORE_KEY = 'paymap.assistant.session';
+
+export const SESSION_KEPT_MS = 110 * 60_000;
 
 /** In this browser, shows the assistant while it is closed to the public. */
 export const PREVIEW_KEY = 'paymap.assistant.preview';

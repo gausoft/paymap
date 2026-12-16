@@ -30,6 +30,14 @@ export const assistantEn: AssistantStrings = {
     loading: 'One moment…',
     failed: 'The assistant did not load. Close and open it again to retry.',
   },
+  gate: {
+    title: 'Before we start',
+    text: 'A quick check, to keep the assistant for people.',
+    failed: 'The check did not go through.',
+    retry: 'Try again',
+    skip: 'Continue without',
+  },
+  countrySearch: { placeholder: 'Search a country', none: 'No country by that name in our sheets.' },
   newChat: 'New conversation',
   verifiedOn: (date) => `Sheets verified up to ${date}`,
   today: 'Today',
@@ -41,7 +49,7 @@ export const assistantEn: AssistantStrings = {
     show: 'Conversations',
     remove: (title) => `Delete “${title}”`,
   },
-  notRead: 'I did not recognise a country or a payment method yet. I will ask one question at a time.',
+  notRead: 'Happy to help. A few quick questions to find the services that suit you.',
   nothingNew: 'I did not recognise anything new. Name a country, a payment method, an amount or a condition.',
   thinking: {
     read: 'Reading your message…',

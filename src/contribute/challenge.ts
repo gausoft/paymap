@@ -1,5 +1,5 @@
 import { loadTurnstile } from './load-turnstile';
-import type { Turnstile } from './turnstile-types';
+import type { ChallengeOptions, Turnstile } from './turnstile-types';
 
 /** How long sending waits for the check to finish, in milliseconds. A visitor may have a box to tick. */
 const PATIENCE = 30_000;
@@ -20,6 +20,7 @@ export class Challenge {
     private readonly holder: HTMLElement,
     private readonly siteKey: string,
     private readonly language: string,
+    private readonly options: ChallengeOptions = {},
   ) {}
 
   /** Loads the check once. After a failure, the next call tries again. */
@@ -37,7 +38,7 @@ export class Challenge {
     if (this.token !== null || this.siteKey === '') return this.token;
 
     return new Promise((resolve) => {
-      const timer = setTimeout(() => this.settle(null), PATIENCE);
+      const timer = setTimeout(() => this.settle(null), this.options.patience ?? PATIENCE);
       this.waiting = (token) => {
         clearTimeout(timer);
         this.waiting = null;
@@ -64,7 +65,7 @@ export class Challenge {
       language: this.language,
       theme: 'light',
       size: 'flexible',
-      appearance: 'interaction-only',
+      appearance: this.options.appearance ?? 'interaction-only',
       'response-field': false,
       'refresh-expired': 'auto',
       callback: (token) => this.settle(token),

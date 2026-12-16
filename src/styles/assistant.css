@@ -321,5 +321,25 @@
 .as .as-disclaim{margin-top:26px;max-width:330px;font-size:11.5px;line-height:16px;align-items:flex-start}
 }
 /* The person check: out of sight unless it needs a click. */
-.as-check{position:absolute;width:0;height:0;overflow:hidden}
-.as-check.shown{position:static;width:auto;height:auto;overflow:visible;padding:8px 12px}
+.as:has(>.as-gate:not([hidden])){position:relative;min-height:440px}
+.as-gate{position:absolute;inset:0;z-index:7;outline:none;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#FFFCF6;text-align:center}
+.as-gate[hidden]{display:none}
+.as-gate h2{margin:16px 0 0;font-size:26px;font-weight:500;line-height:1.15;letter-spacing:-.02em}
+.as-gate p{margin:8px 0 0;max-width:280px;font-size:13.5px;line-height:20px;color:var(--ink2)}
+.as-gate-check{width:100%;max-width:320px;min-height:65px;margin-top:24px}
+.as-gate .as-gate-failed{color:var(--bad)}
+.as-gate-actions{display:flex;justify-content:flex-end;align-items:center;gap:8px;width:100%;max-width:320px;margin-top:16px}
+.as .as-gate-actions button{min-height:44px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;color:var(--lagune)}
+.as .as-gate-actions button[hidden]{display:none}
+.as .as-gate-actions .as-gate-retry{background:var(--lagune);color:#FFFCF6}
+/* A question's choices: a search for long lists, and Confirm always in reach. */
+.as .opt[hidden]{display:none}
+.as .optfind{display:block;box-sizing:border-box;width:100%;height:46px;margin:0 0 10px;padding:0 16px;border:0;border-radius:16px;background:#FFFFFF;box-shadow:0 1px 2px rgba(20,17,15,.06),0 4px 14px rgba(20,17,15,.07);font:inherit;font-size:16px;color:#14110F;outline:none}
+.as .optfind:focus-visible{box-shadow:0 0 0 2px #0E6B66}
+.as .optnone{margin:4px 0 0;font-size:13.5px;color:#71665A}
+.as .optnone[hidden]{display:none}
+.as .askfoot.stuck{position:sticky;bottom:0;z-index:2;padding-block:10px;background:#FFFCF6}
+.as .opt.going{position:relative;overflow:hidden}
+.as .opt.going::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#0E6B66;transform-origin:left;animation:opt-going 1s linear forwards;pointer-events:none}
+@keyframes opt-going{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.as .opt.going::after{animation:none}}

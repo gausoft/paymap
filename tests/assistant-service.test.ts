@@ -46,6 +46,14 @@ describe('the assistant service', () => {
     expect(statuses).toEqual([401, 401, 403, 400, 400]);
   });
 
+  it('opens a session from the proof alone, and reads nothing', async () => {
+    const opened = await receive(request({ challenge: 't' }), env(false), tools());
+    const refused = await receive(request({ challenge: 't' }), env(), tools(false));
+
+    expect([opened.status, refused.status]).toEqual([200, 401]);
+    expect(Object.keys((await opened.json()) as object)).toEqual(['session']);
+  });
+
   it('stops at the limit', async () => {
     expect((await receive(request({ text: 'je vends au Togo', challenge: 't' }), env(false), tools())).status).toBe(429);
   });
