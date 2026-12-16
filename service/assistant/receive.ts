@@ -9,11 +9,12 @@ import { openSession, sessionId } from './session';
 import { Store } from './store';
 import type { AssistantEnvironment, AssistantTools } from './types';
 
-const question = z.object({ text: z.string().trim().min(1).max(MAX_TEXT), session: z.string().max(200).optional(), challenge: z.string().max(2048).optional() });
+const question = z.object({ text: z.string().trim().min(1).max(MAX_TEXT).optional(), session: z.string().max(200).optional(), challenge: z.string().max(2048).optional() });
 
 /**
  * Reads one message with the model: from our own pages, by someone proven to be a person, within
- * the limits. The message is passed to the model and kept nowhere.
+ * the limits. The message is passed to the model and kept nowhere. Without a message, it only
+ * opens the session.
  */
 export async function receive(request: Request, env: AssistantEnvironment, tools: AssistantTools): Promise<Response> {
   const url = new URL(request.url);
@@ -38,6 +39,8 @@ export async function receive(request: Request, env: AssistantEnvironment, tools
     token = await openSession(env.SESSION_KEY, now);
     id = (await sessionId(token, env.SESSION_KEY, now)) ?? '';
   }
+
+  if (text === undefined) return Response.json({ session: token }, { headers: { 'Cache-Control': 'no-store' } });
 
   const caller = { session: id, address: await senderDigest(network(address), env.SESSION_KEY) };
   if (!(await new Store(env.DB).allow(caller, now))) return reply(429);

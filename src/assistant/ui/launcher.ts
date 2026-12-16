@@ -1,5 +1,7 @@
 import { need } from '../../contribute/dom';
 import { browserStorage } from './browser-storage';
+import { panelWasOpen, rememberPanel } from './resume';
+import { detectVisitorCountry } from './visitor-country';
 
 /** Remembers that the invitation was shown and closed, so a visitor is invited once. */
 const INVITED_KEY = 'paymap.assistant.invited';
@@ -25,6 +27,8 @@ export class AssistantLauncher {
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') this.close();
     });
+    // Not as a sheet: it would cover the page the visitor just went to.
+    if (panelWasOpen() && !matchMedia(SHEET).matches) this.restore();
   }
 
   private onClick(event: MouseEvent): void {
@@ -44,6 +48,13 @@ export class AssistantLauncher {
     this.loading.then(() => this.focusField()).catch((error: unknown) => this.fail(error));
   }
 
+  /** After a reload or a link: the panel is back, the focus stays on the page. */
+  private restore(): void {
+    this.toggle(true);
+    this.loading ??= this.load();
+    this.loading.catch((error: unknown) => this.fail(error));
+  }
+
   private close(): void {
     if (need(this.root, '[data-panel]').hidden) return;
 
@@ -52,6 +63,7 @@ export class AssistantLauncher {
   }
 
   private toggle(open: boolean): void {
+    rememberPanel(open);
     need(this.root, '[data-panel]').hidden = !open;
     need(this.root, '.asl-scrim').hidden = !open;
     need(this.root, '[data-fab]').hidden = !open;
@@ -73,6 +85,7 @@ export class AssistantLauncher {
   private async load(): Promise<void> {
     need(this.root, '[data-wait]').hidden = false;
     need(this.root, '[data-failed]').hidden = true;
+    void detectVisitorCountry();
 
     const [response, { AssistantChat }] = await Promise.all([fetch(this.root.dataset['source'] ?? ''), import('./assistant-chat')]);
 

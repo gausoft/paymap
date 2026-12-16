@@ -45,6 +45,15 @@ export interface AssistantStrings {
     readonly loading: string;
     readonly failed: string;
   };
+  /** The person check shown before the chat. */
+  readonly gate: {
+    readonly title: string;
+    readonly text: string;
+    readonly failed: string;
+    readonly retry: string;
+    readonly skip: string;
+  };
+  readonly countrySearch: { readonly placeholder: string; readonly none: string };
   readonly newChat: string;
   readonly verifiedOn: (date: string) => string;
   readonly today: string;

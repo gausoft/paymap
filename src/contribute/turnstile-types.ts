@@ -9,7 +9,7 @@ export interface TurnstileOptions {
   readonly language: string;
   readonly theme: 'light';
   readonly size: 'flexible';
-  readonly appearance: 'interaction-only';
+  readonly appearance: 'always' | 'interaction-only';
   readonly 'response-field': boolean;
   readonly 'refresh-expired': 'auto';
   readonly callback: (token: string) => void;
@@ -22,4 +22,11 @@ declare global {
   interface Window {
     turnstile?: Turnstile;
   }
+}
+
+/** What a caller may change in the check. */
+export interface ChallengeOptions {
+  /** `always` keeps the widget on screen, for a step made for it. */
+  readonly appearance?: 'always' | 'interaction-only';
+  readonly patience?: number;
 }

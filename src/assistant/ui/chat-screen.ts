@@ -21,6 +21,13 @@ export class ChatScreen {
     need<HTMLTextAreaElement>(this.root, '[data-home] textarea').focus();
   }
 
+  /** A conversation reopened by itself leaves the focus to the page. */
+  releaseFocus(): void {
+    const focused = document.activeElement;
+
+    if (focused instanceof HTMLElement && this.thread().closest('[data-assistant]')?.contains(focused)) focused.blur();
+  }
+
   focusInput(): void {
     need<HTMLTextAreaElement>(this.root, '[data-chat] textarea').focus({ preventScroll: true });
   }

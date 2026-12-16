@@ -1,6 +1,7 @@
 ---
 import '../../styles/assistant.css';
 import AssistantConversation from './AssistantConversation.astro';
+import AssistantGate from './AssistantGate.astro';
 import { assistantPayload } from '../../assistant/payload';
 import { assistantStrings } from '../../i18n/assistant';
 import type { Locale } from '../../i18n/locales';
@@ -44,7 +45,7 @@ const suggestions = t.suggestions.map((suggestion) => ({
 ---
 
 <div class="as" data-assistant>
-  <div class="as-check" data-challenge={import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] ?? ''}></div>
+  <AssistantGate locale={locale} />
   <script type="application/json" data-assistant-data set:html={inlineJson(payload)} />
 
   <section class="as-home dots" data-home>

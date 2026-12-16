@@ -17,7 +17,7 @@ import { browserStorage } from './browser-storage';
 import { ConversationStore } from './conversation-store';
 import { clockLabel, listLabel } from './format';
 import type { Turn } from './history-types';
-import { chosenOptions, toggleOption } from './option-toggle';
+import { chosenOptions, pickOption, sendSoon } from './option-toggle';
 import { optionsFor } from './options';
 import { inCountry } from './in-country';
 import { closeQuestion } from './pending-question';
@@ -67,11 +67,11 @@ export class AssistantChat {
 
     this.understanding = new Understanding(root, this.context, this.reveal);
     this.side = new SideQuestions(this.context);
-    this.language = new ChatLanguage(this.context);
+    this.language = new ChatLanguage(this.context, root);
     bindChat(root, {
       isBusy: () => this.busy,
       send: (text) => this.run(() => this.send(text)),
-      toggle: (option) => toggleOption(option, this.pending?.bubble.querySelector('[data-action="confirm"]') ?? null, this.pending?.last === true ? null : this.context.t.confirm),
+      toggle: (option) => pickOption(option, this.pending, this.context.t.confirm) && sendSoon(option, () => this.busy || this.run(() => this.confirm())),
       confirm: () => this.run(() => this.confirm()),
       skip: () => this.run(() => this.skip()),
       reset: () => this.reset(),
@@ -79,6 +79,8 @@ export class AssistantChat {
       forget: (id) => this.history.remove(id) && this.reset(),
       toggleHistory: () => this.history.show(!this.history.shown()),
     });
+    const left = this.history.resumable();
+    if (left !== null) this.run(() => this.replay(left).then(() => this.screen.releaseFocus()));
   }
 
   /** One turn at a time. Marked busy, the live region waits for whole messages before reading them. */
