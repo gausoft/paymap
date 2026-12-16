@@ -1,0 +1,73 @@
+{
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-19",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. It is the most recent list of e-money institutions found; the BCEAO list dated 2026-08-31 covers payment institutions only and has no entry for Wave."
+  },
+  "docs-business": {
+    "url": "https://docs.wave.com/business",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27",
+    "note": "States that a Wave Business Account is needed to use the APIs and that API access is enabled through API support. Lists the Balance and Reconciliation, Checkout, Payout and Aggregated Merchants APIs and webhooks. Code samples in cURL, PHP, JavaScript and Java. API keys shown are production keys only. No countries, fees, SDKs or test environment are stated."
+  },
+  "docs-webhook": {
+    "url": "https://docs.wave.com/webhook",
+    "kind": "official_docs",
+    "observed_at": "2026-11-19",
+    "note": "Webhooks can be authenticated with a shared secret sent as a bearer token, or with an HMAC-SHA256 signing secret in the Wave-Signature header (recommended). No separate sandbox is described; a test event can be sent from the Business Portal."
+  },
+  "terms-sn": {
+    "url": "https://www.wave.com/fr/terms_wdf_sn/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave terms of use for Senegal, offered by Wave Digital Finance SA. Article 4 lists merchant payment and e-commerce in Senegal among the services. No fees are stated."
+  },
+  "terms-ci": {
+    "url": "https://www.wave.com/fr/terms_orabank_ci/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave terms of use for Cote d'Ivoire, service provided by Orabank Cote d'Ivoire, defined as the issuer: a bank issuing e-money, licensed by the BCEAO. Wave Cote d'Ivoire SA is the technical partner. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+  },
+  "terms-ml": {
+    "url": "https://www.wave.com/fr/terms_uba_ml/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave terms of use for Mali, service provided by United Bank for Africa Mali SA (UBA Mali), a bank acting as e-money issuer, with Wave SA as technical partner. Changes need BCEAO approval when required. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+  },
+  "terms-bf": {
+    "url": "https://www.wave.com/fr/terms_uba_bf/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave terms of use for Burkina Faso, service provided by United Bank for Africa Burkina Faso (UBA Burkina), licence no. C0022H, acting as e-money issuer, with Wave Mobile Money SA as technical partner. Changes need BCEAO approval when required. Article 4 lists merchant payment and e-commerce among the services. No fees are stated."
+  },
+  "terms-ne": {
+    "url": "https://www.wave.com/fr/terms_ecobank_ne/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave terms of use for Niger, e-money issued by Ecobank Niger SA, registered with the BCEAO as a licensed credit institution, and distributed by Wave Mobile Money SA. Article 4.1 lists merchant payment and e-commerce (online payment) among the services. No fees are stated. Some contact details in the text are still placeholders."
+  },
+  "business-page": {
+    "url": "https://www.wave.com/fr/business/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "confidence": "low",
+    "note": "Wave Business page. States that the first 20,000 CFA of payments received each day are free for the merchant, then 1%, and free for customers; bulk payments cost 1% for the sender and are free for the recipient. It names no country. No fees are stated for the checkout API, collections or withdrawals."
+  },
+  "docs-payout": {
+    "url": "https://docs.wave.com/payout",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "docs-checkout": {
+    "url": "https://docs.wave.com/checkout",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "status-page": {
+    "url": "https://status.wave.com/",
+    "kind": "official_page",
+    "observed_at": "2026-11-27",
+    "note": "Wave status page, with a Payment APIs component. Not linked from the business page or the API docs."
+  }
+}

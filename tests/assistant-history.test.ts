@@ -118,7 +118,7 @@ describe('the list of conversations', () => {
     expect(html).toContain('Aujourd’hui');
     expect(html).not.toContain('Hier');
     expect(html).toContain('Plus ancien');
-    expect(html).toMatch(/data-open="a" aria-current="true"/u);
+    expect(html).toMatch(/data-conversation="a" aria-current="true"/u);
   });
 
   it('escapes what the visitor typed', () => {
@@ -131,7 +131,7 @@ describe('the list of conversations', () => {
   it('offers three conversations at most on the home screen, and nothing when there is none', () => {
     const many = ['a', 'b', 'c', 'd'].map((id, i) => conversation(id, i));
 
-    expect(recentHtml(t, many).match(/data-open=/gu)).toHaveLength(3);
+    expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(3);
     expect(recentHtml(t, [])).toBe('');
   });
 });

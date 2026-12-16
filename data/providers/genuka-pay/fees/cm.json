@@ -1,0 +1,30 @@
+[
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "minimum": {"amount": 50, "currency": "XAF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives a minimum of 50; the home page gives 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne un minimum de 50 ; la page d'accueil donne 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3,
+    "fixed": {"amount": 25, "currency": "XAF"},
+    "minimum": {"amount": 50, "currency": "XAF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives a minimum of 50; the home page gives 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne un minimum de 50 ; la page d'accueil donne 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  }
+]

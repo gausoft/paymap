@@ -1,0 +1,36 @@
+---
+import type { Locale } from '../i18n/locales';
+import { dataText, homeStrings, localePath, ui } from '../i18n/translate';
+import { currentSite } from '../lib/site-data';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const home = homeStrings(locale);
+const strings = ui(locale);
+const pages = [
+  { href: localePath(locale, '/'), label: strings.languageName },
+  { href: localePath(locale, '/providers'), label: home.providers.title },
+  { href: localePath(locale, '/countries'), label: home.countries.page.heading },
+  { href: localePath(locale, '/glossary'), label: strings.search.glossary },
+];
+const providers = currentSite().published;
+---
+
+<section lang={locale}>
+  <h2>{home.title}</h2>
+  <p>{home.description}</p>
+  <ul>{pages.map((page) => <li><a href={page.href} hreflang={locale}>{page.label}</a></li>)}</ul>
+  <ul>
+    {
+      providers.map((provider) => (
+        <li>
+          <a href={localePath(locale, `/providers/${provider.slug}`)}>{provider.name}</a>
+          {provider.summary !== undefined && <p>{dataText(locale, provider.summary)}</p>}
+        </li>
+      ))
+    }
+  </ul>
+</section>

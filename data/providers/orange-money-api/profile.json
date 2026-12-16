@@ -1,0 +1,16 @@
+{
+  "integration": {
+    "public_pricing": {"value": false, "source": "faq"},
+    "pricing_route": {"value": "local_operator", "source": "faq"}
+  },
+  "onboarding": {
+    "signup": {
+      "value": "on_request",
+      "source": "overview",
+      "note": {
+        "en": "Merchants sign up in an Orange store in their country and must already be registered Orange Money merchants. Integrators need Orange Money merchant status too.",
+        "fr": "Le marchand s’inscrit en boutique Orange dans son pays et doit déjà être marchand Orange Money enregistré. Les intégrateurs doivent aussi avoir ce statut."
+      }
+    }
+  }
+}

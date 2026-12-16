@@ -1,0 +1,28 @@
+[
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "note": {
+      "en": "Per successful transaction, for cards issued by an Egyptian bank; the rate is applied from the card's issuing country. The page names no card network for this rate. It says there are no setup or monthly fees and that custom rates are available above 1 million EGP of monthly volume. It does not say whether tax is included.",
+      "fr": "Par transaction réussie, pour les cartes émises par une banque égyptienne ; le taux est appliqué selon le pays émetteur de la carte. La page ne nomme aucun réseau de cartes pour ce taux. Elle dit qu'il n'y a ni frais d'ouverture ni frais mensuels et que des tarifs sur mesure sont proposés au-delà de 1 million d'EGP de volume mensuel. Elle ne dit pas si les taxes sont incluses."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.75,
+    "fixed": {"amount": 2.5, "currency": "EGP"},
+    "note": {
+      "en": "Per successful transaction, for cards issued outside Egypt. The page names no card network for this rate. It does not say whether tax is included. Fawry, valU and Apple Pay have no rate on the pricing page.",
+      "fr": "Par transaction réussie, pour les cartes émises hors d'Égypte. La page ne nomme aucun réseau de cartes pour ce taux. Elle ne dit pas si les taxes sont incluses. Fawry, valU et Apple Pay n'ont pas de tarif sur la page des tarifs."
+    },
+    "source": "site-pricing"
+  }
+]

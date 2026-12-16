@@ -2,9 +2,7 @@
   "slug": "intouch",
   "name": "InTouch",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://www.intouchgroup.net",
   "summary": "African fintech group offering online payment, collection and disbursement services that connect merchants to mobile money and card payment methods.",
   "sources": {

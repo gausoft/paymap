@@ -1,0 +1,98 @@
+[
+  {
+    "country": "GM",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page des tarifs liste le même taux et le même minimum pour Wave, Afrimoney, QMoney, APS et Yonna. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables, et que d'autres frais peuvent s'appliquer par accord séparé."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page des tarifs liste le même taux et le même minimum pour Wave, Afrimoney, QMoney, APS et Yonna. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables, et que d'autres frais peuvent s'appliquer par accord séparé."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "qmoney"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page des tarifs liste le même taux et le même minimum pour Wave, Afrimoney, QMoney, APS et Yonna. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables, et que d'autres frais peuvent s'appliquer par accord séparé."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "aps"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page des tarifs liste le même taux et le même minimum pour Wave, Afrimoney, QMoney, APS et Yonna. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables, et que d'autres frais peuvent s'appliquer par accord séparé."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "yonna"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 1, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The pricing page lists the same rate and minimum for Wave, Afrimoney, QMoney, APS and Yonna. The terms say fees are exclusive of any VAT or other taxes that apply to them, and that different fees may apply under a separate agreement.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page des tarifs liste le même taux et le même minimum pour Wave, Afrimoney, QMoney, APS et Yonna. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables, et que d'autres frais peuvent s'appliquer par accord séparé."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.25,
+    "minimum": {"amount": 10, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 7.5,
+    "minimum": {"amount": 7, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The page gives one rate for Visa and Mastercard and does not distinguish local from international cards. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page donne un seul taux pour Visa et Mastercard et ne distingue pas les cartes locales des cartes internationales. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 7.5,
+    "minimum": {"amount": 7, "currency": "GMD"},
+    "note": {
+      "en": "Per successful payment; nothing is charged on failed payments. The page gives one rate for Visa and Mastercard and does not distinguish local from international cards. The terms say fees are exclusive of any VAT or other taxes that apply to them.",
+      "fr": "Par paiement réussi ; rien n'est facturé sur les paiements échoués. La page donne un seul taux pour Visa et Mastercard et ne distingue pas les cartes locales des cartes internationales. Les conditions disent que les frais s'entendent hors TVA et autres taxes applicables."
+    },
+    "source": "site-pricing"
+  }
+]

@@ -7,14 +7,9 @@
     "source": "stripe-announcement",
     "note": "Acquired by Stripe in July 2024."
   },
-  "families": [
-    "merchant_of_record"
-  ],
+  "families": ["merchant_of_record"],
   "website": "https://www.lemonsqueezy.com",
-  "parent": {
-    "value": "stripe",
-    "source": "stripe-announcement"
-  },
+  "parent": {"value": "stripe", "source": "stripe-announcement"},
   "summary": "Merchant of record for software and digital products, handling payments, tax and subscriptions.",
   "sources": {
     "stripe-announcement": {

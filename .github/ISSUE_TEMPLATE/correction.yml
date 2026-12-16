@@ -44,6 +44,7 @@ body:
     id: source
     attributes:
       label: Link to the official source
+      description: A page a person can read, not a machine file (.md, .txt, .json, llms, api. hosts).
       placeholder: https://
     validations:
       required: true

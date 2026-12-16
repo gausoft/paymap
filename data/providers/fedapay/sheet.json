@@ -1,0 +1,13 @@
+{
+  "slug": "fedapay",
+  "name": "FedaPay",
+  "status": "verified",
+  "verified_at": "2026-11-28",
+  "families": ["aggregator"],
+  "website": "https://www.fedapay.com",
+  "headquarters": {"value": "BJ", "source": "headquarters"},
+  "summary": {
+    "en": "Payment aggregator based in Benin. Collects mobile money in Benin, Togo, Cote d'Ivoire, Senegal and Niger, plus Visa and Mastercard cards, and offers payouts to mobile money in Benin, Togo and Cote d'Ivoire.",
+    "fr": "Agrégateur de paiement basé au Bénin. Encaisse le mobile money au Bénin, au Togo, en Côte d’Ivoire, au Sénégal et au Niger, ainsi que les cartes Visa et Mastercard, et propose des envois vers le mobile money au Bénin, au Togo et en Côte d’Ivoire."
+  }
+}

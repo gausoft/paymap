@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner.png" width="900" alt="Paymap: ways to get paid online in Africa, mapped and sourced. 95 providers, 0 paid rankings.">
+  <img src=".github/assets/banner.png" width="900" alt="Paymap: ways to get paid online in Africa, mapped and sourced. 99 providers tracked, 19 verified, 0 paid rankings.">
 </p>
 
 ## Why Paymap?
@@ -63,7 +63,7 @@ Paymap does three things, and only these:
 
 | Content | Details |
 |---|---|
-| **Provider records** | One file per provider in [`data/providers`](data/providers). Only verified records go live |
+| **Provider records** | One file, or one folder of themed files, per provider in [`data/providers`](data/providers). Only verified records go live |
 | **Official registers** | BCEAO / UMOA lists of licensed payment and e-money institutions, taken from the official PDFs |
 | **Reference lists** | Countries, currencies, regulators and payment brands |
 | **Strict checks** | A fact without a source, with its address and date, is rejected |
@@ -124,7 +124,7 @@ Requires Node.js 22 or later.
 git clone https://github.com/gausoft/paymap.git
 cd paymap
 npm install
-npm run verify   # type check, data validation, tests, build
+npm run verify   # type check, data validation, layout check, tests, build
 npm run dev      # local site on http://localhost:4321
 ```
 
@@ -145,6 +145,8 @@ they lead to, which links back to the issue.
 
 - **Data** (`data/`): [CC BY-SA 4.0](data/LICENSE). Reuse it freely, credit
   Paymap, share your improvements under the same licence.
+- **Downloads**: verified records as [JSON](https://paymap.africa/data/providers.json),
+  coverage as [CSV](https://paymap.africa/data/coverage.csv).
 - **Code**: [MIT](LICENSE).
 
 Provider names and logos belong to their owners. Logo files (`public/logos/`)

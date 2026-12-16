@@ -1,0 +1,38 @@
+[
+  {
+    "country": "GN",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": {
+      "en": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated.",
+      "fr": "Commission fixe prélevée sur chaque vente : 15 % jusqu’à 5 000 USD de ventes et 10 % au-delà, tarifs sur mesure dès 15 000 USD. Le même taux est publié pour tous les pays et tous les moyens. Traitement de la TVA non précisé."
+    }
+  },
+  {
+    "country": "GN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": {
+      "en": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated.",
+      "fr": "Commission fixe prélevée sur chaque vente : 15 % jusqu’à 5 000 USD de ventes et 10 % au-delà, tarifs sur mesure dès 15 000 USD. Le même taux est publié pour tous les pays et tous les moyens. Traitement de la TVA non précisé."
+    }
+  },
+  {
+    "country": "GN",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 15,
+    "payer": "merchant",
+    "source": "pricing",
+    "note": {
+      "en": "Flat commission taken from each sale, 15% up to 5,000 USD of sales and 10% above, custom rates from 15,000 USD. The same rate is published for every country and method. Tax treatment not stated.",
+      "fr": "Commission fixe prélevée sur chaque vente : 15 % jusqu’à 5 000 USD de ventes et 10 % au-delà, tarifs sur mesure dès 15 000 USD. Le même taux est publié pour tous les pays et tous les moyens. Traitement de la TVA non précisé."
+    }
+  }
+]

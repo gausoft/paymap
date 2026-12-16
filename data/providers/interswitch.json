@@ -2,15 +2,9 @@
   "slug": "interswitch",
   "name": "Interswitch",
   "status": "draft",
-  "families": [
-    "switch",
-    "aggregator"
-  ],
+  "families": ["switch", "aggregator"],
   "website": "https://interswitchgroup.com",
-  "headquarters": {
-    "value": "NG",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "NG", "source": "headquarters"},
   "summary": "Nigeria-based digital payments company operating switching and processing infrastructure, a card scheme and merchant payment gateways.",
   "sources": {
     "headquarters": {

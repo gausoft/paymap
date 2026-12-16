@@ -26,6 +26,8 @@ export type Currency = z.infer<typeof currencySchema>;
 export const brandSchema = z.strictObject({
   id: slugSchema,
   name: z.string().min(1),
+  /** How the name reads where room is short. */
+  short_name: z.string().min(1).max(16).optional(),
   kind: z.enum(['mobile_money', 'wallet', 'card_scheme']),
   /** Group operating the brand, informational only. */
   group: z.string().min(1).optional(),

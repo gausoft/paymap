@@ -2,14 +2,9 @@
   "slug": "paytech",
   "name": "PayTech",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://paytech.sn",
-  "headquarters": {
-    "value": "SN",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "SN", "source": "headquarters"},
   "summary": "Senegal-based online payment platform for sellers, accepting cards and local payment methods, with or without a website.",
   "sources": {
     "headquarters": {

@@ -1,0 +1,91 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "wallet"}
+    ],
+    "currencies": ["NGN"],
+    "source": "channels"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "at-money"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"}
+    ],
+    "currencies": ["GHS"],
+    "source": "channels"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "source": "mobile-money"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "bank_transfer"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["ZAR"],
+    "source": "channels"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "apple_pay"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Card networks are named on a help article (https://support.paystack.com/fr/articles/3384578, observed 2026-12-08) for businesses based in Cote d'Ivoire, not country by country; only Visa and Mastercard are listed here.",
+      "fr": "Les réseaux de cartes sont nommés dans un article d’aide (https://support.paystack.com/fr/articles/3384578, relevé le 08/12/2026) pour les entreprises basées en Côte d’Ivoire, pas pays par pays ; seuls Visa et Mastercard sont retenus ici."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "meeza"}
+    ],
+    "currencies": ["EGP"],
+    "source": "fees"
+  }
+]

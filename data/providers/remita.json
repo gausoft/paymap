@@ -2,9 +2,7 @@
   "slug": "remita",
   "name": "Remita",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://www.remita.net",
   "summary": "Electronic payment platform for businesses and individuals to make and receive payments and pay bills across multiple banks.",
   "sources": {}

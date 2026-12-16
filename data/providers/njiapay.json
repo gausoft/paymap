@@ -2,9 +2,7 @@
   "slug": "njiapay",
   "name": "NjiaPay",
   "status": "draft",
-  "families": [
-    "orchestrator"
-  ],
+  "families": ["orchestrator"],
   "website": "https://njiapay.com",
   "summary": "Payment orchestration platform connecting merchants to multiple payment providers.",
   "sources": {}

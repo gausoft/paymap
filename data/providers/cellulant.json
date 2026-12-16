@@ -2,9 +2,7 @@
   "slug": "cellulant",
   "name": "Cellulant",
   "status": "draft",
-  "families": [
-    "aggregator"
-  ],
+  "families": ["aggregator"],
   "website": "https://www.cellulant.io",
   "summary": "Pan-African payments company operating the Tingg payment platform for collections and payouts across African markets.",
   "sources": {}

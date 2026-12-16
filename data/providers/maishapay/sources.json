@@ -1,0 +1,56 @@
+{
+  "site-home": {
+    "url": "https://www.maishapay.net/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page: pricing cards for DR Congo and Congo-Brazzaville (the page also shows other countries)."
+  },
+  "site-pricing": {
+    "url": "https://www.maishapay.net/tarif",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page: rates for DR Congo and Congo-Brazzaville, settlement answer. The other countries are shown as custom."
+  },
+  "site-cd": {
+    "url": "https://www.maishapay.net/cd/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "DR Congo page: networks, currencies, products and rates."
+  },
+  "site-cg": {
+    "url": "https://www.maishapay.net/cg/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Congo-Brazzaville page: networks, currency, products and rates. Its settlement wording (\"Guaranteed Settlement\", \"fast bank settlement\") gives no figure."
+  },
+  "site-faq": {
+    "url": "https://www.maishapay.net/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "FAQ of 50 questions: account opening, documents, sandbox, balance and withdrawals, payouts, webhooks, refunds."
+  },
+  "site-terms": {
+    "url": "https://www.maishapay.net/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service, last updated 2025-01-20: settlement cycle (clause 12), prohibited uses."
+  },
+  "docs": {
+    "url": "https://docs.maishapay.net/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "API documentation v2.1: collection, payouts, bulk payments, plugins, webhooks."
+  },
+  "wordpress-plugin": {
+    "url": "https://wordpress.org/plugins/maishapay-gateway/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "WordPress.org listing of the MaishaPay Gateway plugin that the documentation points to."
+  },
+  "bcc-ancillary-register": {
+    "url": "https://www.bcc.cd/intermediaires-financiers/prestataires-services-connexes/maisha-sarl-rd-congo",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Register of approved ancillary service providers of the Central Bank of the Congo, Directorate of Approvals, as of 2026-07-15 (the date comes from the register list page, not from the individual entry page): entry MAISHA SARL RD CONGO, product MAISHAPAY."
+  }
+}

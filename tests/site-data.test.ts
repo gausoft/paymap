@@ -12,7 +12,7 @@ const VERIFIED = {
   status: 'verified',
   verified_at: '2026-10-20',
   sources: { evidence: SOURCE },
-  coverage: [{ country: 'TG', methods: [{ kind: 'mobile_money' }], currencies: ['XOF'], source: 'evidence' }],
+  coverage: [{ country: 'TG', methods: [{ kind: 'mobile_money', brand: 'orange-money' }], currencies: ['XOF'], source: 'evidence' }],
 };
 
 function datasetOf(records: Array<Record<string, unknown>>): Dataset {
@@ -38,7 +38,7 @@ describe('selectSite', () => {
   });
 
   it('counts countries covered by published providers only', () => {
-    const draftInCameroon = { coverage: [{ country: 'CM', methods: [{ kind: 'card' }], currencies: ['XAF'], source: 'evidence' }] };
+    const draftInCameroon = { coverage: [{ country: 'CM', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XAF'], source: 'evidence' }] };
     const site = selectSite(
       datasetOf([
         provider({ slug: 'alpha-pay', ...VERIFIED }),

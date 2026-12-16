@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "payment_service_provider",
+      "holder": "Azampay Tanzania Limited",
+      "source": "bot-nps-report-2025",
+      "note": "Listed among the non-bank payment system providers. The report gives no licence number, category or date."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.9,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.9,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 5.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "note": {
+      "en": "The page names the bank as a payout destination but no scheme or bank brand.",
+      "fr": "La page nomme la banque comme destination de reversement, mais aucun schéma ni aucune marque de banque."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 100, "currency": "KES"},
+    "source": "site-pricing"
+  }
+]

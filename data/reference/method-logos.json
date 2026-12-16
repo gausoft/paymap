@@ -1,3 +1,4 @@
 [
-  {"kind": "apple_pay", "variant": "wordmark", "file": "logos/methods/apple-pay-wordmark.svg", "url": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip", "observed_at": "2026-11-19"}
+  {"kind": "apple_pay", "variant": "wordmark", "file": "logos/methods/apple-pay-wordmark.svg", "url": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip", "observed_at": "2026-11-19"},
+  {"kind": "google_pay", "variant": "wordmark", "file": "logos/methods/google-pay-wordmark.svg", "url": "https://developers.google.com/static/pay/api/download-assets/Google-Pay-Acceptance.zip", "observed_at": "2026-12-09"}
 ]

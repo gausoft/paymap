@@ -1,0 +1,83 @@
+[
+  {
+    "country": "CI",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "home-ci"
+  },
+  {
+    "country": "CM",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "home-cm"
+  },
+  {
+    "country": "CD",
+    "merchant_onboarding": true,
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "source": "home-rdc"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": {
+      "en": "Card payments are collection only.",
+      "fr": "La carte sert à l’encaissement uniquement."
+    },
+    "source": "pricing-rdc"
+  }
+]

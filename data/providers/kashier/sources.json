@@ -1,0 +1,79 @@
+{
+  "site-pricing": {
+    "url": "https://www.kashier.io/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Standard online card rate, fees by method (only online cards have a price), settlement, VAT, Cairo address in the footer."
+  },
+  "site-cards": {
+    "url": "https://www.kashier.io/payment-methods/cards",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Card networks, refunds, settlement options and the sales quote for Meeza and American Express."
+  },
+  "site-wallets": {
+    "url": "https://www.kashier.io/payment-methods/wallets",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Vodafone Cash named, other mobile wallets not named."
+  },
+  "site-apple-pay": {
+    "url": "https://www.kashier.io/payment-methods/apple-pay",
+    "kind": "official_page",
+    "observed_at": "2026-12-09"
+  },
+  "site-installments": {
+    "url": "https://www.kashier.io/payment-methods/installments",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Installment and buy now, pay later partners named in the text."
+  },
+  "site-payouts": {
+    "url": "https://www.kashier.io/payouts",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payouts to banks, wallets and cards, in bulk; the page and FAQ say the money comes from the merchant's own bank account, while the documentation says payouts are sent from the Kashier balance."
+  },
+  "site-faq": {
+    "url": "https://www.kashier.io/faqs",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Methods (InstaPay named), documents, sign-up and go-live delay."
+  },
+  "site-trust": {
+    "url": "https://www.kashier.io/trust-center",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Says the company is licensed and regulated by the Central Bank of Egypt and offers to give the licence reference on request; none is shown. Also says Kashier operates in Egypt."
+  },
+  "docs": {
+    "url": "https://developers.kashier.io/docs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Documentation home page: the public developer documentation and the free test environment, with a test account."
+  },
+  "docs-webhooks": {
+    "url": "https://developers.kashier.io/docs/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Webhooks guide: every webhook request is signed with SHA256 HMAC."
+  },
+  "docs-mobile-sdks": {
+    "url": "https://developers.kashier.io/docs/accept-payments/mobile-sdks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Mobile SDKs page: Flutter, Android and iOS payment libraries."
+  },
+  "docs-recurring": {
+    "url": "https://developers.kashier.io/docs/accept-payments/recurring",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Recurring payments guide: a card token is saved once, then charged each billing cycle."
+  },
+  "docs-plugins": {
+    "url": "https://developers.kashier.io/docs/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "E-commerce plugins page: WooCommerce, Shopify, Magento, PrestaShop, OpenCart, CS-Cart, Odoo, VikBooking, WHMCS and Wix."
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": {
+      "en": "Online cards, per successful payment. Failed and refunded payments are not charged. The pricing table lists international cards on a separate line quoted by sales; the page does not say whether this rate covers them. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+      "fr": "Cartes en ligne, par paiement réussi. Les paiements échoués et remboursés ne sont pas facturés. Le tableau des tarifs liste les cartes internationales sur une ligne à part, sur devis ; la page ne dit pas si ce taux les couvre. La page des tarifs dit qu'aucune TVA n'est ajoutée ; un avis tiers du 23/11/2026 évoque une TVA de 14 % ajoutée sur les frais (source tierce, non vérifiée)."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": {
+      "en": "Online cards, per successful payment. Failed and refunded payments are not charged. The pricing table lists international cards on a separate line quoted by sales; the page does not say whether this rate covers them. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+      "fr": "Cartes en ligne, par paiement réussi. Les paiements échoués et remboursés ne sont pas facturés. Le tableau des tarifs liste les cartes internationales sur une ligne à part, sur devis ; la page ne dit pas si ce taux les couvre. La page des tarifs dit qu'aucune TVA n'est ajoutée ; un avis tiers du 23/11/2026 évoque une TVA de 14 % ajoutée sur les frais (source tierce, non vérifiée)."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "EG",
+    "method": {"kind": "card", "brand": "meeza"},
+    "direction": "collection",
+    "percent": 2.75,
+    "fixed": {"amount": 3, "currency": "EGP"},
+    "vat_included": false,
+    "note": {
+      "en": "The pricing page lists Meeza at this online card rate. The cards page says the Meeza and American Express rates are quoted by the sales team. The pricing page says no VAT is added; a third-party review dated 2026-11-23 reports 14% VAT added on the fee (third-party source, not verified).",
+      "fr": "La page des tarifs liste Meeza à ce taux de carte en ligne. La page des cartes dit que les tarifs Meeza et American Express sont donnés par l'équipe commerciale, sur devis. La page des tarifs dit qu'aucune TVA n'est ajoutée ; un avis tiers du 23/11/2026 évoque une TVA de 14 % ajoutée sur les frais (source tierce, non vérifiée)."
+    },
+    "source": "site-pricing"
+  }
+]

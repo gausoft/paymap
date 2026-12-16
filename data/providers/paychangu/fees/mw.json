@@ -1,0 +1,139 @@
+[
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The pricing page shows 3% per transaction for mobile money beside the Airtel and Mpamba logos. The article says no setup or monthly fee, and that fees are deducted from the amount credited.",
+      "fr": "La page des tarifs affiche 3 % par transaction pour le mobile money à côté des logos Airtel et Mpamba. L'article dit qu'il n'y a ni frais d'installation ni frais mensuels, et que les frais sont déduits du montant crédité."
+    },
+    "source": "help-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The pricing page shows 3% per transaction for mobile money beside the Airtel and Mpamba logos. The article says no setup or monthly fee, and that fees are deducted from the amount credited.",
+      "fr": "La page des tarifs affiche 3 % par transaction pour le mobile money à côté des logos Airtel et Mpamba. L'article dit qu'il n'y a ni frais d'installation ni frais mensuels, et que les frais sont déduits du montant crédité."
+    },
+    "source": "help-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The pricing page gives 3% for local and international transactions beside the Visa and Mastercard logos. The article names no card network; Visa and Mastercard come from the supported payment methods article.",
+      "fr": "La page des tarifs donne 3 % pour les transactions locales et internationales à côté des logos Visa et Mastercard. L'article ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de l'article sur les moyens de paiement pris en charge."
+    },
+    "source": "help-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The pricing page gives 3% for local and international transactions beside the Visa and Mastercard logos. The article names no card network; Visa and Mastercard come from the supported payment methods article.",
+      "fr": "La page des tarifs donne 3 % pour les transactions locales et internationales à côté des logos Visa et Mastercard. L'article ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de l'article sur les moyens de paiement pris en charge."
+    },
+    "source": "help-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "The page says 2% per transaction for bank transfer. The help center article gives the same rate.",
+      "fr": "La page indique 2 % par transaction pour le virement bancaire. L'article du centre d'aide donne le même taux."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1.8,
+    "note": {
+      "en": "API payout, deducted from the main balance. The payouts page gives 1.8% per transfer to mobile money without naming operators, which matches this rate; it is also entered for TNM Mpamba, against 1.5% here for TNM Mpamba.",
+      "fr": "Versement par API, déduit du solde principal. La page des versements donne 1,8 % par transfert vers le mobile money sans nommer d'opérateur, ce qui correspond à ce taux ; il est aussi saisi pour TNM Mpamba, contre 1,5 % ici pour TNM Mpamba."
+    },
+    "source": "help-payout-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "API payout, deducted from the main balance. The payouts page gives 1.8% per transfer to mobile money without naming operators, against 1.5% here for TNM Mpamba; that rate is entered for both Airtel Money and TNM Mpamba.",
+      "fr": "Versement par API, déduit du solde principal. La page des versements donne 1,8 % par transfert vers le mobile money sans nommer d'opérateur, contre 1,5 % ici pour TNM Mpamba ; ce taux est saisi pour Airtel Money et TNM Mpamba."
+    },
+    "source": "help-payout-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1.8,
+    "vat_included": false,
+    "note": {
+      "en": "The page gives one rate for transfers to mobile money and names no operator; it is entered for both Airtel Money and TNM Mpamba, a match the page does not state. The help center article gives 1.5% for TNM Mpamba. The page says pricing excludes VAT and other local taxes.",
+      "fr": "La page donne un seul taux pour les transferts vers le mobile money et ne nomme aucun opérateur ; il est saisi pour Airtel Money et TNM Mpamba, un rapprochement que la page n'énonce pas. L'article du centre d'aide donne 1,5 % pour TNM Mpamba. La page dit que les tarifs excluent la TVA et les autres taxes locales."
+    },
+    "source": "site-payouts"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm-mpamba"},
+    "direction": "payout",
+    "percent": 1.8,
+    "vat_included": false,
+    "note": {
+      "en": "The page gives one rate for transfers to mobile money and names no operator; it is entered for both Airtel Money and TNM Mpamba, a match the page does not state. The help center article gives 1.5% for TNM Mpamba. The page says pricing excludes VAT and other local taxes.",
+      "fr": "La page donne un seul taux pour les transferts vers le mobile money et ne nomme aucun opérateur ; il est saisi pour Airtel Money et TNM Mpamba, un rapprochement que la page n'énonce pas. L'article du centre d'aide donne 1,5 % pour TNM Mpamba. La page dit que les tarifs excluent la TVA et les autres taxes locales."
+    },
+    "source": "site-payouts"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "percent": 1.5,
+    "fixed": {"amount": 700, "currency": "MWK"},
+    "vat_included": false,
+    "note": {
+      "en": "Per transfer to a bank account. The help center article gives 1.7% plus MWK 700 for the same transfer. The page says pricing excludes VAT and other local taxes.",
+      "fr": "Par transfert vers un compte bancaire. L'article du centre d'aide donne 1,7 % plus 700 MWK pour le même transfert. La page dit que les tarifs excluent la TVA et les autres taxes locales."
+    },
+    "source": "site-payouts"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "percent": 1.7,
+    "fixed": {"amount": 700, "currency": "MWK"},
+    "note": {
+      "en": "Per successful transfer to a bank account in Malawi through the API. The payouts page gives 1.5% plus MWK 700 for the same transfer.",
+      "fr": "Par transfert réussi vers un compte bancaire au Malawi par l'API. La page des versements donne 1,5 % plus 700 MWK pour le même transfert."
+    },
+    "source": "help-payout-fees"
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 700, "currency": "MWK"},
+    "note": {
+      "en": "Flat fee for a dashboard withdrawal to a bank account after collection, also charged when automatic withdrawal after settlement is set up. The article also lists MK700 for mobile money \"via bank\", not entered as it names no operator.",
+      "fr": "Frais fixes pour un retrait depuis le tableau de bord vers un compte bancaire après encaissement, aussi facturés quand le retrait automatique après règlement est activé. L'article liste aussi 700 MK pour le mobile money « via la banque », non saisi faute d'opérateur nommé."
+    },
+    "source": "help-payout-fees"
+  }
+]

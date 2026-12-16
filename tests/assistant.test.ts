@@ -63,6 +63,15 @@ describe('reading a message', () => {
     expect(readMessage(text, reference).amount).toBeNull();
   });
 
+  it.each([
+    ['Vodafone Cash', 'vodafone-cash'],
+    ['Vodafone Cash au Ghana', 'telecel-cash'],
+    ['Free Money', 'mixx-by-yas'],
+    ['pay with Orange Money', 'orange-money'],
+  ])('reads one brand in "%s"', (text, brand) => {
+    expect(readMessage(text, reference).methods.map((method) => method.brand)).toEqual([brand]);
+  });
+
   it('keeps the brand when a message also names its kind', () => {
     expect(readMessage('mobile money et Orange Money à Abidjan', reference).methods).toEqual([{ kind: 'mobile_money', brand: 'orange-money' }]);
   });
@@ -94,7 +103,7 @@ describe('finding services', () => {
   const listed = [...findings.all, ...findings.toConfirm, ...findings.partial];
 
   it('answers the case shown in the design', () => {
-    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['afribapay'], ['jeko', 'paydunya']]);
+    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['digitalpaye', 'genuka-pay', 'afribapay'], ['feexpay', 'jeko', 'joonapay', 'monniz', 'chariow', 'paydunya']]);
   });
 
   it('lists only services taking every method in the country', () => {
@@ -115,14 +124,14 @@ describe('finding services', () => {
 
   it('counts country and methods as met', () => {
     expect(findings.all.map((row) => `${row.met}/${row.total}`)).toEqual(['4/4']);
-    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '2/4']);
+    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '3/4', '3/4', '3/4', '3/4', '2/4']);
   });
 
   it('prices each method from the published fees only', () => {
     const jeko = findings.partial.find((row) => row.service.slug === 'jeko');
 
     expect(jeko?.quotes.map(({ quote }) => quote?.fee)).toEqual([150, 150, 150]);
-    expect(findings.toConfirm[0]?.quotes.every(({ quote }) => quote === null)).toBe(true);
+    expect(findings.toConfirm.find((row) => row.service.slug === 'afribapay')?.quotes.every(({ quote }) => quote === null)).toBe(true);
   });
 
   it('keeps those taking the most methods when none takes them all', () => {

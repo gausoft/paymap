@@ -1,0 +1,318 @@
+[
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Orange is collection only: the disbursement column shows N/A.",
+      "fr": "Orange est en encaissement seulement : la colonne versement indique N/A."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": {
+      "en": "The documentation lists two entries for this country, one in Congolese francs and one in US dollars.",
+      "fr": "La documentation liste deux entrées pour ce pays, l’une en francs congolais et l’autre en dollars américains."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "markets"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "markets"
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "telebirr"}
+    ],
+    "currencies": ["ETB"],
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Ethiopia. The documentation also lists CBE Birr, which the site does not.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour l’Éthiopie. La documentation liste aussi CBE Birr, que le site ne cite pas."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Moov is priced and documented but absent from the markets table.",
+      "fr": "Moov est chiffré et documenté mais absent du tableau des marchés."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": {
+      "en": "A locally registered entity is required to go live in Ghana.",
+      "fr": "Une entité enregistrée localement est nécessaire pour passer en production au Ghana."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "source": "markets"
+  },
+  {
+    "country": "LR",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["LRD"],
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes. La devise n’est pas indiquée par PawaPay : affichée comme la monnaie nationale."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["LSL"],
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise, with a contact sales mention.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Les tarifs sont indiqués comme Enterprise, avec une mention de contact des ventes."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "ML",
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Malawi.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour le Malawi."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "movitel"}
+    ],
+    "currencies": ["MZN"],
+    "note": {
+      "en": "Cross-border settlements are currently unavailable for Mozambique.",
+      "fr": "Les règlements transfrontaliers sont actuellement indisponibles pour le Mozambique."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. Rates are listed as Enterprise.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Les tarifs sont indiqués comme Enterprise."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "source": "markets"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "source": "markets"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "markets"
+  },
+  {
+    "country": "SS",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["SSP"],
+    "note": {
+      "en": "Orchestration model: the merchant holds its own accounts with local payment providers. No rate is published: contact sales. The currency is not stated by PawaPay: shown as the national currency.",
+      "fr": "Modèle d’orchestration : le marchand détient ses propres comptes auprès des prestataires locaux. Aucun tarif publié : contacter les ventes. La devise n’est pas indiquée par PawaPay : affichée comme la monnaie nationale."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "source": "markets"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "source": "markets"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "The collection rate of MTN is marked tiered, with no values shown.",
+      "fr": "Le tarif d’encaissement de MTN est indiqué par tranches, sans valeurs affichées."
+    },
+    "source": "markets"
+  },
+  {
+    "country": "ZW",
+    "methods": [
+      {"kind": "mobile_money", "brand": "ecocash"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Listed in the markets table, with no rate and no orchestration status published.",
+      "fr": "Listé dans le tableau des marchés, sans tarif ni statut d’orchestration publiés."
+    },
+    "source": "markets"
+  }
+]

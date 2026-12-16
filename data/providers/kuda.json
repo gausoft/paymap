@@ -2,14 +2,9 @@
   "slug": "kuda",
   "name": "Kuda",
   "status": "draft",
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://www.kuda.com",
-  "headquarters": {
-    "value": "NG",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "NG", "source": "headquarters"},
   "summary": "Nigeria-based digital bank app offering accounts, transfers and payments.",
   "sources": {
     "headquarters": {

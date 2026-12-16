@@ -2,14 +2,9 @@
   "slug": "gimac",
   "name": "GIMAC",
   "status": "draft",
-  "families": [
-    "switch"
-  ],
+  "families": ["switch"],
   "website": "https://gimac-afr.com",
-  "headquarters": {
-    "value": "CM",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "CM", "source": "headquarters"},
   "summary": "Groupement Interbancaire Monetique de l'Afrique Centrale, an interbank payment network connecting banks and operators.",
   "sources": {
     "headquarters": {

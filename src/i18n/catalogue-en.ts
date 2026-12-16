@@ -54,6 +54,7 @@ export const CATALOGUE_EN: CatalogueStrings = {
     google_pay: 'Google Pay',
   },
   more: 'Show more',
+  counter: { one: 'verified provider', other: 'verified providers', of: 'of' },
   found: { one: '1 provider', other: '{count} providers' },
   countries: (count) => (count === 1 ? '1 country' : `${count} countries`),
   licensed: (regulator) => `${regulator} licensed`,

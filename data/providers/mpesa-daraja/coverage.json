@@ -1,0 +1,17 @@
+[
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "qr"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Only customers in Kenya. M-Pesa in other Vodacom countries runs as separate services, each with its own collection account and API.",
+      "fr": "Clients au Kenya uniquement. M-Pesa dans les autres pays Vodacom fonctionne en services séparés, chacun avec son propre compte d’encaissement et sa propre API."
+    },
+    "source": "faq"
+  }
+]

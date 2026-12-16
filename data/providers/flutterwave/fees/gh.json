@@ -1,0 +1,53 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.6,
+    "vat_included": false,
+    "source": "pricing-gh"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "source": "pricing-gh"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "note": {"en": "Wallets and mobile money.", "fr": "Portefeuilles et mobile money."},
+    "source": "pricing-gh"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-gh"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "GHS"},
+    "vat_included": false,
+    "source": "pricing-gh"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": false,
+    "source": "pricing-gh"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "payment_service_provider",
+      "holder": "Peach Payment Services (Pty) Ltd",
+      "source": "sarb-tppp-list",
+      "note": "Listed as a third party payment provider on five lines, one per sponsor bank, with the registration number 2012/076633/07. Services ticked: Absa, credit, debit and EFT credit; Capitec, EFT credit; GoTyme, EFT credit, RTC and rapid payments; Investec, EFT credit and rapid payments; Nedbank, credit, debit, Diners, American Express and EFT credit."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "paymob",
+  "name": "Paymob",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://paymob.com",
+  "headquarters": {"value": "EG", "source": "about-paymob"},
+  "summary": {
+    "en": "Payment provider for businesses in Egypt, with cards, mobile wallets, cash networks and instalment brands. Its pages also list countries outside Africa. No fees are published.",
+    "fr": "Prestataire de paiement pour les entreprises en Égypte, avec cartes, portefeuilles mobiles, réseaux d'espèces et enseignes de paiement en plusieurs fois. Ses pages listent aussi des pays hors d'Afrique. Aucun tarif n'est publié."
+  }
+}

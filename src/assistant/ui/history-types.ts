@@ -1,3 +1,4 @@
+import type { ModelReading } from '../model-types';
 import type { QuestionId } from '../types';
 
 /**
@@ -5,7 +6,8 @@ import type { QuestionId } from '../types';
  * through the engine rebuilds the assistant's side with the sheets of the day.
  */
 export type Turn =
-  | { readonly kind: 'message'; readonly text: string; readonly at: number }
+  // `model` is what the model read then, so that a replay never asks it again.
+  | { readonly kind: 'message'; readonly text: string; readonly at: number; readonly model?: ModelReading }
   | { readonly kind: 'choice'; readonly question: QuestionId; readonly values: readonly string[]; readonly at: number }
   | { readonly kind: 'skip'; readonly question: QuestionId; readonly at: number };
 

@@ -1,0 +1,36 @@
+[
+  {
+    "country": "TZ",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "starting_rate": true,
+    "note": {
+      "en": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+      "fr": "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte."
+    },
+    "source": "home"
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": {
+      "en": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+      "fr": "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte."
+    }
+  },
+  {
+    "country": "TZ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 5,
+    "source": "home",
+    "note": {
+      "en": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+      "fr": "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte."
+    }
+  }
+]

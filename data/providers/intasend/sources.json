@@ -1,0 +1,57 @@
+{
+  "site-pricing": {
+    "url": "https://intasend.com/pricing/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing page: 3% for M-Pesa collections and a flat 100 KES per M-Pesa payout; high volume, international and non-resident pricing is on request. It says card payments are not supported and that all banking services are provided by licensed banking partners, none named; no licence or regulator is cited. No rate is given for any other brand or country. The text was read through an automatic extraction, not the raw page."
+  },
+  "site-coverage": {
+    "url": "https://intasend.com/coverage/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Coverage page: countries, currencies and the brands for collection and payout, per country. No numeric limit is published. The text was read through an automatic extraction, not the raw page."
+  },
+  "site-terms": {
+    "url": "https://intasend.com/terms/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Terms: IntaSend Solutions Limited, a Kenyan company with its seat in Nairobi, under Kenyan law. Verification documents (clause 2.2), fees excluding VAT and changeable at any time (clauses 9.1 and 9.2), settlement to an account at a financial institution managed in Kenya (clause 7.1). No regulator or licence is named."
+  },
+  "site-mpesa-api": {
+    "url": "https://intasend.com/mpesa-api/",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "M-Pesa API page: M-Pesa Express (STK Push), PayBill and Till payments, payouts to M-Pesa wallets and banks, batches of up to 5,000 transactions per request. No price on the page; no Safaricom partnership or licence is claimed."
+  },
+  "docs-getting-started": {
+    "url": "https://developers.intasend.com/getting-started/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Developer overview: one REST API, publishable and secret keys with test and live prefixes, SDKs, plugins, webhooks, chargebacks, subscriptions, wallets and FX. Its general description also mentions cards, bank and crypto."
+  },
+  "docs-countries": {
+    "url": "https://developers.intasend.com/countries/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "confidence": "medium",
+    "note": "Countries page, dated 2026-11-18 in its text: for Kenya it lists cards, Apple Pay and Google Pay, which the commercial pages deny for cards; Uganda, Tanzania and Rwanda with operator names that differ from the site; no line for DR Congo. Read through an automatic extraction."
+  },
+  "docs-sdks": {
+    "url": "https://developers.intasend.com/guides/sdks/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "SDK page: Python, PHP, Node.js, Flutter and a browser checkout package."
+  },
+  "docs-testing": {
+    "url": "https://developers.intasend.com/guides/testing/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Testing guide: a sandbox described as a full copy of IntaSend that moves no real money, with test cards, M-Pesa and PesaLink test payouts and a cross-border payout provider. Nothing was called."
+  },
+  "cbk-psp-directory-2026-08": {
+    "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10, the latest version found on 2026-12-08: 44 entries, none for IntaSend. Text of the version read on 2026-12-01 and searched again on 2026-12-08; the file itself could not be downloaded again on 2026-12-08."
+  }
+}

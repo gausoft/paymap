@@ -40,6 +40,7 @@ export function readingReference(entities: readonly SearchEntity[], reference: S
     entities,
     // A card scheme brand (Visa) is a brand of the `card` method.
     brandKinds: Object.fromEntries(reference.brands.map((brand) => [brand.id, brand.kind === 'card_scheme' ? 'card' : brand.kind])),
+    brandCountries: Object.fromEntries(reference.brands.map((brand) => [brand.id, brand.countries ?? []])),
     currencies: Object.fromEntries(reference.countries.map((country) => [country.code, country.currency])),
   };
 }

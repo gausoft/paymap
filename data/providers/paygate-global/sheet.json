@@ -1,0 +1,13 @@
+{
+  "slug": "paygate-global",
+  "name": "PayGate Global",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator"],
+  "website": "https://paygateglobal.com",
+  "headquarters": {"value": "TG", "source": "site-home"},
+  "summary": {
+    "en": "Payment gateway based in Lome. Collects mobile money in Togo (Flooz and T-Money) and Visa and Mastercard cards, with one API. Rates are published.",
+    "fr": "Passerelle de paiement basée à Lomé. Encaisse le mobile money au Togo (Flooz et T-Money) et les cartes Visa et Mastercard, avec une seule API. Les tarifs sont publiés."
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "country": "ZM",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 4.5,
+    "fixed": {"amount": 100, "currency": "XOF"},
+    "plan": {"en": "pawaPay", "fr": "pawaPay"},
+    "plan_is_processor": true,
+    "approximate": true,
+    "note": {
+      "en": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
+      "fr": "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif."
+    },
+    "source": "pricing"
+  }
+]

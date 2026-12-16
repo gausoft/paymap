@@ -1,0 +1,439 @@
+[
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "telecel-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "coris-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "mobile_money", "brand": "sankmoney"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "wallet", "brand": "coris-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["USD", "CDF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "CF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Also EU Mobile Money, which has no brand entry in the directory.",
+      "fr": "Aussi EU Mobile Money, sans fiche de marque dans l’annuaire."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": {
+      "en": "Also Tigo Cash, which has no brand entry in the directory.",
+      "fr": "Aussi Tigo Cash, sans fiche de marque dans l’annuaire."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "MG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mvola"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["MGA"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["MZN"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "ligdicash"},
+      {"kind": "mobile_money", "brand": "amanata"},
+      {"kind": "mobile_money", "brand": "zamani-cash"},
+      {"kind": "mobile_money", "brand": "nita"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "bank_transfer"},
+      {"kind": "ussd"},
+      {"kind": "qr"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "e-money"},
+      {"kind": "mobile_money", "brand": "free-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "TD",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "Also Tigo Cash, which has no brand entry in the directory.",
+      "fr": "Aussi Tigo Cash, sans fiche de marque dans l’annuaire."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  },
+  {
+    "country": "ZW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "ecocash"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+    },
+    "source": "coverage"
+  }
+]

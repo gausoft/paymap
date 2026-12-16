@@ -3,12 +3,31 @@ import type { Provider } from '../schema/provider';
 import type { Brand, Country, Place, Regulator } from '../schema/reference';
 import type { MethodKind } from './offer-types';
 
+/** A register a provider was not found in, with the countries looked up there. */
+export interface RegisterSearch {
+  readonly regulator: string;
+  readonly checkedAt: string;
+  /** Key of the source: the page of the register this search read. */
+  readonly source: string;
+  readonly countries: string[];
+}
+
+/** The title a register carries and the day its list was published. */
+export interface RegisterTitle {
+  name: string;
+  asOf: string;
+}
+
 /** Names to display for the identifiers used in data files. */
 export interface Lookups {
   /** Country code to its currency code. */
   currencies: Map<string, string>;
   brands: Map<string, string>;
   regulators: Map<string, string>;
+  /** Regulator id to the countries it covers. */
+  regulatorCountries: Map<string, string[]>;
+  /** Register snapshots by the address of the page they copy: a register is named by its title, never by its file. */
+  registers: Map<string, RegisterTitle>;
   /** Country code to its monetary union, for the countries that belong to one. */
   unions: Map<string, NonNullable<Country['monetary_union']>>;
   /** Square logo of a provider, as a site path, when one is published. */
@@ -107,6 +126,14 @@ export interface CoverageView {
   showMethods: boolean;
   /** Distinct notes of the coverage entries, each shown once. */
   notes: string[];
+  /** For each note, in the same order, the countries of the entries that carry it and how many entries do. */
+  scopes: NoteScope[];
+}
+
+/** The countries a note repeated on several entries is said once for. */
+export interface NoteScope {
+  countries: string[];
+  entries: number;
 }
 
 /** The sources of one section observed on the same day. */
@@ -127,3 +154,14 @@ export type SectionSources = Record<'coverage' | 'fees' | 'settlements' | 'onboa
 
 /** A piece of a data note: plain text, or a link written as a short label. */
 export type NotePart = { kind: 'text'; text: string } | { kind: 'link'; url: string; label: string };
+
+/** One register a provider was looked up in, ready to show: what was searched, when, and where. */
+export interface RegisterRow {
+  regulator: string;
+  /** The register as its page titles it, with the day its list was published. */
+  title: string;
+  /** The monetary union the regulator covers, or the countries searched when the search named some. */
+  zone: { kind: 'union'; name: string } | { kind: 'countries'; codes: string[] } | null;
+  checkedAt: string;
+  url: string;
+}

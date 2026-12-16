@@ -1,0 +1,80 @@
+{
+  "site-contact": {
+    "url": "https://xpay.app/company-contact",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Address in Nasr City, Cairo."
+  },
+  "site-pricing": {
+    "url": "https://xpay.app/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Card rates, list of 15 currencies, settlement in Egyptian pounds, custom rates above 1 million EGP a month, no setup or monthly fee. The answers of the FAQ on this page are read from the page's structured data."
+  },
+  "site-faq": {
+    "url": "https://xpay.app/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Payment methods named (Visa, Mastercard, Meeza, ValU, Fawry), currencies, account review and activation delay. The answers are read from the page's structured data."
+  },
+  "site-security": {
+    "url": "https://xpay.app/company-security",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Says XPay is licensed and supervised by the Central Bank of Egypt; no licence number is given. Links to a public status page, whose figures load by script and were not read."
+  },
+  "docs-quickstart": {
+    "url": "https://docs.xpay.app/en/get-started/quickstart",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Account created online with a phone number; new accounts start in test mode."
+  },
+  "docs-onboarding": {
+    "url": "https://docs.xpay.app/en/get-started/onboarding",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Who can apply, documents, review stages (application, contract, bank, live), business types not accepted. The review delay is given as \"usually within a few business days\", with no figure for the contract and bank stages."
+  },
+  "docs-test-mode": {
+    "url": "https://docs.xpay.app/en/get-started/test-mode",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Separate test environment with its own keys, available before approval."
+  },
+  "docs-apple-pay": {
+    "url": "https://docs.xpay.app/en/features/checkout-customization/apple-pay",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Apple Pay available to registered companies only, turned on by support on request."
+  },
+  "docs-payouts": {
+    "url": "https://docs.xpay.app/en/features/account-and-operations/payouts-and-settlement",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Collected money sits in a balance and is paid out every Monday and Wednesday, with no instant payout; a month of valU payments is paid once, around the 10th of the next month. The schedule is the same for every account, and payouts are in Egyptian pounds only. No delay in days is given, so no settlement entry is written."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.xpay.app/en/integrate/webhooks/verifying-signatures",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Signature header computed with HMAC-SHA256 over the raw body, with a 5-minute replay window."
+  },
+  "docs-sdk": {
+    "url": "https://docs.xpay.app/en/sdk",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Two official client libraries (JavaScript and React); native mobile SDKs are stated as not yet shipped."
+  },
+  "docs-plugins": {
+    "url": "https://docs.xpay.app/en/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "WooCommerce, Odoo and Magento plugins. The FAQ and the SME page of the website say instead that no native plugins exist or that they are on the roadmap."
+  },
+  "docs-refunds": {
+    "url": "https://docs.xpay.app/en/features/transactions/refunds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Full and partial refunds from the dashboard or the API, back to the original payment method; the page says they take 7 to 14 days to reach the customer's statement."
+  }
+}

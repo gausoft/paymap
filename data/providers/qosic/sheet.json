@@ -1,0 +1,13 @@
+{
+  "slug": "qosic",
+  "name": "QOSIC",
+  "status": "verified",
+  "verified_at": "2026-12-07",
+  "families": ["aggregator"],
+  "website": "https://qosic.com",
+  "headquarters": {"value": "BJ", "source": "privacy"},
+  "summary": {
+    "en": "QOS Integrated Center, a Cotonou company that runs QosPay: one API and checkout collect mobile money and card payments in Benin, Togo and Côte d'Ivoire onto a QOS balance, withdrawn on request, with refunds and USSD payments.",
+    "fr": "QOS Integrated Center, société de Cotonou qui exploite QosPay : une API et un checkout encaissent le mobile money et les cartes au Bénin, au Togo et en Côte d’Ivoire sur un solde QOS, retiré sur demande, avec remboursements et paiements USSD."
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.8,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.3,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie. Indiqué comme disponible seulement dans l’offre Enterprise."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie. Indiqué comme disponible seulement dans l’offre Enterprise."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 1.8,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  }
+]

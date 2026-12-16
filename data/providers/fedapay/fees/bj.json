@@ -1,0 +1,246 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.8,
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 1.8,
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "collection",
+    "percent": 1.8,
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "wallet"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "BMO, listed by FedaPay as a mobile bank channel.",
+      "fr": "BMO, classé par FedaPay parmi les canaux de banque mobile."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "wallet"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "Coris Money, listed by FedaPay as a mobile bank channel.",
+      "fr": "Coris Money, classé par FedaPay parmi les canaux de banque mobile."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 150, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 0 à 10 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 300, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 10 001 à 50 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 800, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 50 001 à 150 000 XOF. Activé uniquement sur demande. La page écrit la borne basse « 50.001 »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 150 001 à 500 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 2500, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants à partir de 500 001 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 150, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 0 à 10 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 300, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 10 001 à 50 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 800, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 50 001 à 150 000 XOF. Activé uniquement sur demande. La page écrit la borne basse « 50.001 »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 150 001 à 500 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 2500, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants à partir de 500 001 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 150, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 0 to 10,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 0 à 10 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 300, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 10,001 to 50,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 10 001 à 50 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 800, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 50,001 to 150,000 XOF. Enabled on request only. The page prints the lower bound as 50.001.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 50 001 à 150 000 XOF. Activé uniquement sur demande. La page écrit la borne basse « 50.001 »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 150,001 to 500,000 XOF. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants de 150 001 à 500 000 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 2500, "currency": "XOF"},
+    "note": {
+      "en": "Bulk transfer from the FedaPay balance, applies to amounts from 500,001 XOF upwards. Enabled on request only.",
+      "fr": "Envoi groupé depuis le solde FedaPay, pour les montants à partir de 500 001 XOF. Activé uniquement sur demande."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 0, "currency": "XOF"},
+    "note": {
+      "en": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): a few minutes for mobile money.",
+      "fr": "Retrait du solde vers un compte mobile money. La page prévient que des frais supplémentaires peuvent s’appliquer d’un réseau mobile à l’autre. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : quelques minutes pour le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 3500, "currency": "XOF"},
+    "note": {
+      "en": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
+      "fr": "Retrait du solde vers un compte bancaire. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : jusqu’à 72 heures ouvrables pour les comptes bancaires."
+    },
+    "source": "pricing"
+  }
+]

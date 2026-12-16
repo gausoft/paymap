@@ -1,0 +1,72 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 4,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives 4% + 25 for Cote d'Ivoire and a minimum of 50; the home page gives one rate of 3% + 25 for every country and a minimum of 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne 4 % + 25 pour la Côte d'Ivoire et un minimum de 50 ; la page d'accueil donne un seul tarif de 3 % + 25 pour tous les pays et un minimum de 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 4,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives 4% + 25 for Cote d'Ivoire and a minimum of 50; the home page gives one rate of 3% + 25 for every country and a minimum of 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne 4 % + 25 pour la Côte d'Ivoire et un minimum de 50 ; la page d'accueil donne un seul tarif de 3 % + 25 pour tous les pays et un minimum de 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 4,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives 4% + 25 for Cote d'Ivoire and a minimum of 50; the home page gives one rate of 3% + 25 for every country and a minimum of 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne 4 % + 25 pour la Côte d'Ivoire et un minimum de 50 ; la page d'accueil donne un seul tarif de 3 % + 25 pour tous les pays et un minimum de 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 4,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives 4% + 25 for Cote d'Ivoire and a minimum of 50; the home page gives one rate of 3% + 25 for every country and a minimum of 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne 4 % + 25 pour la Côte d'Ivoire et un minimum de 50 ; la page d'accueil donne un seul tarif de 3 % + 25 pour tous les pays et un minimum de 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 4,
+    "fixed": {"amount": 25, "currency": "XOF"},
+    "minimum": {"amount": 50, "currency": "XOF"},
+    "payer": "configurable",
+    "note": {
+      "en": "All-in rate, operator fees included. The pricing guide gives 4% + 25 for Cote d'Ivoire and a minimum of 50; the home page gives one rate of 3% + 25 for every country and a minimum of 25. The row follows the guide.",
+      "fr": "Tarif tout compris, frais opérateur inclus. Le guide des tarifs donne 4 % + 25 pour la Côte d'Ivoire et un minimum de 50 ; la page d'accueil donne un seul tarif de 3 % + 25 pour tous les pays et un minimum de 25. La ligne suit le guide."
+    },
+    "source": "docs-pricing"
+  }
+]

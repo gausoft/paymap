@@ -1,0 +1,30 @@
+{
+  "licences": [
+    {
+      "country": "TG",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.TG.026/2025",
+      "holder": "TMONEY",
+      "source": "umoa-register-2026-06",
+      "note": "Registered under the former brand name TMONEY."
+    },
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.SN.005/2014",
+      "holder": "MOBILE CASH",
+      "source": "umoa-register-2026-06",
+      "note": "Mobile Cash S.A. issues the e-money of Mixx in Senegal, according to the Mixx Senegal terms of use at https://yas.sn/wp-content/uploads/2026/03/CGU-Mobile-Cash-Mixx-SN-2026.pdf, read on 2026-12-01."
+    },
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "e_money_institution",
+      "holder": "HONORA Tanzania Mobile Solutions Limited T/A Tigo Pesa",
+      "source": "bot-nps-report-2025",
+      "note": "Tigo Pesa is the former name of Mixx by Yas in Tanzania. The report gives no licence number."
+    }
+  ]
+}

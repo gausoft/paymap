@@ -1,0 +1,68 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The page names Mixx by Yas by its former name, Free Money.",
+      "fr": "La page nomme Mixx by Yas par son ancien nom, Free Money."
+    },
+    "source": "pricing-en"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "pricing"
+  }
+]

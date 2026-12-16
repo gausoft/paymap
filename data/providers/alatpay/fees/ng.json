@@ -1,0 +1,168 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards.",
+      "fr": "La page des tarifs écrit « Cards » sans nommer de réseau ; Mastercard, Visa et Verve viennent de la page du plugin WooCommerce, un rapprochement que la page des tarifs n’énonce pas. Le tableau des frais des conditions (juillet 2026) donne le même taux et le même plafond pour les cartes locales."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards.",
+      "fr": "La page des tarifs écrit « Cards » sans nommer de réseau ; Mastercard, Visa et Verve viennent de la page du plugin WooCommerce, un rapprochement que la page des tarifs n’énonce pas. Le tableau des frais des conditions (juillet 2026) donne le même taux et le même plafond pour les cartes locales."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "verve"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 1.2,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "cap": {"amount": 2000, "currency": "NGN"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Mastercard, Visa and Verve come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table (July 2026) gives the same rate and cap for local cards.",
+      "fr": "La page des tarifs écrit « Cards » sans nommer de réseau ; Mastercard, Visa et Verve viennent de la page du plugin WooCommerce, un rapprochement que la page des tarifs n’énonce pas. Le tableau des frais des conditions (juillet 2026) donne le même taux et le même plafond pour les cartes locales."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.2,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'International Transactions' without naming a network or a payment method; entered for cards, as it says international card transactions are processed, charged and settled in USD. Mastercard and Visa come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table gives 4.5% + 0.12 for 'Card (International)', see the terms row.",
+      "fr": "La page des tarifs dit « International Transactions » sans nommer de réseau ni de moyen de paiement ; saisi pour les cartes, car elle dit que les transactions internationales par carte sont traitées, facturées et réglées en USD. Mastercard et Visa viennent de la page du plugin WooCommerce, un rapprochement que la page des tarifs n’énonce pas. Le tableau des frais des conditions donne 4,5 % + 0,12 pour « Card (International) », voir la ligne des conditions."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.2,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'International Transactions' without naming a network or a payment method; entered for cards, as it says international card transactions are processed, charged and settled in USD. Mastercard and Visa come from the WooCommerce plugin page, a match the pricing page does not state. The terms fee table gives 4.5% + 0.12 for 'Card (International)', see the terms row.",
+      "fr": "La page des tarifs dit « International Transactions » sans nommer de réseau ni de moyen de paiement ; saisi pour les cartes, car elle dit que les transactions internationales par carte sont traitées, facturées et réglées en USD. Mastercard et Visa viennent de la page du plugin WooCommerce, un rapprochement que la page des tarifs n’énonce pas. Le tableau des frais des conditions donne 4,5 % + 0,12 pour « Card (International) », voir la ligne des conditions."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.5,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-terms",
+    "note": {
+      "en": "The terms fee table lists 'Card (International)' at 4.5% + 0.12 with no cap and no currency; the 0.12 is entered in USD after the pricing page, which gives 4.2% + $0.12 for international transactions. For cross-border transactions the terms also list a rolling reserve of 10% of monthly transaction value held 180 days (5% for a merchant judged low risk) and a collateral of USD 200,000 (negotiable). Mastercard and Visa come from the WooCommerce plugin page, a match the terms table does not state.",
+      "fr": "Le tableau des frais des conditions liste « Card (International) » à 4,5 % + 0,12 sans plafond ni devise ; le 0,12 est saisi en USD d’après la page des tarifs, qui donne 4,2 % + 0,12 $ pour les transactions internationales. Pour les transactions transfrontalières, les conditions listent aussi une réserve glissante de 10 % de la valeur mensuelle des transactions conservée 180 jours (5 % pour un marchand jugé à faible risque) et une garantie de 200 000 USD (négociable). Mastercard et Visa viennent de la page du plugin WooCommerce, un rapprochement que le tableau des conditions n’énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.5,
+    "fixed": {"amount": 0.12, "currency": "USD"},
+    "source": "site-terms",
+    "note": {
+      "en": "The terms fee table lists 'Card (International)' at 4.5% + 0.12 with no cap and no currency; the 0.12 is entered in USD after the pricing page, which gives 4.2% + $0.12 for international transactions. For cross-border transactions the terms also list a rolling reserve of 10% of monthly transaction value held 180 days (5% for a merchant judged low risk) and a collateral of USD 200,000 (negotiable). Mastercard and Visa come from the WooCommerce plugin page, a match the terms table does not state.",
+      "fr": "Le tableau des frais des conditions liste « Card (International) » à 4,5 % + 0,12 sans plafond ni devise ; le 0,12 est saisi en USD d’après la page des tarifs, qui donne 4,2 % + 0,12 $ pour les transactions internationales. Pour les transactions transfrontalières, les conditions listent aussi une réserve glissante de 10 % de la valeur mensuelle des transactions conservée 180 jours (5 % pour un marchand jugé à faible risque) et une garantie de 200 000 USD (négociable). Mastercard et Visa viennent de la page du plugin WooCommerce, un rapprochement que le tableau des conditions n’énonce pas."
+    }
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Bank Transfer'. The terms fee table (July 2026) gives the same rate and cap.",
+      "fr": "Listé comme « Bank Transfer ». Le tableau des frais des conditions (juillet 2026) donne le même taux et le même plafond."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "direct_debit"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels; entered here for bank details, shown as direct debit after the documentation. The terms fee table (July 2026) gives 1% capped at NGN 1500 for 'Pay with Bank Details'.",
+      "fr": "Listé comme « Bank Details, QR Code, Pay by Phone », un seul taux pour trois canaux ; saisi ici pour les coordonnées bancaires, affiché comme prélèvement d’après la documentation. Le tableau des frais des conditions (juillet 2026) donne 1 % plafonné à 1 500 NGN pour « Pay with Bank Details »."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "ussd"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels; entered here for phone, shown as USSD after the documentation. The terms fee table (July 2026) gives 1% capped at NGN 1500 for 'Pay with Phone Number'.",
+      "fr": "Listé comme « Bank Details, QR Code, Pay by Phone », un seul taux pour trois canaux ; saisi ici pour le téléphone, affiché comme USSD d’après la documentation. Le tableau des frais des conditions (juillet 2026) donne 1 % plafonné à 1 500 NGN pour « Pay with Phone Number »."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 1,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Bank Details, QR Code, Pay by Phone', one rate for three channels. The terms fee table (July 2026) has no QR line.",
+      "fr": "Listé comme « Bank Details, QR Code, Pay by Phone », un seul taux pour trois canaux. Le tableau des frais des conditions (juillet 2026) n’a pas de ligne QR."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 1500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Static Wallet', shown as a virtual account. The pricing page gives a cap of NGN 1500 for static wallets while the terms fee table gives NGN 500: both are kept, see the terms row.",
+      "fr": "Listé comme « Static Wallet », affiché comme compte virtuel. La page des tarifs donne un plafond de 1 500 NGN pour les portefeuilles statiques alors que le tableau des frais des conditions donne 500 NGN : les deux sont gardés, voir la ligne des conditions."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "virtual_account"},
+    "direction": "collection",
+    "percent": 0.5,
+    "cap": {"amount": 500, "currency": "NGN"},
+    "note": {
+      "en": "Listed as 'Static Wallet' in the terms fee table (July 2026), shown as a virtual account. The pricing page gives the same rate with a cap of NGN 1500: both are kept.",
+      "fr": "Listé comme « Static Wallet » dans le tableau des frais des conditions (juillet 2026), affiché comme compte virtuel. La page des tarifs donne le même taux avec un plafond de 1 500 NGN : les deux sont gardés."
+    },
+    "source": "site-terms"
+  }
+]

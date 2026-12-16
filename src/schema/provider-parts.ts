@@ -32,6 +32,9 @@ export const methodSchema = z.strictObject({
   brand: slugSchema.optional(),
 });
 
+/** Kinds that must always name the card network or the mobile money operator. */
+const NAMED_KINDS: readonly string[] = ['card', 'mobile_money'];
+
 export const coverageSchema = z.strictObject({
   country: countryCode,
   /** A merchant registered in this country can open an account. */
@@ -39,7 +42,13 @@ export const coverageSchema = z.strictObject({
   /** Omitted when no source describes it either way. */
   collection: z.boolean().optional(),
   payout: z.boolean().optional(),
-  methods: z.array(methodSchema),
+  methods: z.array(methodSchema).superRefine((methods, context) => {
+    methods.forEach((method, index) => {
+      if (NAMED_KINDS.includes(method.kind) && method.brand === undefined) {
+        context.addIssue({ code: 'custom', path: [index, 'brand'], message: `A ${method.kind} method must name its brand` });
+      }
+    });
+  }),
   currencies: z.array(currencyCode).min(1),
   /** A limit of the source, such as a page that names no country. */
   note: z.string().min(1).optional(),
@@ -145,7 +154,8 @@ export const dayRangeSchema = z
 
 export const onboardingSchema = z.strictObject({
   signup: sourcedFact(z.enum(SIGNUP_ROUTES)).optional(),
-  individuals_allowed: sourcedFact(z.boolean()).optional(),
+  /** `countries` limits the answer to those countries, when the source speaks of them only. */
+  individuals_allowed: sourcedFact(z.boolean()).extend({ countries: z.array(countryCode).min(1).optional() }).optional(),
   documents: sourcedFact(z.array(z.string().min(1))).optional(),
   days: sourcedFact(dayRangeSchema).optional(),
   security_deposit: sourcedFact(z.boolean()).optional(),

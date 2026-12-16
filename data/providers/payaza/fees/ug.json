@@ -1,0 +1,30 @@
+[
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "UGX"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "fixed": {"amount": 2000, "currency": "UGX"},
+    "source": "site-pricing"
+  }
+]

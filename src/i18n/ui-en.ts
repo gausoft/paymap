@@ -92,6 +92,7 @@ export const UI_EN: UiStrings = {
       ],
     },
     licence: 'Open source · data CC BY-SA 4.0',
+    privacy: 'Privacy',
   },
   notFound: {
     title: 'Page not found',

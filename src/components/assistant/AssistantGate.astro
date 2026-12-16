@@ -1,0 +1,26 @@
+---
+import { assistantStrings } from '../../i18n/assistant';
+import type { Locale } from '../../i18n/locales';
+
+/** The step before the chat: the person check, when one is set up. */
+interface Props {
+  locale: Locale;
+}
+
+const t = assistantStrings(Astro.props.locale).gate;
+const siteKey: string = import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] ?? '';
+---
+
+{siteKey !== '' && (
+  <div class="as-gate" data-gate={siteKey} role="group" aria-label={t.title} tabindex="-1" hidden>
+    <span class="mk lg halo" aria-hidden="true"><i></i></span>
+    <h2 class="serif">{t.title}</h2>
+    <p>{t.text}</p>
+    <div class="as-gate-check" data-gate-check></div>
+    <p class="as-gate-failed" data-gate-failed role="alert" hidden>{t.failed}</p>
+    <div class="as-gate-actions">
+      <button type="button" data-gate-skip hidden>{t.skip}</button>
+      <button class="as-gate-retry" type="button" data-gate-retry hidden>{t.retry}</button>
+    </div>
+  </div>
+)}

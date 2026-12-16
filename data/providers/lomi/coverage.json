@@ -1,0 +1,157 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "american-express"},
+      {"kind": "card", "brand": "gim-uemoa"},
+      {"kind": "apple_pay"},
+      {"kind": "google_pay"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF", "EUR", "USD"],
+    "note": {
+      "en": "Bank transfer means π-SPI, the BCEAO instant payment system.",
+      "fr": "Le virement bancaire désigne π-SPI, le système de paiement instantané de la BCEAO."
+    },
+    "source": "payment-methods"
+  }
+]

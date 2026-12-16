@@ -21,6 +21,7 @@ export function feeRules(provider: Provider): FeeRule[] {
       from: fee.band?.from,
       to: fee.band?.to,
       vatIncluded: fee.vat_included,
+      ...(fee.approximate === true ? { approximate: true } : {}),
       observed: observedAt(provider, fee.source),
     }));
 }
@@ -42,7 +43,7 @@ function observedAt(provider: Provider, key: string): string {
 export function quoteFee(rules: readonly FeeRule[], country: string, method: MethodChoice, payment: Money): Quote | null {
   const quotes = rules
     .filter((rule) => appliesTo(rule, country, method, payment))
-    .map((rule) => ({ fee: ruleFee(rule, payment.amount), vatIncluded: rule.vatIncluded, observed: rule.observed }))
+    .map((rule) => ({ fee: ruleFee(rule, payment.amount), vatIncluded: rule.vatIncluded, observed: rule.observed, ...(rule.approximate === true ? { approximate: true } : {}) }))
     .sort((a, b) => a.fee - b.fee || Number(a.vatIncluded === undefined) - Number(b.vatIncluded === undefined) || b.observed.localeCompare(a.observed));
 
   return quotes[0] ?? null;

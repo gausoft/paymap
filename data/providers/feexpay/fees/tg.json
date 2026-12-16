@@ -1,0 +1,46 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3,
+    "source": "pricing",
+    "note": {
+      "en": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated.",
+      "fr": "Présentée sur la page des tarifs comme la commission du client final ; les conditions disent qu’elle est prélevée sur celui qui reçoit d’abord les fonds, puis sur le client final du marchand. TVA non précisée."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2.4,
+    "source": "pricing",
+    "note": {
+      "en": "A separate line named SEND at 0.5% is listed without explanation.",
+      "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "percent": 1.5,
+    "source": "pricing",
+    "note": {
+      "en": "Fee for sending the balance to a mobile money account.",
+      "fr": "Frais pour envoyer le solde vers un compte mobile money."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "percent": 0,
+    "source": "pricing",
+    "note": {
+      "en": "Announced as free in every country.",
+      "fr": "Annoncé gratuit dans tous les pays."
+    }
+  }
+]

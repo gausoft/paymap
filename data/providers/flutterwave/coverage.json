@@ -1,0 +1,241 @@
+[
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "verve"},
+      {"kind": "card", "brand": "afrigo"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "card", "brand": "gh-link"},
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-gh"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-ke"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-mw"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["RWF"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-rw"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "bank_transfer"},
+      {"kind": "wallet"}
+    ],
+    "currencies": ["ZAR"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-za"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-tz"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-ug"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-zm"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-cm"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Card networks and mobile money operators are named on the developer coverage page (https://developer.flutterwave.com/docs/coverage, observed 2026-12-08), not on this pricing page.",
+      "fr": "Les réseaux de cartes et les opérateurs mobile money sont nommés sur la page de couverture pour développeurs (https://developer.flutterwave.com/docs/coverage, relevée le 08/12/2026), pas sur cette page de tarifs."
+    },
+    "source": "pricing-sn"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "From the mobile money help article only: it covers mobile money networks and says nothing about cards.",
+      "fr": "D’après l’article d’aide sur le mobile money uniquement : il couvre les réseaux mobile money et ne dit rien des cartes."
+    },
+    "source": "help-momo-ci"
+  },
+  {
+    "country": "CI",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "From the transfer-time article, which sits in the /us/ section of the help centre, not the Cote d'Ivoire section.",
+      "fr": "D’après l’article sur les délais de transfert, qui se trouve dans la section /us/ du centre d’aide et non dans la section Côte d’Ivoire."
+    },
+    "source": "transfer-time-ci"
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {"en": "Also E-money (Expresso).", "fr": "Également E-money (Expresso)."},
+    "source": "docs-operators"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-operators"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-operators"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
+    "source": "docs-operators"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
+    "source": "docs-operators"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Cards are open only to merchants established in Senegal, Cote d'Ivoire or Benin.",
+      "fr": "Les cartes ne sont ouvertes qu’aux marchands installés au Sénégal, en Côte d’Ivoire ou au Bénin."
+    },
+    "source": "docs-operators"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "source": "faq"
+  }
+]

@@ -2,18 +2,10 @@
   "slug": "payfast",
   "name": "Payfast",
   "status": "draft",
-  "lifecycle": {
-    "value": "acquired",
-    "source": "network-group"
-  },
-  "families": [
-    "aggregator"
-  ],
+  "lifecycle": {"value": "acquired", "source": "network-group"},
+  "families": ["aggregator"],
   "website": "https://payfast.io",
-  "parent": {
-    "value": "network-international",
-    "source": "network-group"
-  },
+  "parent": {"value": "network-international", "source": "network-group"},
   "summary": "Online payment gateway operating as Payfast by Network.",
   "sources": {
     "network-group": {

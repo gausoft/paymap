@@ -7,9 +7,7 @@
     "source": "bog-notice",
     "note": "The Bank of Ghana revoked the licence of Zeepay Ghana Limited."
   },
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://myzeepay.com",
   "summary": "Mobile money and remittance company.",
   "sources": {
@@ -24,9 +22,7 @@
     {
       "date": "2026-07-14",
       "type": "sanction",
-      "countries": [
-        "GH"
-      ],
+      "countries": ["GH"],
       "summary": "The Bank of Ghana revoked the Dedicated Electronic Money Issuer licence of Zeepay Ghana Limited (notice BG/GOV/SEC/2026/21).",
       "source": "bog-notice"
     }

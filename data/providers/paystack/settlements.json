@@ -1,0 +1,106 @@
+[
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 3,
+    "max": 3,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule, English version: T+3.",
+      "fr": "Calendrier des reversements du centre d’aide, version anglaise : T+3."
+    },
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 3,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule, French version.",
+      "fr": "Calendrier des reversements du centre d’aide, version française."
+    },
+    "source": "payout-schedule-fr"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": {
+      "en": "Pricing page: free automatic settlement within 24 hours.",
+      "fr": "Page pricing : reversement automatique et gratuit sous 24 heures."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": {
+      "en": "Pricing page FAQ: the next working day (T+1).",
+      "fr": "FAQ de la page pricing : le jour ouvré suivant (T+1)."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "NG",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule, naira payouts: T+1.",
+      "fr": "Calendrier des reversements du centre d’aide, reversements en naira : T+1."
+    },
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "GH",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 1,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule: T+1.",
+      "fr": "Calendrier des reversements du centre d’aide : T+1."
+    },
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "KE",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule, shilling payouts: T+2.",
+      "fr": "Calendrier des reversements du centre d’aide, reversements en shilling : T+2."
+    },
+    "source": "payout-schedule-en"
+  },
+  {
+    "country": "ZA",
+    "destination": "any",
+    "trigger": "automatic",
+    "min": 2,
+    "max": 2,
+    "unit": "business_days",
+    "note": {
+      "en": "Help-centre payout schedule: T+2.",
+      "fr": "Calendrier des reversements du centre d’aide : T+2."
+    },
+    "source": "payout-schedule-en"
+  }
+]

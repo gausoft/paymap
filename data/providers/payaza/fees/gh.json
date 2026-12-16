@@ -1,0 +1,96 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 35, "currency": "GHS"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 35, "currency": "GHS"},
+    "note": {
+      "en": "The page names Vodafone, shown under the Telecel Cash brand (former name Vodafone Cash), a match the page does not state.",
+      "fr": "La page nomme Vodafone, affiché sous la marque Telecel Cash (ancien nom Vodafone Cash), un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "cap": {"amount": 35, "currency": "GHS"},
+    "note": {
+      "en": "The page names Airtel; the documentation names AirtelTigo, shown under the AT Money brand, a match the page does not state.",
+      "fr": "La page nomme Airtel ; la documentation nomme AirtelTigo, affiché sous la marque AT Money, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The page does not say whether the 2.5% applies to local or international cards. The Ghana panel also shows '5.75% - 6.0%' at the top without any label; it is not entered as a fee.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas. La page ne dit pas si le taux de 2,5 % vaut pour les cartes locales ou internationales. Le panneau du Ghana affiche aussi « 5.75% - 6.0% » en tête, sans libellé ; ce taux n'est pas saisi comme tarif."
+    }
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "site-pricing",
+    "note": {
+      "en": "The pricing page says 'Cards' without naming a network; Visa and Mastercard come from the documentation (test cards and card brand examples), a match the pricing page does not state. The page does not say whether the 2.5% applies to local or international cards. The Ghana panel also shows '5.75% - 6.0%' at the top without any label; it is not entered as a fee.",
+      "fr": "La page des tarifs écrit « Cartes » sans nommer de réseau ; Visa et Mastercard viennent de la documentation (cartes de test et exemples de marque de carte), un rapprochement que la page des tarifs n'énonce pas. La page ne dit pas si le taux de 2,5 % vaut pour les cartes locales ou internationales. Le panneau du Ghana affiche aussi « 5.75% - 6.0% » en tête, sans libellé ; ce taux n'est pas saisi comme tarif."
+    }
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 12, "currency": "GHS"},
+    "note": {
+      "en": "The page names the bank as a payout destination but no scheme or bank brand.",
+      "fr": "La page nomme la banque comme destination de reversement, mais aucun schéma ni aucune marque de banque."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 12, "currency": "GHS"},
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "fixed": {"amount": 12, "currency": "GHS"},
+    "note": {
+      "en": "The page names Vodafone, shown under the Telecel Cash brand (former name Vodafone Cash), a match the page does not state.",
+      "fr": "La page nomme Vodafone, affiché sous la marque Telecel Cash (ancien nom Vodafone Cash), un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "fixed": {"amount": 12, "currency": "GHS"},
+    "note": {
+      "en": "The page names Airtel; the documentation names AirtelTigo, shown under the AT Money brand, a match the page does not state.",
+      "fr": "La page nomme Airtel ; la documentation nomme AirtelTigo, affiché sous la marque AT Money, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

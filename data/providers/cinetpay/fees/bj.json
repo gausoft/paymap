@@ -1,0 +1,68 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {
+      "en": "Collect, Payment Links and School Fees tables show the same rate.",
+      "fr": "Les grilles Collect, Payment Links et School Fees affichent le même taux."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {
+      "en": "Collect, Payment Links and School Fees tables show the same rate.",
+      "fr": "Les grilles Collect, Payment Links et School Fees affichent le même taux."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {
+      "en": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "fr": "Visa et Mastercard, comme indiqué sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.5,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {
+      "en": "Visa and Mastercard, as labelled on the page. Collect, Payment Links and School Fees tables show the same rate.",
+      "fr": "Visa et Mastercard, comme indiqué sur la page. Les grilles Collect, Payment Links et School Fees affichent le même taux."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {"en": "Mass Payout table.", "fr": "Grille Mass Payout."},
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 2,
+    "plan": {"en": "Published rate", "fr": "Tarif publié"},
+    "note": {"en": "Mass Payout table.", "fr": "Grille Mass Payout."},
+    "source": "pricing"
+  }
+]

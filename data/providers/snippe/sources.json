@@ -1,0 +1,74 @@
+{
+  "site-home": {
+    "url": "https://snippe.sh",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page and its FAQ: account creation, 2.5% rate, settlement answer, payment methods, verification before accepting payments."
+  },
+  "site-pricing": {
+    "url": "https://snippe.sh/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing table by payment method (collection fee, payout fee, settlement), FAQ on payouts and methods."
+  },
+  "site-terms": {
+    "url": "https://snippe.sh/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of service dated October 16, 2026: oversight by the Bank of Tanzania, KYC, services, fees, refunds, prohibited activities."
+  },
+  "site-kyc": {
+    "url": "https://snippe.sh/kyc-requirements",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Verification requirements by business type, review delay, and the one-time access fee for full developer API access."
+  },
+  "docs": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Overview page of the documentation, API version 2026-01-25: what Snippe is and how to start with the API."
+  },
+  "docs-payments": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/payments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Payments overview: payment types, statuses and endpoints, supported currency (Tanzanian shilling only) and the balance endpoint."
+  },
+  "docs-disbursements": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/disbursements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Disbursements overview: payout channels (mobile money and bank transfer), payout flow, and the payout amount plus fees deducted from the available balance."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Webhooks: event types, HMAC-SHA256 signature header (if configured), a signing key assigned to every account."
+  },
+  "docs-sdks": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/sdks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "SDKs: official client libraries for JavaScript, Python and PHP."
+  },
+  "docs-plugins": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Plugins: payment gateways for WordPress / WooCommerce and WHMCS, Tanzanian shilling only."
+  },
+  "docs-error-handling": {
+    "url": "https://docs.snippe.sh/docs/2026-01-25/error-handling",
+    "kind": "official_docs",
+    "observed_at": "2026-12-10",
+    "note": "Error handling: validation rules for amounts, with the minimum per payment and per payout and a maximum that varies by account type."
+  },
+  "status-page": {
+    "url": "https://snippe-status.instatus.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Status page linked from the documentation header."
+  }
+}

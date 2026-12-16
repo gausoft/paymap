@@ -4,6 +4,9 @@ import type { CatalogueStrings } from './catalogue-types';
 import { CONTRIBUTE_EN } from './contribute-en';
 import { CONTRIBUTE_FR } from './contribute-fr';
 import type { ContributeStrings } from './contribute-types';
+import { COUNTRY_PAGE_EN } from './country-page-en';
+import { COUNTRY_PAGE_FR } from './country-page-fr';
+import type { CountryPageStrings } from './country-page-types';
 import { DATA_FR } from './data-fr';
 import { GLOSSARY_EN } from './glossary-en';
 import { GLOSSARY_FR } from './glossary-fr';
@@ -11,6 +14,9 @@ import type { GlossaryStrings } from './glossary-types';
 import { HOME_EN } from './home-en';
 import { HOME_FR } from './home-fr';
 import type { HomeStrings } from './home-types';
+import { PRIVACY_EN } from './privacy-en';
+import { PRIVACY_FR } from './privacy-fr';
+import type { PrivacyStrings } from './privacy-types';
 import { PROVIDER_EN } from './provider-en';
 import { PROVIDER_FR } from './provider-fr';
 import type { ProviderStrings } from './provider-types';
@@ -23,7 +29,9 @@ const DICTIONARIES: Record<Locale, UiStrings> = { en: UI_EN, fr: UI_FR };
 const HOME: Record<Locale, HomeStrings> = { en: HOME_EN, fr: HOME_FR };
 const CATALOGUE: Record<Locale, CatalogueStrings> = { en: CATALOGUE_EN, fr: CATALOGUE_FR };
 const CONTRIBUTE: Record<Locale, ContributeStrings> = { en: CONTRIBUTE_EN, fr: CONTRIBUTE_FR };
+const COUNTRY_PAGE: Record<Locale, CountryPageStrings> = { en: COUNTRY_PAGE_EN, fr: COUNTRY_PAGE_FR };
 const GLOSSARY: Record<Locale, GlossaryStrings> = { en: GLOSSARY_EN, fr: GLOSSARY_FR };
+const PRIVACY: Record<Locale, PrivacyStrings> = { en: PRIVACY_EN, fr: PRIVACY_FR };
 const PROVIDER: Record<Locale, ProviderStrings> = { en: PROVIDER_EN, fr: PROVIDER_FR };
 
 /** Interface strings for a locale. */
@@ -46,9 +54,19 @@ export function contributeStrings(locale: Locale): ContributeStrings {
   return CONTRIBUTE[locale];
 }
 
+/** Country page strings for a locale. */
+export function countryPageStrings(locale: Locale): CountryPageStrings {
+  return COUNTRY_PAGE[locale];
+}
+
 /** Glossary page strings for a locale. */
 export function glossaryStrings(locale: Locale): GlossaryStrings {
   return GLOSSARY[locale];
+}
+
+/** Privacy page strings for a locale. */
+export function privacyStrings(locale: Locale): PrivacyStrings {
+  return PRIVACY[locale];
 }
 
 /** Provider sheet strings for a locale. */

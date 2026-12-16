@@ -1,0 +1,105 @@
+{
+  "home-ci": {
+    "url": "https://novasend.app/ci",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161115/https://novasend.app/ci",
+    "note": "Says funds are handled with banks and operators licensed in the UMOA zone, naming none. Gives bank payout within 24 hours, where the pricing page gives 72."
+  },
+  "home-cm": {
+    "url": "https://novasend.app/cm",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161422/https://novasend.app/cm",
+    "note": "Says funds are handled with banks and operators licensed in the CEMAC zone, naming none. Gives bank payout within 24 hours, where the pricing page gives 72."
+  },
+  "home-rdc": {
+    "url": "https://novasend.app/rdc",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161930/https://novasend.app/rdc"
+  },
+  "pricing-ci": {
+    "url": "https://novasend.app/ci/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161301/https://novasend.app/ci/tarifs",
+    "note": "Rates depend on the monthly volume of each product and include mobile money operator fees. Does not say whether tax is included."
+  },
+  "pricing-cm": {
+    "url": "https://novasend.app/cm/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161735/https://novasend.app/cm/tarifs",
+    "note": "Rates depend on the monthly volume of each product and include mobile money operator fees. An example for individuals quotes 2.5%, with no matching offer on the page: not recorded."
+  },
+  "pricing-rdc": {
+    "url": "https://novasend.app/rdc/tarifs",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202162042/https://novasend.app/rdc/tarifs",
+    "note": "Each slice of monthly volume is charged at its own tier rate. Same rates in CDF and USD, mobile money operator fees included."
+  },
+  "legal-ci": {
+    "url": "https://novasend.app/ci/mentions-legales",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161227/https://novasend.app/ci/mentions-legales",
+    "note": "Operated by AROAPP, a public limited company registered in Abidjan, Cote d'Ivoire."
+  },
+  "terms-ci": {
+    "url": "https://novasend.app/ci/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161155/https://novasend.app/ci/cgu",
+    "note": "AROAPP runs the technical platform with licensed e-money issuers and aggregators it does not name. States PCI DSS compliance on a SecurityMetrics self-assessment, as of 2025-12-16."
+  },
+  "terms-cm": {
+    "url": "https://novasend.app/cm/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161536/https://novasend.app/cm/cgu",
+    "note": "Operated by MOON SARLU, Douala, an aggregator of digital payment services holding a value-added services declaration receipt from the telecom regulator (ART), 2025-09-12. States fees include all taxes, and that fees charged by partners (mobile operators, banks, e-money institutions) may be added."
+  },
+  "terms-rdc": {
+    "url": "https://novasend.app/rdc/cgu",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202162008/https://novasend.app/rdc/cgu",
+    "note": "Operated by MOON RDC SARLU, Kinshasa. Funds are held by a partner e-money institution licensed by the central bank (BCC), not named."
+  },
+  "developers": {
+    "url": "https://novasend.app/developpeurs",
+    "kind": "official_page",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161812/https://novasend.app/developpeurs",
+    "note": "REST API, webhooks, SDKs, WooCommerce and PrestaShop plugins, free sandbox account. Lists a PHP SDK that the docs mark as not yet published."
+  },
+  "docs-intro": {
+    "url": "https://docs.novasend.app/fr/docs/introduction",
+    "kind": "official_docs",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161039/https://docs.novasend.app/fr/docs/introduction",
+    "note": "Operator codes and amount limits cover Cote d'Ivoire and Cameroon only. Payin from 500 to 2,000,000 FCFA in Cote d'Ivoire and 500 to 500,000 in Cameroon; payout up to 1,500,000 and 500,000."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.novasend.app/fr/docs/integrations/webhook",
+    "kind": "official_docs",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202161005/https://docs.novasend.app/fr/docs/integrations/webhook"
+  },
+  "docs-sdk-node": {
+    "url": "https://docs.novasend.app/fr/docs/integrations/sdks/nodejs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202160927/https://docs.novasend.app/fr/docs/integrations/sdks/nodejs",
+    "note": "Go and React SDKs have their own pages next to this one."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-02",
+    "archived_url": "https://web.archive.org/web/20261202162114/https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Looked for NovaSend, AROAPP and Sankofa."
+  }
+}

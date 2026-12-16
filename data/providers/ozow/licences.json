@@ -1,0 +1,20 @@
+{
+  "licences": [
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "payment_service_provider",
+      "holder": "Ozow (Pty) Ltd",
+      "source": "sarb-tppp-list",
+      "note": "Listed as a third party payment provider on seven lines, one per sponsor bank, with the registration number 2013/214663/07, the number the ozow.com terms give for Ozow. Services ticked by sponsor bank: Absa, credit card, debit card, EFT credit and RTC; Capitec, EFT credit; FirstRand, EFT credit and rapid payments; GoTyme, EFT credit, RTC and rapid payments; Investec, EFT credit, RTC and rapid payments; Nedbank, EFT credit and RTC; Standard Bank, credit card, debit card and EFT credit."
+    },
+    {
+      "country": "ZA",
+      "regulator": "sarb",
+      "type": "other",
+      "holder": "Ozow (Pty) Ltd",
+      "source": "sarb-so-list",
+      "note": "Listed on the register of system operators, trading name Ozow, registration number 2013/214663/07. Services ticked: EFT credit, RTC, debit card, credit card, Visa, Mastercard and rapid payments."
+    }
+  ]
+}

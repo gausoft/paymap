@@ -1,0 +1,13 @@
+{
+  "slug": "yoco",
+  "name": "Yoco",
+  "status": "verified",
+  "verified_at": "2026-12-08",
+  "families": ["aggregator", "acquirer"],
+  "website": "https://www.yoco.com",
+  "headquarters": {"value": "ZA", "source": "legal-privacy"},
+  "summary": {
+    "en": "Card machines, point-of-sale software and online payments for small businesses in South Africa. Collects in rand only. Fees are published by plan and by monthly card sales.",
+    "fr": "Terminaux de paiement par carte, logiciel de caisse et paiements en ligne pour les petits commerces d'Afrique du Sud. Encaisse en rand seulement. Les frais sont publiés par plan et par ventes mensuelles par carte."
+  }
+}

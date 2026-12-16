@@ -1,7 +1,7 @@
 import type { ProviderStrings } from '../i18n/provider-types';
 import { dataText } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import type { PriceCell, PriceColumn, PriceRow, PriceTable, Processor } from './price-table-types';
+import type { PriceCell, PriceColumn, PriceRow, PriceTable, Processor, RepeatedNote } from './price-table-types';
 import { coverageView } from './site-coverage';
 import { formatMoney, formatPercent, methodName } from './site-format';
 import type { CoverageRow, Lookups } from './site-types';
@@ -33,12 +33,29 @@ export function priceTable(provider: Provider, lookups: Lookups, strings: Provid
   const context: TableContext = { provider, lookups, strings, columns: columns(provider, lookups, strings), note: sharedNote(provider.fees) };
   const fixed = provider.fees[0]?.fixed;
 
+  const rows = countries(provider).map((country) => row(country, context));
+  const repeated = repeatedNotes(rows);
+
   return {
     columns: context.columns,
-    rows: countries(provider).map((country) => row(country, context)),
+    rows: rows.map((entry) => ({ ...entry, notes: entry.notes.filter((note) => !repeated.some((said) => said.note === note)) })),
     fixed: fixed === undefined ? '' : formatMoney(fixed, strings.locale),
     note: context.note === undefined ? '' : dataText(strings.locale, context.note),
+    repeated,
   };
+}
+
+/** A note word for word the same on several countries, in the order the rows first carry it. */
+function repeatedNotes(rows: PriceRow[]): RepeatedNote[] {
+  const found = new Map<string, string[]>();
+
+  for (const entry of rows) {
+    for (const note of entry.notes) found.set(note, [...(found.get(note) ?? []), entry.country]);
+  }
+
+  return [...found]
+    .filter(([, countries]) => countries.length > 1)
+    .map(([note, countries]) => ({ note, countries, everywhere: countries.length === rows.length }));
 }
 
 function fitsTable(fees: Fee[]): boolean {

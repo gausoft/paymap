@@ -1,0 +1,86 @@
+{
+  "site-fees": {
+    "url": "https://explore.hubtel.com/legal/service-fees/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Service fees page, read on the rendered page on 2026-12-09: no set-up or monthly fee, a general 1.95% per transaction value, and fee tables in GHS for sending money and for receiving money (consumer pays and business pays). It also lists a bulk-send loading fee (0.5% from 1 to 500 GHS, capped at GHS 5 from 501, no method named) and monthly rebates for businesses above GHS 20,000,000 of turnover, which are not entered as fee rows. The page is internally inconsistent: the headline says 'Simple transparent transaction fee of 1.95% per transaction value', while the detailed tables give other rates (2.5% for AT Money, bands of 1% on the consumer-pays side); both are kept and the tables are used for the fee rows. The General Terms of Service, a separate source, say all fees are exclusive of taxes; this page does not mention taxes. The developer site pricing page (developers.hubtel.com/pricing) says its figures are placeholders and not Hubtel's actual rates; it is not used."
+  },
+  "terms": {
+    "url": "https://explore.hubtel.com/legal/terms/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "General Terms of Service: the company is a private company in Ghana with its principal place of business in Accra; the merchant account is an electronic money account in Ghana cedis; settlement schedule of 1 to 90 days and automatic initiation at the end of each business day. The developer site home page has a section headed 'Instant Settlement' whose text speaks of swift transfers to mobile money networks and banks and gives no delay, so no settlement row is entered from it."
+  },
+  "aml": {
+    "url": "https://explore.hubtel.com/legal/anti-money-laundering-policy/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Anti-Money Laundering Policy: general requirements for merchants. The KYC Policy page of the same site gives the same merchant requirements."
+  },
+  "bog-psp-register": {
+    "url": "https://www.bog.gov.gh/supervision-regulation/registered-institutions/list-of-licensed-psps/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Bank of Ghana list of licensed payment service providers, read on 2026-12-09: 'Hubtel LTD', category PSP Enhanced, number 30 of that list, with the website hubtel.com. No licence number or date is given and the list carries no update date."
+  },
+  "docs-home": {
+    "url": "https://developers.hubtel.com/docs",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public developer documentation, shown as updated on 27 Nov 2026: payments, payouts, messaging and verification APIs, reference, sandbox and OpenAPI files."
+  },
+  "docs-signup": {
+    "url": "https://developers.hubtel.com/signup",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Create your developer account page: a mobile number and a security check, to try the APIs; it says no real payments or messages are sent."
+  },
+  "docs-go-live": {
+    "url": "https://developers.hubtel.com/docs/get-started/go-live",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Go live guide: a merchant account registered at the business sign-up address, an account manager who finishes the setup, allowlisted server addresses, production credentials."
+  },
+  "docs-networking": {
+    "url": "https://developers.hubtel.com/docs/networking",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "IP allowlisting: IPv4 addresses sent to the Retail Systems Engineer, up to 4 per service; other requests get 403 Forbidden or time out."
+  },
+  "docs-webhooks": {
+    "url": "https://developers.hubtel.com/docs/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks and callbacks guide: the published v1 contract defines no callback signature; callbacks come from published Hubtel addresses."
+  },
+  "docs-checkout-sdk": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/payment-apis/checkout-sdk",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Checkout SDK guide: Android, iOS, Flutter and JavaScript libraries."
+  },
+  "docs-direct-debit": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/payment-apis/direct-debit-money",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Direct Debit Money guide: a customer approves debits on a mobile money wallet; channels listed for MTN Ghana and Telecel Ghana."
+  },
+  "docs-recurring-invoice": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/payment-apis/recurring-invoice",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Recurring Invoice guide: recurring mobile money payments on a schedule; the guide lists channels for MTN Ghana and Telecel Ghana only, while its subtitle says 'mobile money and card payments'."
+  },
+  "docs-refund": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/complementary-apis/refund-api",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Refund API guide: the 45-day window applies to mobile money transactions only (the guide says it focuses on mobile money refunds and describes no other method). Mobile money transactions of the last 45 days; older ones by e-mail to the business address."
+  },
+  "docs-online-checkout": {
+    "url": "https://developers.hubtel.com/docs/api-documentation/payment-apis/online-checkout",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Online Checkout guide: accepts mobile money, bank card, wallet (Hubtel, G-Money), GhQR and cash or cheque."
+  }
+}

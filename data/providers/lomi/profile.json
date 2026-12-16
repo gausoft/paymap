@@ -1,0 +1,56 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-sdks"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-sandbox",
+      "note": {
+        "en": "Test keys and test payment methods, including Wave and MTN.",
+        "fr": "Clés de test et moyens de paiement de test, Wave et MTN compris."
+      }
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-webhooks",
+      "note": {
+        "en": "HMAC of the raw body in the X-Lomi-Signature header.",
+        "fr": "HMAC du corps brut dans l’en-tête X-Lomi-Signature."
+      }
+    },
+    "official_sdks": {
+      "value": ["TypeScript", "Python", "Go", "PHP", "React Native"],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "status_page": {
+      "value": "https://status.lomi.africa",
+      "source": "pricing",
+      "note": {"en": "Linked from the site footer.", "fr": "Lien en pied de page du site."}
+    },
+    "docs_url": "https://docs.lomi.africa"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "pricing"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": {
+        "en": "Businesses, registered professionals and organizations only, aged 18 or over.",
+        "fr": "Entreprises, professionnels enregistrés et organisations uniquement, 18 ans minimum."
+      }
+    },
+    "documents": {
+      "value": [
+        {"en": "Business registration number (RCCM)", "fr": "Numéro d’immatriculation (RCCM)"},
+        {"en": "Tax identification number", "fr": "Numéro d’identification fiscale"},
+        {"en": "Address", "fr": "Adresse"},
+        {
+          "en": "Beneficial owners holding 25% or more",
+          "fr": "Bénéficiaires effectifs détenant 25 % ou plus"
+        },
+        {"en": "Directors and authorized signatories", "fr": "Dirigeants et signataires autorisés"}
+      ],
+      "source": "terms"
+    }
+  }
+}

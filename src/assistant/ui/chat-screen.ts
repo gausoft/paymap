@@ -8,7 +8,8 @@ export class ChatScreen {
   showChat(title: string): void {
     need(this.root, '[data-home]').hidden = true;
     need(this.root, '[data-chat]').hidden = false;
-    window.scrollTo({ top: 0 });
+    // In the floating panel the page stays where the visitor was.
+    if (this.root.closest('[data-launcher]') === null) window.scrollTo({ top: 0 });
     this.focusInput();
 
     for (const element of this.root.querySelectorAll<HTMLElement>('[data-title]')) element.textContent = title;
@@ -18,6 +19,13 @@ export class ChatScreen {
     need(this.root, '[data-chat]').hidden = true;
     need(this.root, '[data-home]').hidden = false;
     need<HTMLTextAreaElement>(this.root, '[data-home] textarea').focus();
+  }
+
+  /** A conversation reopened by itself leaves the focus to the page. */
+  releaseFocus(): void {
+    const focused = document.activeElement;
+
+    if (focused instanceof HTMLElement && this.thread().closest('[data-assistant]')?.contains(focused)) focused.blur();
   }
 
   focusInput(): void {

@@ -1,0 +1,98 @@
+{
+  "site-pricing": {
+    "url": "https://digitalpaye.com/fr/prices",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page, one tab per country (Benin, Burkina Faso, Congo, Côte d'Ivoire, Senegal, Togo) and an \"Autres pays\" tab that lists only card and cryptocurrency lines for customers outside these countries. There is no Cameroon tab; the address /fr/prices/CM shows the Côte d'Ivoire grid. The English pages read the same on 2026-12-09."
+  },
+  "pricing-ci": {
+    "url": "https://digitalpaye.com/fr/prices/CI",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Côte d'Ivoire, read on 2026-12-09: Djamo, Moov, MTN, Orange Money, Wave and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "pricing-bj": {
+    "url": "https://digitalpaye.com/fr/prices/BJ",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Benin, read on 2026-12-09: Celtiis Cash, Flooz, MTN and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "pricing-bf": {
+    "url": "https://digitalpaye.com/fr/prices/BF",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Burkina Faso, read on 2026-12-09: Moov Money, Orange Money, Wave and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "pricing-cg": {
+    "url": "https://digitalpaye.com/fr/prices/CG",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Congo, read on 2026-12-09: MTN and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "pricing-sn": {
+    "url": "https://digitalpaye.com/fr/prices/SN",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Senegal, read on 2026-12-09: Free Money, Orange Money, Wave and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "pricing-tg": {
+    "url": "https://digitalpaye.com/fr/prices/TG",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing tab for Togo, read on 2026-12-09: Mixx by Yas, Moov Money and card. Collection and payout rates per method, amount range, and a cryptocurrency (USDT) line not entered here. The page says the fees are standard per successful operation, that a failed operation is never charged and that volume-based reductions are possible."
+  },
+  "docs-home": {
+    "url": "https://digitalpaye.gitbook.io/docs/bienvenue",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public developer documentation (GitBook space \"DIGITALPAYE DOCS\", revision created 2026-12-07, read on 2026-12-09 through its page index and Markdown pages). The API reports version 1.0.0 at its health address. The changelog of December 2026 lists breaking changes (generic operator code, mandatory country, new webhook format) and this documentation describes the API after them. It names seven countries, Cameroon included (MTN and Orange, collection only); Cameroon is not entered because the pricing page has no Cameroon grid. The page https://digitalpaye.gitbook.io/docs/demarrer/pays-et-operateurs gives the operator codes (FLOOZ is Moov Money, formerly Flooz; CARD is a Visa / Mastercard card) and, per country, collection and payout, with bank transfer payout in Côte d'Ivoire."
+  },
+  "docs-concepts": {
+    "url": "https://digitalpaye.gitbook.io/docs/demarrer/concepts-cles",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Key concepts: sandbox available at once without verification, business verification (KYB) for real money, balance credited by successful collections, fees detailed in the dashboard with a setting for who pays them, no settlement delay stated."
+  },
+  "docs-payouts": {
+    "url": "https://digitalpaye.gitbook.io/docs/reference-api/payouts-decaissements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Payout reference: the amount plus the fees is debited from the balance when the payout is requested."
+  },
+  "docs-bulk": {
+    "url": "https://digitalpaye.gitbook.io/docs/reference-api/transferts-groupes",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Bulk transfers: pay several recipients at once."
+  },
+  "docs-webhooks": {
+    "url": "https://digitalpaye.gitbook.io/docs/reference-api/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks: HMAC-SHA256 signature of the raw body with the webhook secret, a timestamped signature (version 2) and an older one kept for compatibility."
+  },
+  "signup": {
+    "url": "https://app.digitalpaye.com/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Sign-up page of the web app: asks for an e-mail address first, then identity, contact and security steps, and says an account can be created in less than 5 minutes. Not submitted."
+  },
+  "github-org": {
+    "url": "https://github.com/Digitalpaye-Inc",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "GitHub organisation linked from the site footer: repositories for Node.js, PHP, Flutter, JavaScript, React, Android (Java) and Swift libraries, WooCommerce, PrestaShop and WordPress plugins. All were last pushed on 2026-07-08. The Swift repository carries the description of the Android one."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31: no line for DigitalPaye. A text search for the name 'Digitalpaye' in the PDF gave no result on 2026-12-09 (the only matches are other names containing 'Digital'); the PDF is the one at the source URL."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "UMOA list of e-money institutions and payment institutions as of 2026-06-29: no line for DigitalPaye. A text search for the name 'Digitalpaye' in the PDF gave no result on 2026-12-09 (the only matches are other names containing 'Digital'); the PDF is the one at the source URL."
+  }
+}

@@ -7,6 +7,7 @@ import { dataText, providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { coverageView } from '../lib/site-coverage';
 import { isOtherOperator, methodGroups } from '../lib/method-groups';
+import { coverageNoteScope } from '../lib/coverage-note-scope';
 import { flagUrl } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
 import CoverageServices from './CoverageServices.astro';
@@ -71,7 +72,7 @@ const groups = view.rows.map((row) => methodGroups(row.methods));
 </table>
 )}
 
-{view.notes.map((note) => <p class="muted coverage-note"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
+{view.notes.map((note, n) => <p class="muted coverage-note"><NoteText locale={locale} note={[dataText(locale, note), coverageNoteScope(view.scopes[n], view.rows.length, strings)].filter((part) => part !== '').join(' ')} /></p>)}
 <CoverageServices locale={locale} provider={provider} />
 
 <style>

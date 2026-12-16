@@ -1,0 +1,50 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.9,
+    "fixed": {"amount": 1, "currency": "ZAR"},
+    "vat_included": false,
+    "source": "pricing-za"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "note": {"en": "ACH/EFT.", "fr": "ACH/EFT (virement bancaire)."},
+    "source": "pricing-za"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet"},
+    "direction": "collection",
+    "percent": 5,
+    "vat_included": false,
+    "note": {
+      "en": "Voucher, listed under wallets and mobile money.",
+      "fr": "Bon d’achat, classé avec les portefeuilles et le mobile money."
+    },
+    "source": "pricing-za"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "source": "pricing-za"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "ZAR"},
+    "vat_included": false,
+    "source": "pricing-za"
+  }
+]

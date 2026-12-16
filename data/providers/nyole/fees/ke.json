@@ -1,0 +1,18 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 5,
+    "note": "Single rate per successful payment, stated without a country or method.",
+    "source": "pricing"
+  }
+]

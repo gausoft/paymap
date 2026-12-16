@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 95 services, 0 classement payant.">
+  <img src=".github/assets/banner-fr.png" width="900" alt="Paymap : les moyens d'encaisser en ligne en Afrique, recensés et sourcés. 99 services suivis, 19 vérifiés, 0 classement payant.">
 </p>
 
 ## Pourquoi Paymap ?
@@ -64,7 +64,7 @@ Paymap fait trois choses, et seulement celles-là :
 
 | Contenu | Détail |
 |---|---|
-| **Fiches de services** | Un fichier par service dans [`data/providers`](data/providers). Seules les fiches vérifiées sont mises en ligne |
+| **Fiches de services** | Un fichier, ou un dossier de fichiers par thème, par service dans [`data/providers`](data/providers). Seules les fiches vérifiées sont mises en ligne |
 | **Registres officiels** | Listes BCEAO / UMOA des établissements de paiement et de monnaie électronique agréés, tirées des PDF officiels |
 | **Listes de référence** | Pays, devises, régulateurs et marques de paiement |
 | **Contrôles stricts** | Une information sans source, avec son adresse et sa date, est refusée |
@@ -151,6 +151,8 @@ changement qu'elle entraîne, qui renvoie au ticket.
 
 - **Données** (`data/`) : [CC BY-SA 4.0](data/LICENSE). Réutilisez-les
   librement, citez Paymap, partagez vos améliorations sous la même licence.
+- **Téléchargements** : fiches vérifiées en [JSON](https://paymap.africa/data/providers.json),
+  couverture en [CSV](https://paymap.africa/data/coverage.csv).
 - **Code** : [MIT](LICENSE).
 
 Les noms et logos des services appartiennent à leurs propriétaires. Les fichiers

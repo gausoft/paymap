@@ -1,0 +1,241 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Checkout and payment links", "fr": "Paiement en ligne et liens de paiement"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Online", "fr": "En ligne"},
+    "note": {
+      "en": "The developer docs give the same 1.5% for every mobile money payout.",
+      "fr": "La documentation développeur donne le même 1,5 % pour tout envoi vers le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": true,
+    "plan": {"en": "Jeko Box (in store)", "fr": "Jèko Box (en magasin)"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "The pricing page and the terms of service give 1%; the developer docs give 1.5% whichever product is used. The two official sources disagree.",
+      "fr": "La page de tarifs et les conditions générales indiquent 1 % ; la documentation développeur indique 1,5 % quel que soit le produit. Les deux sources officielles divergent."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 1000, "currency": "XOF"},
+    "vat_included": true,
+    "plan": {"en": "Online and Jeko Box", "fr": "En ligne et Jèko Box"},
+    "note": {
+      "en": "Flat fee per transfer to a bank account (RIB). The pricing page gives the same amount.",
+      "fr": "Montant fixe par virement vers un compte bancaire (RIB). La page de tarifs donne le même montant."
+    },
+    "source": "docs-pricing"
+  }
+]

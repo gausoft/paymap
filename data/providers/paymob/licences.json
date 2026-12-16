@@ -1,0 +1,16 @@
+{
+  "licences": [
+    {
+      "country": "EG",
+      "regulator": "cbe",
+      "type": "payment_service_provider",
+      "holder": "Paymob",
+      "source": "about-paymob-licence",
+      "note": "Declared by Paymob as a payment facilitator licence of the Central Bank of Egypt, in its 2018-2019 timeline entry. No number, legal entity name or date is given, and the Central Bank pages read publish no list to check it against."
+    }
+  ],
+  "not_found_in": [
+    {"regulator": "cbe", "country": "EG", "checked_at": "2026-12-08", "source": "cbe-pos"},
+    {"regulator": "cbe", "country": "EG", "checked_at": "2026-12-08", "source": "cbe-licensing"}
+  ]
+}

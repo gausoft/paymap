@@ -18,7 +18,7 @@ const ENTRIES: CatalogueEntry[] = catalogueEntries([
       name: 'Zeta Wallet',
       families: ['wallet'],
       sources: { evidence: SOURCE },
-      coverage: [{ country: 'KE', methods: [{ kind: 'card' }], currencies: ['KES'], source: 'evidence' }],
+      coverage: [{ country: 'KE', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['KES'], source: 'evidence' }],
     }),
   ),
   providerSchema.parse(
@@ -29,8 +29,8 @@ const ENTRIES: CatalogueEntry[] = catalogueEntries([
       sources: { evidence: SOURCE, register: SOURCE },
       licences: [LICENCE, { ...LICENCE, country: 'SN' }],
       coverage: [
-        { country: 'CI', methods: [{ kind: 'card' }], currencies: ['XOF'], source: 'evidence' },
-        { country: 'SN', methods: [{ kind: 'card' }], currencies: ['XOF'], source: 'evidence' },
+        { country: 'CI', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' },
+        { country: 'SN', methods: [{ kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' },
         { country: 'SN', methods: [{ kind: 'bank_transfer' }], currencies: ['XOF'], source: 'evidence' },
       ],
     }),
@@ -80,12 +80,13 @@ describe('catalogueFamilies', () => {
 });
 
 describe('filterCatalogue', () => {
-  it('orders by name by default', () => {
-    expect(slugs({})).toEqual(['alpha-pay', 'pay-zen', 'zeta-wallet']);
+  it('orders by covered countries, then by name, by default', () => {
+    expect(slugs({})).toEqual(['alpha-pay', 'zeta-wallet', 'pay-zen']);
+    expect(slugs({ sort: 'countries' })).toEqual(slugs({}));
   });
 
-  it('orders by covered countries, then by name', () => {
-    expect(slugs({ sort: 'countries' })).toEqual(['alpha-pay', 'zeta-wallet', 'pay-zen']);
+  it('orders by name when asked', () => {
+    expect(slugs({ sort: 'name' })).toEqual(['alpha-pay', 'pay-zen', 'zeta-wallet']);
   });
 
   it('keeps one family', () => {
@@ -95,7 +96,7 @@ describe('filterCatalogue', () => {
   it('matches the start of each word, ignoring case and accents', () => {
     expect(slugs({ text: 'PAY' })).toEqual(['alpha-pay', 'pay-zen']);
     expect(slugs({ text: 'zét' })).toEqual(['zeta-wallet']);
-    expect(slugs({ text: 'zé' })).toEqual(['pay-zen', 'zeta-wallet']);
+    expect(slugs({ text: 'zé', sort: 'name' })).toEqual(['pay-zen', 'zeta-wallet']);
     expect(slugs({ text: 'ay' })).toEqual([]);
   });
 

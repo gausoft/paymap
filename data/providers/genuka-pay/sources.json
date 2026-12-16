@@ -1,0 +1,75 @@
+{
+  "home": {
+    "url": "https://pay.genuka.com/fr",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page: collection by mobile money in 12 countries in two currency zones, one public rate of 3% + 25 with a minimum of 25, fees paid by the merchant or passed on to the customer, test mode from sign-up. States that Genuka Pay is neither a bank nor an e-money issuer and that funds are held by approved payment providers."
+  },
+  "docs-pricing": {
+    "url": "https://pay.genuka.com/fr/docs/guides/pricing",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "confidence": "medium",
+    "note": "Pricing guide: an all-in rate that includes operator fees, 3% + 25 in the CEMAC and UEMOA zones and 4% + 25 in Cote d'Ivoire, with a minimum of 50. It disagrees with the home page on the minimum (25 there) and on Cote d'Ivoire (one rate of 3% + 25 there). Negotiated rates may replace the table."
+  },
+  "docs-coverage": {
+    "url": "https://pay.genuka.com/fr/docs/guides/coverage",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Countries and operator codes by zone, XAF and XOF, and per-transaction limits by verification level. The codes name operators (ORANGE, MTN, MOOV, AIRTEL_*, WAVE, DJAMO...); the home page names the brands MTN MoMo, Orange Money, Airtel Money, Moov Money and Wave. Card payment is listed for Cameroon only, with no card network named. No page says in which countries payouts are open."
+  },
+  "docs-test-mode": {
+    "url": "https://pay.genuka.com/fr/docs/guides/test-mode",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Test mode: sandbox keys, test numbers per operator and country (naming TMoney for Togo and Muni Dinero for Equatorial Guinea); no real money moves. Not tried."
+  },
+  "docs-payouts": {
+    "url": "https://pay.genuka.com/fr/docs/api-reference/payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Payouts API: every payout starts as awaiting approval and is validated by the Genuka Pay team before it is paid; a balance and a settlement account are shown. No payout fee and no payout delay is published."
+  },
+  "docs-webhooks": {
+    "url": "https://pay.genuka.com/fr/docs/api-reference/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Webhooks: HMAC-SHA256 of the raw body in the Signature header, 3 attempts, only transaction and subscription events are sent today. States that Genuka Pay has no refund."
+  },
+  "docs-sdks": {
+    "url": "https://pay.genuka.com/fr/docs/guides/sdks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Official JavaScript / TypeScript and PHP SDKs, with links to their public repositories."
+  },
+  "docs-kyc": {
+    "url": "https://pay.genuka.com/fr/docs/guides/account-activation-kyc",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Account activation: company profile, live application, document upload and review; the documents depend on the entity type; per-transaction and monthly limits by level."
+  },
+  "subscriptions-page": {
+    "url": "https://pay.genuka.com/fr/products/subscriptions",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Subscriptions product page: recurring billing by mobile money with WhatsApp reminders; a free plan up to 50 subscribers and a Starter plan priced in FCFA."
+  },
+  "bceao-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "BCEAO list of licensed payment institutions in the UMOA as of 2026-08-31, 34 institutions: no line for Genuka."
+  },
+  "cb-umoa-list-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Banking Commission of the UMOA, list of electronic money institutions and payment institutions updated 2026-06-29: a search for the name finds nothing."
+  },
+  "treasury-register": {
+    "url": "https://dgtcfm.cm/en/approved-payment-institutions/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Approved payment institutions page of the Cameroonian Treasury: it names only Orange Money Cameroun and Mobile Money Corporation. The COBAC lists could not be reached on 2026-12-08, so no check was made for Gabon, Chad, Congo, the Central African Republic or Equatorial Guinea."
+  }
+}

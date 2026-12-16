@@ -1,0 +1,29 @@
+{
+  "licences": [
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "payment_service_provider",
+      "holder": "DLT CP Tanzania Company Limited, T/A Clickpesa",
+      "source": "bot-nps-report-2025",
+      "note": "Listed among the non-bank payment system providers. The report gives no licence number, category or date."
+    },
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "payment_service_provider",
+      "holder": "DLT CP Tanzania Company Limited",
+      "source": "bot-nps-report-2023",
+      "note": "Named among the payment service providers licensed in 2023. The report gives no licence number or category."
+    },
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "payment_service_provider",
+      "number": "NBPSL No. 0000-31",
+      "holder": "DLT CP TANZANIA COMPANY LIMITED trading as CLICKPESA TANZANIA",
+      "source": "security",
+      "note": "Number declared by the company on its own pages, under the Payments System Licensing and Approval Regulations 2015, for Mainland Tanzania and Zanzibar. Not confirmed by the register read, which gives no number."
+    }
+  ]
+}

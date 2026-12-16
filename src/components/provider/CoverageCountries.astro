@@ -4,6 +4,7 @@ import { currencyName } from '../../i18n/currency-names';
 import type { Locale } from '../../i18n/locales';
 import { dataText, providerStrings } from '../../i18n/translate';
 import { coverageView } from '../../lib/site-coverage';
+import { coverageNoteScope } from '../../lib/coverage-note-scope';
 import { flagUrl } from '../../lib/site-format';
 import type { Lookups } from '../../lib/site-types';
 import type { Provider } from '../../schema/provider';
@@ -29,6 +30,7 @@ const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const labels = strings.coverage;
 const view = coverageView(provider);
+const noteText = (note: string, index: number): string => [dataText(locale, note), coverageNoteScope(view.scopes[index], view.rows.length, strings)].filter((part) => part !== '').join(' ');
 ---
 
 <p class="muted section-sub">{labels.listed(view.rows.length, provider.name)}</p>
@@ -57,10 +59,10 @@ const view = coverageView(provider);
   view.notes.length > OPEN_NOTES ? (
     <details class="countries-notes">
       <summary>{labels.notes(view.notes.length)}</summary>
-      {view.notes.map((note) => <p class="muted"><NoteText locale={locale} note={dataText(locale, note)} /></p>)}
+      {view.notes.map((note, n) => <p class="muted"><NoteText locale={locale} note={noteText(note, n)} /></p>)}
     </details>
   ) : (
-    view.notes.map((note) => <p class="muted countries-notes"><NoteText locale={locale} note={dataText(locale, note)} /></p>)
+    view.notes.map((note, n) => <p class="muted countries-notes"><NoteText locale={locale} note={noteText(note, n)} /></p>)
   )
 }
 

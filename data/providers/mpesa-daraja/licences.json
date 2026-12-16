@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "KE",
+      "regulator": "cbk",
+      "type": "payment_service_provider",
+      "holder": "Safaricom PLC",
+      "source": "cbk-psp-directory-2026-08",
+      "note": "First licensed on 2016-01-01 according to the directory, which gives no licence number."
+    }
+  ]
+}

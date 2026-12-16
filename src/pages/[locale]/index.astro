@@ -12,6 +12,12 @@ const locale = Astro.params.locale as Locale;
 const t = assistantStrings(locale);
 ---
 
-<Layout title={t.title} description={t.description} flush>
+<Layout title={t.title} description={t.description} flush launcher={false}>
   <AssistantHome locale={locale} />
 </Layout>
+
+<script>
+  import { detectVisitorCountry } from '../../assistant/ui/visitor-country';
+
+  void detectVisitorCountry();
+</script>

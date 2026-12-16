@@ -1,0 +1,394 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards with 3D Secure. The fee schedule of the agreement bills the fixed amount on every attempt, failed ones included, while its article 4.3 says no fee is due when the transaction does not reach the acquirer or payment provider; both are kept.",
+      "fr": "Cartes locales avec 3D Secure. L'annexe tarifaire du contrat facture le montant fixe sur chaque tentative, échecs compris, alors que son article 4.3 dit qu'aucun frais n'est dû lorsque la transaction n'atteint pas l'acquéreur ou le prestataire de paiement ; les deux sont conservés."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards with 3D Secure. The fee schedule of the agreement bills the fixed amount on every attempt, failed ones included, while its article 4.3 says no fee is due when the transaction does not reach the acquirer or payment provider; both are kept.",
+      "fr": "Cartes locales avec 3D Secure. L'annexe tarifaire du contrat facture le montant fixe sur chaque tentative, échecs compris, alors que son article 4.3 dit qu'aucun frais n'est dû lorsque la transaction n'atteint pas l'acquéreur ou le prestataire de paiement ; les deux sont conservés."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards with 3D Secure. The fee schedule of the agreement bills the fixed amount on every attempt, failed ones included, while its article 4.3 says no fee is due when the transaction does not reach the acquirer or payment provider; both are kept.",
+      "fr": "Cartes locales avec 3D Secure. L'annexe tarifaire du contrat facture le montant fixe sur chaque tentative, échecs compris, alors que son article 4.3 dit qu'aucun frais n'est dû lorsque la transaction n'atteint pas l'acquéreur ou le prestataire de paiement ; les deux sont conservés."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards without 3D Secure, or recurring payments.",
+      "fr": "Cartes locales sans 3D Secure, ou paiements récurrents."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards without 3D Secure, or recurring payments.",
+      "fr": "Cartes locales sans 3D Secure, ou paiements récurrents."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Local cards without 3D Secure, or recurring payments.",
+      "fr": "Cartes locales sans 3D Secure, ou paiements récurrents."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Pay by Bank, all banks except Capitec.",
+      "fr": "Pay by Bank, toutes les banques sauf Capitec."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {"en": "Capitec Pay.", "fr": "Capitec Pay."},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "google_pay"},
+    "direction": "collection",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "samsung-pay"},
+    "direction": "collection",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "qr"},
+    "direction": "collection",
+    "percent": 2.95,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {"en": "Scan to Pay.", "fr": "Scan to Pay."},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "payjustnow"},
+    "direction": "collection",
+    "percent": 5.35,
+    "fixed": {"amount": 6.3, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "The page states 4.80 rand plus 1.50 rand per transaction, with a monthly fee shown on its own line. The documentation limits this method to in-store payments.",
+      "fr": "La page indique 4,80 R plus 1,50 R par transaction, avec des frais mensuels sur une ligne à part. La documentation limite ce moyen aux paiements en magasin."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "payjustnow"},
+    "direction": "subscription",
+    "fixed": {"amount": 199, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "Monthly fee shown with the PayJustNow rate.",
+      "fr": "Frais mensuels affichés avec le tarif PayJustNow."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "payflex"},
+    "direction": "collection",
+    "percent": 5.25,
+    "fixed": {"amount": 5.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "The page states 4 rand plus 1.50 rand per transaction.",
+      "fr": "La page indique 4 R plus 1,50 R par transaction."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "float"},
+    "direction": "collection",
+    "percent": 6.1,
+    "fixed": {"amount": 16, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "The fees page adds no processing fee to this rate, while the agreement of 22 July 2025 adds 1.50 rand for processing to all payment methods; hence two lines, 6.10% plus 16 rand (page) and 6.50% plus 24 rand (agreement). Both are kept.",
+      "fr": "La page des tarifs n'ajoute aucun frais de traitement à ce tarif, alors que le contrat du 22 juillet 2025 ajoute 1,50 R de traitement à tous les moyens de paiement ; d'où deux lignes, 6,10 % plus 16 R (page) et 6,50 % plus 24 R (contrat). Les deux sont conservés."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "float"},
+    "direction": "collection",
+    "percent": 6.5,
+    "fixed": {"amount": 24, "currency": "ZAR"},
+    "vat_included": false,
+    "note": {
+      "en": "Agreement of 22 July 2025, which adds 1.50 rand for processing to all payment methods, whereas the fees page adds nothing to its 6.10% plus 16 rand for Float. Both are kept.",
+      "fr": "Contrat du 22 juillet 2025, qui ajoute 1,50 R de traitement à tous les moyens de paiement, alors que la page des tarifs n'ajoute rien à ses 6,10 % plus 16 R pour Float. Les deux sont conservés."
+    },
+    "source": "msa"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "happy-pay"},
+    "direction": "collection",
+    "percent": 4.99,
+    "fixed": {"amount": 5.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "The page states 4 rand plus 1.50 rand per transaction.",
+      "fr": "La page indique 4 R plus 1,50 R par transaction."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "zeropay"},
+    "direction": "collection",
+    "percent": 4.75,
+    "fixed": {"amount": 3.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "note": {
+      "en": "The page states 2 rand plus 1.50 rand per transaction.",
+      "fr": "La page indique 2 R plus 1,50 R par transaction."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "moneybadger"},
+    "direction": "collection",
+    "percent": 1.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "mobicred"},
+    "direction": "collection",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "rcs"},
+    "direction": "collection",
+    "percent": 3.5,
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Growth", "fr": "Growth"},
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "subscription",
+    "fixed": {"amount": 200, "currency": "ZAR"},
+    "vat_included": false,
+    "note": {
+      "en": "Card tokenisation, for an unlimited number of cards, per month. Shown in both plan columns.",
+      "fr": "Tokenisation des cartes, pour un nombre illimité de cartes, par mois. Affiché dans les deux colonnes de plan."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "subscription",
+    "fixed": {"amount": 300, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Enterprise", "fr": "Entreprise"},
+    "note": {
+      "en": "Account fee per month. The page shows N/A in the Growth column and 300 rand in the Enterprise column; the FAQ says there are no monthly fees on Growth and there could be some on Enterprise.",
+      "fr": "Frais de compte par mois. La page affiche N/A dans la colonne Growth et 300 R dans la colonne Entreprise ; la FAQ dit qu'il n'y a pas de frais mensuels sur Growth et qu'il peut y en avoir sur Entreprise."
+    },
+    "source": "site-fees"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "fixed": {"amount": 1.5, "currency": "ZAR"},
+    "vat_included": false,
+    "restricted_to": "segment",
+    "note": {
+      "en": "Processing fee of the agreement for all payment methods. The fee schedule bills every attempt, failed ones included, while article 4.3 says no fee is due when the transaction does not reach the acquirer or payment provider; both are kept. It also applies to successful payments, where the fees page adds it to each rate.",
+      "fr": "Frais de traitement du contrat pour tous les moyens de paiement. L'annexe tarifaire facture chaque tentative, échecs compris, alors que l'article 4.3 dit qu'aucun frais n'est dû lorsque la transaction n'atteint pas l'acquéreur ou le prestataire de paiement ; les deux sont conservés. Ils s'appliquent aussi aux paiements réussis, où la page des tarifs les ajoute à chaque tarif."
+    },
+    "source": "msa"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "chargeback",
+    "fixed": {"amount": 350, "currency": "ZAR"},
+    "vat_included": false,
+    "note": {
+      "en": "Administration fee per disputed card transaction, in the agreement of 22 July 2025.",
+      "fr": "Frais d'administration par transaction carte contestée, dans le contrat du 22 juillet 2025."
+    },
+    "source": "msa"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 0.2,
+    "vat_included": false,
+    "plan": {"en": "Shopify and Wix shops", "fr": "Boutiques Shopify et Wix"},
+    "restricted_to": "segment",
+    "note": {
+      "en": "Platform fee on the total value of payments processed on shops hosted on Shopify or Wix, in addition to the other fees, in the agreement of 22 July 2025.",
+      "fr": "Frais de plateforme sur la valeur totale des paiements traités sur des boutiques hébergées par Shopify ou Wix, en plus des autres frais, dans le contrat du 22 juillet 2025."
+    },
+    "source": "msa"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 6, "currency": "ZAR"},
+    "vat_included": false,
+    "note": {
+      "en": "Real-time payout to a South African bank account, per transaction, in the agreement of 22 July 2025. The agreement also lists a rate of 3.20 rand for EFT SDV payouts, not entered here. No rate is published for mobile money payouts.",
+      "fr": "Versement en temps réel vers un compte bancaire sud-africain, par transaction, dans le contrat du 22 juillet 2025. Le contrat indique aussi un tarif de 3,20 R pour les versements EFT SDV, non saisi ici. Aucun tarif n'est publié pour les versements mobile money."
+    },
+    "source": "msa"
+  }
+]

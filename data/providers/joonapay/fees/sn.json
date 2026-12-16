@@ -1,0 +1,80 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call. Free Money, a network without its own brand entry in the directory.",
+      "fr": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel. Free Money, un réseau sans fiche de marque dans l’annuaire."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly. Free Money, a network without its own brand entry in the directory.",
+      "fr": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois. Free Money, un réseau sans fiche de marque dans l’annuaire."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call.",
+      "fr": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 2.3,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly.",
+      "fr": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call.",
+      "fr": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "configurable",
+    "source": "pricing",
+    "note": {
+      "en": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly.",
+      "fr": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois."
+    }
+  }
+]

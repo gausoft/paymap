@@ -1,0 +1,13 @@
+{
+  "slug": "konnect",
+  "name": "Konnect",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator"],
+  "website": "https://konnect.network",
+  "headquarters": {"value": "TN", "source": "site-pricing"},
+  "summary": {
+    "en": "Online payment gateway for merchants in Tunisia. Takes cards, e-dinar and bank transfers through payment links, e-commerce plugins and an API.",
+    "fr": "Passerelle de paiement en ligne pour les marchands en Tunisie. Encaisse les cartes, l'e-dinar et les virements bancaires par liens de paiement, modules e-commerce et API."
+  }
+}

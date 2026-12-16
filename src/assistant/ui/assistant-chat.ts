@@ -1,12 +1,15 @@
 import { pageData } from '../../contribute/dom';
 import { assistantStrings } from '../../i18n/assistant';
 import { findServices } from '../engine';
+import type { ModelReading } from '../model-types';
 import type { AssistantPayload } from '../payload-types';
 import { isSettled, nextQuestion } from '../questions';
-import { readMessage } from '../read-message';
 import type { AssistantPath, Criteria, QuestionId } from '../types';
 import { answered, merged } from './chat-criteria';
+import type { Locale } from '../../i18n/locales';
+import { writtenIn } from '../language';
 import { bindChat } from './chat-events';
+import { ChatLanguage } from './chat-language';
 import { ChatHistory } from './chat-history';
 import { ChatScreen } from './chat-screen';
 import type { Pending, RenderContext } from './chat-types';
@@ -14,12 +17,16 @@ import { browserStorage } from './browser-storage';
 import { ConversationStore } from './conversation-store';
 import { clockLabel, listLabel } from './format';
 import type { Turn } from './history-types';
-import { toggleOption } from './option-toggle';
+import { chosenOptions, pickOption, sendSoon } from './option-toggle';
 import { optionsFor } from './options';
+import { inCountry } from './in-country';
 import { closeQuestion } from './pending-question';
+import { playTurn, type Replayable } from './turn-player';
+import { SideQuestions } from './side-questions';
+import { Understanding } from './understanding';
 import { questionView } from './question-view';
 import { answerHtml } from './render-answer';
-import { askHtml, botHtml, foundHtml, gotHtml, meHtml } from './render-ask';
+import { askHtml, botHtml, foundHtml, meHtml } from './render-ask';
 import { Reveal } from './reveal';
 import { thinkingLines, type Work } from './thinking-lines';
 
@@ -28,10 +35,7 @@ const EMPTY: Criteria = { country: null, methods: [], amount: null, wanted: [] }
 /** Questions whose answer belongs to one country: asked again when the country changes. */
 const BY_COUNTRY: readonly QuestionId[] = ['country', 'methods', 'amount'];
 
-/**
- * The assistant of one page: a first message on the home screen, then a conversation of one
- * question at a time, ending on the services that fit. Everything runs in the browser.
- */
+/** The assistant of one page: a first message, then one question at a time, ending on the services that fit. */
 export class AssistantChat {
   private readonly context: RenderContext;
   private readonly path: AssistantPath = 'seller';
@@ -41,6 +45,11 @@ export class AssistantChat {
   private readonly reveal: Reveal;
   private readonly history: ChatHistory;
   private readonly screen: ChatScreen;
+  private readonly understanding: Understanding;
+  private readonly side: SideQuestions;
+  private readonly language: ChatLanguage;
+  /** An answer was given: what follows only refines it. */
+  private done = false;
   /** While the assistant works, new messages and clicks wait: one turn at a time. */
   private busy = false;
   /** While a kept conversation is rebuilt: its steps are not kept again, and keep their own time. */
@@ -55,10 +64,14 @@ export class AssistantChat {
     this.reveal = new Reveal(this.screen.thread(), this.screen.scroller());
     this.history = new ChatHistory(root, this.context.t, new ConversationStore(browserStorage()));
     this.history.render();
+
+    this.understanding = new Understanding(root, this.context, this.reveal);
+    this.side = new SideQuestions(this.context);
+    this.language = new ChatLanguage(this.context, root);
     bindChat(root, {
       isBusy: () => this.busy,
       send: (text) => this.run(() => this.send(text)),
-      toggle: (option) => toggleOption(option, this.pending?.bubble.querySelector('[data-action="confirm"]') ?? null, this.pending?.last === true ? null : this.context.t.confirm),
+      toggle: (option) => pickOption(option, this.pending, this.context.t.confirm) && sendSoon(option, () => this.busy || this.run(() => this.confirm())),
       confirm: () => this.run(() => this.confirm()),
       skip: () => this.run(() => this.skip()),
       reset: () => this.reset(),
@@ -66,6 +79,8 @@ export class AssistantChat {
       forget: (id) => this.history.remove(id) && this.reset(),
       toggleHistory: () => this.history.show(!this.history.shown()),
     });
+    const left = this.history.resumable();
+    if (left !== null) this.run(() => this.replay(left).then(() => this.screen.releaseFocus()));
   }
 
   /** One turn at a time. Marked busy, the live region waits for whole messages before reading them. */
@@ -88,52 +103,61 @@ export class AssistantChat {
 
     if (message === '') return;
 
-    await this.handle(message);
-    this.keep({ kind: 'message', text: message, at }, message);
+    const model = await this.handle(message);
+
+    this.keep({ kind: 'message', text: message, at, ...(model === null ? {} : { model }) }, message);
   }
 
-  private async handle(message: string): Promise<void> {
+  /** `kept` is what the model read the first time; `undefined` lets it be asked. Returns what it read. */
+  private async handle(message: string, kept?: ModelReading | null): Promise<ModelReading | null> {
     const thread = this.thread();
     const first = thread.childElementCount === 0;
 
     if (first) this.screen.showChat(message);
+    thread.insertAdjacentHTML('beforeend', meHtml(message, this.now(writtenIn(message))));
+    await this.language.follow(message);
 
-    thread.insertAdjacentHTML('beforeend', meHtml(message, this.now()));
+    const { reading, model } = await this.understanding.of(message, this.criteria.country, kept, this.pending !== null);
+    const free = this.side.answer(reading, model, this.criteria);
 
-    const reading = readMessage(message, this.context.payload.reference, this.criteria.country);
+    // A side question: answered, and the question waiting stays where it is.
+    if (free !== null) {
+      await this.say(botHtml(free, this.now()), 'reply');
+      this.screen.focusInput();
+
+      return model;
+    }
+
     const before = this.criteria;
     const waiting = this.pending !== null;
 
     this.criteria = merged(before, reading);
     if (this.criteria.country !== before.country) this.asked = this.asked.filter((id) => !BY_COUNTRY.includes(id));
-    this.settlePending();
+    if (this.pending !== null) {
+      // A typed message may answer the question waiting: it is then done, otherwise asked again.
+      const settled = isSettled(this.pending.question, this.criteria);
+
+      closeQuestion(this.context, this.pending, settled);
+      if (settled) this.asked.push(this.pending.question);
+      this.pending = null;
+    }
 
     const learnt = JSON.stringify(this.criteria) !== JSON.stringify(before);
 
     // Nothing new after the answer: say so, without showing the same answer again.
-    if (!learnt && !waiting && !first) {
+    if (!learnt && !waiting && this.done) {
       await this.say(botHtml(`<p>${this.context.t.nothingNew}</p>`, this.now(), ''), 'message');
       this.screen.focusInput();
 
-      return;
+      return model;
     }
 
-    const intro = learnt ? (first ? `<p>${this.context.t.noted}</p>${gotHtml(this.context, this.criteria)}` : '') : `<p>${this.context.t.notRead}</p>`;
+    // What was understood is not repeated: the next question follows at once.
+    const intro = learnt ? '' : `<p>${this.context.t.notRead}</p>`;
 
     await this.advance(intro, 'message');
-  }
 
-  /** A typed message may answer the question waiting: it is then done, otherwise asked again. */
-  private settlePending(): void {
-    const pending = this.pending;
-
-    if (pending === null) return;
-
-    const settled = isSettled(pending.question, this.criteria);
-
-    closeQuestion(this.context, pending, settled);
-    if (settled) this.asked.push(pending.question);
-    this.pending = null;
+    return model;
   }
 
   /** Asks the next question, or answers when none is left. */
@@ -147,25 +171,21 @@ export class AssistantChat {
     }
 
     const view = questionView(this.context, this.path, { criteria: this.criteria, asked: this.asked, question });
-    const { index } = view;
-    const last = view.index === view.total;
     const bubble = await this.say(botHtml(intro, this.now(), askHtml(this.context, view)), work);
 
-    this.pending = { question, bubble, index, last };
+    this.pending = { question, bubble, last: view.last };
     bubble.querySelector<HTMLElement>('.opt')?.focus({ preventScroll: true });
   }
 
   private async confirm(): Promise<void> {
-    const chosen = [...(this.pending?.bubble.querySelectorAll<HTMLElement>('.opt[aria-pressed="true"]') ?? [])];
-    const values = chosen.map((option) => option.dataset['value'] ?? '');
-    const labels = chosen.map((option) => option.dataset['label'] ?? '');
-
+    const chosen = chosenOptions(this.pending?.bubble);
     const question = this.pending?.question;
     const at = Date.now();
 
-    if (question === undefined || values.length === 0) return;
+    if (question === undefined || chosen.length === 0) return;
 
-    await this.choose(values, labels);
+    const values = chosen.map((option) => option.value);
+    await this.choose(values, chosen.map((option) => option.label));
     this.keep({ kind: 'choice', question, values, at });
   }
 
@@ -186,9 +206,7 @@ export class AssistantChat {
     this.keep({ kind: 'skip', question, at });
   }
 
-  private skipLabel(): string {
-    return this.pending?.last === true ? this.context.t.showAnyway : this.context.t.skip;
-  }
+  private skipLabel = (): string => (this.pending?.last === true ? this.context.t.showAnyway : this.context.t.skip);
 
   /** Rebuilds a kept conversation from what the visitor did, with the sheets of the day. */
   private async replay(id: string): Promise<void> {
@@ -202,7 +220,10 @@ export class AssistantChat {
     this.reveal.instant = true;
 
     try {
-      for (const turn of conversation.turns) await this.play(turn);
+      for (const turn of conversation.turns) {
+        this.clock = turn.at;
+        await playTurn(turn, this.replayable());
+      }
     } catch (error: unknown) {
       // Half rebuilt, the screen would no longer match what is kept: back to the home screen.
       this.reset();
@@ -214,17 +235,14 @@ export class AssistantChat {
     }
   }
 
-  /** A choice or a skip replays only on its own question, with the choices still offered today. */
-  private async play(turn: Turn): Promise<void> {
-    this.clock = turn.at;
-
-    if (turn.kind === 'message') return this.handle(turn.text);
-    if (this.pending?.question !== turn.question) return;
-    if (turn.kind === 'skip') return this.finish(this.skipLabel());
-
-    const still = optionsFor(this.context, turn.question, this.criteria).filter((option) => turn.values.includes(option.value));
-
-    if (still.length > 0) await this.choose(still.map((option) => option.value), still.map((option) => option.label));
+  private replayable(): Replayable {
+    return {
+      message: (text, model) => this.handle(text, model),
+      waiting: () => this.pending?.question ?? null,
+      offered: (question) => optionsFor(this.context, question, this.criteria),
+      skipped: () => this.finish(this.skipLabel()),
+      chosen: (options) => this.choose(options.map((option) => option.value), options.map((option) => option.label)),
+    };
   }
 
   private keep(turn: Turn, title = ''): void {
@@ -245,15 +263,15 @@ export class AssistantChat {
     const country = this.context.payload.display.countries.find((entry) => entry.code === this.criteria.country);
     const found = pending.question === 'methods' && country !== undefined && this.criteria.methods.length > 0;
 
-    await this.advance(found ? foundHtml(this.context, findServices(this.context.payload.services, this.criteria), country.name) : '', found ? 'search' : 'reply');
+    await this.advance(found ? foundHtml(this.context, findServices(this.context.payload.services, this.criteria), inCountry(this.context.locale, country.code, country.name)) : '', found ? 'search' : 'reply');
   }
 
   private async answer(): Promise<void> {
     const findings = findServices(this.context.payload.services, this.criteria);
     const { inner, block } = answerHtml(this.context, this.criteria, findings);
-    const after = `<div class="after"><button class="sug" type="button" data-action="reset">${this.context.t.newChat}</button></div>`;
 
-    await this.say(botHtml(inner, this.now(), block, after), 'answer');
+    this.done = true;
+    await this.say(botHtml(inner, this.now(), block), 'answer');
     this.screen.focusInput();
   }
 
@@ -268,29 +286,17 @@ export class AssistantChat {
     this.criteria = EMPTY;
     this.asked = [];
     this.pending = null;
+    this.done = false;
+    this.side.reset();
+    this.language.reset();
     this.thread().replaceChildren();
   }
 
   /** The assistant works for a moment, then its message comes in. */
-  private async say(html: string, work: Work): Promise<HTMLElement> {
-    const thread = this.thread();
-
-    await this.reveal.think(thinkingLines(this.context, this.criteria, work));
-    thread.insertAdjacentHTML('beforeend', html);
-
-    const bubble = thread.lastElementChild as HTMLElement;
-
-    this.reveal.follow(bubble);
-    await this.reveal.show(bubble);
-
-    return bubble;
+  private say(html: string, work: Work): Promise<HTMLElement> {
+    return this.reveal.post(html, thinkingLines(this.context, this.criteria, work));
   }
 
-  private thread(): HTMLElement {
-    return this.screen.thread();
-  }
-
-  private now(): string {
-    return clockLabel(this.context.locale, new Date(this.clock ?? Date.now()));
-  }
+  private thread = (): HTMLElement => this.screen.thread();
+  private now = (locale?: Locale | null): string => clockLabel(locale ?? this.context.locale, new Date(this.clock ?? Date.now()));
 }

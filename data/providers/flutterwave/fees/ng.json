@@ -1,0 +1,112 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2,
+    "vat_included": false,
+    "note": {
+      "en": "Local transactions, all payment methods: 1.4% transaction fee plus 0.6% platform fee. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Transactions locales, tous moyens de paiement : 1,4 % de frais de transaction plus 0,6 % de frais de plateforme. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "note": {
+      "en": "Local transactions, all payment methods: 1.4% transaction fee plus 0.6% platform fee. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Transactions locales, tous moyens de paiement : 1,4 % de frais de transaction plus 0,6 % de frais de plateforme. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.8,
+    "vat_included": false,
+    "note": {
+      "en": "Transaction fees are subject to 7.5% VAT.",
+      "fr": "Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche jusqu’à 5 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 10, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche jusqu’à 5 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 25, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche de 5 001 à 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 25, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche de 5 001 à 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche au-delà de 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  },
+  {
+    "country": "NG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "vat_included": false,
+    "note": {
+      "en": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
+      "fr": "Tranche au-delà de 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+    },
+    "source": "pricing-ng"
+  }
+]
