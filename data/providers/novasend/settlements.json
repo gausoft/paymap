@@ -1,0 +1,113 @@
+[
+  {
+    "country": "CI",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "pricing-ci",
+    "note": {"en": "Described as instant.", "fr": "Présenté comme instantané."}
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "pricing-ci",
+    "note": {"en": "Pricing page: within 72 hours.", "fr": "Page tarifs : sous 72 heures."}
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "source": "home-ci",
+    "note": {
+      "en": "Country home page: within 24 hours.",
+      "fr": "Page d’accueil du pays : sous 24 heures."
+    }
+  },
+  {
+    "country": "CM",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "pricing-cm",
+    "note": {"en": "Described as instant.", "fr": "Présenté comme instantané."}
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "pricing-cm",
+    "note": {"en": "Pricing page: within 72 hours.", "fr": "Page tarifs : sous 72 heures."}
+  },
+  {
+    "country": "CM",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "source": "home-cm",
+    "note": {
+      "en": "Country home page: within 24 hours.",
+      "fr": "Page d’accueil du pays : sous 24 heures."
+    }
+  },
+  {
+    "country": "CD",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 3,
+    "unit": "business_days",
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.",
+      "fr": "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque."
+    }
+  },
+  {
+    "country": "CD",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 3,
+    "unit": "business_days",
+    "source": "pricing-rdc",
+    "note": {
+      "en": "Pricing page: no later than three business days, sooner on request. The terms give the same three days and allow a settlement to be delayed, held, capped or partly reserved in case of risk.",
+      "fr": "Page tarifs : au plus tard sous trois jours ouvrables, plus tôt sur demande. Les conditions donnent les mêmes trois jours et permettent de retarder, retenir, plafonner ou mettre en partie en réserve un reversement en cas de risque."
+    }
+  },
+  {
+    "country": "CD",
+    "destination": "mobile_money",
+    "min": 0,
+    "max": 0,
+    "conditional": true,
+    "unit": "minutes",
+    "source": "home-rdc",
+    "note": {
+      "en": "Country home page: described as instant.",
+      "fr": "Page d’accueil du pays : présenté comme instantané."
+    }
+  },
+  {
+    "country": "CD",
+    "destination": "bank_account",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "source": "home-rdc",
+    "note": {
+      "en": "Country home page: within 72 hours.",
+      "fr": "Page d’accueil du pays : sous 72 heures."
+    }
+  }
+]

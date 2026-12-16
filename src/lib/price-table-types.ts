@@ -11,6 +11,16 @@ export interface PriceTable {
   fixed: string;
   /** The note most fees share, said once under the table. */
   note: string;
+  /** Notes several countries repeat, said once under the table with the countries they concern. */
+  repeated: RepeatedNote[];
+}
+
+export interface RepeatedNote {
+  note: string;
+  /** Country codes, in the order of the rows. */
+  countries: string[];
+  /** True when every country of the table carries the note. */
+  everywhere: boolean;
 }
 
 export interface PriceColumn {

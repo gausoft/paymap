@@ -1,0 +1,40 @@
+{
+  "pricing": {
+    "url": "https://notchpay.co/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Rates for Cameroon (XAF), MTN MoMo and Orange Money. Rates exclude taxes. No setup or monthly fee, no fee on failed payments. Fees are rounded up to the next franc."
+  },
+  "merchant-terms": {
+    "url": "https://notchpay.co/policies/merchant-agreement",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Merchant terms last updated on 1 November 2026. Contracting entity NOTCH PAY SARL, registered office in Yaounde, Cameroon."
+  },
+  "home": {"url": "https://notchpay.co", "kind": "official_page", "observed_at": "2026-12-01"},
+  "docs-webhooks-verify": {
+    "url": "https://developer.notchpay.co/get-started/webhooks/verify",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "docs-sdks": {
+    "url": "https://developer.notchpay.co/sdks/index",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "docs-testing": {
+    "url": "https://developer.notchpay.co/get-started/testing",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "docs-compliance": {
+    "url": "https://developer.notchpay.co/security/compliance",
+    "kind": "official_docs",
+    "observed_at": "2026-12-01"
+  },
+  "merchant-terms-settlement": {
+    "url": "https://notchpay.co/policies/merchant-agreement",
+    "kind": "official_page",
+    "observed_at": "2026-12-02"
+  }
+}

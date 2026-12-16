@@ -1,0 +1,26 @@
+{
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-19",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Line re-read on 2026-11-19: CINETPAY AFRICA, Cote d'Ivoire, EP.CI.007/2025, dated 29/08/25."
+  },
+  "pricing": {
+    "url": "https://cinetpay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "One table per country. Collect, Payment Links and School Fees show the same rates in each country. The page states the table is indicative for the standard offer and that the fees in the merchant's contract apply. In Senegal the Mass Payout header reads \"2 per transfer\" and the Wave line shows \"2\" without a unit, so the Wave payout rate is left out. France is listed as coming soon. The page FAQ states there is no setup fee or subscription, and that rates can be negotiated above a monthly volume."
+  },
+  "service-terms": {
+    "url": "https://cinetpay.com/legal/cgu-services",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "Terms last updated 2024-12-06. They state prices include VAT, that only the local legal currency is accepted, and list subsidiaries in Senegal, Mali, Burkina Faso, Togo, Benin, Guinea, Cameroon and DR Congo."
+  },
+  "api-direct": {
+    "url": "https://cinetpay.com/products/api-direct",
+    "kind": "official_page",
+    "observed_at": "2026-12-01",
+    "note": "API Direct product page and its FAQ. It states the API documentation is available in the merchant account, under Developers."
+  }
+}

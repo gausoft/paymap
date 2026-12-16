@@ -1,0 +1,136 @@
+[
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["UGX"],
+    "source": "golive"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["NGN"],
+    "source": "golive"
+  },
+  {
+    "country": "SS",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["SSP"],
+    "source": "golive"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GHS"],
+    "source": "golive",
+    "note": {
+      "en": "The go-live form names Ghana without a product set; Ghana's collection and disbursement pages are published.",
+      "fr": "Le formulaire de mise en production cite le Ghana sans liste de services ; les pages encaissement et envoi du Ghana sont publiées."
+    }
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["ZMW"],
+    "source": "golive"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "golive"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "golive"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "source": "golive"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "source": "golive"
+  },
+  {
+    "country": "SZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["SZL"],
+    "source": "golive"
+  },
+  {
+    "country": "LR",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["LRD"],
+    "source": "golive"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["ZAR"],
+    "source": "golive"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["RWF"],
+    "source": "golive"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "slug": "payhero",
+  "name": "PayHero",
+  "status": "verified",
+  "verified_at": "2026-12-09",
+  "families": ["aggregator", "orchestrator"],
+  "website": "https://payherokenya.com",
+  "headquarters": {"value": "KE", "source": "site-contact"},
+  "summary": {
+    "en": "Kenyan service that links a business's existing M-Pesa till, paybill or bank account to an API and plugins. Collections start with a payment prompt on the customer's phone.",
+    "fr": "Service kényan qui relie le till M-Pesa, le paybill ou le compte bancaire existant d'une entreprise à une API et des extensions. L'encaissement commence par une invite de paiement sur le téléphone du client."
+  }
+}

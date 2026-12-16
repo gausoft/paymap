@@ -1,5 +1,7 @@
 import { need } from '../../contribute/dom';
 import type { ChatActions } from './chat-types';
+import { fitField } from './field-size';
+import { bindOptionSearch } from './option-search';
 
 /** Wires the page to the chat: both inputs, Enter to send, and every button by its data attribute. */
 export function bindChat(root: HTMLElement, actions: ChatActions): void {
@@ -11,7 +13,9 @@ export function bindChat(root: HTMLElement, actions: ChatActions): void {
       if (actions.isBusy()) return;
       actions.send(field.value);
       field.value = '';
+      fitField(field);
     });
+    field.addEventListener('input', () => fitField(field));
     field.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
         event.preventDefault();
@@ -20,6 +24,7 @@ export function bindChat(root: HTMLElement, actions: ChatActions): void {
     });
   }
 
+  bindOptionSearch(root);
   root.addEventListener('click', (event) => onClick(event, actions));
 }
 
@@ -28,7 +33,7 @@ function onClick(event: MouseEvent, actions: ChatActions): void {
   const suggestion = target?.closest<HTMLElement>('[data-suggest]')?.dataset['suggest'];
   const option = target?.closest<HTMLButtonElement>('.opt');
   const removed = target?.closest<HTMLElement>('[data-delete]')?.dataset['delete'];
-  const opened = target?.closest<HTMLElement>('[data-open]')?.dataset['open'];
+  const opened = target?.closest<HTMLElement>('[data-conversation]')?.dataset['conversation'];
   const action = target?.closest<HTMLElement>('[data-action]')?.dataset['action'];
 
   if (actions.isBusy()) return;

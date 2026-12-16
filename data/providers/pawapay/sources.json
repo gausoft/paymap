@@ -1,0 +1,92 @@
+{
+  "markets": {
+    "url": "https://www.pawapay.io/markets",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Markets table: 24 countries and the mobile money operators of each, the aggregator and orchestration models, and the five orchestration countries."
+  },
+  "fees": {
+    "url": "https://www.pawapay.io/fees",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Fees grid per country and operator, read in the browser: the operator's fee at cost plus 1% charged by PawaPay, excluding taxes; collection and disbursement columns; 45 country-operator pairs on 20 countries. Gaming and betting have a separate grid, not shown here."
+  },
+  "plans": {
+    "url": "https://www.pawapay.io/plans",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Standard and Enterprise offers and the FAQ: no setup or monthly fee for Standard, mobile money only, one wallet per country, settlement."
+  },
+  "settlement-timelines": {
+    "url": "https://www.pawapay.io/settlement-timelines",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Settlement timelines per country, local and cross-border, in working days. A second, older table stays on the same page."
+  },
+  "terms": {
+    "url": "https://www.pawapay.io/merchant-terms-of-service",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Merchant terms of service, no version date (legal entities listed on https://www.pawapay.io/payment-providers: PawaPay UK Limited, Payments Techco OÜ in Estonia and one African payment provider per country): contracting entities, funds held in the PawaPay wallet, fees, who may open an account, English law and arbitration in London."
+  },
+  "contact-sales": {
+    "url": "https://www.pawapay.io/contact-sales",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Onboarding steps: KYB reviewed within one business day, then the merchant agreement."
+  },
+  "cbk-psp-directory-2026-08": {
+    "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10. Lists Quidexplus Kenya Limited, first licensed on 2026-06-17, with no licence number. PawaPay announced the authorisation on 2026-09-16 (https://www.pawapay.io/blog/pawapay-authorised-as-a-payment-service-provider-by-the-central-bank-of-kenya)."
+  },
+  "docs": {
+    "url": "https://docs.pawapay.io/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Public developer documentation, API v2, OpenAPI contract and Postman collection. No official SDK, no rate limit stated, no recurring payment."
+  },
+  "docs-start": {
+    "url": "https://docs.pawapay.io/v2/docs/how_to_start",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Getting started: the sandbox is available immediately after creating the account, with no onboarding needed."
+  },
+  "docs-signatures": {
+    "url": "https://docs.pawapay.io/v2/docs/signatures",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Optional signature of callbacks, asymmetric, based on RFC 9421."
+  },
+  "docs-payouts": {
+    "url": "https://docs.pawapay.io/v2/docs/payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Payouts: funds reserved from the PawaPay wallet, bulk payouts of up to 20 per call."
+  },
+  "docs-refunds": {
+    "url": "https://docs.pawapay.io/v2/docs/refunds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-07",
+    "note": "Refunds by API, full or partial."
+  },
+  "status": {
+    "url": "https://status.pawapay.io/",
+    "kind": "official_page",
+    "observed_at": "2026-12-07",
+    "note": "Public status page."
+  },
+  "cb-umoa-register": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of e-money and payment institutions, as of 2026-06-29. Lists KERRY PAYMENTS BURKINA; no entry for the Kerry Payments companies of Benin, Côte d'Ivoire, Mali or Senegal."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-07",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31. Lists KERRY Payments Burkina under EP.BF.002/2025; no entry for the Kerry Payments companies of Benin, Côte d'Ivoire, Mali or Senegal."
+  }
+}

@@ -3,10 +3,13 @@ import { Font } from 'astro:assets';
 import '../styles/site.css';
 import '../styles/tooltip.css';
 import { DEFAULT_LOCALE, LOCALES, type Locale } from '../i18n/locales';
-import { localeOf, switchLocale, ui } from '../i18n/translate';
+import { localeOf, localePath, switchLocale, ui } from '../i18n/translate';
+import { ANALYTICS_DOMAINS, ANALYTICS_SCRIPT, ANALYTICS_WEBSITE_ID } from '../lib/analytics-config';
 import { inlineJson } from '../lib/inline-json';
+import { markdownPath } from '../lib/markdown-path';
 import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, shareImagePath } from '../lib/share-cards';
 import type { StructuredData } from '../lib/structured-data-types';
+import AssistantLauncher from './assistant/AssistantLauncher.astro';
 import SiteFooter from './SiteFooter.astro';
 import SiteHeader from './SiteHeader.astro';
 
@@ -15,6 +18,8 @@ interface Props {
   description: string;
   /** The page ends on a full-width band that carries its own spacing: no extra room before the footer. */
   flush?: boolean;
+  /** Off on a page that already is the assistant. */
+  launcher?: boolean;
   /** Descriptions of the page for search engines, published as JSON-LD. */
   structuredData?: readonly StructuredData[];
   /** Pages that must not appear in search results, such as the page shown for a missing address. */
@@ -24,14 +29,21 @@ interface Props {
 /** Open Graph names of the site's languages. */
 const OG_LOCALES: Readonly<Record<Locale, string>> = { en: 'en_US', fr: 'fr_FR' };
 
-const { title, description, flush = false, structuredData = [], noindex = false } = Astro.props;
+const { title, description, flush = false, launcher = true, structuredData = [], noindex = false } = Astro.props;
 const locale: Locale = localeOf(Astro.url.pathname);
 /** The same page in each language, absolute, so search engines pair them. */
 const pageUrl = (target: Locale): string => new URL(switchLocale(Astro.url.pathname, target), Astro.site).href;
 
+/** For other languages, the home pages fall back to the bare address, which picks one; other pages fall back to the default language. */
+const isHome = switchLocale(Astro.url.pathname, DEFAULT_LOCALE) === localePath(DEFAULT_LOCALE, '/');
+const fallbackUrl = isHome ? new URL('/', Astro.site).href : pageUrl(DEFAULT_LOCALE);
+
 /** Every indexed page has its own preview image; other pages share the home page's. */
 const image = new URL(shareImagePath(noindex ? `/${locale}` : Astro.url.pathname), Astro.site).href;
 const imageAlt = noindex ? 'Paymap' : title;
+
+/** Content pages are also written as Markdown; the contribution forms are tools, not content. */
+const hasMarkdown = !noindex && !/\/contribute(\/|$)/.test(Astro.url.pathname);
 ---
 
 <!doctype html>
@@ -49,10 +61,11 @@ const imageAlt = noindex ? 'Paymap' : title;
           <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
           <link rel="canonical" href={pageUrl(locale)} />
           {LOCALES.map((target) => <link rel="alternate" hreflang={target} href={pageUrl(target)} />)}
-          <link rel="alternate" hreflang="x-default" href={pageUrl(DEFAULT_LOCALE)} />
+          <link rel="alternate" hreflang="x-default" href={fallbackUrl} />
         </>
       )
     }
+    {hasMarkdown && <link rel="alternate" type="text/markdown" href={markdownPath(Astro.url.pathname)} />}
     <meta name="theme-color" content="#0e6b66" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
@@ -80,6 +93,12 @@ const imageAlt = noindex ? 'Paymap' : title;
     <Font cssVariable="--display" preload />
     <Font cssVariable="--ui" preload />
     <Font cssVariable="--mono" />
+    <script>
+      import { keepPageview } from '../lib/analytics-pageviews';
+
+      window.umamiConfig = { beforeSend: keepPageview };
+    </script>
+    <script defer src={ANALYTICS_SCRIPT} data-website-id={ANALYTICS_WEBSITE_ID} data-domains={ANALYTICS_DOMAINS} data-do-not-track="true"></script>
   </head>
   <body>
     <a class="skip-link" href="#content">{ui(locale).header.skipLabel}</a>
@@ -88,10 +107,13 @@ const imageAlt = noindex ? 'Paymap' : title;
       <slot />
     </main>
     <SiteFooter locale={locale} />
+    {launcher && <AssistantLauncher locale={locale} />}
     <script>
+      import { listenToLinks } from '../lib/analytics-links';
       import { bindTooltipDismiss } from '../lib/tooltips';
 
       bindTooltipDismiss();
+      listenToLinks();
     </script>
   </body>
 </html>

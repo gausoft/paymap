@@ -1,0 +1,45 @@
+{
+  "licences": [
+    {
+      "country": "CI",
+      "regulator": "bceao",
+      "type": "bank",
+      "holder": "Orabank Côte d'Ivoire",
+      "partner": true,
+      "source": "terms-ci"
+    },
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "e_money_institution",
+      "number": "EME.SN.017/2022",
+      "holder": "WAVE DIGITAL FINANCE",
+      "source": "umoa-register-2026-06"
+    },
+    {
+      "country": "ML",
+      "regulator": "bceao",
+      "type": "bank",
+      "holder": "United Bank for Africa Mali SA",
+      "partner": true,
+      "source": "terms-ml"
+    },
+    {
+      "country": "BF",
+      "regulator": "bceao",
+      "type": "bank",
+      "number": "C0022H",
+      "holder": "United Bank for Africa Burkina Faso",
+      "partner": true,
+      "source": "terms-bf"
+    },
+    {
+      "country": "NE",
+      "regulator": "bceao",
+      "type": "bank",
+      "holder": "Ecobank Niger SA",
+      "partner": true,
+      "source": "terms-ne"
+    }
+  ]
+}

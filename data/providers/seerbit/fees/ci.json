@@ -1,0 +1,94 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.4,
+    "note": {
+      "en": "One rate shown for Orange Money, MTN, Moov, Wizall and Yup. MTN, Moov and Wizall are shown under the MTN MoMo, Moov Money and Wizall Money brands of the reference list, a match the page does not state (Wizall Money is a wallet in the reference list); Yup has no brand in the reference list and is not shown.",
+      "fr": "Un seul taux affiché pour Orange Money, MTN, Moov, Wizall et Yup. MTN, Moov et Wizall sont affichés sous les marques MTN MoMo, Moov Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas (Wizall Money est un portefeuille dans la liste de référence) ; Yup n'a pas de marque dans la liste de référence et n'est pas affiché."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.4,
+    "note": {
+      "en": "One rate shown for Orange Money, MTN, Moov, Wizall and Yup. MTN, Moov and Wizall are shown under the MTN MoMo, Moov Money and Wizall Money brands of the reference list, a match the page does not state (Wizall Money is a wallet in the reference list); Yup has no brand in the reference list and is not shown.",
+      "fr": "Un seul taux affiché pour Orange Money, MTN, Moov, Wizall et Yup. MTN, Moov et Wizall sont affichés sous les marques MTN MoMo, Moov Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas (Wizall Money est un portefeuille dans la liste de référence) ; Yup n'a pas de marque dans la liste de référence et n'est pas affiché."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.4,
+    "note": {
+      "en": "One rate shown for Orange Money, MTN, Moov, Wizall and Yup. MTN, Moov and Wizall are shown under the MTN MoMo, Moov Money and Wizall Money brands of the reference list, a match the page does not state (Wizall Money is a wallet in the reference list); Yup has no brand in the reference list and is not shown.",
+      "fr": "Un seul taux affiché pour Orange Money, MTN, Moov, Wizall et Yup. MTN, Moov et Wizall sont affichés sous les marques MTN MoMo, Moov Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas (Wizall Money est un portefeuille dans la liste de référence) ; Yup n'a pas de marque dans la liste de référence et n'est pas affiché."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wizall-money"},
+    "direction": "collection",
+    "percent": 2.4,
+    "note": {
+      "en": "One rate shown for Orange Money, MTN, Moov, Wizall and Yup. MTN, Moov and Wizall are shown under the MTN MoMo, Moov Money and Wizall Money brands of the reference list, a match the page does not state (Wizall Money is a wallet in the reference list); Yup has no brand in the reference list and is not shown.",
+      "fr": "Un seul taux affiché pour Orange Money, MTN, Moov, Wizall et Yup. MTN, Moov et Wizall sont affichés sous les marques MTN MoMo, Moov Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas (Wizall Money est un portefeuille dans la liste de référence) ; Yup n'a pas de marque dans la liste de référence et n'est pas affiché."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "verve"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

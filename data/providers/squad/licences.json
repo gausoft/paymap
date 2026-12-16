@@ -1,0 +1,12 @@
+{
+  "licences": [
+    {
+      "country": "NG",
+      "regulator": "cbn",
+      "type": "switch",
+      "holder": "Habaripay Limited",
+      "source": "cbn-psp-register",
+      "note": "Listed under the Switching & Processing licence category of the register page read on 2026-12-08. The page gives no licence number or date, and does not say which services the listing covers."
+    }
+  ]
+}

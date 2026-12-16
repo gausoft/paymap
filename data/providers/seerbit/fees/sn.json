@@ -1,0 +1,105 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "One rate shown for Orange Money, Free Money, E Money, Wizall and Wave. E Money and Wizall are shown under the E-Money and Wizall Money brands of the reference list, a match the page does not state; Wave and Wizall Money are wallets in the reference list.",
+      "fr": "Un seul taux affiché pour Orange Money, Free Money, E Money, Wizall et Wave. E Money et Wizall sont affichés sous les marques E-Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas ; Wave et Wizall Money sont des portefeuilles dans la liste de référence."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "free-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "One rate shown for Orange Money, Free Money, E Money, Wizall and Wave. E Money and Wizall are shown under the E-Money and Wizall Money brands of the reference list, a match the page does not state; Wave and Wizall Money are wallets in the reference list.",
+      "fr": "Un seul taux affiché pour Orange Money, Free Money, E Money, Wizall et Wave. E Money et Wizall sont affichés sous les marques E-Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas ; Wave et Wizall Money sont des portefeuilles dans la liste de référence."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "e-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "One rate shown for Orange Money, Free Money, E Money, Wizall and Wave. E Money and Wizall are shown under the E-Money and Wizall Money brands of the reference list, a match the page does not state; Wave and Wizall Money are wallets in the reference list.",
+      "fr": "Un seul taux affiché pour Orange Money, Free Money, E Money, Wizall et Wave. E Money et Wizall sont affichés sous les marques E-Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas ; Wave et Wizall Money sont des portefeuilles dans la liste de référence."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wizall-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "One rate shown for Orange Money, Free Money, E Money, Wizall and Wave. E Money and Wizall are shown under the E-Money and Wizall Money brands of the reference list, a match the page does not state; Wave and Wizall Money are wallets in the reference list.",
+      "fr": "Un seul taux affiché pour Orange Money, Free Money, E Money, Wizall et Wave. E Money et Wizall sont affichés sous les marques E-Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas ; Wave et Wizall Money sont des portefeuilles dans la liste de référence."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "One rate shown for Orange Money, Free Money, E Money, Wizall and Wave. E Money and Wizall are shown under the E-Money and Wizall Money brands of the reference list, a match the page does not state; Wave and Wizall Money are wallets in the reference list.",
+      "fr": "Un seul taux affiché pour Orange Money, Free Money, E Money, Wizall et Wave. E Money et Wizall sont affichés sous les marques E-Money et Wizall Money de la liste de référence, un rapprochement que la page n'énonce pas ; Wave et Wizall Money sont des portefeuilles dans la liste de référence."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card", "brand": "american-express"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "The page names no network for international cards; Visa and Mastercard are the networks the documentation lists for card payments, a match the page does not state.",
+      "fr": "La page ne nomme aucun réseau pour les cartes internationales ; Visa et Mastercard sont les réseaux que la documentation cite pour les paiements par carte, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  }
+]

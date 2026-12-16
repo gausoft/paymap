@@ -1,0 +1,829 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`detailed fee sheets > keeps the cards of ozow (en) 1`] = `
+[
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "0 ZAR to 249,999.99 ZAR, min 1 ZAR",
+                "note": "Local cards.",
+                "rate": "2.85 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "0 ZAR to 249,999.99 ZAR, min 1 ZAR",
+                "note": "Local cards. Listed as 'Local Card Payments', transactions from R0 to R249,999.99, with a minimum fee of R1.00 on all transactions. The page names no card network; Visa and Mastercard come from the documentation.",
+                "rate": "2.85 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "250,000 ZAR to 499,999.99 ZAR, min 1 ZAR",
+                "note": "Local cards.",
+                "rate": "2.75 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "250,000 ZAR to 499,999.99 ZAR, min 1 ZAR",
+                "note": "Local cards. Listed as 'Local Card Payments', transactions from R250,000 to R499,999.99, with a minimum fee of R1.00 on all transactions. The page names no card network; Visa and Mastercard come from the documentation.",
+                "rate": "2.75 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "500,000 ZAR to 1,000,000 ZAR, min 1 ZAR",
+                "note": "Local cards.",
+                "rate": "2.65 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "500,000 ZAR to 1,000,000 ZAR, min 1 ZAR",
+                "note": "Local cards. Listed as 'Local Card Payments', transactions from R500,000 to R1,000,000, with a minimum fee of R1.00 on all transactions. The page names no card network; Visa and Mastercard come from the documentation.",
+                "rate": "2.65 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "min 1 ZAR",
+                "note": "International cards.",
+                "rate": "3.5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "International cards. Listed as 'International Card Payments', with a minimum fee of R1.00 on all transactions. The page names no card network; Visa and Mastercard come from the documentation.",
+                "rate": "3.5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "One rate for the lines Pay By Bank, Capitec Pay, Capitec Pay Variable Recurring Payments, Nedbank Direct EFT, Absa Pay and PayShap Request, each worded '1.5% or a minimum of R1.00 on all transactions'.",
+                "rate": "1.5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "happy-pay",
+                      "kind": "wallet",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "Listed as 'Buy Now, Pay Later', 4.99% + R4.00 per transaction. The reference list files Happy Pay as a wallet; the pricing page does not name Happy Pay, the documentation does.",
+                "rate": "4.99 % + 4 ZAR",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "moneybadger",
+                      "kind": "wallet",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "Listed as 'Crypto Payments', with a minimum fee of R1.00 on all transactions. The reference list files MoneyBadger, named by the documentation as the crypto payments partner, as a wallet; the pricing page names no wallet.",
+                "rate": "1.5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "VAT excluded. Account verification service (AVS), charged in addition to the transaction fee. The pricing page lists it as 'AVS', R0.50 per transaction, required for high-risk category merchants on the first successful transaction per unique bank account, and names no payment method. The terms, in their PayShap integrations section, say R0.50 excluding VAT per AVS check and make the check mandatory for merchants Ozow has designated as high-risk for PayShap integrations. The pages do not say whether the fee applies to other payment methods.",
+                "rate": "0.5 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "collection",
+    "shared": "",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "3 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "payout",
+    "shared": "Two lines, 'Instant Payouts' and 'Bulk Payouts', each R3.00 per transaction.",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "3 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "refund",
+    "shared": "Listed as 'Real-time Refunds', R3.00 per transaction, processed 24/7 subject to bank processing rules; the limit is R250,000 per transaction on weekends and public holidays. The page does not say which payment methods it covers.",
+  },
+]
+`;
+
+exports[`detailed fee sheets > keeps the cards of ozow (fr) 1`] = `
+[
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "0 ZAR à 249 999,99 ZAR, min 1 ZAR",
+                "note": "Cartes locales.",
+                "rate": "2,85 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "0 ZAR à 249 999,99 ZAR, min 1 ZAR",
+                "note": "Cartes locales. Indiqué comme « Local Card Payments », transactions de R0 à R249,999.99, avec un minimum de 1,00 R sur toutes les transactions. La page ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de la documentation.",
+                "rate": "2,85 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "250 000 ZAR à 499 999,99 ZAR, min 1 ZAR",
+                "note": "Cartes locales.",
+                "rate": "2,75 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "250 000 ZAR à 499 999,99 ZAR, min 1 ZAR",
+                "note": "Cartes locales. Indiqué comme « Local Card Payments », transactions de R250,000 à R499,999.99, avec un minimum de 1,00 R sur toutes les transactions. La page ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de la documentation.",
+                "rate": "2,75 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "500 000 ZAR à 1 000 000 ZAR, min 1 ZAR",
+                "note": "Cartes locales.",
+                "rate": "2,65 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "500 000 ZAR à 1 000 000 ZAR, min 1 ZAR",
+                "note": "Cartes locales. Indiqué comme « Local Card Payments », transactions de R500,000 à R1,000,000, avec un minimum de 1,00 R sur toutes les transactions. La page ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de la documentation.",
+                "rate": "2,65 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "min 1 ZAR",
+                "note": "Cartes internationales.",
+                "rate": "3,5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "Cartes internationales. Indiqué comme « International Card Payments », avec un minimum de 1,00 R sur toutes les transactions. La page ne nomme aucun réseau de cartes ; Visa et Mastercard viennent de la documentation.",
+                "rate": "3,5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "Un seul taux pour les lignes Pay By Bank, Capitec Pay, Capitec Pay Variable Recurring Payments, Nedbank Direct EFT, Absa Pay et PayShap Request, chacune libellée « 1.5% or a minimum of R1.00 on all transactions ».",
+                "rate": "1,5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "happy-pay",
+                      "kind": "wallet",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "Indiqué comme « Buy Now, Pay Later », 4,99 % + 4,00 R par transaction. La liste de référence classe Happy Pay comme portefeuille ; la page des tarifs ne nomme pas Happy Pay, la documentation le fait.",
+                "rate": "4,99 % + 4 ZAR",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "moneybadger",
+                      "kind": "wallet",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "min 1 ZAR",
+                "note": "Indiqué comme « Crypto Payments », avec un minimum de 1,00 R sur toutes les transactions. La liste de référence classe MoneyBadger, nommé par la documentation comme partenaire des paiements en crypto, comme portefeuille ; la page des tarifs ne nomme aucun portefeuille.",
+                "rate": "1,5 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "TVA non incluse. Service de vérification de compte (AVS), facturé en plus des frais de transaction. La page des tarifs le liste comme « AVS », 0,50 R par transaction, exigé des marchands de catégorie à haut risque lors de la première transaction réussie par compte bancaire distinct, sans nommer de moyen de paiement. Les conditions, dans leur section sur les intégrations PayShap, indiquent 0,50 R hors TVA par vérification et rendent la vérification obligatoire pour les marchands qu'Ozow a désignés à haut risque pour les intégrations PayShap. Les pages ne disent pas si les frais s'appliquent à d'autres moyens de paiement.",
+                "rate": "0,5 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "collection",
+    "shared": "",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "3 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "payout",
+    "shared": "Deux lignes, « Instant Payouts » et « Bulk Payouts », chacune à 3,00 R par transaction.",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "3 ZAR",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "ZA",
+        "unpublished": "",
+      },
+    ],
+    "direction": "refund",
+    "shared": "Indiqué comme « Real-time Refunds », 3,00 R par transaction, traités 24 h/24 et 7 j/7 sous réserve des règles de traitement des banques ; la limite est de 250 000 R par transaction les week-ends et jours fériés. La page ne dit pas quels moyens de paiement sont concernés.",
+  },
+]
+`;
+
+exports[`detailed fee sheets > keeps the cards of zainpay (en) 1`] = `
+[
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "virtual_account",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "max 1,500 NGN",
+                "note": "Listed as 'Virtual accounts'. The page says the NGN 50 fee is waived for transactions under NGN 500 and that the charges are deducted from every deposit; the FAQ says the end users bear the transaction charge. The billing configuration example of the documentation shows the platform default for this channel with a cap of NGN 1,000. The FAQ says a flat fee is possible, particularly for educational institutions.",
+                "rate": "1.4 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "max 1,900 NGN",
+                "note": "",
+                "rate": "1.5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "max 1,900 NGN",
+                "note": "",
+                "rate": "1.5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "verve",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "max 1,900 NGN",
+                "note": "Listed as 'NGN card payments'. The page names no card network: Visa, Mastercard and Verve come from the FAQ list of supported cards, a match the pricing page does not state. The billing configuration example of the documentation shows a custom card rate of 1.5% with no fixed amount and the same cap.",
+                "rate": "1.5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "",
+                "note": "International cards.",
+                "rate": "4.8 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "International cards. Listed as 'USD/EUR/GBP card payment', 4.8% per transaction. The page says international card transactions are processed and settled in naira by default. It names no network: Visa and Mastercard come from the FAQ list of supported cards, a match the page does not state; Verve is not entered for this row.",
+                "rate": "4.8 %",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "NG",
+        "unpublished": "",
+      },
+    ],
+    "direction": "collection",
+    "shared": "",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "25 NGN",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "NG",
+        "unpublished": "",
+      },
+    ],
+    "direction": "payout",
+    "shared": "Listed as 'Transfers', NGN 25 per external bank transfer. The page says transfers from internal virtual accounts to virtual accounts across all Zainboxes are free. The billing configuration example of the documentation shows NGN 50 for outbound bank payouts, and the transfer guide says the charge of each form of transfer can be obtained through the merchant's commercials.",
+  },
+]
+`;
+
+exports[`detailed fee sheets > keeps the cards of zainpay (fr) 1`] = `
+[
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "virtual_account",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "max 1 500 NGN",
+                "note": "Listé comme « Virtual accounts ». La page dit que les 50 NGN de frais fixes sont levés pour les transactions de moins de 500 NGN et que les frais sont déduits de chaque dépôt ; la FAQ dit que les utilisateurs finaux supportent les frais de transaction. L'exemple de configuration de facturation de la documentation montre le tarif par défaut de la plateforme pour ce canal avec un plafond de 1 000 NGN. La FAQ dit qu'un tarif forfaitaire est possible, notamment pour les établissements d'enseignement.",
+                "rate": "1,4 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "max 1 900 NGN",
+                "note": "",
+                "rate": "1,5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "max 1 900 NGN",
+                "note": "",
+                "rate": "1,5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "verve",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "max 1 900 NGN",
+                "note": "Listé comme « NGN card payments ». La page ne nomme aucun réseau de cartes : Visa, Mastercard et Verve viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page des tarifs n'énonce pas. L'exemple de configuration de facturation de la documentation montre un tarif carte personnalisé de 1,5 % sans montant fixe et le même plafond.",
+                "rate": "1,5 % + 50 NGN",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "visa",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": true,
+                "limits": "",
+                "note": "Cartes internationales.",
+                "rate": "4,8 %",
+              },
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "brand": "mastercard",
+                      "kind": "card",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "Cartes internationales. Listé comme « USD/EUR/GBP card payment », 4,8 % par transaction. La page dit que les transactions par carte internationales sont traitées et réglées en nairas par défaut. Elle ne nomme aucun réseau : Visa et Mastercard viennent de la liste des cartes acceptées dans la FAQ, un rapprochement que la page n'énonce pas ; Verve n'est pas saisi pour cette ligne.",
+                "rate": "4,8 %",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "NG",
+        "unpublished": "",
+      },
+    ],
+    "direction": "collection",
+    "shared": "",
+  },
+  {
+    "cards": [
+      {
+        "blocks": [
+          {
+            "common": "",
+            "lines": [
+              {
+                "chips": [
+                  {
+                    "kind": "method",
+                    "method": {
+                      "kind": "bank_transfer",
+                    },
+                  },
+                ],
+                "joined": false,
+                "limits": "",
+                "note": "",
+                "rate": "25 NGN",
+              },
+            ],
+            "plan": null,
+          },
+        ],
+        "common": "",
+        "country": "NG",
+        "unpublished": "",
+      },
+    ],
+    "direction": "payout",
+    "shared": "Listé comme « Transfers », 25 NGN par virement bancaire externe. La page dit que les virements des comptes virtuels internes vers les comptes virtuels de toutes les Zainbox sont gratuits. L'exemple de configuration de facturation de la documentation montre 50 NGN pour les versements bancaires sortants, et le guide des virements dit que le coût de chaque forme de virement peut être obtenu auprès des conditions commerciales du marchand.",
+  },
+]
+`;

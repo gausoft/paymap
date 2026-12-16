@@ -1,0 +1,98 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-payments"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "developers",
+      "note": {"en": "Test mode without condition.", "fr": "Mode test sans condition."}
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-sdk"},
+    "official_sdks": {
+      "value": [],
+      "source": "docs-sdk",
+      "note": {
+        "en": "PHP, Node and Python libraries are marked as coming soon.",
+        "fr": "Les bibliothèques PHP, Node et Python sont annoncées « bientôt »."
+      }
+    },
+    "public_pricing": {"value": true, "source": "pricing"},
+    "docs_url": "https://monniz.shop/developers/payments"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "home"},
+    "individuals_allowed": {
+      "value": false,
+      "source": "help-kyb",
+      "note": {
+        "en": "Sign-up is open and collecting works at once, but transfers, withdrawals and virtual cards stay blocked until a business verification (KYB) is approved, and it includes the trade register. The home page says an ID document and a selfie are enough for a self-employed seller.",
+        "fr": "L’inscription est ouverte et l’encaissement fonctionne tout de suite, mais les transferts, retraits et cartes virtuelles restent bloqués tant qu’une vérification d’entreprise (KYB) n’est pas approuvée, registre du commerce compris. L’accueil dit qu’une pièce d’identité et un selfie suffisent à un vendeur indépendant."
+      }
+    },
+    "documents": {
+      "value": [
+        {
+          "en": "Valid ID card, passport or driving licence",
+          "fr": "Carte d’identité, passeport ou permis de conduire en cours de validité"
+        },
+        {"en": "Selfie holding the document", "fr": "Selfie en tenant la pièce"},
+        {
+          "en": "Proof of address, sometimes asked",
+          "fr": "Justificatif d’adresse, parfois demandé"
+        },
+        {
+          "en": "Trade register extract (RCCM) and tax identification number, for companies",
+          "fr": "Extrait du registre du commerce (RCCM) et identifiant fiscal, pour les entreprises"
+        },
+        {
+          "en": "Municipal authorisation, depending on the activity",
+          "fr": "Autorisation municipale, selon l’activité"
+        }
+      ],
+      "source": "help-documents",
+      "note": {
+        "en": "The home page says an ID document and a selfie are enough for a self-employed seller. The terms and the help centre require a business verification (KYB) including the trade register for transfers, withdrawals and cards, with no exception for individuals. Whether a seller with no registration can withdraw is not stated.",
+        "fr": "L’accueil dit qu’une pièce d’identité et un selfie suffisent à un vendeur indépendant. Les conditions et le centre d’aide exigent une vérification d’entreprise (KYB), registre du commerce compris, pour les transferts, retraits et cartes, sans exception pour les particuliers. Qu’un vendeur sans aucun enregistrement puisse retirer n’est pas écrit."
+      }
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "pricing",
+      "note": {
+        "en": "Collected money lands on a Monniz balance, from which transfers are made. The terms say Monniz holds no funds and name no partner that does.",
+        "fr": "L’argent encaissé arrive sur un solde Monniz, d’où partent les transferts. Les conditions disent que Monniz ne détient aucun fonds et ne nomment aucun partenaire qui le fait."
+      }
+    },
+    "transaction_limits": {
+      "value": [
+        {
+          "minimum": {"amount": 10, "currency": "XOF"},
+          "maximum": {"amount": 99999999, "currency": "XOF"}
+        }
+      ],
+      "source": "docs-payments",
+      "note": {
+        "en": "Range of an API payment. Limits per verification level are said to be shown in the application, not published.",
+        "fr": "Fourchette d’un paiement par l’API. Les plafonds par niveau de vérification seraient visibles dans l’application, ils ne sont pas publiés."
+      }
+    },
+    "ecommerce_plugins": {
+      "value": ["WooCommerce"],
+      "source": "developers"
+    },
+    "payout_requirements": {
+      "value": [
+        {
+          "en": "Business verification (KYB) approved before any transfer, withdrawal or virtual card",
+          "fr": "Vérification d’entreprise (KYB) approuvée avant tout transfert, retrait ou carte virtuelle"
+        }
+      ],
+      "source": "help-kyb",
+      "note": {
+        "en": "Collecting, invoicing and quotes work before approval. The business verification includes the trade register; the home page says an ID and a selfie are enough for a self-employed seller.",
+        "fr": "L’encaissement, les factures et les devis fonctionnent avant l’approbation. La vérification d’entreprise inclut le registre du commerce ; l’accueil dit qu’une pièce d’identité et un selfie suffisent à un vendeur indépendant."
+      }
+    }
+  }
+}

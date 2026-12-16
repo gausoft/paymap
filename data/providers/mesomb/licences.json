@@ -1,0 +1,28 @@
+{
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-08",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BF",
+      "checked_at": "2026-12-08",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-08",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-08",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

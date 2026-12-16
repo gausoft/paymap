@@ -1,0 +1,13 @@
+{
+  "slug": "feexpay",
+  "name": "FeexPay",
+  "status": "verified",
+  "verified_at": "2026-12-06",
+  "families": ["aggregator"],
+  "website": "https://feexpay.me",
+  "headquarters": {"value": "CI", "source": "terms"},
+  "summary": {
+    "en": "Payment aggregator letting merchants accept mobile money and card payments through an API, plugins and payment links.",
+    "fr": "Agrégateur de paiement qui permet aux marchands d’accepter le mobile money et les cartes par une API, des extensions et des liens de paiement."
+  }
+}

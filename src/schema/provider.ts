@@ -18,7 +18,7 @@ import { sourceKeySchema, sourceSchema } from './source';
 import { sourcedFact } from './sourced-fact';
 
 /**
- * One provider, one file: `data/providers/<slug>.json`.
+ * One provider: `data/providers/<slug>.json`, or the themed files of `data/providers/<slug>/`.
  *
  * Editorial fields (name, website, families, summary, integration.docs_url)
  * need no source. Every other claim, including lifecycle, headquarters and
@@ -29,6 +29,8 @@ export const providerSchema = z
     $schema: z.string().optional(),
     slug: slugSchema,
     name: z.string().min(1),
+    /** How the name reads where room is short, such as a phone row. Editorial. */
+    short_name: z.string().min(1).max(16).optional(),
     status: z.enum(RECORD_STATUSES),
     verified_at: isoDateSchema.optional(),
     /** Omitted means active. Any other state is a sourced claim. */
@@ -40,6 +42,8 @@ export const providerSchema = z
     parent: sourcedFact(slugSchema).optional(),
     /** Editorial. Must not assert anything absent from the sourced fields. */
     summary: z.string().min(1).max(280).optional(),
+    /** A dated warning shown at the top of the sheet. The text states its own date. */
+    notice: sourcedFact(z.string().min(1).max(280)).optional(),
     sources: z.record(sourceKeySchema, sourceSchema),
     coverage: z.array(coverageSchema).default([]),
     capabilities: z.array(capabilitySchema).default([]),

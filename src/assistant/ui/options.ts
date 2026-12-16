@@ -5,6 +5,7 @@ import { formatAmount } from '../../lib/hero-format';
 import type { Criteria, QuestionId } from '../types';
 import type { ChoiceOption, RenderContext } from './chat-types';
 import { escapeHtml } from './format';
+import { visitorCountry } from './visitor-country';
 
 /** Amounts offered for a typical sale, in the country's currency. Any other can be typed. */
 const AMOUNTS = [2_000, 5_000, 10_000, 25_000, 50_000, 100_000] as const;
@@ -17,7 +18,11 @@ export function optionsFor(context: RenderContext, question: QuestionId, criteri
   const { display } = payload;
 
   if (question === 'country') {
-    return display.countries.map((country) => ({ value: country.code, label: country.name, icon: `<img src="${escapeHtml(flagUrl(country.code))}" alt="">` }));
+    const here = visitorCountry();
+    const rank = (code: string): number => (code === here ? Infinity : payload.services.filter((service) => code in service.answers).length);
+    const countries = [...display.countries].sort((one, other) => rank(other.code) - rank(one.code));
+
+    return countries.map((country) => ({ value: country.code, label: country.name, icon: `<img src="${escapeHtml(flagUrl(country.code))}" alt="">` }));
   }
 
   if (question === 'methods') {

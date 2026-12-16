@@ -1,0 +1,56 @@
+{
+  "site-home": {
+    "url": "https://payherokenya.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Channels listed (M-Pesa, Airtel Money, banks, paybills, tills, cards), payouts where supported."
+  },
+  "site-contact": {
+    "url": "https://payherokenya.com/contact-us/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Nairobi, Kenya address line in the contact block."
+  },
+  "site-terms": {
+    "url": "https://payherokenya.com/terms-of-service/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms of Service last updated 2026-10-18: nature of the services, KYC documents, refused activities."
+  },
+  "app-pricing": {
+    "url": "https://app.payhero.co.ke/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Fee table by payment amount in Kenyan shillings and optional SMS and WhatsApp notification fees. The page is rendered in the browser."
+  },
+  "docs-intro": {
+    "url": "https://docs.payhero.co.ke/docs/introduction-pay-hero-developer-apis",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Introduction: test credits on request, packages, support."
+  },
+  "docs-account": {
+    "url": "https://docs.payhero.co.ke/docs/creating-account",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Account creation steps."
+  },
+  "docs-stk-push": {
+    "url": "https://docs.payhero.co.ke/docs/post-initiate-mpesa-stk-push-request",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "M-Pesa STK Push request, registered channel, abuse limits."
+  },
+  "downloads": {
+    "url": "https://payherokenya.com/downloads/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Plugin downloads."
+  },
+  "status": {
+    "url": "https://status.payhero.co.ke/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Status page of the web application, the website and two other services."
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "Listed under Mobile Money on the page.",
+      "fr": "Listé sous Mobile Money sur la page."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "The page names this method \"Moov Flooz\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+      "fr": "La page nomme ce moyen « Moov Flooz » ; la documentation dit que le code opérateur FLOOZ est Moov Money (anciennement Flooz), un rapprochement que la page des tarifs n'énonce pas."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "note": {
+      "en": "The page names this method \"Wave Money\"; matched to Wave, a match the page does not state.",
+      "fr": "La page nomme ce moyen « Wave Money » ; rapproché de Wave, un rapprochement que la page n'énonce pas."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "djamo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": {
+      "en": "A fixed amount per payout; the page gives no percentage for this method. The page names this method \"Moov Flooz\"; the documentation says the operator code FLOOZ is Moov Money (formerly Flooz), a match the pricing page does not state.",
+      "fr": "Un montant fixe par versement ; la page ne donne pas de pourcentage pour ce moyen. La page nomme ce moyen « Moov Flooz » ; la documentation dit que le code opérateur FLOOZ est Moov Money (anciennement Flooz), un rapprochement que la page des tarifs n'énonce pas."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": {
+      "en": "A fixed amount per payout; the page gives no percentage for this method.",
+      "fr": "Un montant fixe par versement ; la page ne donne pas de pourcentage pour ce moyen."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "fixed": {"amount": 250, "currency": "XOF"},
+    "note": {
+      "en": "A fixed amount per payout; the page gives no percentage for this method.",
+      "fr": "Un montant fixe par versement ; la page ne donne pas de pourcentage pour ce moyen."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "note": {
+      "en": "The page names this method \"Wave Money\"; matched to Wave, a match the page does not state.",
+      "fr": "La page nomme ce moyen « Wave Money » ; rapproché de Wave, un rapprochement que la page n'énonce pas."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "The page names this method \"Carte bancaire\" without a network; Visa and Mastercard come from the documentation page on countries and operators, which describes the card as a Visa / Mastercard card, a match the pricing page does not state. Payout by card is shown as not available.",
+      "fr": "La page nomme ce moyen « Carte bancaire » sans citer de réseau ; Visa et Mastercard viennent de la page de la documentation sur les pays et opérateurs, qui décrit la carte comme une carte Visa / Mastercard, un rapprochement que la page des tarifs n'énonce pas. Le versement par carte est indiqué comme non disponible."
+    },
+    "source": "pricing-ci"
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "Same rate as the Visa row, with the same reading of the page.",
+      "fr": "Même taux que la ligne Visa, avec la même lecture de la page."
+    },
+    "source": "pricing-ci"
+  }
+]

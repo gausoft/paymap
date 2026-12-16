@@ -1,0 +1,222 @@
+[
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "The collection example of the documentation uses the MTN service, and the country of the API defaults to Cameroon; the page does not name the brand in words. The currency is the API default.",
+      "fr": "L'exemple d'encaissement de la documentation utilise le service MTN, et le pays par défaut de l'API est le Cameroun ; la page ne nomme pas la marque en toutes lettres. La devise est celle par défaut de l'API."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "The WooCommerce plugin page names Orange Money and \"Mobile Money\" for Cameroon. The API lists an ORANGE service without a country. The currency is the API default.",
+      "fr": "La page du plugin WooCommerce cite Orange Money et « Mobile Money » pour le Cameroun. L'API liste un service ORANGE sans pays. La devise est celle par défaut de l'API."
+    },
+    "source": "plugin-woocommerce"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["CDF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["KES"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["RWF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["SLE"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, and the online payments page lists it. No page names a mobile money brand for it; the documentation says a country may support deposits without supporting withdrawals the same way, and gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, et la page des paiements en ligne le liste. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation dit qu'un pays peut accepter les dépôts sans accepter les retraits de la même façon, et ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, but the online payments page does not list it. No page names a mobile money brand for it; the documentation gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, mais la page des paiements en ligne ne le liste pas. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "The API accepts this country for collecting and for paying out, but the online payments page does not list it. No page names a mobile money brand for it; the documentation gives no list by country and direction. No page lists currencies by country; the country's own currency is assumed.",
+      "fr": "L'API accepte ce pays pour l'encaissement et pour le versement, mais la page des paiements en ligne ne le liste pas. Aucune page ne nomme de marque de mobile money pour ce pays ; la documentation ne donne pas de liste par pays et par sens. Aucune page ne liste les devises par pays ; la devise propre au pays est supposée."
+    },
+    "source": "docs-payment"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Only the WooCommerce plugin page names Niger and Airtel Money (version 1.1.0 of the plugin); neither the site nor the API lists Niger. No page gives the currency; the country's own currency is assumed.",
+      "fr": "Seule la page du plugin WooCommerce cite le Niger et Airtel Money (version 1.1.0 du plugin) ; ni le site ni l'API ne listent le Niger. Aucune page ne donne la devise ; la devise propre au pays est supposée."
+    },
+    "source": "plugin-woocommerce"
+  }
+]

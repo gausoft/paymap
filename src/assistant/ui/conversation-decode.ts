@@ -1,5 +1,6 @@
 import { QUESTION_IDS, type QuestionId } from '../types';
 import type { Conversation, Turn } from './history-types';
+import { decodeModelReading } from './model-reading';
 
 /**
  * Conversations as stored. An entry an earlier version of the page wrote in another shape is left
@@ -27,7 +28,11 @@ function decodeTurn(raw: unknown): Turn | null {
   const at = raw['at'];
   const question = raw['question'];
 
-  if (raw['kind'] === 'message' && typeof raw['text'] === 'string') return { kind: 'message', text: raw['text'], at };
+  if (raw['kind'] === 'message' && typeof raw['text'] === 'string') {
+    const model = decodeModelReading(raw['model']);
+
+    return { kind: 'message', text: raw['text'], at, ...(model === null ? {} : { model }) };
+  }
   if (!isQuestion(question)) return null;
   if (raw['kind'] === 'skip') return { kind: 'skip', question, at };
   if (raw['kind'] === 'choice' && isStrings(raw['values'])) return { kind: 'choice', question, values: raw['values'], at };

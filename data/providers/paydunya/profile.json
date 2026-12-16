@@ -1,0 +1,61 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-operators"},
+    "sandbox": {
+      "value": "after_kyc",
+      "source": "docs-operators",
+      "note": {
+        "en": "Test keys and test customer accounts come from an activated Business account.",
+        "fr": "Les clés et les comptes clients de test s’obtiennent depuis un compte Business activé."
+      }
+    },
+    "webhook_signature": {
+      "value": "shared_secret",
+      "source": "docs-ipn",
+      "note": {
+        "en": "Each notification carries a SHA-512 hash of the merchant's master key, the same on every call. It does not sign the payload.",
+        "fr": "Chaque notification porte une empreinte SHA-512 de la clé principale du marchand, identique à chaque appel. Elle ne signe pas le contenu."
+      }
+    },
+    "official_sdks": {
+      "value": ["PHP", "Java", ".NET", "Ruby", "Python", "Node.js", "Android"],
+      "source": "docs-operators"
+    },
+    "public_pricing": {"value": false, "source": "pricing"},
+    "pricing_route": {"value": "sales", "source": "pricing"},
+    "docs_url": "https://developers.paydunya.com/doc/FR/introduction"
+  },
+  "onboarding": {
+    "signup": {
+      "value": "online",
+      "source": "signup",
+      "note": {
+        "en": "Registrations were temporarily closed on 2026-12-01.",
+        "fr": "Inscriptions temporairement fermées au 01/12/2026."
+      }
+    },
+    "individuals_allowed": {
+      "value": false,
+      "source": "terms",
+      "note": {
+        "en": "A single account type, the Business account.",
+        "fr": "Un seul type de compte, le compte Business."
+      }
+    },
+    "documents": {
+      "value": [
+        {
+          "en": "Business establishment documents for the country of activity",
+          "fr": "Documents d’établissement de l’entreprise dans le pays d’activité"
+        },
+        {"en": "Mobile phone number", "fr": "Numéro de téléphone mobile"},
+        {"en": "Email address", "fr": "Adresse e-mail"}
+      ],
+      "source": "terms",
+      "note": {
+        "en": "PayDunya may grant a waiver for a missing document.",
+        "fr": "PayDunya peut accorder une dérogation pour un document manquant."
+      }
+    }
+  }
+}

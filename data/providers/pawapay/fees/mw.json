@@ -1,0 +1,54 @@
+[
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.33,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 2.7625,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm"},
+    "direction": "collection",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "MW",
+    "method": {"kind": "mobile_money", "brand": "tnm"},
+    "direction": "payout",
+    "percent": 2.7625,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  }
+]

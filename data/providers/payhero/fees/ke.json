@@ -1,0 +1,230 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1, "currency": "KES"},
+      "to": {"amount": 10, "currency": "KES"}
+    },
+    "fixed": {"amount": 0, "currency": "KES"},
+    "note": {
+      "en": "Charged per successful payment. The fee grid names no payment method; only the page's opening line mentions M-Pesa (\"Create a free merchant account and start collecting M-Pesa payments.\"). SMS and WhatsApp notifications are optional and cost KES 1.45 per message; the page says these charges apply only when they are enabled.",
+      "fr": "Facturé par paiement réussi. La grille des tarifs ne nomme aucun moyen de paiement ; seule la phrase d'accroche de la page cite M-Pesa (« Create a free merchant account and start collecting M-Pesa payments. »). Les notifications SMS et WhatsApp sont facultatives et coûtent 1,45 KES par message ; la page dit que ces frais ne s'appliquent que lorsqu'elles sont activées."
+    },
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 11, "currency": "KES"},
+      "to": {"amount": 49, "currency": "KES"}
+    },
+    "fixed": {"amount": 1, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50, "currency": "KES"},
+      "to": {"amount": 499, "currency": "KES"}
+    },
+    "fixed": {"amount": 6, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 500, "currency": "KES"},
+      "to": {"amount": 999, "currency": "KES"}
+    },
+    "fixed": {"amount": 10, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1000, "currency": "KES"},
+      "to": {"amount": 1499, "currency": "KES"}
+    },
+    "fixed": {"amount": 15, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 1500, "currency": "KES"},
+      "to": {"amount": 2499, "currency": "KES"}
+    },
+    "fixed": {"amount": 20, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 2500, "currency": "KES"},
+      "to": {"amount": 3499, "currency": "KES"}
+    },
+    "fixed": {"amount": 25, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 3500, "currency": "KES"},
+      "to": {"amount": 4999, "currency": "KES"}
+    },
+    "fixed": {"amount": 30, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 5000, "currency": "KES"},
+      "to": {"amount": 7499, "currency": "KES"}
+    },
+    "fixed": {"amount": 40, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 7500, "currency": "KES"},
+      "to": {"amount": 9999, "currency": "KES"}
+    },
+    "fixed": {"amount": 45, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 10000, "currency": "KES"},
+      "to": {"amount": 14999, "currency": "KES"}
+    },
+    "fixed": {"amount": 50, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 15000, "currency": "KES"},
+      "to": {"amount": 19999, "currency": "KES"}
+    },
+    "fixed": {"amount": 55, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 20000, "currency": "KES"},
+      "to": {"amount": 34999, "currency": "KES"}
+    },
+    "fixed": {"amount": 80, "currency": "KES"},
+    "note": {
+      "en": "The table also lists a row from KES 35,000 to KES 34,999 at KES 80, whose upper bound is below its lower bound; it is not entered here.",
+      "fr": "Le tableau liste aussi une ligne de 35 000 KES à 34 999 KES à 80 KES, dont la borne haute est inférieure à la borne basse ; elle n'est pas saisie ici."
+    },
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 35000, "currency": "KES"},
+      "to": {"amount": 49999, "currency": "KES"}
+    },
+    "fixed": {"amount": 105, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 50000, "currency": "KES"},
+      "to": {"amount": 149999, "currency": "KES"}
+    },
+    "fixed": {"amount": 130, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 150000, "currency": "KES"},
+      "to": {"amount": 249999, "currency": "KES"}
+    },
+    "fixed": {"amount": 160, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 250000, "currency": "KES"},
+      "to": {"amount": 349999, "currency": "KES"}
+    },
+    "fixed": {"amount": 195, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 350000, "currency": "KES"},
+      "to": {"amount": 549999, "currency": "KES"}
+    },
+    "fixed": {"amount": 230, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 550000, "currency": "KES"},
+      "to": {"amount": 749999, "currency": "KES"}
+    },
+    "fixed": {"amount": 275, "currency": "KES"},
+    "source": "app-pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "band": {
+      "from": {"amount": 750000, "currency": "KES"},
+      "to": {"amount": 999999, "currency": "KES"}
+    },
+    "fixed": {"amount": 320, "currency": "KES"},
+    "source": "app-pricing"
+  }
+]

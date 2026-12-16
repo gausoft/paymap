@@ -1,0 +1,51 @@
+{
+  "integration": {
+    "public_docs": {
+      "value": true,
+      "source": "docs-methods",
+      "note": {
+        "en": "The documentation is public and also offers an index for machines.",
+        "fr": "La documentation est publique et propose aussi un index pour les machines."
+      }
+    },
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-test-live",
+      "note": {
+        "en": "Test mode starts on sign-up and live keys come after the business is approved. Test credentials for bank account, transfer and mobile money payments are issued on request.",
+        "fr": "Le mode test démarre à l'inscription et les clés réelles arrivent après validation de l'entreprise. Les identifiants de test pour le compte bancaire, le virement et le mobile money sont fournis sur demande."
+      }
+    },
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": [
+        "Node.js",
+        "Java",
+        ".NET",
+        "PHP",
+        "Python",
+        "Laravel",
+        "React",
+        "Vue",
+        "Angular",
+        "Svelte",
+        "React Native",
+        "Flutter",
+        "Android"
+      ],
+      "source": "docs-sdks"
+    },
+    "public_pricing": {"value": true, "source": "site-pricing"},
+    "docs_url": "https://doc.seerbit.com"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "signup"}
+  },
+  "operations": {
+    "recurring_payments": {"value": true, "source": "docs-subscription"},
+    "ecommerce_plugins": {
+      "value": ["WooCommerce", "Magento", "Wix", "Zoho Books", "Ecwid"],
+      "source": "docs-plugins"
+    }
+  }
+}

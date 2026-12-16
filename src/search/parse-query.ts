@@ -59,7 +59,25 @@ export function parseQuery(text: string, entities: readonly SearchEntity[]): Par
 }
 
 function partAt(words: readonly Token[], from: number, entities: readonly SearchEntity[]): Found | null {
-  return longest(words, from, entities, exactly) ?? beginning(words, from, entities) ?? longest(words, from, entities, nearly, true);
+  return typedName(words, from, entities) ?? longest(words, from, entities, exactly) ?? beginning(words, from, entities) ?? longest(words, from, entities, nearly, true);
+}
+
+/**
+ * The last word of a query, when it is the start of a name: "mon" is typed towards Monniz, "fee" towards
+ * FeexPay, "flutter" towards Flutterwave, though each is also a small word, a negation, a section or a
+ * feature. A small word or a negation counts only when it stands alone, so "pas de sandbox" stays a sentence.
+ */
+function typedName(words: readonly Token[], from: number, entities: readonly SearchEntity[]): Found | null {
+  const token = words[from];
+
+  if (token === undefined || from !== words.length - 1 || token.word.length < MIN_PREFIX) return null;
+  if (words.length > 1 && (isSmall(token) || NEGATIONS.has(token.plain) || isKeyword(token, entities))) return null;
+
+  const names = entities.filter((entity) => NAMES.has(entity.kind));
+  const whole = names.some((entity) => entity.words.some((phraseOfEntity) => phraseOfEntity.split(' ').includes(token.plain)));
+  const started = names.filter((entity) => entity.words.some((phraseOfEntity) => phraseOfEntity.split(' ').some((word) => word.startsWith(token.plain))));
+
+  return whole || started.length === 0 ? null : { part: partOf([token], started, false), length: 1 };
 }
 
 /** The longest run of words that satisfies a match. */
@@ -98,6 +116,11 @@ function beginning(words: readonly Token[], from: number, entities: readonly Sea
   const started = entities.filter((entity) => entity.words.some((phraseOfEntity) => phraseOfEntity.startsWith(text)));
 
   return started.length === 0 ? null : { part: partOf(rest, started, false), length: rest.length };
+}
+
+/** Whether a word of the query is, as written, a whole word of a section, feature, method or the like. */
+function isKeyword(token: Token, entities: readonly SearchEntity[]): boolean {
+  return entities.some((entity) => !NAMES.has(entity.kind) && entity.words.some((phraseOfEntity) => phraseOfEntity.split(' ').includes(token.word)));
 }
 
 function nearly(text: string, phraseOfEntity: string): boolean {

@@ -1,0 +1,89 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.9,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1.5,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "note": {
+      "en": "Mastercard, Visa and American Express cards.",
+      "fr": "Cartes Mastercard, Visa et American Express."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.8,
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.8,
+    "note": {
+      "en": "USD transactions, via Mastercard, Visa and American Express cards.",
+      "fr": "Transactions en USD, par cartes Mastercard, Visa et American Express."
+    },
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "percent": 3.8,
+    "note": {"en": "USD transactions.", "fr": "Transactions en USD."},
+    "source": "fees"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 20, "currency": "KES"},
+    "note": {
+      "en": "Per successful transfer, band KES 10 to KES 1,500.",
+      "fr": "Par envoi réussi, tranche de 10 à 1 500 KES."
+    },
+    "source": "transfers"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 40, "currency": "KES"},
+    "note": {
+      "en": "Per successful transfer, band KES 1,501 to KES 20,000.",
+      "fr": "Par envoi réussi, tranche de 1 501 à 20 000 KES."
+    },
+    "source": "transfers"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "fixed": {"amount": 60, "currency": "KES"},
+    "note": {
+      "en": "Per successful transfer, band above KES 20,001.",
+      "fr": "Par envoi réussi, tranche au-delà de 20 001 KES."
+    },
+    "source": "transfers"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "country": "MW",
+    "merchant_onboarding": true,
+    "methods": [],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Two account types are described: unregistered business accounts, for individuals or small businesses not formally registered, and registered business accounts. The article names no currency; the Malawian kwacha, used by the payment and payout pages, is shown.",
+      "fr": "Deux types de compte sont décrits : les comptes d'entreprise non enregistrée, pour les particuliers ou petites entreprises non formellement enregistrés, et les comptes d'entreprise enregistrée. L'article ne nomme aucune devise ; le kwacha malawien, utilisé par les pages de paiement et de versement, est indiqué."
+    },
+    "source": "help-onboarding"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm-mpamba"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "The article gives a standard limit of MK1,000,000 per transaction for Airtel Money and TNM Mpamba payments and calls it a daily limit. It names no currency; MWK is taken from the \"MK\" mention in its limits. The supported payment methods article names the same two operators.",
+      "fr": "L'article donne une limite standard de 1 000 000 MK par transaction pour les paiements Airtel Money et TNM Mpamba et l'appelle limite quotidienne. Il ne nomme aucune devise ; MWK vient de la mention « MK » dans ses limites. L'article sur les moyens de paiement pris en charge nomme les deux mêmes opérateurs."
+    },
+    "source": "help-limits"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Local and international cards. The article names no currency; the kwacha is taken from the limits article, which gives MK6,000,000 per transaction for card payments. The article says international customers can only pay by card.",
+      "fr": "Cartes locales et internationales. L'article ne nomme aucune devise ; le kwacha vient de l'article sur les limites, qui donne 6 000 000 MK par transaction pour les paiements par carte. L'article dit que les clients internationaux ne peuvent payer que par carte."
+    },
+    "source": "help-methods"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Payments set in US dollars are settled to a USD wallet. The article also describes US virtual bank accounts for dollar payments, not listed here as no country is named for them.",
+      "fr": "Les paiements en dollars américains sont réglés sur un portefeuille en USD. L'article décrit aussi des comptes bancaires virtuels américains pour les paiements en dollars, non listés ici faute de pays nommé."
+    },
+    "source": "help-usd"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Unique account details are generated for each payment. The limits article gives MK500,000,000 per transaction.",
+      "fr": "Des coordonnées de compte uniques sont générées pour chaque paiement. L'article sur les limites donne 500 000 000 MK par transaction."
+    },
+    "source": "help-methods"
+  },
+  {
+    "country": "MW",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm-mpamba"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Transfers go to Airtel Money, TNM Mpamba and any local bank in Malawi, from the PayChangu main balance. The page names no currency; the kwacha is taken from its fee amounts, which are in kwacha.",
+      "fr": "Les transferts vont vers Airtel Money, TNM Mpamba et toute banque locale du Malawi, depuis le solde principal PayChangu. La page ne nomme aucune devise ; le kwacha vient de ses montants de frais, qui sont en kwacha."
+    },
+    "source": "help-payout-fees"
+  }
+]

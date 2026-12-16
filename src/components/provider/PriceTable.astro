@@ -83,6 +83,14 @@ const columns = `--price-columns: ${table.columns.length}`;
   }
   <p class="price-foot">{labels.legend}</p>
   {table.note !== '' && <p class="price-foot"><NoteText locale={locale} note={table.note} /></p>}
+  {
+    table.repeated.map((repeated) => (
+      <p class="price-foot">
+        <NoteText locale={locale} note={repeated.note} />{' '}
+        {repeated.everywhere ? strings.coverage.noteAllCountries : strings.coverage.noteCountries(repeated.countries.map((code) => countryName(locale, code)).join(', '))}
+      </p>
+    ))
+  }
 </div>
 
 <script>

@@ -29,7 +29,7 @@ export function historyHtml(t: AssistantStrings, conversations: readonly Convers
 export function recentHtml(t: AssistantStrings, conversations: readonly Conversation[]): string {
   const links = conversations
     .slice(0, RECENT_ON_HOME)
-    .map((conversation) => `<button class="as-link as-resume" type="button" data-open="${escapeHtml(conversation.id)}"><span>${escapeHtml(conversation.title)}</span>${ARROW}</button>`);
+    .map((conversation) => `<button class="as-link as-resume" type="button" data-conversation="${escapeHtml(conversation.id)}"><span>${escapeHtml(conversation.title)}</span>${ARROW}</button>`);
 
   return links.length === 0 ? '' : `<span class="lab">${escapeHtml(t.history.resume)}</span>${links.join('')}`;
 }
@@ -50,7 +50,7 @@ function rowHtml(t: AssistantStrings, conversation: Conversation, open: boolean)
   const current = open ? ' aria-current="true"' : '';
 
   return (
-    `<div class="conv-row${open ? ' on' : ''}"><button class="conv" type="button" data-open="${id}"${current}>${title}</button>` +
+    `<div class="conv-row${open ? ' on' : ''}"><button class="conv" type="button" data-conversation="${id}"${current}>${title}</button>` +
     `<button class="conv-x" type="button" data-delete="${id}" aria-label="${escapeHtml(t.history.remove(conversation.title))}">${CROSS}</button></div>`
   );
 }

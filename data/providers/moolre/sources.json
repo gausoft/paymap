@@ -1,0 +1,86 @@
+{
+  "site-pricing": {
+    "url": "https://moolre.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Pricing page: collection and transfer fee table, bundles for SMS, WhatsApp and USSD, fee calculator. The minimum and cap of the Moolre fee are shown without a currency."
+  },
+  "site-about": {
+    "url": "https://moolre.com/who-we-are",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "About page: a Ghanaian company, with an office in Accra shown in the page footer; it says the company is licensed by the Bank of Ghana as an Enhanced Payment Service Provider (provider's statement)."
+  },
+  "site-faq": {
+    "url": "https://moolre.com/faq",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "FAQ: account opening, verification, fees, settlement. Most answers are read from the structured data embedded in the page, which holds the full text."
+  },
+  "site-terms": {
+    "url": "https://moolre.com/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Terms and conditions, last updated 2026-03-20: account held in GHS, pooled accounts, withdrawals, fees between 1% and 3% per transaction."
+  },
+  "docs": {
+    "url": "https://docs.moolre.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Developer documentation: API reference, guides, use cases, changelog, in a human version and a machine-readable version."
+  },
+  "docs-channels": {
+    "url": "https://docs.moolre.com/guides/supported-channels",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Supported channels: MTN, TELECEL and AT for collections, transfers and bulk payouts; BANK for transfers and bulk payouts only."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.moolre.com/guides/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Webhooks: events, body, and the X-Moolre-Signature header verified with the wallet secret."
+  },
+  "docs-plugins": {
+    "url": "https://docs.moolre.com/plugins",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Plugins and SDKs page: official server SDKs, WooCommerce plugins, mobile and JavaScript packages, one community package."
+  },
+  "docs-sandbox": {
+    "url": "https://docs.moolre.com/guides/sandbox-testing",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Sandbox at sandbox.moolre.com: simulated money, test numbers, same API as live."
+  },
+  "docs-autodebit": {
+    "url": "https://docs.moolre.com/use-cases/auto-debit",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Auto Debit: a customer approves once, later collections need no PIN within the approved caps."
+  },
+  "docs-bulk": {
+    "url": "https://docs.moolre.com/use-cases/bulk-payouts",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Bulk disbursements: up to 500 payouts in one request."
+  },
+  "docs-ip": {
+    "url": "https://docs.moolre.com/guides/ip-whitelisting-for-disbursements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "IP allowlist that controls which servers may start disbursements."
+  },
+  "docs-wordpress": {
+    "url": "https://docs.moolre.com/plugins/wordpress",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Page of the Moolre Payment Gateway for WooCommerce plugin: accepted networks, onboarding and settlement wording, availability. It says money is delivered immediately into the merchant's mobile money or bank account after each successful transaction, without a stated time limit; the FAQ gives a daily settlement."
+  },
+  "bog-psp-register": {
+    "url": "https://www.bog.gov.gh/supervision-regulation/registered-institutions/list-of-licensed-psps/",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "Bank of Ghana list of licensed payment service providers, read 2026-12-09: 'Moolre LTD', category PSP Enhanced, number 42 of that list. The list carries no update date (2026-12-09 is the date it was read), no licence number and no licence date. The Bank of Ghana page https://www.bog.gov.gh/fintech-innovation/approved-institutions/ lists the same entry."
+  }
+}

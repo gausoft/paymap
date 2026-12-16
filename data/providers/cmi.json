@@ -2,15 +2,9 @@
   "slug": "cmi",
   "name": "CMI",
   "status": "draft",
-  "families": [
-    "switch",
-    "acquirer"
-  ],
+  "families": ["switch", "acquirer"],
   "website": "https://www.cmi.co.ma",
-  "headquarters": {
-    "value": "MA",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "MA", "source": "headquarters"},
   "summary": "Centre Monetique Interbancaire, a Moroccan interbank card centre providing card acquiring, POS terminals, an e-commerce payment platform and mobile payments.",
   "sources": {
     "headquarters": {

@@ -1,0 +1,13 @@
+{
+  "licences": [
+    {
+      "country": "BJ",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.BN.002/2025",
+      "holder": "OPEN SI",
+      "source": "umoa-ep-register-2026-08",
+      "note": "Held by Open SI, the company that operates Kkiapay."
+    }
+  ]
+}

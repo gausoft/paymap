@@ -1,0 +1,71 @@
+{
+  "licences": [
+    {
+      "country": "KE",
+      "regulator": "cbk",
+      "type": "payment_service_provider",
+      "holder": "Quidexplus Kenya Limited",
+      "source": "cbk-psp-directory-2026-08",
+      "note": "A PawaPay group company, first licensed on 2026-06-17 according to the directory, which gives no licence number."
+    },
+    {
+      "country": "BF",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.BF.002/2025",
+      "holder": "KERRY Payments Burkina",
+      "source": "umoa-ep-register-2026-08",
+      "note": "A PawaPay group company named on the payment providers page."
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "BJ",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "CI",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "ML",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "ML",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-07",
+      "source": "cb-umoa-register"
+    },
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-07",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

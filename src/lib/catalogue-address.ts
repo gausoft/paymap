@@ -5,8 +5,8 @@ import { parseProfile } from './offer-match';
 import type { OfferWish } from './offer-types';
 import { tidyWishes } from './offer-wishes';
 
-/** No filter, sorted by name: what the page shows without parameters. */
-export const EMPTY_QUERY: CatalogueQuery = { family: null, text: '', sort: 'name', wishes: [], profile: 'company' };
+/** No filter, the providers covering the most countries first: what the page shows without parameters. */
+export const EMPTY_QUERY: CatalogueQuery = { family: null, text: '', sort: 'countries', wishes: [], profile: 'company' };
 
 /**
  * The query an address carries, e.g. `?offer=CI.mobile_money.wave&offer=SN&profile=individual`.
@@ -19,7 +19,7 @@ export function readAddress(search: string, offers: (family: Family) => boolean)
   return {
     family: family !== null && offers(family) ? family : null,
     text: params.get('q') ?? '',
-    sort: SORTS.find((value) => value === params.get('sort')) ?? 'name',
+    sort: SORTS.find((value) => value === params.get('sort')) ?? EMPTY_QUERY.sort,
     wishes: tidyWishes([...params.getAll('offer').flatMap((value) => readWish(value) ?? []), ...olderWish(params)]),
     profile: parseProfile(params.get('profile')) ?? 'company',
   };
@@ -43,7 +43,7 @@ export function addressSearch(query: CatalogueQuery): string {
   for (const wish of query.wishes) params.append('offer', wishParam(wish));
   if (query.profile === 'individual') params.set('profile', 'individual');
   if (query.family !== null) params.set('family', query.family);
-  if (query.sort !== 'name') params.set('sort', query.sort);
+  if (query.sort !== EMPTY_QUERY.sort) params.set('sort', query.sort);
   if (query.text.trim() !== '') params.set('q', query.text.trim());
 
   const search = params.toString();

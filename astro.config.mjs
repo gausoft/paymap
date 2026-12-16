@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
 import { localizedNotFound } from './scripts/localized-not-found.mjs';
+import { markdownPages } from './scripts/markdown-pages';
 import { dataRoot as currentDataRoot, loadSite } from './src/lib/site-data';
 import { lastmodByUrl } from './src/lib/sitemap-lastmod';
 
@@ -12,11 +13,14 @@ const dataRoot = process.env.PAYMAP_DATA_ROOT;
 
 const site = 'https://paymap.africa';
 
-/** The bare address only picks a language and is not indexed, so it stays out of the sitemap. */
+/** The bare address redirects to a language home, so it stays out of the sitemap. */
 const isLanguagePicker = (page) => page === `${site}/`;
 
 /** The contribution forms are tools, not content: they are not indexed. */
 const isContributionForm = (page) => /\/contribute(\/|$)/.test(new URL(page).pathname);
+
+/** The assistant panel is a piece of page fetched by the floating button. */
+const isFragment = (page) => /\/assistant-panel$/.test(new URL(page).pathname);
 
 /** Dates come from the records, never from the build time: a page without a record date has no lastmod. */
 const { published, glossary } = loadSite(currentDataRoot());
@@ -34,7 +38,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !isLanguagePicker(page) && !isContributionForm(page),
+      filter: (page) => !isLanguagePicker(page) && !isContributionForm(page) && !isFragment(page),
       serialize: (item) => {
         const lastmod = lastmods.get(item.url);
 
@@ -43,6 +47,7 @@ export default defineConfig({
       i18n: { defaultLocale: 'en', locales: { en: 'en', fr: 'fr' } },
     }),
     localizedNotFound(),
+    markdownPages(),
   ],
   fonts: [
     {

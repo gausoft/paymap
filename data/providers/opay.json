@@ -2,14 +2,9 @@
   "slug": "opay",
   "name": "OPay",
   "status": "draft",
-  "families": [
-    "wallet"
-  ],
+  "families": ["wallet"],
   "website": "https://www.opayweb.com",
-  "headquarters": {
-    "value": "NG",
-    "source": "headquarters"
-  },
+  "headquarters": {"value": "NG", "source": "headquarters"},
   "summary": "Mobile money and digital financial services app in Nigeria, offering transfers, payments, savings and merchant services.",
   "sources": {
     "headquarters": {

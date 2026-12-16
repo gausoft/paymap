@@ -19,6 +19,8 @@ export interface FeeRule {
   to?: Money | undefined;
   /** Whether the published rate includes VAT; absent when the source does not say. */
   vatIncluded?: boolean | undefined;
+  /** The source gives the rate as approximate. */
+  approximate?: boolean | undefined;
   /** Day the source of the rule was read, `2026-11-04`. */
   observed: string;
 }
@@ -27,5 +29,6 @@ export interface FeeRule {
 export interface Quote {
   fee: number;
   vatIncluded?: boolean | undefined;
+  approximate?: boolean | undefined;
   observed: string;
 }

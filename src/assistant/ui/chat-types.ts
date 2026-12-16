@@ -7,7 +7,6 @@ import type { QuestionId } from '../types';
 export interface Pending {
   readonly question: QuestionId;
   readonly bubble: HTMLElement;
-  readonly index: number;
   readonly last: boolean;
 }
 
@@ -33,8 +32,8 @@ export interface AskView {
   readonly options: readonly ChoiceOption[];
   /** Several choices (payment methods), or one. */
   readonly multiple: boolean;
-  readonly index: number;
-  readonly total: number;
+  /** Nothing is asked after it: its buttons show the answer. */
+  readonly last: boolean;
   readonly confirm: string;
   /** Empty when the question cannot be skipped: the country decides who is listed. */
   readonly skip: string;

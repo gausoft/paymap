@@ -6,7 +6,8 @@ Status: living document. Settled decisions are in `adr/`.
 
 ```
 data/
-  providers/<slug>.json   one file per provider, every claim sourced
+  providers/<slug>.json   a small sheet in one file, every claim sourced
+  providers/<slug>/        a large sheet, one file per theme (see ADR 0007)
   reference/              countries, places, currencies, regulators, payment brands
   glossary/               terms of the glossary page, one file per section
   registers/              official registers, extracted from the source PDF
@@ -66,7 +67,8 @@ A provider belongs to one or more families:
 ## Data model
 
 - **provider**: identity, families, website, headquarters, lifecycle (omitted
-  when active), parent company, editorial summary.
+  when active), parent company, editorial summary, dated
+  notice (a sourced warning at the top of the sheet).
 - **sources**: a map of named sources (URL, kind, observation date, optional
   archive and confidence). Every claim points to one by its key.
 - **coverage**: per country, whether a local merchant can open an account,

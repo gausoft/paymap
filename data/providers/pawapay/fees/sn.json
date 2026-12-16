@@ -1,0 +1,80 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 1.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 1.8,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie. Indiqué comme disponible seulement dans l’offre Enterprise."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays. Listed as available only in the Enterprise offer.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie. Indiqué comme disponible seulement dans l’offre Enterprise."
+    }
+  }
+]

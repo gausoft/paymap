@@ -1,0 +1,63 @@
+{
+  "pricing": {
+    "url": "https://www.fedapay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-28",
+    "note": "Per-country tables shown by the page's country selector (Benin, Cote d'Ivoire, Togo, Senegal, Niger); each country view was read on 2026-11-28. The default all-countries view lists Visa and Mastercard only. For Senegal and Niger the page states that payouts are not available. The page and the FAQ do not say whether VAT is added or who bears the fee. The FAQ (https://www.fedapay.com/faq, English capture of 2026-11-28, archived at https://web.archive.org/web/20261104205023/https://www.fedapay.com/faq) names no country and states collections cost between 1% and 4% for mobile money and 3.6% for Visa/Mastercard cards, while the pricing page's lowest mobile money rate is 1.80%; both are kept, the fee rows follow the pricing page.",
+    "archived_url": "https://web.archive.org/web/20261104204913/https://www.fedapay.com/pricing"
+  },
+  "docs-payment-methods": {
+    "url": "https://docs.fedapay.com/fr/payment-methods",
+    "kind": "official_docs",
+    "observed_at": "2026-11-28",
+    "note": "Lists Wave nowhere, while the pricing page lists Wave for Cote d'Ivoire. Senegal channel is called Free Senegal here and Yas Senegal on the pricing page. Lists MTN alone for Cote d'Ivoire (collections, and payouts under Depots).",
+    "archived_url": "https://web.archive.org/web/20261104215527/https://docs.fedapay.com/fr/payment-methods"
+  },
+  "docs-intro": {
+    "url": "https://docs.fedapay.com/fr/introduction/fedapay",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "docs-webhooks": {
+    "url": "https://docs.fedapay.com/fr/integration-api/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "docs-sdks": {
+    "url": "https://docs.fedapay.com/fr/sdks/overview",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "docs-create-account": {
+    "url": "https://docs.fedapay.com/fr/introduction/createaccount",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "docs-account-types": {
+    "url": "https://docs.fedapay.com/fr/introduction/compte",
+    "kind": "official_docs",
+    "observed_at": "2026-11-27"
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-27",
+    "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
+  },
+  "headquarters": {
+    "url": "https://vc4a.com/ventures/fedapay",
+    "kind": "third_party",
+    "observed_at": "2026-11-27",
+    "note": "Venture profile giving Cotonou, Benin. The official site states no address."
+  },
+  "docs-funds": {
+    "url": "https://docs.fedapay.com/fr/dashboard/funds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-02"
+  },
+  "faq": {
+    "url": "https://www.fedapay.com/faq",
+    "kind": "official_page",
+    "observed_at": "2026-11-28"
+  }
+}

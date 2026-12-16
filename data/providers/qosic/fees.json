@@ -1,0 +1,145 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing",
+    "note": {
+      "en": "Card scheme fees are included in the rate (merchant agreement, clause 10.2).",
+      "fr": "Les frais des réseaux de cartes sont inclus dans le taux (accord marchand, clause 10.2)."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "pricing",
+    "note": {
+      "en": "The pricing page lists this network as TOGOCOM; the documentation says Togocel. The operator's mobile money now trades as Mixx by Yas. The FAQ of the same page says 1.7% on every payment received, with no country.",
+      "fr": "La page de tarifs nomme ce réseau TOGOCOM et la documentation Togocel. Le mobile money de l’opérateur s’appelle aujourd’hui Mixx by Yas. La FAQ de la même page indique 1,7 % sur chaque paiement reçu, sans pays."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "source": "pricing",
+    "note": {
+      "en": "The pricing page lists this network as MOOV; the documentation says Moov Togo. The FAQ of the same page says 1.7% on every payment received, with no country.",
+      "fr": "La page de tarifs nomme ce réseau MOOV et la documentation Moov Togo. La FAQ de la même page indique 1,7 % sur chaque paiement reçu, sans pays."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "pricing",
+    "note": {
+      "en": "Transfer to another mobile money account. The pricing page lists this network as TOGOCOM; the documentation says Togocel. The operator's mobile money now trades as Mixx by Yas.",
+      "fr": "Transfert vers un autre compte mobile money. La page de tarifs nomme ce réseau TOGOCOM et la documentation Togocel. Le mobile money de l’opérateur s’appelle aujourd’hui Mixx by Yas."
+    }
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "pricing",
+    "note": {
+      "en": "Transfer to another mobile money account. The pricing page lists this network as MOOV; the documentation says Moov Togo.",
+      "fr": "Transfert vers un autre compte mobile money. La page de tarifs nomme ce réseau MOOV et la documentation Moov Togo."
+    }
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing",
+    "note": {
+      "en": "Card scheme fees are included in the rate (merchant agreement, clause 10.2).",
+      "fr": "Les frais des réseaux de cartes sont inclus dans le taux (accord marchand, clause 10.2)."
+    }
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 1.7,
+    "source": "pricing",
+    "note": {
+      "en": "The merchant agreement lets the merchant add the fees to its customers' prices (clause 10.5); it does not say who pays by default.",
+      "fr": "L’accord marchand permet au marchand de répercuter les frais sur ses clients (clause 10.5) ; il ne dit pas qui paie par défaut."
+    }
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 1.7,
+    "source": "pricing",
+    "note": {
+      "en": "The merchant agreement lets the merchant add the fees to its customers' prices (clause 10.5); it does not say who pays by default.",
+      "fr": "L’accord marchand permet au marchand de répercuter les frais sur ses clients (clause 10.5) ; il ne dit pas qui paie par défaut."
+    }
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "pricing",
+    "note": {
+      "en": "Transfer to another mobile money account.",
+      "fr": "Transfert vers un autre compte mobile money."
+    }
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 1,
+    "source": "pricing",
+    "note": {
+      "en": "Transfer to another mobile money account.",
+      "fr": "Transfert vers un autre compte mobile money."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing",
+    "note": {
+      "en": "Card scheme fees are included in the rate (merchant agreement, clause 10.2).",
+      "fr": "Les frais des réseaux de cartes sont inclus dans le taux (accord marchand, clause 10.2)."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 3.2,
+    "source": "pricing",
+    "note": {
+      "en": "Listed as HUBCI; the pricing page names no operator.",
+      "fr": "Affiché sous le nom HUBCI ; la page de tarifs ne nomme aucun opérateur."
+    }
+  },
+  {
+    "country": "CI",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "source": "pricing",
+    "note": {
+      "en": "Transfer to another mobile money account. Listed as HUBCI; the pricing page names no operator.",
+      "fr": "Transfert vers un autre compte mobile money. Affiché sous le nom HUBCI ; la page de tarifs ne nomme aucun opérateur."
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 1,
+    "payer": "merchant",
+    "note": {
+      "en": "Includes 0.5% money transfer tax (TTA). Free for the paying customer.",
+      "fr": "Inclut 0,5 % de taxe sur les transferts d’argent (TTA). Gratuit pour le client qui paie."
+    },
+    "source": "sn-mixx"
+  }
+]

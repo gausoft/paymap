@@ -1,11 +1,10 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-import { hashText } from './watch-extract';
-import type { Finding, SnapshotFile } from './watch-types';
+import { EXTRACTOR_VERSION } from './watch-facts';
+import type { Finding, PageSnapshot, SnapshotFile } from './watch-types';
 
 const SNAPSHOT_FILE = 'data/watch/snapshots.json';
-const TEXT_CACHE_DIR = '.cache/watch';
 export const REPORT_FILE = '.cache/watch/last-report.md';
 const CHANGED_FILE = '.cache/watch/changed-urls.json';
 
@@ -18,35 +17,53 @@ export function loadSnapshots(root: string): SnapshotFile {
   return JSON.parse(readFileSync(path, 'utf8')) as SnapshotFile;
 }
 
-/** Text behind a recorded hash, kept locally only (never committed). Missing when this machine never read it. */
-export function loadCachedText(root: string, url: string, hash: string | undefined): string | undefined {
-  if (hash === undefined) return undefined;
-
-  const path = cachePath(root, url, hash);
-
-  return existsSync(path) ? readFileSync(path, 'utf8') : undefined;
-}
-
-/** Records one reading: its text in the local cache, then its hash in the committed file. Returns the new snapshots. */
+/** Records one reading in the committed file: hash and facts, never the page text. Returns the new snapshots. */
 export function saveReading(root: string, previous: SnapshotFile, finding: Finding, today: string): SnapshotFile {
-  const { page, verdict, reading } = finding;
+  const { page, verdict, reading, notModified } = finding;
 
-  if (reading === undefined) return previous;
+  if (reading === undefined) return recordFailure(root, previous, finding, today);
 
   const before = previous[page.url];
-  const next: SnapshotFile = {
+  const fullReadAt = notModified === true ? before?.full_read_at : today;
+
+  return store(root, {
     ...previous,
     [page.url]: {
       hash: reading.hash,
+      extractor: EXTRACTOR_VERSION,
+      facts: reading.facts,
+      ...(reading.validators?.etag === undefined ? {} : { etag: reading.validators.etag }),
+      ...(reading.validators?.last_modified === undefined ? {} : { last_modified: reading.validators.last_modified }),
+      ...(fullReadAt === undefined ? {} : { full_read_at: fullReadAt }),
       checked_at: today,
       changed_at: verdict === 'unchanged' && before !== undefined ? before.changed_at : today,
     },
-  };
+  });
+}
 
-  writeAtomically(cachePath(root, page.url, reading.hash), reading.text);
-  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(next), null, 2)}\n`);
+/**
+ * A failed reading never touches the hash or the facts; it only keeps count of consecutive "gone" readings.
+ * A URL never read has no entry yet: it gets a bare one, so a new citation that is already gone still reaches
+ * the two-readings rule. The bare entry has no facts, so the first real reading is a baseline.
+ */
+function recordFailure(root: string, previous: SnapshotFile, { page, goneCount }: Finding, today: string): SnapshotFile {
+  const before = previous[page.url] ?? (goneCount === undefined ? undefined : { hash: '', checked_at: today, changed_at: today });
 
-  return next;
+  if (before === undefined || (previous[page.url] !== undefined && before.gone_count === goneCount)) return previous;
+
+  const entry: PageSnapshot = { ...before };
+
+  delete entry.gone_count;
+
+  if (goneCount !== undefined) entry.gone_count = goneCount;
+
+  return store(root, { ...previous, [page.url]: entry });
+}
+
+function store(root: string, snapshots: SnapshotFile): SnapshotFile {
+  writeAtomically(join(root, SNAPSHOT_FILE), `${JSON.stringify(sortKeys(snapshots), null, 2)}\n`);
+
+  return snapshots;
 }
 
 /** Keeps the last report on disk: a change is recorded as seen, so the report must not depend on the terminal. */
@@ -63,10 +80,6 @@ export function loadChangedUrls(root: string): string[] {
   const path = join(root, CHANGED_FILE);
 
   return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as string[]) : [];
-}
-
-function cachePath(root: string, url: string, hash: string): string {
-  return join(root, TEXT_CACHE_DIR, `${hashText(url).slice(0, 16)}-${hash.slice(0, 16)}.txt`);
 }
 
 /** Write to a neighbour file then rename, so a crash never leaves a half-written file. */

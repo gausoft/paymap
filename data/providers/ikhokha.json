@@ -7,10 +7,7 @@
     "source": "nedbank-update",
     "note": "Acquired by Nedbank, completed effective 1 December 2025."
   },
-  "families": [
-    "aggregator",
-    "acquirer"
-  ],
+  "families": ["aggregator", "acquirer"],
   "website": "https://www.ikhokha.com",
   "summary": "Provider of card machines, payments, business tools and funding for small businesses.",
   "sources": {

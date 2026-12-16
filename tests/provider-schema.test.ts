@@ -116,3 +116,21 @@ describe('dates', () => {
     expect(registerSchema.safeParse({ ...REGISTER.register, observed_at: '2024-02-29' }).success).toBe(true);
   });
 });
+
+describe('coverage methods', () => {
+  function acceptsMethods(methods: Array<Record<string, unknown>>): boolean {
+    const row = { country: 'CI', methods, currencies: ['XOF'], source: 'evidence' };
+
+    return providerSchema.safeParse(provider({ sources: { evidence: SOURCE }, coverage: [row] })).success;
+  }
+
+  it('refuses a card or a mobile money method without a brand', () => {
+    expect(acceptsMethods([{ kind: 'card' }])).toBe(false);
+    expect(acceptsMethods([{ kind: 'mobile_money' }])).toBe(false);
+  });
+
+  it('accepts a named card network or operator, and kinds that carry no brand', () => {
+    expect(acceptsMethods([{ kind: 'card', brand: 'visa' }, { kind: 'mobile_money', brand: 'wave' }])).toBe(true);
+    expect(acceptsMethods([{ kind: 'bank_transfer' }])).toBe(true);
+  });
+});

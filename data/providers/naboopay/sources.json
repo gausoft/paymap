@@ -1,0 +1,50 @@
+{
+  "site-home": {
+    "url": "https://naboopay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Home page: pricing, payment methods, features, contact. It says '250+ merchants already onboarded' at the top and 'Join 150+ companies' at the bottom, gives the address Dakar, and its footer reads 2024."
+  },
+  "site-terms": {
+    "url": "https://platform.naboopay.com/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "General terms ('Version 2026') shown in a window of the sign-up page: publisher EVOLUTION SAS, head office in Saly, role as agent of Samir Money SA, services, limits, fees, reserve. Text read from the public script of the page; no form was filled in."
+  },
+  "site-verify-wave": {
+    "url": "https://platform.naboopay.com/verify-can-pay",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Account opening: the sign-up page (name, e-mail, country, phone number, password, acceptance of the terms) then the step 'Wave verification', a 10 FCFA payment through Wave refunded at once. Texts read from the public scripts of the pages; no form was filled in."
+  },
+  "docs-home": {
+    "url": "https://docs.naboopay.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Documentation home, API v2.0.0 (v1 deprecated), bearer key, 100 requests per 60 seconds. It lists 'Wave, Orange Money, Visa, and more' for checkout; the reference pages name only wave and orange_money, for payouts (irreversible) as well."
+  },
+  "docs-refunds": {
+    "url": "https://docs.naboopay.com/api-reference/refunds",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Full refunds of paid transactions to the customer's Wave or Orange Money; partial refunds are not supported."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.naboopay.com/api-reference/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "One event (payment_status), signed with an X-Signature header (HMAC SHA256 of the body)."
+  },
+  "docs-skill": {
+    "url": "https://docs.naboopay.com/api-reference/ai-skill",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Instructions for coding assistants: XOF only, no official SDK to install, one real call to check the key, balance account 'main', 200,000 XOF per month for an unverified organisation, payouts above 2,000,000 XOF reviewed by hand."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-09",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31, checked on 2026-12-09: a line for SAMIR Money (Senegal, EP.SN.005/2025, 2025-06-25) and none for NabooPay or EVOLUTION SAS. The absence is expected for an agent, which does not hold its own licence."
+  }
+}

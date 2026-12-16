@@ -1,0 +1,51 @@
+{
+  "site-home": {
+    "url": "https://www.pesapal.com",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Home page: postal address in Nairobi, telephone numbers, the country selector (Kenya, Malawi, Tanzania, Rwanda, Uganda, Zambia, Zimbabwe), the payment brands named (M-Pesa, Visa, Mastercard, Google Pay, Fitbit Pay) and the line \"Regulated by the Central Bank of Kenya\". The page ties none of these brands to a country.",
+    "confidence": "medium"
+  },
+  "site-about": {
+    "url": "https://www.pesapal.com/about-us",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "About page: active since 2009; says the company is regulated by the central banks of Kenya, Uganda, Tanzania, Rwanda and Zambia, while the footer and the other pages name only the Central Bank of Kenya. Read through an automatic extraction, not the raw page."
+  },
+  "site-online": {
+    "url": "https://www.pesapal.com/business/online",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Online payments page: \"10+ payment methods\" with none named, \"a per transaction fee\" with no rate, and a button that leads to a demo request."
+  },
+  "site-pricing": {
+    "url": "https://www.pesapal.com/business/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pricing address of the site: answered HTTP 404 on 2026-12-08, as did /ke/business/pricing and /ke/business/in-store. No official rate was found."
+  },
+  "docs-home": {
+    "url": "https://developer.pesapal.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-08",
+    "note": "Developer home: API 3.0 (REST, JSON) as the current version, API 2.0 (XML) deprecated, a separate POS API, endpoints including refund request and recurring payments, and test credentials published in a text file. The footer reads 2009-2017, so the content may be old. No country, currency or payment method is named."
+  },
+  "blog-tanzania-licence": {
+    "url": "https://www.pesapal.com/blog/pesapal-tanzania-limited-licensed-as-a-payment-systems-provider-by-bank-of-tanzania",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pesapal announcement of 2022-08-17: Pesapal Tanzania Limited licensed by the Bank of Tanzania as a Digital Payment Systems Provider under the National Payment System Act, 2015. Online and POS payments, online invoices and payment pages. Statement of the publisher; the register of the Bank of Tanzania was not read."
+  },
+  "blog-uganda-licence": {
+    "url": "https://www.pesapal.com/blog/pesapal-uganda-has-received-a-payment-systems-operator-license-from-the-bank-of-uganda",
+    "kind": "official_page",
+    "observed_at": "2026-12-08",
+    "note": "Pesapal announcement of 2022-06-27: Pesapal Uganda received a Payment System Operator licence from the Bank of Uganda under the National Payment Systems Regulations, 2021. Multi-currency (UGX, USD), Visa, Mastercard and American Express cards with 3-D Secure, the Pesapal Sabi POS for cards and mobile money (operators not named). Statement of the publisher; the register of the Bank of Uganda was not read."
+  },
+  "cbk-psp-directory-2026-08": {
+    "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/09/Directory-of-Authorized-Payment-Service-Providers-August-10-2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-08",
+    "note": "Central Bank of Kenya directory of authorized payment service providers, as of 2026-08-10. Entry 11, Pesapal Limited, first licensed on 2021-06-01, for processing, storing, sending and facilitating mobile money payments and for a platform that facilitates processing of payments on behalf of merchants; no licence number. Text of the 2026-08-10 version; the file itself could not be downloaded again on 2026-12-08."
+  }
+}

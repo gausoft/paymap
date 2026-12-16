@@ -1,0 +1,28 @@
+{
+  "licences": [
+    {
+      "country": "KE",
+      "regulator": "cbk",
+      "type": "payment_service_provider",
+      "holder": "Pesapal Limited",
+      "source": "cbk-psp-directory-2026-08",
+      "note": "First licensed on 2021-06-01 according to the directory, which gives no licence number. It lists mobile money payments and a platform processing payments on behalf of merchants; whether card payments fall under another authorisation is not stated. The About page names five central banks, the other pages of the site only the Central Bank of Kenya."
+    },
+    {
+      "country": "TZ",
+      "regulator": "bot",
+      "type": "other",
+      "holder": "Pesapal Tanzania Limited",
+      "source": "blog-tanzania-licence",
+      "note": "Declared by the publisher: Digital Payment Systems Provider licence, announced on 2022-08-17. The register of the Bank of Tanzania was not read and no number is given."
+    },
+    {
+      "country": "UG",
+      "regulator": "bou",
+      "type": "other",
+      "holder": "Pesapal Uganda",
+      "source": "blog-uganda-licence",
+      "note": "Declared by the publisher: Payment System Operator licence, announced on 2022-06-27. The register of the Bank of Uganda was not read and no number is given."
+    }
+  ]
+}

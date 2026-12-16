@@ -1,0 +1,45 @@
+[
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 4,
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "percent": 3.6,
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 0, "currency": "XOF"},
+    "note": {
+      "en": "Withdrawal of the balance to a mobile money account. The page warns that additional fees may apply between mobile networks. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): a few minutes for mobile money.",
+      "fr": "Retrait du solde vers un compte mobile money. La page prévient que des frais supplémentaires peuvent s’appliquer d’un réseau mobile à l’autre. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : quelques minutes pour le mobile money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 3500, "currency": "XOF"},
+    "note": {
+      "en": "Withdrawal of the balance to a bank account. Delay per the FAQ (https://www.fedapay.com/faq, observed 2026-11-28, names no country): up to 72 working hours for bank accounts.",
+      "fr": "Retrait du solde vers un compte bancaire. Délai selon la FAQ (https://www.fedapay.com/faq, observée le 2026-11-28, sans précision de pays) : jusqu’à 72 heures ouvrables pour les comptes bancaires."
+    },
+    "source": "pricing"
+  }
+]

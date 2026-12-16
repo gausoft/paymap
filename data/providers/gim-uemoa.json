@@ -2,9 +2,7 @@
   "slug": "gim-uemoa",
   "name": "GIM-UEMOA",
   "status": "draft",
-  "families": [
-    "switch"
-  ],
+  "families": ["switch"],
   "website": "https://www.gim-uemoa.org",
   "summary": "Interbank card and electronic payment group running a payment scheme, transaction switching and processing for its member institutions.",
   "sources": {}

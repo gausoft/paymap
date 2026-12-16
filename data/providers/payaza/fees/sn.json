@@ -1,0 +1,52 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "free-money"},
+    "direction": "collection",
+    "percent": 3,
+    "note": {
+      "en": "The page names Free, shown under the Free Money brand, a match the page does not state.",
+      "fr": "La page nomme Free, affiché sous la marque Free Money, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3,
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "free-money"},
+    "direction": "payout",
+    "percent": 3,
+    "note": {
+      "en": "The page names Free, shown under the Free Money brand, a match the page does not state.",
+      "fr": "La page nomme Free, affiché sous la marque Free Money, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 3,
+    "source": "site-pricing"
+  }
+]

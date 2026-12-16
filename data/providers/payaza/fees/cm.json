@@ -1,0 +1,30 @@
+[
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3.2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "site-pricing"
+  },
+  {
+    "country": "CM",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "site-pricing"
+  }
+]

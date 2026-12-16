@@ -56,8 +56,8 @@ describe('coverageView', () => {
         name: 'Mixed Pay',
         sources: { evidence: SOURCE },
         coverage: [
-          { country: 'GH', collection: true, payout: false, methods: [{ kind: 'card' }, { kind: 'mobile_money', brand: 'mtn-momo' }], currencies: ['GHS'], source: 'evidence' },
-          { country: 'NG', collection: true, methods: [{ kind: 'card' }], currencies: ['NGN', 'USD'], source: 'evidence' },
+          { country: 'GH', collection: true, payout: false, methods: [{ kind: 'card', brand: 'visa' }, { kind: 'mobile_money', brand: 'mtn-momo' }], currencies: ['GHS'], source: 'evidence' },
+          { country: 'NG', collection: true, methods: [{ kind: 'card', brand: 'visa' }], currencies: ['NGN', 'USD'], source: 'evidence' },
         ],
       }),
     );
@@ -79,7 +79,7 @@ describe('coverageView answers', () => {
         name: 'Own Pay',
         sources: { evidence: SOURCE },
         coverage: [
-          { country: 'SN', payout: false, methods: [OWN, { kind: 'card' }], currencies: ['XOF'], source: 'evidence' },
+          { country: 'SN', payout: false, methods: [OWN, { kind: 'card', brand: 'visa' }], currencies: ['XOF'], source: 'evidence' },
           { country: 'SN', payout: true, methods: [OWN], currencies: ['XOF'], source: 'evidence' },
         ],
       }),
@@ -87,7 +87,7 @@ describe('coverageView answers', () => {
     const [row] = coverageView(record).rows;
 
     expect(row?.payout).toBe(true);
-    expect(row?.methods).toEqual([{ kind: 'card' }]);
+    expect(row?.methods).toEqual([{ kind: 'card', brand: 'visa' }]);
   });
 });
 

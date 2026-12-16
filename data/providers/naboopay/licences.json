@@ -1,0 +1,22 @@
+{
+  "licences": [
+    {
+      "country": "SN",
+      "regulator": "bceao",
+      "type": "payment_institution",
+      "number": "EP.SN.005/2025",
+      "holder": "SAMIR Money",
+      "partner": true,
+      "source": "umoa-ep-register-2026-08",
+      "note": "Partner institution named in NabooPay's terms, not a licence held by NabooPay: the terms say its operator, EVOLUTION SAS, acts as agent of Samir Money SA and that payment services are provided under that institution's licence. The mandate is stated by NabooPay's own terms; it is not confirmed by the register, and no confirmation was looked for or found on the Samir Money side."
+    }
+  ],
+  "not_found_in": [
+    {
+      "regulator": "bceao",
+      "country": "SN",
+      "checked_at": "2026-12-09",
+      "source": "umoa-ep-register-2026-08"
+    }
+  ]
+}

@@ -2,8 +2,8 @@ import type { Money } from '../lib/fee-quote-types';
 import { methodKey } from '../lib/offer-match';
 import type { MethodChoice, MethodKind } from '../lib/offer-types';
 import { METHOD_KINDS } from '../schema/constants';
-import { parseQuery } from '../search/parse-query';
-import type { SearchEntity } from '../search/types';
+import { compact, parseQuery } from '../search/parse-query';
+import type { QueryPart, SearchEntity } from '../search/types';
 import { CONDITIONS } from './conditions';
 import { withDigits } from './number-words';
 import type { MessageReading, ReadingReference } from './read-types';
@@ -26,6 +26,9 @@ const CURRENCY_WORDS: Readonly<Record<string, string>> = { xof: 'XOF', xaf: 'XAF
 
 const FOREIGN_SIGNS: ReadonlySet<string> = new Set(['$', '€']);
 
+/** Words found in many payment names: alone, they name none of them ("pay with Orange Money"). */
+const GENERIC_WORDS: ReadonlySet<string> = new Set(['pay', 'money', 'cash', 'mobile']);
+
 /**
  * What a free message states: a country (or a city of it), payment methods, an amount and wanted
  * conditions such as "sans entreprise". Reads with the site search, so a typo or a city works the
@@ -39,16 +42,16 @@ export function readMessage(text: string, reference: ReadingReference, knownCoun
 
   return {
     country,
-    methods: methodsOf(named, reference),
+    methods: methodsOf(query.parts, country ?? knownCountry, reference),
     amount: amountOf(text, country ?? knownCountry, reference),
     wanted: wantedOf(named),
   };
 }
 
-function methodsOf(named: readonly SearchEntity[], reference: ReadingReference): MethodChoice[] {
+function methodsOf(parts: readonly QueryPart[], country: string | null, reference: ReadingReference): MethodChoice[] {
   const methods = new Map<string, MethodChoice>();
 
-  for (const method of named.flatMap((entity) => methodOf(entity, reference))) {
+  for (const method of parts.flatMap((part) => namedBy(part, country, reference)).flatMap((entity) => methodOf(entity, reference))) {
     if (!methods.has(methodKey(method))) methods.set(methodKey(method), method);
   }
 
@@ -56,6 +59,35 @@ function methodsOf(named: readonly SearchEntity[], reference: ReadingReference):
   const all = [...methods.values()];
 
   return all.filter((method) => method.brand !== undefined || !all.some((other) => other.kind === method.kind && other.brand !== undefined));
+}
+
+/**
+ * What one stretch of the message names. When it could be several brands, those of the country
+ * remain, then the one that took this name over ("Free Money" is now Mixx), then the exact spelling.
+ */
+function namedBy(part: QueryPart, country: string | null, reference: ReadingReference): readonly SearchEntity[] {
+  if (GENERIC_WORDS.has(part.text.toLowerCase())) return [];
+
+  const brands = part.entities.filter((entity) => entity.kind === 'brand');
+
+  if (brands.length < 2) return part.entities;
+
+  const local = brands.filter((entity) => country !== null && reference.brandCountries[entity.id.slice('brand:'.length)]?.includes(country) === true);
+  const kept = narrowed(local.length > 0 ? local : brands, compact(part.text), reference);
+
+  return [...part.entities.filter((entity) => entity.kind !== 'brand'), ...kept];
+}
+
+/** A former name gives way to its new brand only where that brand is found wherever the exact one is. */
+function narrowed(brands: readonly SearchEntity[], written: string, reference: ReadingReference): readonly SearchEntity[] {
+  const countriesOf = (entity: SearchEntity): readonly string[] => reference.brandCountries[entity.id.slice('brand:'.length)] ?? [];
+  const exact = brands.filter((entity) => compact(entity.label) === written);
+  const renamed = brands.filter((entity) => entity.aliases?.some((alias) => compact(alias) === written) === true);
+  const successors = renamed.filter((entity) => exact.flatMap(countriesOf).every((country) => countriesOf(entity).includes(country)));
+
+  if (successors.length > 0) return successors;
+
+  return exact.length > 0 ? exact : brands;
 }
 
 function methodOf(entity: SearchEntity, reference: ReadingReference): MethodChoice[] {

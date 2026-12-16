@@ -1,0 +1,90 @@
+[
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Methods are offered through partner aggregators; the docs do not say which one serves this country. The documentation does not say which card networks or mobile money operators are open in this country.",
+      "fr": "Moyens de paiement proposés via des agrégateurs partenaires ; la documentation ne dit pas lequel sert ce pays. La documentation ne dit pas quels réseaux de cartes ou opérateurs de mobile money sont ouverts dans ce pays."
+    },
+    "source": "docs-payments"
+  }
+]

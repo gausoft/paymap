@@ -1,0 +1,150 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.95,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Online payments. The pricing page lists local cards, Apple Pay and Google Pay on one line and names no card network. Custom pricing is offered above R200,000 a month. The page does not publish rates for the direct API.",
+      "fr": "Paiements en ligne. La page des tarifs liste cartes locales, Apple Pay et Google Pay sur une même ligne et ne nomme aucun réseau de cartes. Un tarif personnalisé est proposé au-delà de 200 000 R par mois. La page ne publie pas les tarifs de l'API directe."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3.4,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Online payments. Custom pricing is offered above R200,000 a month.",
+      "fr": "Paiements en ligne. Un tarif personnalisé est proposé au-delà de 200 000 R par mois."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "apple_pay"},
+    "direction": "collection",
+    "percent": 2.95,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Online payments. Listed on the same line as local cards.",
+      "fr": "Paiements en ligne. Listé sur la même ligne que les cartes locales."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "google_pay"},
+    "direction": "collection",
+    "percent": 2.95,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Online payments. Listed on the same line as local cards.",
+      "fr": "Paiements en ligne. Listé sur la même ligne que les cartes locales."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 2,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "The page names Capitec Pay. It is shown as a bank transfer, a match the page does not state.",
+      "fr": "La page nomme Capitec Pay. Il est affiché comme virement bancaire, un rapprochement que la page n'énonce pas."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "wallet", "brand": "stitch-pay-later"},
+    "direction": "collection",
+    "percent": 5.7,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "The pricing page says Pay Later; the Express page lists the same rate as Pay Later (Split). The match to Stitch Pay Later is not stated on the pricing page.",
+      "fr": "La page des tarifs dit Pay Later ; la page Express liste le même taux comme Pay Later (Split). Le rapprochement avec Stitch Pay Later n'est pas énoncé sur la page des tarifs."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 2.5,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "In-store payments, local debit and credit cards. Custom pricing is offered above R200,000 a month.",
+      "fr": "Paiements en magasin, cartes de débit et de crédit locales. Un tarif personnalisé est proposé au-delà de 200 000 R par mois."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.8,
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "In-store payments, international cards. Custom pricing is offered above R200,000 a month.",
+      "fr": "Paiements en magasin, cartes internationales. Un tarif personnalisé est proposé au-delà de 200 000 R par mois."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 2, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Standard payout. The page calls these payouts; the Express terms say funds are withdrawn from the Express balance to the merchant's nominated bank account. The page gives no delay for a standard payout.",
+      "fr": "Versement standard. La page parle de versements ; les conditions Express disent que les fonds sont retirés du solde Express vers le compte bancaire désigné du marchand. La page ne donne aucun délai pour un versement standard."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "withdrawal",
+    "fixed": {"amount": 10, "currency": "ZAR"},
+    "vat_included": false,
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "Instant payout. The page calls these payouts; the Express terms say funds are withdrawn from the Express balance to the merchant's nominated bank account.",
+      "fr": "Versement instantané. La page parle de versements ; les conditions Express disent que les fonds sont retirés du solde Express vers le compte bancaire désigné du marchand."
+    },
+    "source": "site-express-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "card"},
+    "direction": "refund",
+    "fixed": {"amount": 0, "currency": "ZAR"},
+    "plan": {"en": "Stitch Express", "fr": "Stitch Express"},
+    "note": {
+      "en": "The Express FAQ says refunds carry no fee; the Express terms say service fees remain payable even if the transaction is refunded, so the zero is not a guarantee. The FAQ adds that refunds can be full or partial and reach the customer in 3 to 12 working days. The terms say a refund is processed when the balance covers the amount plus the service fees applicable to processing it.",
+      "fr": "La FAQ Express dit que les remboursements sont sans frais ; les conditions Express disent que les frais de service restent dus même si la transaction est remboursée, donc le zéro n'est pas une garantie. La FAQ ajoute que les remboursements peuvent être totaux ou partiels et parviennent au client en 3 à 12 jours ouvrés. Les conditions disent qu'un remboursement est traité lorsque le solde couvre le montant plus les frais de service applicables à son traitement."
+    },
+    "source": "site-express"
+  }
+]

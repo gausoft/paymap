@@ -1,0 +1,104 @@
+{
+  "site-contact": {
+    "url": "https://pesepay.com/contact-us",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Office address in Harare, Zimbabwe. The terms page says the platform is operated by a software development company based in Harare and Lusaka."
+  },
+  "site-pricing": {
+    "url": "https://pesepay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Rates for Mobile Money, ZimSwitch, Visa and Mastercard, settlement in T+2 days, volume discounts. The page carries no date and names no currency."
+  },
+  "site-terms": {
+    "url": "https://pesepay.com/terms-and-conditions",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Prohibited Products List, which the page says is representative and not exhaustive. The page carries no date."
+  },
+  "site-approvals": {
+    "url": "https://pesepay.com/merchant-approvals",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Merchant account requirements and the documents asked as part of the KYC process."
+  },
+  "site-recurring": {
+    "url": "https://pesepay.com/recurring-payments",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Describes recurring direct debit payments set up with partners. The API documentation lists no recurring or subscription endpoint."
+  },
+  "dashboard-register": {
+    "url": "https://dashboard.pesepay.com/#/auth/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-09",
+    "note": "Page titled \"Create your merchant account\", step 1 of 4: name, work email, mobile number (+263, \"Zimbabwe mobile\") and username. The page is rendered by JavaScript; it was displayed and read, nothing was entered."
+  },
+  "docs": {
+    "url": "https://developers.pesepay.com/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Public developer documentation, also published as a single text file at /llms-full.txt."
+  },
+  "docs-onboarding": {
+    "url": "https://developers.pesepay.com/getting-started/onboarding/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Registration as Personal (individual or sole trader) or Corporate, documents uploaded in the profile form, signed merchant agreement, manual account review, sandbox usable while the review runs, settlement T+2 days once the minimum amount of the merchant agreement is reached, payout accounts per currency."
+  },
+  "docs-ecocash": {
+    "url": "https://developers.pesepay.com/payment-methods/ecocash/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "EcoCash in US dollars and ZiG, amount ranges, payments above the ceiling collected in several parts."
+  },
+  "docs-omari": {
+    "url": "https://developers.pesepay.com/payment-methods/omari/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Omari in US dollars and ZiG, amount ranges, two-step payment with a one-time code sent by SMS."
+  },
+  "docs-innbucks": {
+    "url": "https://developers.pesepay.com/payment-methods/innbucks/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "InnBucks in US dollars, amount range, QR code or short code."
+  },
+  "docs-paygo": {
+    "url": "https://developers.pesepay.com/payment-methods/paygo/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "PayGo in ZiG only, amount range, QR code."
+  },
+  "docs-zimswitch": {
+    "url": "https://developers.pesepay.com/payment-methods/zimswitch/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Zimswitch in US dollars and ZiG, amount ranges, hosted page only."
+  },
+  "docs-cards": {
+    "url": "https://developers.pesepay.com/payment-methods/card-payments/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Visa and Mastercard in US dollars, amount ranges, hosted page only. Cards issued by Zimbabwean banks are handled through Zimswitch."
+  },
+  "docs-callbacks": {
+    "url": "https://developers.pesepay.com/webhooks/result-callback/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "The result callback is plain JSON with no signature."
+  },
+  "docs-sdks": {
+    "url": "https://developers.pesepay.com/sdks/overview/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "The page describes official libraries for Node.js, Python, PHP and Java, and its list also links a Ruby library from the same GitHub organisation. All call the production API only."
+  },
+  "docs-plugins": {
+    "url": "https://developers.pesepay.com/sdks/plugins/",
+    "kind": "official_docs",
+    "observed_at": "2026-12-09",
+    "note": "Plugins for WooCommerce, PrestaShop, Moodle and WHMCS."
+  }
+}

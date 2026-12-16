@@ -1,12 +1,14 @@
 ---
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
-import { homeStrings, localePath } from '../i18n/translate';
+import { homeStrings } from '../i18n/translate';
+import { countryHref } from '../lib/country-page';
+import { currentSite } from '../lib/site-data';
 import type { ActiveCountry } from '../lib/site-countries';
 import { flagUrl } from '../lib/site-format';
 
 /**
- * Countries as cards, each leading to the catalogue filtered on it. As a preview, the grid stops at
+ * Countries as cards, each leading to its page. As a preview, the grid stops at
  * four rows (five cards on phones) and its last cell links to the page with every country.
  */
 interface Props {
@@ -23,7 +25,7 @@ const LAYOUTS = Object.keys(PREVIEW_LIMITS) as Layout[];
 
 const { locale, countries, allHref } = Astro.props;
 const t = homeStrings(locale).countries;
-const catalogue = localePath(locale, '/providers');
+const published = currentSite().published;
 
 /** A layout cuts the list only when more than one card would be hidden: the link never replaces a single card. */
 const cutIn = (layout: Layout): boolean => allHref !== undefined && countries.length > PREVIEW_LIMITS[layout] + 1;
@@ -37,7 +39,7 @@ const linkHiddenIn = LAYOUTS.filter((layout) => !cutIn(layout)).map((layout) => 
   {
     countries.map((country, index) => (
       <li class:list={hiddenIn(index)}>
-        <a class="country" href={`${catalogue}?offer=${country.code}`}>
+        <a class="country" href={countryHref(locale, country.code, published)}>
           <img class="flag" src={flagUrl(country.code)} alt="" width="28" height="28" />
           <span class="name">{countryName(locale, country.code)}</span>
           <span class="count">{t.count(country.providers)}</span>

@@ -1,0 +1,12 @@
+---
+import PrivacyPage from '../../components/privacy/PrivacyPage.astro';
+import { LOCALES, type Locale } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+---
+
+<PrivacyPage locale={locale} />

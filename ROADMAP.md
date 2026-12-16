@@ -30,6 +30,6 @@ Suggestions are welcome in the issues.
 
 ## Later: open data
 
-- [ ] Downloads in JSON and CSV
+- [x] Downloads in JSON and CSV
 - [ ] Static API
 - [ ] Embeddable transparency badge

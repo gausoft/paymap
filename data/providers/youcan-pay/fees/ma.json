@@ -1,0 +1,54 @@
+[
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": {
+      "en": "Moroccan cards, per successful card transaction. The page names no card network; Visa and Mastercard are the networks the FAQ names, a match the pages do not state for this rate. The page adds volume discounts for local brands and for sellers above 50,000 USD of monthly sales. The documentation shows an account example at 1.9% + 2 MAD; the pages do not say which accounts have it.",
+      "fr": "Cartes marocaines, par transaction par carte réussie. La page ne nomme aucun réseau de cartes ; Visa et Mastercard sont les réseaux que la FAQ nomme, un rapprochement que les pages n'énoncent pas pour ce taux. La page ajoute des remises de volume pour les marques locales et pour les vendeurs au-delà de 50 000 USD de ventes mensuelles. La documentation montre un exemple de compte à 1,9 % + 2 MAD ; les pages ne disent pas quels comptes l'ont."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "local",
+    "percent": 3.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": {
+      "en": "Moroccan cards, per successful card transaction. The page names no card network; Visa and Mastercard are the networks the FAQ names, a match the pages do not state for this rate. The page adds volume discounts for local brands and for sellers above 50,000 USD of monthly sales. The documentation shows an account example at 1.9% + 2 MAD; the pages do not say which accounts have it.",
+      "fr": "Cartes marocaines, par transaction par carte réussie. La page ne nomme aucun réseau de cartes ; Visa et Mastercard sont les réseaux que la FAQ nomme, un rapprochement que les pages n'énoncent pas pour ce taux. La page ajoute des remises de volume pour les marques locales et pour les vendeurs au-delà de 50 000 USD de ventes mensuelles. La documentation montre un exemple de compte à 1,9 % + 2 MAD ; les pages ne disent pas quels comptes l'ont."
+    },
+    "source": "site-pricing"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "visa"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": {
+      "en": "Stated by the FAQ with an example of 26.5 MAD on a 500 MAD sale. The pricing page lists only the rate for Moroccan cards. Visa and Mastercard are the networks the FAQ names, a match the FAQ does not state for this rate. The documentation shows an account example at 2.9% + 2 MAD; the pages do not say which accounts have it.",
+      "fr": "Indiqué par la FAQ avec un exemple de 26,5 MAD sur une vente de 500 MAD. La page des tarifs ne liste que le taux des cartes marocaines. Visa et Mastercard sont les réseaux que la FAQ nomme, un rapprochement que la FAQ n'énonce pas pour ce taux. La documentation montre un exemple de compte à 2,9 % + 2 MAD ; les pages ne disent pas quels comptes l'ont."
+    },
+    "source": "site-faq"
+  },
+  {
+    "country": "MA",
+    "method": {"kind": "card", "brand": "mastercard"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 4.9,
+    "fixed": {"amount": 2, "currency": "MAD"},
+    "note": {
+      "en": "Stated by the FAQ with an example of 26.5 MAD on a 500 MAD sale. The pricing page lists only the rate for Moroccan cards. Visa and Mastercard are the networks the FAQ names, a match the FAQ does not state for this rate. The documentation shows an account example at 2.9% + 2 MAD; the pages do not say which accounts have it.",
+      "fr": "Indiqué par la FAQ avec un exemple de 26,5 MAD sur une vente de 500 MAD. La page des tarifs ne liste que le taux des cartes marocaines. Visa et Mastercard sont les réseaux que la FAQ nomme, un rapprochement que la FAQ n'énonce pas pour ce taux. La documentation montre un exemple de compte à 2,9 % + 2 MAD ; les pages ne disent pas quels comptes l'ont."
+    },
+    "source": "site-faq"
+  }
+]

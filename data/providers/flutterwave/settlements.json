@@ -1,0 +1,39 @@
+[
+  {
+    "country": "CI",
+    "destination": "any",
+    "min": 1,
+    "max": 1,
+    "unit": "days",
+    "note": {
+      "en": "Pricing page FAQ: the next day for local payments.",
+      "fr": "FAQ de la page pricing : le lendemain pour les paiements locaux."
+    },
+    "source": "pricing-ci-settlement"
+  },
+  {
+    "country": "CI",
+    "destination": "any",
+    "min": 0,
+    "max": 24,
+    "unit": "hours",
+    "note": {
+      "en": "Mobile money help article: local settlements within 24 hours.",
+      "fr": "Article d’aide sur le mobile money : reversements locaux sous 24 heures."
+    },
+    "source": "help-momo-ci-settlement"
+  },
+  {
+    "country": "CI",
+    "destination": "bank_account",
+    "trigger": "automatic",
+    "min": 1,
+    "max": 5,
+    "unit": "business_days",
+    "note": {
+      "en": "Settlement help article. A manual transfer to the bank account is also possible at any time.",
+      "fr": "Article d’aide sur les reversements. Un virement manuel vers le compte bancaire reste possible à tout moment."
+    },
+    "source": "help-settlement-ci"
+  }
+]

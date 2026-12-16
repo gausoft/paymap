@@ -1,15 +1,21 @@
 import { fileURLToPath } from 'node:url';
 
 import { collectWatchedPages } from '../src/lib/watch-collect';
-import { compareReading } from '../src/lib/watch-compare';
+import { createFactExtractor } from '../src/lib/watch-facts';
+import { inspectPage } from '../src/lib/watch-page';
 import { loadDataset } from '../src/lib/load-dataset';
 import { readPage } from '../src/lib/watch-fetch';
 import { renderReport } from '../src/lib/watch-report';
-import { loadCachedText, loadSnapshots, REPORT_FILE, saveChangedUrls, saveReading, saveReport } from '../src/lib/watch-snapshots';
+import { loadSnapshots, REPORT_FILE, saveChangedUrls, saveReading, saveReport } from '../src/lib/watch-snapshots';
 import type { Finding } from '../src/lib/watch-types';
+import { buildVocabulary } from '../src/lib/watch-vocabulary';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const PAUSE_MS = 1_500;
+/** Longer than the pause between pages: a confirming reading must not look like a retry loop. */
+const CONFIRM_PAUSE_MS = 20_000;
+/** Confirmations per run, about 10 minutes of pauses: the job has 45 minutes. A change past the cap waits for the next run. */
+const MAX_CONFIRMATIONS = 30;
 
 const only = process.argv.find((arg) => arg.startsWith('--provider='))?.slice('--provider='.length);
 const dryRun = process.argv.includes('--no-save');
@@ -29,7 +35,9 @@ if (pages.length === 0) {
   process.exit(1);
 }
 
+const extract = createFactExtractor(buildVocabulary(dataset));
 let snapshots = loadSnapshots(root);
+const budget = { remaining: MAX_CONFIRMATIONS };
 const findings: Finding[] = [];
 
 for (const [index, page] of pages.entries()) {
@@ -38,8 +46,15 @@ for (const [index, page] of pages.entries()) {
   console.error(`[${index + 1}/${pages.length}] ${page.url}`);
 
   const previous = snapshots[page.url];
-  const reading = await readPage(page.url);
-  const finding = compareReading(page, reading, previous, loadCachedText(root, page.url, previous?.hash));
+  const finding = await inspectPage({
+    page,
+    previous,
+    extract,
+    today,
+    budget,
+    read: readPage,
+    pause: () => new Promise((resolve) => setTimeout(resolve, CONFIRM_PAUSE_MS)),
+  });
 
   findings.push(finding);
 

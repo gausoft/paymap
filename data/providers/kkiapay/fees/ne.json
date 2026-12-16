@@ -1,0 +1,152 @@
+[
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": {"en": "TPE", "fr": "TPE"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 4 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 1.8,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": {"en": "TPE", "fr": "TPE"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 4 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 2.3,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": {"en": "TPE", "fr": "TPE"},
+    "restricted_to": "in_person",
+    "note": {
+      "en": "Plan with a monthly subscription of 4,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 4 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.9,
+    "vat_included": false,
+    "payer": "merchant",
+    "plan": {"en": "Appli mobile", "fr": "Appli mobile"},
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Plan with a monthly subscription of 1,000 FCFA a month.",
+      "fr": "Formule avec un abonnement de 1 000 FCFA par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 2.1,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": {"en": "Appli mobile", "fr": "Appli mobile"},
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Plan with a monthly subscription of 1,000 FCFA a month.",
+      "fr": "Formule avec un abonnement de 1 000 FCFA par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": {"en": "Appli mobile", "fr": "Appli mobile"},
+    "restricted_to": "merchant_app",
+    "note": {
+      "en": "Plan with a monthly subscription of 1,000 FCFA a month.",
+      "fr": "Formule avec un abonnement de 1 000 FCFA par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.9,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": {"en": "Integration", "fr": "Intégration"},
+    "note": {
+      "en": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 9 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "regional",
+    "percent": 2.1,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": {"en": "Integration", "fr": "Intégration"},
+    "note": {
+      "en": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 9 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "card"},
+    "direction": "collection",
+    "card_origin": "international",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "customer",
+    "plan": {"en": "Integration", "fr": "Intégration"},
+    "note": {
+      "en": "Plan with a monthly subscription of 9,900 FCFA excl. VAT a month.",
+      "fr": "Formule avec un abonnement de 9 900 FCFA HT par mois."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.9,
+    "payer": "customer",
+    "note": {
+      "en": "Default payer per the docs fee page; the merchant can ask to bear the fees.",
+      "fr": "Payeur par défaut selon la page des frais de la documentation ; le marchand peut demander à prendre les frais à sa charge."
+    },
+    "source": "docs-fees"
+  }
+]

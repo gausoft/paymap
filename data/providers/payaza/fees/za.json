@@ -1,0 +1,18 @@
+[
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {"en": "Listed as 'EFT'.", "fr": "Listé comme « EFT »."},
+    "source": "site-pricing"
+  },
+  {
+    "country": "ZA",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "fixed": {"amount": 15, "currency": "ZAR"},
+    "note": {"en": "Listed as 'EFT'.", "fr": "Listé comme « EFT »."},
+    "source": "site-pricing"
+  }
+]

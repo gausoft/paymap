@@ -1,4 +1,6 @@
 import type { Locale } from '../i18n/locales';
+import type { Question } from './country-questions-types';
+import { DATA_LICENCE_URL, OPEN_DATA_CSV_PATH, OPEN_DATA_JSON_PATH } from './open-data';
 import type { ListEntry, ProviderEntity, StructuredData, TermEntry, TrailStep } from './structured-data-types';
 
 /** Name the site is known by in search results. */
@@ -32,6 +34,29 @@ export function organizationData(): StructuredData {
   return { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL, logo: LOGO_URL };
 }
 
+/** The open data behind the list, with its licence and downloads, for dataset search engines. */
+export function datasetData(locale: Locale, url: string, name: string, description: string): StructuredData {
+  const download = (format: string, path: string): StructuredData => ({
+    '@context': 'https://schema.org',
+    '@type': 'DataDownload',
+    encodingFormat: format,
+    contentUrl: `${SITE_URL}${path}`,
+  });
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name,
+    description,
+    url,
+    inLanguage: locale,
+    license: DATA_LICENCE_URL,
+    isAccessibleForFree: true,
+    creator: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL },
+    distribution: [download('application/json', OPEN_DATA_JSON_PATH), download('text/csv', OPEN_DATA_CSV_PATH)],
+  };
+}
+
 /** The provider a sheet is about, described from the facts of its record. */
 export function providerData(provider: ProviderEntity, sheetUrl: string): StructuredData {
   return {
@@ -51,6 +76,15 @@ export function breadcrumbData(steps: readonly TrailStep[]): StructuredData {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: steps.map((step, index) => ({ '@type': 'ListItem', position: index + 1, name: step.name, item: step.url })),
+  };
+}
+
+/** Questions a page answers on screen, in the same words. */
+export function faqData(questions: readonly Question[]): StructuredData {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: questions.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })),
   };
 }
 

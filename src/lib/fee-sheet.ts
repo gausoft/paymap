@@ -2,6 +2,8 @@ import type { ProviderStrings } from '../i18n/provider-types';
 import { dataText } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { FEE_DIRECTIONS } from '../schema/constants';
+import { sayNotesOnce } from './fee-notes';
+import { uniformFees } from './fee-uniform';
 import { methodKey } from './offer-match';
 import { bandText, limitText, rateText } from './site-format';
 import type { FeeBlock, FeeChip, FeeCountry, FeePriceLine, FeeSection } from './fee-sheet-types';
@@ -44,15 +46,19 @@ interface Entry {
   rate: string;
   limits: string;
   sentences: string[];
+  /** The sheet's own note of the fee, the last of `sentences`, or empty. */
+  remark: string;
   cost: Cost;
   tiered: boolean;
+  /** The rate carries a band, a floor, a cap, "from", "about" or a restriction. */
+  precise: boolean;
 }
 
 const NOTHING: Lift = { payer: undefined, vat: undefined, note: undefined };
 
 /**
  * Fees by direction in the schema order, one card per country in coverage order. In a card,
- * the methods at the same rate share one line, conditions are written under it, and each plan
+ * each method has its own line, the lines of a same rate stay joined, and each plan
  * forms its own block. Whatever a direction or a country shares is said once, above.
  */
 export function feeSections(provider: Provider, lookups: Lookups, strings: ProviderStrings): FeeSection[] {
@@ -73,7 +79,9 @@ export function feeSections(provider: Provider, lookups: Lookups, strings: Provi
     const shared = sentences([plan === null ? undefined : strings.fees.plan(dataText(strings.locale, plan)), ...liftTexts(lift, context)]);
     const cards = countryOrder(fees, provider).map((country) => countryCard(country, fees, { lift, single: plan !== null }, context));
 
-    sections.push({ direction, shared, cards });
+    const uniform = uniformFees(fees, provider, cards.map((card) => card.country), strings);
+
+    sections.push(sayNotesOnce({ direction, shared, groups: [], uniform, cards }));
   }
 
   return sections;
@@ -151,7 +159,9 @@ function countryCard(country: string, all: Fee[], section: { lift: Lift; single:
 
   const unpublished = apart === undefined ? '' : sentences([dataText(context.strings.locale, apart)]);
 
-  return { country, unpublished, common: sentences(liftTexts(own, context)), blocks };
+  const remark = own.note === undefined ? {} : { commonRemark: dataText(context.strings.locale, own.note), commonRest: sentences(liftTexts({ ...own, note: undefined }, context)) };
+
+  return { country, unpublished, common: sentences(liftTexts(own, context)), ...remark, blocks };
 }
 
 /** A plan of several fees says once, under its name, what they all share and the card does not say yet. */
@@ -187,7 +197,7 @@ function entry(fee: Fee, said: Lift, context: SheetContext): Entry {
 
   const origin = plain ? undefined : fee.card_origin;
 
-  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, cost: cost(fee), tiered: fee.band !== undefined };
+  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, remark: left.note === undefined ? '' : dataText(strings.locale, left.note), cost: cost(fee), tiered: fee.band !== undefined, precise: [fee.band, fee.cap, fee.minimum, fee.restricted_to, fee.approximate, fee.starting_rate].some((value) => value !== undefined) };
 }
 
 /** A fee shown as free (no amount, or zero) ranks first, as `rateText` says it. */
@@ -235,7 +245,7 @@ function originText(origin: Origin, context: SheetContext): string {
 }
 
 /**
- * The fees at the same rate, conditions and origin share one line, cheapest line first, ties in
+ * The fees at the same rate, conditions and origin form one group, cheapest first, ties in
  * data order. A tiered schedule keeps its band order. A branded card says where it comes from,
  * unless a card of the same line already does.
  */
@@ -245,14 +255,35 @@ function priceLines(entries: Entry[], context: SheetContext): FeePriceLine[] {
   const told = (item: Entry): Origin | null => originTold(item, entries, context);
   const keys = distinct(ordered.map((item) => JSON.stringify([item.key, told(item)])));
 
-  return keys.map((key) => {
+  return keys.flatMap((key) => {
     const group = entries.filter((item) => JSON.stringify([item.key, told(item)]) === key);
     const first = group[0] as Entry;
     const chips = distinctBy(group.flatMap((item) => (item.chip === null ? [] : [item.chip])), chipKey);
     const origin = told(first);
 
-    return { chips, rate: first.rate, limits: first.limits, note: sentences([origin === null ? undefined : originText(origin, context), ...first.sentences]) };
+    const originSentence = origin === null ? '' : sentences([originText(origin, context)]);
+
+    const rest = sentences([originSentence, ...first.sentences.slice(0, first.remark === '' ? undefined : -1)]);
+    const remark = first.remark === '' ? {} : { remark: first.remark, rest };
+
+    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false, ...remark, ...(group.some((item) => item.precise) ? { precise: true as const } : {}) }, originSentence);
   });
+}
+
+/**
+ * Each method keeps its own line, even at a shared rate. The lines of a group stay joined: each
+ * says its origin, and the rest the group states is written once, under the last.
+ */
+function perMethod(line: FeePriceLine, originSentence: string): FeePriceLine[] {
+  if (line.chips.length < 2) {
+    return [line];
+  }
+
+  const last = line.chips.length - 1;
+
+  const { remark: _remark, rest: _rest, ...bare } = line;
+
+  return line.chips.map((chip, index) => ({ ...(index === last ? line : bare), chips: [chip], note: index === last ? line.note : originSentence, joined: index !== last }));
 }
 
 /**

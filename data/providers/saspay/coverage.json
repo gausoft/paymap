@@ -1,0 +1,597 @@
+[
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks and payouts listed in the pricing table of the merchant dashboard.",
+      "fr": "Réseaux et reversements listés dans la grille tarifaire du tableau de bord marchand."
+    },
+    "source": "dashboard"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "wizall-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mobi-cash"}
+    ],
+    "currencies": ["XOF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "at-money"},
+      {"kind": "mobile_money", "brand": "telecel-cash"}
+    ],
+    "currencies": ["GHS"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["KES"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["NGN"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "halopesa"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["TZS"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["CDF"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "e-mola"}
+    ],
+    "currencies": ["MZN"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "tnm-mpamba"}
+    ],
+    "currencies": ["MWK"],
+    "source": "docs-networks"
+  },
+  {
+    "country": "MW",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["LSL"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "LS",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["SLE"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "SL",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "telebirr"}
+    ],
+    "currencies": ["ETB"],
+    "note": {
+      "en": "Listed on the home page, not in the network catalogue of the docs. Currency from the public country catalogue of the API.",
+      "fr": "Affiché sur la page d’accueil, absent du catalogue des réseaux de la documentation. Devise tirée du catalogue public des pays de l’API."
+    },
+    "source": "home"
+  },
+  {
+    "country": "ET",
+    "collection": true,
+    "methods": [
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["USD"],
+    "note": {
+      "en": "Cards: Visa and Mastercard, charged in US dollars only (API docs).",
+      "fr": "Cartes Visa et Mastercard, débitées en dollars uniquement (documentation de l’API)."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
+    "source": "docs-networks"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "Listed in the network catalogue of the docs, not on the home page.",
+      "fr": "Présent dans le catalogue des réseaux de la documentation, absent de la page d’accueil."
+    },
+    "source": "docs-networks"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1,
+    "starting_rate": true,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "Tiered by amount: a fixed part plus 1%: 0 UGX + 1% below 500 UGX; 300 UGX + 1% below 60,000 UGX; 600 UGX + 1% below 500,000 UGX; 1,000 UGX + 1% below 1,000,000 UGX; 1,200 UGX + 1% above 1,000,000 UGX.",
+      "fr": "Barème par tranche de montant : une part fixe plus 1 % : 0 UGX + 1 % sous 500 UGX ; 300 UGX + 1 % sous 60,000 UGX ; 600 UGX + 1 % sous 500,000 UGX ; 1,000 UGX + 1 % sous 1,000,000 UGX ; 1,200 UGX + 1 % au-dessus de 1,000,000 UGX."
+    }
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "The operator's fee at cost plus 1% charged by PawaPay, excluding taxes. The merchant pays.",
+      "fr": "Les frais de l’opérateur au prix coûtant plus 1 % prélevé par PawaPay, hors taxes. Le marchand paie."
+    }
+  },
+  {
+    "country": "UG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1,
+    "starting_rate": true,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "note": {
+      "en": "Tiered by amount: a fixed part plus 1%: 0 UGX + 1% below 499 UGX; 300 UGX + 1% below 60,000 UGX; 600 UGX + 1% below 500,000 UGX; 1,000 UGX + 1% above 500,001 UGX.",
+      "fr": "Barème par tranche de montant : une part fixe plus 1 % : 0 UGX + 1 % sous 499 UGX ; 300 UGX + 1 % sous 60,000 UGX ; 600 UGX + 1 % sous 500,000 UGX ; 1,000 UGX + 1 % au-dessus de 500,001 UGX."
+    }
+  }
+]
