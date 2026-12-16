@@ -43,10 +43,10 @@ const prompts = t.suggestions.map((suggestion) => ({
         <h2 class="serif">{t.hero.lead} <em>{t.hero.accent}</em></h2>
         <p>{t.launcher.sourced}</p>
       </div>
+      <nav class="as-recent" data-recent aria-label={t.history.label} hidden></nav>
       <div class="asp-prompts">
         {prompts.map(({ text, icons }) => <button class="asp-prompt" type="button" data-suggest={text}><span class="as-ico" set:html={icons} />{text}<span class="asp-go" set:html={arrow} /></button>)}
       </div>
-      <nav class="as-recent" data-recent aria-label={t.history.label} hidden></nav>
     </div>
     <div class="asp-foot">
       <form class="compose asp-compose" data-compose>

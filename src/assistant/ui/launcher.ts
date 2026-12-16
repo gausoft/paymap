@@ -1,6 +1,7 @@
 import { need } from '../../contribute/dom';
 import { browserStorage } from './browser-storage';
-import { panelWasOpen, rememberPanel } from './resume';
+import { ConversationStore } from './conversation-store';
+import { panelWasOpen, rememberPanel, resumableId } from './resume';
 import { detectVisitorCountry } from './visitor-country';
 
 /** Remembers that the invitation was shown and closed, so a visitor is invited once. */
@@ -21,7 +22,8 @@ export class AssistantLauncher {
   constructor(private readonly root: HTMLElement) {
     const invite = need(root, '[data-invite]');
 
-    invite.hidden = browserStorage()?.getItem(INVITED_KEY) !== null;
+    const waiting = this.label();
+    invite.hidden = waiting || browserStorage()?.getItem(INVITED_KEY) !== null;
     root.addEventListener('click', (event) => this.onClick(event));
     // On the document: a click on a bare part of the panel leaves the focus on the page.
     document.addEventListener('keydown', (event) => {
@@ -29,6 +31,16 @@ export class AssistantLauncher {
     });
     // Not as a sheet: it would cover the page the visitor just went to.
     if (panelWasOpen() && !matchMedia(SHEET).matches) this.restore();
+  }
+
+  /** The button offers to resume when a conversation is waiting; says whether one is. */
+  private label(): boolean {
+    const waiting = resumableId(new ConversationStore(browserStorage()).all(), Date.now()) !== null;
+
+    for (const element of this.root.querySelectorAll<HTMLElement>('[data-label-new]')) element.hidden = waiting;
+    for (const element of this.root.querySelectorAll<HTMLElement>('[data-label-resume]')) element.hidden = !waiting;
+
+    return waiting;
   }
 
   private onClick(event: MouseEvent): void {
@@ -59,6 +71,7 @@ export class AssistantLauncher {
     if (need(this.root, '[data-panel]').hidden) return;
 
     this.toggle(false);
+    this.label();
     need<HTMLButtonElement>(this.root, '.asl-launch').focus();
   }
 

@@ -2,9 +2,6 @@ import type { AssistantStrings } from '../../i18n/assistant-types';
 import { escapeHtml } from './format';
 import type { Conversation } from './history-types';
 
-/** Conversations offered on the home screen, to pick one up again. */
-const RECENT_ON_HOME = 3;
-
 const CROSS = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7"/></svg>';
 
 const ARROW = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
@@ -25,13 +22,18 @@ export function historyHtml(t: AssistantStrings, conversations: readonly Convers
     .join('');
 }
 
-/** A few recent conversations under the home input, so a returning visitor finds them. */
-export function recentHtml(t: AssistantStrings, conversations: readonly Conversation[]): string {
-  const links = conversations
-    .slice(0, RECENT_ON_HOME)
-    .map((conversation) => `<button class="as-link as-resume" type="button" data-conversation="${escapeHtml(conversation.id)}"><span>${escapeHtml(conversation.title)}</span>${ARROW}</button>`);
+/** The last conversation as a card on the home screen; the older ones stay in the history. */
+export function recentHtml(t: AssistantStrings, conversations: readonly Conversation[], now: number = Date.now()): string {
+  const [last] = conversations;
+  if (last === undefined) return '';
 
-  return links.length === 0 ? '' : `<span class="lab">${escapeHtml(t.history.resume)}</span>${links.join('')}`;
+  const when = t.history.ago(Math.max(0, Math.floor((now - last.updated) / 60_000)));
+
+  return (
+    `<button class="as-card" type="button" data-conversation="${escapeHtml(last.id)}">` +
+    `<span class="as-card-text"><span class="as-card-meta">${escapeHtml(t.history.last)} · ${escapeHtml(when)}</span><b>${escapeHtml(last.title)}</b></span>` +
+    `<span class="as-card-go">${escapeHtml(t.history.resume)}</span></button>`
+  );
 }
 
 /** 0 for today, 1 for yesterday, 2 for anything older, by calendar day. */

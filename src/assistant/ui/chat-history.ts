@@ -19,7 +19,9 @@ export class ChatHistory {
 
   /** Adds a step to the open conversation, starting one titled `title` when none is open. */
   record(turn: Turn, title: string): void {
-    const base = this.current ?? { id: newId(), title, updated: 0, turns: [] };
+    // Read again before adding: another tab may have gone on with the same conversation.
+    const kept = this.current === null ? undefined : this.store.get(this.current.id);
+    const base = kept ?? this.current ?? { id: newId(), title, updated: 0, turns: [] };
 
     this.current = { ...base, updated: turn.at, turns: [...base.turns, turn] };
     this.store.save(this.current);

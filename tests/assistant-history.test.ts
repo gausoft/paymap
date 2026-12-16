@@ -131,7 +131,7 @@ describe('the list of conversations', () => {
   it('offers three conversations at most on the home screen, and nothing when there is none', () => {
     const many = ['a', 'b', 'c', 'd'].map((id, i) => conversation(id, i));
 
-    expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(3);
+    expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(1);
     expect(recentHtml(t, [])).toBe('');
   });
 });
