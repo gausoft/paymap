@@ -1,5 +1,8 @@
 import type { Conversation } from './history-types';
 
+/** Fired on the chat each time a step of a conversation is kept. */
+export const RECORDED_EVENT = 'paymap:conversation-recorded';
+
 const CURRENT_KEY = 'paymap.assistant.current';
 
 const OPEN_KEY = 'paymap.assistant.panel-open';

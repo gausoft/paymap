@@ -1,7 +1,7 @@
 import { need } from '../../contribute/dom';
 import { browserStorage } from './browser-storage';
 import { ConversationStore } from './conversation-store';
-import { panelWasOpen, rememberPanel, resumableId } from './resume';
+import { RECORDED_EVENT, panelWasOpen, rememberPanel, resumableId } from './resume';
 import { detectVisitorCountry } from './visitor-country';
 
 /** Remembers that the invitation was shown and closed, so a visitor is invited once. */
@@ -25,6 +25,7 @@ export class AssistantLauncher {
     const waiting = this.label();
     invite.hidden = waiting || browserStorage()?.getItem(INVITED_KEY) !== null;
     root.addEventListener('click', (event) => this.onClick(event));
+    root.addEventListener(RECORDED_EVENT, () => this.label());
     // On the document: a click on a bare part of the panel leaves the focus on the page.
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') this.close();

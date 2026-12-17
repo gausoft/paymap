@@ -1,8 +1,10 @@
+// @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest';
 
 import { decodeConversations } from '../src/assistant/ui/conversation-decode';
 import { ConversationStore } from '../src/assistant/ui/conversation-store';
 import type { Conversation, KeyValueStorage } from '../src/assistant/ui/history-types';
+import { ChatHistory } from '../src/assistant/ui/chat-history';
 import { dayGroup, historyHtml, listHtml, recentHtml } from '../src/assistant/ui/render-history';
 import { assistantStrings } from '../src/i18n/assistant';
 
@@ -150,5 +152,25 @@ describe('the list of conversations', () => {
 
     expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(1);
     expect(recentHtml(t, [])).toBe('');
+  });
+});
+
+describe('the same conversation open in two tabs', () => {
+  it('leaves each tab with what it chose', () => {
+    const store = new ConversationStore(new MemoryStorage());
+    store.save(conversation('a', 1));
+    const [one, two] = [new ChatHistory(document.createElement('div'), t, store), new ChatHistory(document.createElement('div'), t, store)];
+    one.select('a');
+    two.select('a');
+
+    two.record({ kind: 'choice', question: 'country', values: ['SN'], at: 2 }, 'x');
+    one.record({ kind: 'choice', question: 'country', values: ['CI'], at: 3 }, 'x');
+
+    const [mine, theirs] = store.all();
+    expect(mine?.id).not.toBe('a');
+    expect(mine?.turns.at(-1)).toMatchObject({ values: ['CI'] });
+    expect(mine?.turns).toHaveLength(4);
+    expect(theirs?.id).toBe('a');
+    expect(theirs?.turns.at(-1)).toMatchObject({ values: ['SN'] });
   });
 });
