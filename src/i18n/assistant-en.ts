@@ -17,6 +17,7 @@ export const assistantEn: AssistantStrings = {
   browse: { label: 'Or browse', providers: 'All services', countries: 'By country' },
   disclaimer: 'Answers drawn only from Paymap’s verified sheets, with the source of every figure. Paymap compares, it does not choose for you.',
   launcher: {
+    resume: 'Resume chat',
     name: 'Paymap',
     open: 'A question?',
     beta: 'BETA',
@@ -42,10 +43,20 @@ export const assistantEn: AssistantStrings = {
   verifiedOn: (date) => `Sheets verified up to ${date}`,
   today: 'Today',
   history: {
+    back: 'Back',
+    others: (count) => (count === 1 ? '1 more conversation' : `${count} more conversations`),
+    last: 'Your conversation',
+    ago: (minutes) => {
+      const format = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+      if (minutes < 1) return 'just now';
+      if (minutes < 60) return format.format(-minutes, 'minute');
+
+      return minutes < 1440 ? format.format(-Math.floor(minutes / 60), 'hour') : format.format(-Math.floor(minutes / 1440), 'day');
+    },
     label: 'Your conversations',
     yesterday: 'Yesterday',
     earlier: 'Earlier',
-    resume: 'Pick up',
+    resume: 'Resume',
     show: 'Conversations',
     remove: (title) => `Delete “${title}”`,
   },

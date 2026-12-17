@@ -1,9 +1,11 @@
+// @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest';
 
 import { decodeConversations } from '../src/assistant/ui/conversation-decode';
 import { ConversationStore } from '../src/assistant/ui/conversation-store';
 import type { Conversation, KeyValueStorage } from '../src/assistant/ui/history-types';
-import { dayGroup, historyHtml, recentHtml } from '../src/assistant/ui/render-history';
+import { ChatHistory } from '../src/assistant/ui/chat-history';
+import { dayGroup, historyHtml, listHtml, recentHtml } from '../src/assistant/ui/render-history';
 import { assistantStrings } from '../src/i18n/assistant';
 
 class MemoryStorage implements KeyValueStorage {
@@ -128,10 +130,47 @@ describe('the list of conversations', () => {
     expect(html).not.toContain('<b>x');
   });
 
-  it('offers three conversations at most on the home screen, and nothing when there is none', () => {
+  it('offers the other conversations only when there are some', () => {
     const many = ['a', 'b', 'c', 'd'].map((id, i) => conversation(id, i));
 
-    expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(3);
+    expect(recentHtml(t, many)).toContain('3 autres discussions');
+    expect(recentHtml(t, many.slice(0, 2))).toContain('1 autre discussion');
+    expect(recentHtml(t, many.slice(0, 1))).not.toContain('data-action="others"');
+  });
+
+  it('lists every conversation with a way back', () => {
+    const html = listHtml(t, [conversation('a', 0), conversation('b', 0, '<b>x</b>')], 3 * 3_600_000);
+
+    expect(html.match(/data-conversation=/gu)).toHaveLength(2);
+    expect(html).toContain('il y a 3 heures');
+    expect(html).toContain('data-action="others-back"');
+    expect(html).not.toContain('<b>x</b>');
+  });
+
+  it('shows one conversation on the home screen, and nothing when there is none', () => {
+    const many = ['a', 'b', 'c', 'd'].map((id, i) => conversation(id, i));
+
+    expect(recentHtml(t, many).match(/data-conversation=/gu)).toHaveLength(1);
     expect(recentHtml(t, [])).toBe('');
+  });
+});
+
+describe('the same conversation open in two tabs', () => {
+  it('leaves each tab with what it chose', () => {
+    const store = new ConversationStore(new MemoryStorage());
+    store.save(conversation('a', 1));
+    const [one, two] = [new ChatHistory(document.createElement('div'), t, store), new ChatHistory(document.createElement('div'), t, store)];
+    one.select('a');
+    two.select('a');
+
+    two.record({ kind: 'choice', question: 'country', values: ['SN'], at: 2 }, 'x');
+    one.record({ kind: 'choice', question: 'country', values: ['CI'], at: 3 }, 'x');
+
+    const [mine, theirs] = store.all();
+    expect(mine?.id).not.toBe('a');
+    expect(mine?.turns.at(-1)).toMatchObject({ values: ['CI'] });
+    expect(mine?.turns).toHaveLength(4);
+    expect(theirs?.id).toBe('a');
+    expect(theirs?.turns.at(-1)).toMatchObject({ values: ['SN'] });
   });
 });

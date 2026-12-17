@@ -1,5 +1,8 @@
 import type { Conversation } from './history-types';
 
+/** Fired on the chat each time a step of a conversation is kept. */
+export const RECORDED_EVENT = 'paymap:conversation-recorded';
+
 const CURRENT_KEY = 'paymap.assistant.current';
 
 const OPEN_KEY = 'paymap.assistant.panel-open';
@@ -7,14 +10,14 @@ const OPEN_KEY = 'paymap.assistant.panel-open';
 /** A conversation left longer than this is not reopened by itself: it waits in the history. */
 const RESUMED_FOR_MS = 24 * 60 * 60_000;
 
-/** Remembers which conversation this tab is in, or with `null` that it is in none. Per tab: two tabs never write to the same one by themselves. */
+/** Remembers which conversation the visitor is in, or with `null` that they are in none. */
 export function rememberConversation(id: string | null): void {
-  write(() => (id === null ? sessionStorage.removeItem(CURRENT_KEY) : sessionStorage.setItem(CURRENT_KEY, id)));
+  write(() => (id === null ? localStorage.removeItem(CURRENT_KEY) : localStorage.setItem(CURRENT_KEY, id)));
 }
 
-/** The conversation to reopen after a reload, when it is recent enough. */
+/** The conversation to reopen after a reload or a later visit, when it is recent enough. */
 export function resumableId(all: readonly Conversation[], now: number): string | null {
-  const id = read(() => sessionStorage.getItem(CURRENT_KEY));
+  const id = read(() => localStorage.getItem(CURRENT_KEY));
   const found = all.find((conversation) => conversation.id === id);
 
   return found !== undefined && now - found.updated < RESUMED_FOR_MS ? found.id : null;

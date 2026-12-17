@@ -17,6 +17,7 @@ export const assistantFr: AssistantStrings = {
   browse: { label: 'Ou parcourir', providers: 'Tous les services', countries: 'Par pays' },
   disclaimer: 'Réponses tirées uniquement des fiches vérifiées de Paymap, avec la source de chaque chiffre. Paymap compare, il ne choisit pas à votre place.',
   launcher: {
+    resume: 'Reprendre la discussion',
     name: 'Paymap',
     open: 'Une question\u00a0?',
     beta: 'BÊTA',
@@ -42,6 +43,16 @@ export const assistantFr: AssistantStrings = {
   verifiedOn: (date) => `Fiches vérifiées au ${date}`,
   today: 'Aujourd’hui',
   history: {
+    back: 'Retour',
+    others: (count) => (count === 1 ? '1 autre discussion' : `${count} autres discussions`),
+    last: 'Votre discussion',
+    ago: (minutes) => {
+      const format = new Intl.RelativeTimeFormat('fr-FR', { numeric: 'auto' });
+      if (minutes < 1) return 'à l’instant';
+      if (minutes < 60) return format.format(-minutes, 'minute');
+
+      return minutes < 1440 ? format.format(-Math.floor(minutes / 60), 'hour') : format.format(-Math.floor(minutes / 1440), 'day');
+    },
     label: 'Vos discussions',
     yesterday: 'Hier',
     earlier: 'Plus ancien',

@@ -78,6 +78,7 @@ export class AssistantChat {
       open: (id) => this.run(() => this.replay(id)),
       forget: (id) => this.history.remove(id) && this.reset(),
       toggleHistory: () => this.history.show(!this.history.shown()),
+      listOthers: (open) => this.history.browseOthers(open),
     });
     const left = this.history.resumable();
     if (left !== null) this.run(() => this.replay(left).then(() => this.screen.releaseFocus()));

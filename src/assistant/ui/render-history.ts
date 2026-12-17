@@ -2,12 +2,11 @@ import type { AssistantStrings } from '../../i18n/assistant-types';
 import { escapeHtml } from './format';
 import type { Conversation } from './history-types';
 
-/** Conversations offered on the home screen, to pick one up again. */
-const RECENT_ON_HOME = 3;
-
 const CROSS = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7"/></svg>';
 
-const ARROW = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10M10 5l4 4-4 4"/></svg>';
+const FORWARD = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9h13M11 4.5 15.5 9 11 13.5"/></svg>';
+
+const BACK = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 9h-13M7 4.5 2.5 9 7 13.5"/></svg>';
 
 /** The side list: conversations under Today, Yesterday and Earlier, the open one marked. */
 export function historyHtml(t: AssistantStrings, conversations: readonly Conversation[], current: string | null, now: Date): string {
@@ -25,13 +24,39 @@ export function historyHtml(t: AssistantStrings, conversations: readonly Convers
     .join('');
 }
 
-/** A few recent conversations under the home input, so a returning visitor finds them. */
-export function recentHtml(t: AssistantStrings, conversations: readonly Conversation[]): string {
-  const links = conversations
-    .slice(0, RECENT_ON_HOME)
-    .map((conversation) => `<button class="as-link as-resume" type="button" data-conversation="${escapeHtml(conversation.id)}"><span>${escapeHtml(conversation.title)}</span>${ARROW}</button>`);
+/** The last conversation as a card on the home screen, with a way to the others when there are some. */
+export function recentHtml(t: AssistantStrings, conversations: readonly Conversation[], now: number = Date.now()): string {
+  const [last] = conversations;
+  if (last === undefined) return '';
 
-  return links.length === 0 ? '' : `<span class="lab">${escapeHtml(t.history.resume)}</span>${links.join('')}`;
+  const when = ago(t, last, now);
+  const others = conversations.length - 1;
+  const more = others === 0 ? '' : `<button class="as-more" type="button" data-action="others">${escapeHtml(t.history.others(others))}${FORWARD}</button>`;
+
+  return (
+    more +
+    `<button class="as-card" type="button" data-conversation="${escapeHtml(last.id)}">` +
+    `<span class="as-card-text"><span class="as-card-meta">${escapeHtml(t.history.last)} · ${escapeHtml(when)}</span><b>${escapeHtml(last.title)}</b></span>` +
+    `<span class="as-card-go">${escapeHtml(t.history.resume)}</span></button>`
+  );
+}
+
+/** Every conversation, one row each, shown in place of the suggestions. */
+export function listHtml(t: AssistantStrings, conversations: readonly Conversation[], now: number = Date.now()): string {
+  const rows = conversations.map(
+    (conversation) =>
+      `<button class="as-line" type="button" data-conversation="${escapeHtml(conversation.id)}">` +
+      `<span class="as-line-text"><b>${escapeHtml(conversation.title)}</b><span>${escapeHtml(ago(t, conversation, now))}</span></span>${FORWARD}</button>`,
+  );
+
+  return (
+    `<div class="as-list-head"><button class="as-back" type="button" data-action="others-back" aria-label="${escapeHtml(t.history.back)}">${BACK}</button>` +
+    `<b>${escapeHtml(t.history.label)}</b></div>${rows.join('')}`
+  );
+}
+
+function ago(t: AssistantStrings, conversation: Conversation, now: number): string {
+  return t.history.ago(Math.max(0, Math.floor((now - conversation.updated) / 60_000)));
 }
 
 /** 0 for today, 1 for yesterday, 2 for anything older, by calendar day. */

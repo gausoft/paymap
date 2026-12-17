@@ -32,6 +32,7 @@ export interface AssistantStrings {
   readonly disclaimer: string;
   /** The floating button, its invitation and the panel it opens. */
   readonly launcher: {
+    readonly resume: string;
     readonly name: string;
     readonly open: string;
     readonly beta: string;
@@ -59,6 +60,11 @@ export interface AssistantStrings {
   readonly today: string;
   /** The conversations kept in the visitor's browser. */
   readonly history: {
+    readonly back: string;
+    readonly others: (count: number) => string;
+    readonly last: string;
+    /** How long ago, from a number of minutes: "12 minutes ago". */
+    readonly ago: (minutes: number) => string;
     readonly label: string;
     readonly yesterday: string;
     readonly earlier: string;

@@ -26,7 +26,7 @@ const arrow = '<svg width="14" height="14" viewBox="0 0 18 18" fill="none" strok
     <button class="asl-invite-x" type="button" data-dismiss aria-label={t.dismiss} set:html={cross(11)} />
   </div>
   <button class="asl-launch" type="button" data-launch aria-expanded="false" aria-controls="assistant-panel">
-    <span class="asl-mk" aria-hidden="true"><i></i></span>{t.open}<span class="asl-beta">{t.beta}</span>
+    <span class="asl-mk" aria-hidden="true"><i></i></span><span data-label-new>{t.open}</span><span data-label-resume hidden>{t.resume}</span><span class="asl-beta" data-label-new>{t.beta}</span>
   </button>
   <div class="asl-scrim" data-close hidden></div>
   <section class="asl-panel" id="assistant-panel" role="dialog" aria-label={t.name} tabindex="-1" data-panel hidden>

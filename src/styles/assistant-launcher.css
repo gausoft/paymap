@@ -75,3 +75,4 @@ html:has(#mobile-menu-panel:not([hidden])) .asl{display:none}
   .asl .asp-intro h2{font-size:24px}
   .asl .asp-foot{padding:10px 12px 16px}
 }
+.asl .asl-launch [hidden]{display:none}

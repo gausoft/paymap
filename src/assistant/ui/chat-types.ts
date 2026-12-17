@@ -51,4 +51,5 @@ export interface ChatActions {
   open(id: string): void;
   forget(id: string): void;
   toggleHistory(): void;
+  listOthers(open: boolean): void;
 }

@@ -1,8 +1,8 @@
 import type { AssistantStrings } from '../../i18n/assistant-types';
 import type { ConversationStore } from './conversation-store';
 import type { Conversation, Turn } from './history-types';
-import { historyHtml, recentHtml } from './render-history';
-import { rememberConversation, resumableId } from './resume';
+import { historyHtml, listHtml, recentHtml } from './render-history';
+import { RECORDED_EVENT, rememberConversation, resumableId } from './resume';
 
 /**
  * The conversations of one page: the one open, the side list, the few offered on the home screen,
@@ -19,12 +19,23 @@ export class ChatHistory {
 
   /** Adds a step to the open conversation, starting one titled `title` when none is open. */
   record(turn: Turn, title: string): void {
-    const base = this.current ?? { id: newId(), title, updated: 0, turns: [] };
+    const base = this.ownConversation(title);
 
     this.current = { ...base, updated: turn.at, turns: [...base.turns, turn] };
     this.store.save(this.current);
     rememberConversation(this.current.id);
     this.render();
+    this.root.dispatchEvent(new CustomEvent(RECORDED_EVENT, { bubbles: true }));
+  }
+
+  /** The conversation to add to. One that another tab has taken elsewhere is left to it, and this tab goes on in a copy. */
+  private ownConversation(title: string): Conversation {
+    if (this.current === null) return { id: newId(), title, updated: 0, turns: [] };
+
+    const kept = this.store.get(this.current.id);
+    const diverged = kept !== undefined && JSON.stringify(kept.turns) !== JSON.stringify(this.current.turns);
+
+    return diverged ? { ...this.current, id: newId() } : this.current;
   }
 
   /** The conversation the visitor left a moment ago, if any. */
@@ -74,11 +85,30 @@ export class ChatHistory {
     const list = this.root.querySelector<HTMLElement>('[data-history]');
     const recent = this.root.querySelector<HTMLElement>('[data-recent]');
 
+    const others = this.root.querySelector<HTMLElement>('[data-others]');
+
+    this.listOthers(false);
+    if (others !== null) others.innerHTML = listHtml(this.t, all);
     if (list !== null) list.innerHTML = historyHtml(this.t, all, this.current?.id ?? null, new Date());
     if (recent !== null) {
       recent.innerHTML = recentHtml(this.t, all);
       recent.hidden = all.length === 0;
     }
+  }
+
+  /** On the home screen, the list of conversations takes the place of the suggestions. */
+  listOthers(open: boolean): void {
+    const list = this.root.querySelector<HTMLElement>('[data-others]');
+    if (list === null) return;
+
+    list.hidden = !open;
+    this.root.querySelector('[data-home]')?.classList.toggle('as-listing', open);
+  }
+
+  /** Opens or leaves that list on the visitor's request, and takes the focus along. */
+  browseOthers(open: boolean): void {
+    this.listOthers(open);
+    this.root.querySelector<HTMLElement>(open ? '[data-action="others-back"]' : '[data-action="others"]')?.focus({ preventScroll: true });
   }
 
   /** On phones, the list opens over the conversation and closes once one is picked. */

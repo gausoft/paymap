@@ -343,3 +343,26 @@
 .as .opt.going::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#0E6B66;transform-origin:left;animation:opt-going 1s linear forwards;pointer-events:none}
 @keyframes opt-going{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.as .opt.going::after{animation:none}}
+/* The conversation left, offered again on the home screen: one row, the text then a small button. */
+.as .as-recent:not([hidden]){display:block;width:100%;max-width:520px;margin:18px auto 0}
+.as .as-card{display:grid;grid-template-columns:minmax(0,4fr) minmax(max-content,1fr);align-items:center;gap:10px;width:100%;padding:10px 10px 10px 14px;border:0;border-radius:16px;background:#FFFFFF;box-shadow:0 1px 2px rgba(20,17,15,.06),0 4px 14px rgba(20,17,15,.07);font:inherit;color:#14110F;text-align:left;cursor:pointer}
+.as .as-card-text{display:flex;flex-direction:column;justify-content:center;min-width:0;height:34px}
+.as .as-card-text>*{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.as .as-card-meta{font-size:11px;line-height:15px;color:#71665A}
+.as .as-card b{font-size:13.5px;font-weight:600;line-height:19px}
+.as .as-card-go{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 12px;border-radius:999px;background:#0E6B66;color:#FFFCF6;font-size:12.5px;font-weight:600}
+.as .asp-foot .as-recent:not([hidden]){margin:0 auto 10px}
+/* The other conversations: a line above the card, then a list in place of the suggestions. */
+.as .as-more{display:flex;align-items:center;gap:6px;min-height:36px;margin:0 0 2px auto;padding:0 8px;border:0;background:none;font:inherit;font-size:12.5px;font-weight:600;color:#0E6B66;cursor:pointer}
+.as .as-list{display:flex;flex-direction:column;gap:8px;width:100%;max-width:520px;margin:0 auto;text-align:left}
+.as .as-list[hidden]{display:none}
+.as .as-list-head{display:flex;align-items:center;gap:10px;font-size:15px;color:#14110F}
+.as .as-back{display:flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border:0;border-radius:999px;background:#EFE8DA;color:#14110F;cursor:pointer}
+.as .as-line{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;border-radius:16px;background:#FFFFFF;box-shadow:0 1px 2px rgba(20,17,15,.06),0 4px 14px rgba(20,17,15,.07);font:inherit;text-align:left;color:#0E6B66;cursor:pointer}
+.as .as-line-text{display:flex;flex-direction:column;flex:1;min-width:0}
+.as .as-line-text>*{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.as .as-line-text b{font-size:14px;font-weight:600;line-height:19px;color:#14110F}
+.as .as-line-text span{font-size:11px;line-height:15px;color:#71665A}
+.as .as-listing :is(.asp-intro,.asp-prompts,.as-recent,.as-sugs,.as-browse,.as-disclaim,.as-sub,.as-title,.mk.lg){display:none}
+.as .as-listing .as-list{margin-top:16px}
+.as .asp-body:has(> .as-list:not([hidden])){justify-content:flex-start;overflow-y:auto}
