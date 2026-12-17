@@ -58,6 +58,7 @@ const suggestions = t.suggestions.map((suggestion) => ({
         <button class="send" type="submit" aria-label={t.send} set:html={send} />
       </div>
     </form>
+    <div class="as-list" data-others hidden></div>
     <div class="as-sugs">
       {suggestions.map(({ text, icons }) => <button class="sug" type="button" data-suggest={text}><span class="as-ico" set:html={icons} />{text}</button>)}
     </div>

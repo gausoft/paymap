@@ -1,7 +1,7 @@
 import type { AssistantStrings } from '../../i18n/assistant-types';
 import type { ConversationStore } from './conversation-store';
 import type { Conversation, Turn } from './history-types';
-import { historyHtml, recentHtml } from './render-history';
+import { historyHtml, listHtml, recentHtml } from './render-history';
 import { rememberConversation, resumableId } from './resume';
 
 /**
@@ -76,11 +76,24 @@ export class ChatHistory {
     const list = this.root.querySelector<HTMLElement>('[data-history]');
     const recent = this.root.querySelector<HTMLElement>('[data-recent]');
 
+    const others = this.root.querySelector<HTMLElement>('[data-others]');
+
+    this.listOthers(false);
+    if (others !== null) others.innerHTML = listHtml(this.t, all);
     if (list !== null) list.innerHTML = historyHtml(this.t, all, this.current?.id ?? null, new Date());
     if (recent !== null) {
       recent.innerHTML = recentHtml(this.t, all);
       recent.hidden = all.length === 0;
     }
+  }
+
+  /** On the home screen, the list of conversations takes the place of the suggestions. */
+  listOthers(open: boolean): void {
+    const list = this.root.querySelector<HTMLElement>('[data-others]');
+    if (list === null) return;
+
+    list.hidden = !open;
+    this.root.querySelector('[data-home]')?.classList.toggle('as-listing', open);
   }
 
   /** On phones, the list opens over the conversation and closes once one is picked. */

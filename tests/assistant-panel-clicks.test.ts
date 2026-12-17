@@ -19,6 +19,8 @@ const CHAT = `
   <button data-action="skip"></button>
   <button data-action="reset"></button>
   <button data-action="history"></button>
+  <button data-action="others"></button>
+  <button data-action="others-back"></button>
   <button class="opt"></button>
   <button data-conversation="a"></button>
   <button data-delete="b"></button>`;
@@ -33,6 +35,7 @@ const actions = (): ChatActions => ({
   open: vi.fn(),
   forget: vi.fn(),
   toggleHistory: vi.fn(),
+  listOthers: vi.fn(),
 });
 
 describe('the buttons of the chat in the floating panel', () => {
@@ -52,6 +55,14 @@ describe('the buttons of the chat in the floating panel', () => {
 
   it('is surrounded by the attributes of the panel', () => {
     expect(container()).toContain('data-launcher');
+  });
+
+  it('opens and leaves the list of other conversations', () => {
+    press('[data-action="others"]');
+    press('[data-action="others-back"]');
+
+    expect(chat.listOthers).toHaveBeenNthCalledWith(1, true);
+    expect(chat.listOthers).toHaveBeenNthCalledWith(2, false);
   });
 
   it('confirms, skips, starts again and shows the history', () => {

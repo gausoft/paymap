@@ -60,6 +60,8 @@ export interface AssistantStrings {
   readonly today: string;
   /** The conversations kept in the visitor's browser. */
   readonly history: {
+    readonly back: string;
+    readonly others: (count: number) => string;
     readonly last: string;
     /** How long ago, from a number of minutes: "12 minutes ago". */
     readonly ago: (minutes: number) => string;

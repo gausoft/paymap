@@ -43,6 +43,8 @@ export const assistantFr: AssistantStrings = {
   verifiedOn: (date) => `Fiches vérifiées au ${date}`,
   today: 'Aujourd’hui',
   history: {
+    back: 'Retour',
+    others: (count) => (count === 1 ? '1 autre discussion' : `${count} autres discussions`),
     last: 'Votre discussion',
     ago: (minutes) => {
       const format = new Intl.RelativeTimeFormat('fr-FR', { numeric: 'auto' });

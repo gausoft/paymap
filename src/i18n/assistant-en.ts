@@ -43,6 +43,8 @@ export const assistantEn: AssistantStrings = {
   verifiedOn: (date) => `Sheets verified up to ${date}`,
   today: 'Today',
   history: {
+    back: 'Back',
+    others: (count) => (count === 1 ? '1 more conversation' : `${count} more conversations`),
     last: 'Your conversation',
     ago: (minutes) => {
       const format = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });

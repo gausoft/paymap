@@ -46,4 +46,5 @@ function onClick(event: MouseEvent, actions: ChatActions): void {
   else if (action === 'skip') actions.skip();
   else if (action === 'reset') actions.reset();
   else if (action === 'history') actions.toggleHistory();
+  else if (action === 'others' || action === 'others-back') actions.listOthers(action === 'others');
 }
