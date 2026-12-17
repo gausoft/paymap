@@ -18,6 +18,8 @@ interface Props {
   description: string;
   /** The page ends on a full-width band that carries its own spacing: no extra room before the footer. */
   flush?: boolean;
+  /** Off on a page that already is the assistant. */
+  launcher?: boolean;
   /** Descriptions of the page for search engines, published as JSON-LD. */
   structuredData?: readonly StructuredData[];
   /** Pages that must not appear in search results, such as the page shown for a missing address. */
@@ -27,7 +29,7 @@ interface Props {
 /** Open Graph names of the site's languages. */
 const OG_LOCALES: Readonly<Record<Locale, string>> = { en: 'en_US', fr: 'fr_FR' };
 
-const { title, description, flush = false, structuredData = [], noindex = false } = Astro.props;
+const { title, description, flush = false, launcher = true, structuredData = [], noindex = false } = Astro.props;
 const locale: Locale = localeOf(Astro.url.pathname);
 /** The same page in each language, absolute, so search engines pair them. */
 const pageUrl = (target: Locale): string => new URL(switchLocale(Astro.url.pathname, target), Astro.site).href;
@@ -105,7 +107,7 @@ const hasMarkdown = !noindex && !/\/contribute(\/|$)/.test(Astro.url.pathname);
       <slot />
     </main>
     <SiteFooter locale={locale} />
-    <AssistantLauncher locale={locale} />
+    {launcher && <AssistantLauncher locale={locale} />}
     <script>
       import { listenToLinks } from '../lib/analytics-links';
       import { bindTooltipDismiss } from '../lib/tooltips';
