@@ -7,7 +7,7 @@ export const ANSWERS = ['yes', 'partial', 'no', 'unknown'] as const;
 
 export type Answer = (typeof ANSWERS)[number];
 
-/** Conditions that rank services. Country and payment methods are not here: they decide who is in. */
+/** Conditions the assistant asks about. `individuals` also leaves out services when the visitor has no company; the others rank. Country and payment methods are not here: they decide who is in. */
 export const CONDITION_IDS = ['individuals', 'sandbox', 'automatic_settlement', 'public_docs', 'signed_webhook', 'official_sdk'] as const;
 
 export type ConditionId = (typeof CONDITION_IDS)[number];
@@ -34,7 +34,10 @@ export interface AssistantService {
   readonly answers: Readonly<Record<string, ConditionAnswers>>;
 }
 
-/** What a visitor asked for so far. `country` decides, `methods` decide, `wanted` ranks. */
+/**
+ * What a visitor asked for so far. `country` and `methods` decide. `wanted` ranks, except
+ * `individuals`: a visitor who says they have no company is never shown a service requiring one.
+ */
 export interface Criteria {
   readonly country: string | null;
   readonly methods: readonly MethodChoice[];
@@ -64,10 +67,12 @@ export interface Placement {
  * or at least one sourced no or partial answer.
  */
 export interface Findings {
-  /** Services that take the country and the most of the methods asked. */
+  /** Services that take the country, the most methods asked, and open to the visitor's profile. */
   readonly candidates: number;
   readonly methodsAsked: number;
   readonly methodsMet: number;
+  /** Services left out because the visitor has no company and they require one. */
+  readonly companiesOnly: number;
   readonly all: readonly Placement[];
   readonly toConfirm: readonly Placement[];
   readonly partial: readonly Placement[];

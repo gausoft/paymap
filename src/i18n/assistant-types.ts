@@ -100,6 +100,8 @@ export interface AssistantStrings {
     readonly none: (count: number, inCountry: string) => string;
     readonly fewMethods: (inCountry: string) => string;
     readonly nothing: (inCountry: string) => string;
+    readonly onlyCompanies: (inCountry: string, methodsAsked: boolean) => string;
+    readonly leftOut: (count: number) => string;
     readonly groups: { readonly all: string; readonly toConfirm: string; readonly partial: string };
     readonly services: (count: number) => string;
     readonly score: (met: number, total: number) => string;

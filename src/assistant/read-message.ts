@@ -26,6 +26,24 @@ const CURRENCY_WORDS: Readonly<Record<string, string>> = { xof: 'XOF', xaf: 'XAF
 
 const FOREIGN_SIGNS: ReadonlySet<string> = new Set(['$', '€']);
 
+/**
+ * Ways of pointing at the customers: "aux particuliers", "pour les étudiants", "cible les
+ * particuliers", "destiné aux étudiants", "to sole traders", "with individuals".
+ */
+const POINTING_AT_CUSTOMERS = String.raw`(?:aux|au|à(?:\s+(?:des|un|une))?|de|des|du|d[’']|les|pour|avec|auprès(?:\s+(?:de|des|d[’']))?|chez|vers|destiné(?:e)?s?(?:\s+(?:aux?|à(?:\s+(?:des|un|une))?|pour))?|adressé(?:e)?s?(?:\s+(?:aux?|à(?:\s+(?:des|un|une))?|pour))?|cibl(?:e|er|ent|ez)|vis(?:e|er|ent)|s[’']adress(?:e|ent)|to|for|with|among|towards?|target(?:s|ed|ing)?|aimed\s+at)`;
+
+/** Articles that may sit between the way of pointing and the customers. */
+const CUSTOMER_ARTICLE = String.raw`(?:(?:les|des|le|la|un|une|ses|ces|mes|nos|the|some|its|my|our)\s+|l[’'])?`;
+
+/** Customers named as individuals or students. Words unmatched here stay for the condition reader. */
+const CUSTOMER_NOUNS = String.raw`(?:particuli(?:er|èr)e?s?|étudiant(?:e)?s?|indépendant(?:e)?s?|freelances?|(?:auto|micro)-entrepreneurs?|individuals?|students?|freelancers?|independents?|sole\s+(?:traders?|proprietors?)|self[-\s]employed)`;
+
+/** Customers someone sells to, or whose students or clients are named as their own. */
+const SOLD_TO_INDIVIDUALS = new RegExp(
+  String.raw`(?<![\p{L}])(?:${POINTING_AT_CUSTOMERS}\s*${CUSTOMER_ARTICLE}|(?:mes|nos|ses|ces|my|our|their|these)\s+|(?:mes\s+|nos\s+|ses\s+|my\s+|our\s+)?(?:clients?|customers?)\s+(?:sont|est|are)\s*${CUSTOMER_ARTICLE})${CUSTOMER_NOUNS}(?![\p{L}])`,
+  'giu',
+);
+
 /** Words found in many payment names: alone, they name none of them ("pay with Orange Money"). */
 const GENERIC_WORDS: ReadonlySet<string> = new Set(['pay', 'money', 'cash', 'mobile']);
 
@@ -37,15 +55,28 @@ const GENERIC_WORDS: ReadonlySet<string> = new Set(['pay', 'money', 'cash', 'mob
  */
 export function readMessage(text: string, reference: ReadingReference, knownCountry: string | null = null): MessageReading {
   const query = parseQuery(text, reference.entities);
-  const named = query.parts.flatMap((part) => part.entities);
+  const named = entitiesOf(query.parts);
   const country = named.find((entity) => entity.kind === 'country')?.id.slice('country:'.length) ?? null;
 
   return {
     country,
     methods: methodsOf(query.parts, country ?? knownCountry, reference),
     amount: amountOf(text, country ?? knownCountry, reference),
-    wanted: wantedOf(named),
+    wanted: wantedOf(namedIn(withoutCustomersAsIndividuals(text), reference)),
   };
+}
+
+/** Drops the phrases that name the customers: "je vends aux particuliers" says nothing about a company. */
+export function withoutCustomersAsIndividuals(text: string): string {
+  return text.replace(SOLD_TO_INDIVIDUALS, ' ');
+}
+
+function namedIn(text: string, reference: ReadingReference): readonly SearchEntity[] {
+  return entitiesOf(parseQuery(text, reference.entities).parts);
+}
+
+function entitiesOf(parts: readonly QueryPart[]): SearchEntity[] {
+  return parts.flatMap((part) => part.entities);
 }
 
 function methodsOf(parts: readonly QueryPart[], country: string | null, reference: ReadingReference): MethodChoice[] {

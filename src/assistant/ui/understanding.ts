@@ -42,7 +42,7 @@ export class Understanding {
     if (model === null) return { reading: words, model };
 
     // Read again with the country found, so that an amount gets its currency.
-    const reading = completed(readMessage(message, reference, model.country ?? known), model, reference);
+    const reading = completed(readMessage(message, reference, model.country ?? known), model, reference, message);
     const amount = reading.amount ?? (model.intent === 'price' ? bareAmount(message, reading.country ?? known, reference) : null);
 
     return { reading: { ...reading, amount }, model };

@@ -47,6 +47,17 @@ describe('what the model adds', () => {
     expect(decode(output)).toEqual(reading({ methods: ['wave', 'card'], wanted: ['sandbox'] }));
   });
 
+  it('does not let the model add the no-company condition to a message about its customers', () => {
+    const text = 'je vends mes formations aux étudiants depuis Dakar';
+    const words = readMessage(text, reference);
+    const filtered = completed(words, reading({ wanted: ['individuals'] }), reference, text);
+    const kept = completed(words, reading({ wanted: ['individuals'] }), reference, 'je débute depuis Dakar et rien n’est déclaré');
+
+    expect(words.wanted).toEqual([]);
+    expect(filtered.wanted).not.toContain('individuals');
+    expect(kept.wanted).toContain('individuals');
+  });
+
   it('drops an answer that is not shaped as asked', () => {
     expect(decode(answer('the cheapest is Wave at 1 %'))).toBeNull();
   });

@@ -1,4 +1,5 @@
 import type { Money } from '../lib/fee-quote-types';
+import { withoutCustomersAsIndividuals } from './read-message';
 import type { MethodChoice, MethodKind } from '../lib/offer-types';
 import { METHOD_KINDS } from '../schema/constants';
 import { MODEL_MAX_TEXT, MODEL_MIN_WORDS } from './constants';
@@ -29,13 +30,19 @@ export function needsModel(message: string, read: MessageReading, waiting = fals
   return text.length <= MODEL_MAX_TEXT && enough;
 }
 
-/** What the words said, completed by the model. The model never replaces what was read. */
-export function completed(reading: MessageReading, model: ModelReading, reference: ReadingReference): MessageReading {
+/**
+ * What the words said, completed by the model. The model never replaces what was read, and never
+ * adds the no-company condition to a message whose customer phrases were dropped.
+ */
+export function completed(reading: MessageReading, model: ModelReading, reference: ReadingReference, message = ''): MessageReading {
+  const customers = withoutCustomersAsIndividuals(message) !== message;
+  const wanted = model.wanted.filter((id) => !(customers && id === 'individuals'));
+
   return {
     country: reading.country ?? model.country,
     methods: reading.methods.length > 0 ? reading.methods : model.methods.flatMap((id) => choice(id, reference)),
     amount: reading.amount,
-    wanted: reading.wanted.length > 0 ? reading.wanted : model.wanted,
+    wanted: reading.wanted.length > 0 ? reading.wanted : wanted,
   };
 }
 

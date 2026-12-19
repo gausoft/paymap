@@ -98,6 +98,8 @@ export const assistantFr: AssistantStrings = {
     none: (count, inCountry) => `${count} ${plural(count, 'service prend', 'services prennent')} vos moyens de paiement ${inCountry}, mais aucun ne répond à toutes vos conditions. Voici les plus proches.`,
     fewMethods: (inCountry) => `Aucun service vérifié ne prend tous vos moyens de paiement ${inCountry}. Voici ceux qui en prennent le plus.`,
     nothing: (inCountry) => `Je n’ai trouvé aucun service vérifié qui encaisse ces moyens de paiement ${inCountry}.`,
+    onlyCompanies: (inCountry, methodsAsked) => (methodsAsked ? `Tout service vérifié qui prend au moins l’un de ces moyens de paiement ${inCountry} demande une entreprise.` : `Tous les services vérifiés ${inCountry} demandent une entreprise.`),
+    leftOut: (count) => `${count} ${plural(count, 'service écarté\u00a0: il demande', 'services écartés\u00a0: ils demandent')} une entreprise.`,
     groups: { all: 'Répond à vos conditions', toConfirm: 'À confirmer', partial: 'Répondent en partie' },
     services: (count) => `${count} ${plural(count, 'service', 'services')}`,
     score: (met, total) => `${met} sur ${total}`,

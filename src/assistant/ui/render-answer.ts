@@ -13,7 +13,7 @@ const CLASSES = { yes: 'ok', no: 'no', partial: 'part', unknown: 'unk' } as cons
 /** The answer: what was found, the fees on the amount, the services in three groups, what to check. */
 export function answerHtml(context: RenderContext, criteria: Criteria, findings: Findings): { inner: string; block: string } {
   const placements = [...findings.all, ...findings.toConfirm, ...findings.partial];
-  const inner = `<p>${escapeHtml(introText(context, findings, criteria))}</p>`;
+  const inner = `<p>${escapeHtml(introText(context, findings, criteria))}</p>${leftOutHtml(context, findings)}`;
 
   if (placements.length === 0) return { inner, block: '' };
 
@@ -28,11 +28,18 @@ function introText(context: RenderContext, findings: Findings, criteria: Criteri
   const found = payload.display.countries.find((entry) => entry.code === criteria.country);
   const country = found === undefined ? '' : inCountry(context.locale, found.code, found.name);
 
-  if (findings.candidates === 0) return t.answer.nothing(country);
+  if (findings.candidates === 0) return findings.companiesOnly > 0 ? t.answer.onlyCompanies(country, findings.methodsAsked > 0) : t.answer.nothing(country);
   if (findings.methodsMet < findings.methodsAsked) return t.answer.fewMethods(country);
   if (findings.all.length === 0) return t.answer.none(findings.candidates, country);
 
   return t.answer.some(findings.candidates, country, listLabel(payload.numbers, findings.all.map(({ service }) => service.name)));
+}
+
+/** Says how many services were left out, so a shorter list never looks like the whole market. */
+function leftOutHtml(context: RenderContext, findings: Findings): string {
+  if (findings.companiesOnly === 0 || findings.candidates === 0) return '';
+
+  return `<p>${escapeHtml(context.t.answer.leftOut(findings.companiesOnly))}</p>`;
 }
 
 function groupsHtml(context: RenderContext, findings: Findings, currency: string): string {

@@ -98,6 +98,8 @@ export const assistantEn: AssistantStrings = {
     none: (count, inCountry) => `${count} ${plural(count, 'service takes', 'services take')} your payment methods ${inCountry}, but none meets all your conditions. Here are the closest.`,
     fewMethods: (inCountry) => `No verified service takes all your payment methods ${inCountry}. Here are those taking the most.`,
     nothing: (inCountry) => `I found no verified service taking these payment methods ${inCountry}.`,
+    onlyCompanies: (inCountry, methodsAsked) => (methodsAsked ? `Every verified service taking at least one of these payment methods ${inCountry} requires a company.` : `Every verified service ${inCountry} requires a company.`),
+    leftOut: (count) => `${count} ${plural(count, 'service left out: it requires', 'services left out: they require')} a company.`,
     groups: { all: 'Meets your conditions', toConfirm: 'To confirm', partial: 'Meet some' },
     services: (count) => `${count} ${plural(count, 'service', 'services')}`,
     score: (met, total) => `${met} of ${total}`,

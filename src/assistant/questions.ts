@@ -1,8 +1,8 @@
 import type { AssistantPath, ConditionId, Criteria, QuestionId } from './types';
 
 /**
- * Questions in the order they are asked: the ones that leave out the most services first. Country
- * and methods decide who is in, the amount prices the answer, the rest ranks.
+ * Questions in the order they are asked: the ones that leave out the most services first. Country,
+ * methods and the profile decide who is in, the amount prices the answer, the rest ranks.
  */
 export const QUESTION_ORDER: Readonly<Record<AssistantPath, readonly QuestionId[]>> = {
   seller: ['country', 'methods', 'amount', 'profile', 'sandbox'],

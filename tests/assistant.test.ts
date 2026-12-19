@@ -6,7 +6,7 @@ import { assistantServices, readingReference } from '../src/assistant/prepare';
 import { nextQuestion } from '../src/assistant/questions';
 import { readMessage } from '../src/assistant/read-message';
 import type { Criteria, Placement } from '../src/assistant/types';
-import { methodKey } from '../src/lib/offer-match';
+import { methodKey, parseMethodKey } from '../src/lib/offer-match';
 import { loadSite } from '../src/lib/site-data';
 import type { Provider } from '../src/schema/provider';
 import { buildSearchPayload } from '../src/search/build-payload';
@@ -93,6 +93,41 @@ describe('reading a message', () => {
     });
   });
 
+  it.each(['pas encore d’entreprise', 'je suis étudiant', 'sans registre de commerce', 'sans papiers d’entreprise', 'à titre personnel', 'activité informelle', 'non enregistré', 'micro-entrepreneur'])('reads "%s" as no company', (words) => {
+    expect(readMessage(`Je vends à Abidjan, ${words}`, reference).wanted).toContain('individuals');
+  });
+
+  it.each(['I am a student', 'I am self-employed', 'I am a sole proprietor', 'I work as a freelancer'])('reads "%s" as no company', (words) => {
+    expect(readMessage(words, reference).wanted).toContain('individuals');
+  });
+
+  it.each([
+    'je vends aux particuliers',
+    'mes clients sont des particuliers',
+    'je vends à des particuliers',
+    'je cible les particuliers',
+    'je vends des cours aux étudiants',
+    'mes clients sont des freelances',
+    'je vends auprès des particuliers',
+    'je vends pour les particuliers',
+    'je travaille avec des étudiants',
+    'je vends des livres pour étudiants',
+    'je vends aux auto-entrepreneurs',
+    'je vends aux micro-entrepreneurs',
+    'je travaille avec mes étudiants',
+    'je vends à mes étudiants',
+    'les étudiants me paient',
+    'je vends des cours d’étudiants',
+    'mes étudiants me paient',
+    'I work with individuals',
+    'I sell to sole traders',
+    'I sell to students',
+    'my customers are freelancers',
+    'j’ai une entreprise',
+  ])('does not take "%s" as no company', (words) => {
+    expect(readMessage(`Je vends à Abidjan, ${words}`, reference).wanted).not.toContain('individuals');
+  });
+
   it('reads developer conditions', () => {
     expect(readMessage('sandbox et webhook signé au Cameroun avec MTN', reference).wanted).toEqual(['sandbox', 'signed_webhook']);
   });
@@ -103,7 +138,7 @@ describe('finding services', () => {
   const listed = [...findings.all, ...findings.toConfirm, ...findings.partial];
 
   it('answers the case shown in the design', () => {
-    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['digitalpaye', 'genuka-pay', 'afribapay'], ['feexpay', 'jeko', 'joonapay', 'monniz', 'chariow', 'paydunya']]);
+    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['digitalpaye', 'genuka-pay', 'afribapay'], ['jeko', 'chariow']]);
   });
 
   it('lists only services taking every method in the country', () => {
@@ -112,8 +147,59 @@ describe('finding services', () => {
     }
   });
 
-  it('never leaves out a service for an unknown answer', () => {
-    expect(listed).toHaveLength(findings.candidates);
+  it('never leaves out a service whose sheet is silent on the company', () => {
+    const silent = listed.filter((row) => row.answers.some(({ id, answer }) => id === 'individuals' && answer === 'unknown'));
+
+    expect(findings.candidates).toBe(listed.length);
+    expect(silent.length).toBeGreaterThan(0);
+    expect(findings.toConfirm.length).toBeGreaterThan(0);
+  });
+
+  it('leaves out and counts the services needing a company when the visitor has none', () => {
+    const company = findServices(services, { ...IVORY_COAST, wanted: ['sandbox'] });
+    const companyListed = [...company.all, ...company.toConfirm, ...company.partial];
+    const excludedHere = companyListed.filter((row) => row.service.answers.CI?.individuals === 'no');
+
+    expect(slugs(listed)).not.toEqual(expect.arrayContaining(['feexpay']));
+    for (const row of listed) expect(row.answers.find(({ id }) => id === 'individuals')?.answer).not.toBe('no');
+    expect(findings.companiesOnly).toBe(excludedHere.length);
+    expect(findings.companiesOnly).toBeGreaterThan(0);
+
+    for (const row of excludedHere) expect(slugs(listed)).not.toContain(row.service.slug);
+  });
+
+  it('leaves out every required company even when only one method threshold is kept', () => {
+    const methods = ['mobile_money', 'card.gim-uemoa'].flatMap((key) => parseMethodKey(key) ?? []);
+    const criteria: Criteria = { country: 'CI', methods, amount: null, wanted: ['individuals'] };
+    const without = findServices(services, criteria);
+    const taken = (offers: readonly string[]): number => methods.filter((method) => offers.includes(`CI:${methodKey(method)}`)).length;
+    const leftOut = services.filter((service) => service.answers.CI?.individuals === 'no' && taken(service.offers) >= without.methodsMet);
+    const listedWithout = slugs([...without.all, ...without.toConfirm, ...without.partial]);
+
+    expect([without.methodsAsked, without.methodsMet]).toEqual([2, 1]);
+    expect(without.candidates).toBeGreaterThan(0);
+    expect(without.companiesOnly).toBe(leftOut.length);
+    expect(without.companiesOnly).toBeGreaterThan(1);
+    for (const service of leftOut) expect(listedWithout).not.toContain(service.slug);
+  });
+
+  it('keeps every service for a visitor with a company', () => {
+    const company = findServices(services, { ...IVORY_COAST, wanted: ['sandbox'] });
+    const visitor = findServices(services, { country: 'CI', methods: [], amount: null, wanted: ['individuals'] });
+    const everyone = findServices(services, { country: 'CI', methods: [], amount: null, wanted: [] });
+    const visitorSlugs = slugs([...visitor.all, ...visitor.toConfirm, ...visitor.partial]);
+    const everyoneSlugs = slugs([...everyone.all, ...everyone.toConfirm, ...everyone.partial]);
+    const required = services.filter((service) => service.answers.CI?.individuals === 'no');
+
+    expect(company.companiesOnly).toBe(0);
+    expect(company.candidates).toBe(findings.candidates + findings.companiesOnly);
+
+    expect(visitor.companiesOnly).toBe(required.length);
+    expect(visitor.candidates).toBe(everyone.candidates - required.length);
+    for (const service of required) {
+      expect(visitorSlugs).not.toContain(service.slug);
+      expect(everyoneSlugs).toContain(service.slug);
+    }
   });
 
   it('keeps each group to its rule', () => {
@@ -124,7 +210,7 @@ describe('finding services', () => {
 
   it('counts country and methods as met', () => {
     expect(findings.all.map((row) => `${row.met}/${row.total}`)).toEqual(['4/4']);
-    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '3/4', '3/4', '3/4', '3/4', '2/4']);
+    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '3/4']);
   });
 
   it('prices each method from the published fees only', () => {
@@ -175,6 +261,20 @@ describe('reading a sheet', () => {
     [[], 'unknown'],
   ] as const)('reads payout triggers %j as %s', (triggers, answer) => {
     expect(settlement?.answer(withDelays(triggers), 'CI')).toBe(answer);
+  });
+
+  it('reads the company condition only in the countries its source names', () => {
+    const individuals = CONDITIONS.find((condition) => condition.id === 'individuals');
+    const mixx = site.published.find((provider) => provider.slug === 'mixx-by-yas') as Provider;
+    const scoped = {
+      ...(sample as Provider),
+      onboarding: { ...(sample as Provider).onboarding, individuals_allowed: { value: false, countries: ['CI'], source: 'x' } },
+    } as Provider;
+
+    expect(individuals?.answer(mixx, 'TZ')).toBe('yes');
+    expect(individuals?.answer(mixx, 'TG')).toBe('unknown');
+    expect(individuals?.answer(scoped, 'CI')).toBe('no');
+    expect(individuals?.answer(scoped, 'SN')).toBe('unknown');
   });
 });
 

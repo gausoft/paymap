@@ -69,8 +69,8 @@ export const FEATURES: readonly FeatureDeclaration[] = [
     id: 'individuals',
     label: { en: 'Open to individuals, no company', fr: 'Ouvert aux particuliers, sans société' },
     words: [
-      'particulier', 'personne physique', 'sans société', 'sans entreprise', 'sans rccm', 'pas d’entreprise', 'pas de société', 'pas de rccm', 'pas enregistré', 'sans être une société', 'sans être une entreprise', 'pas une société', 'auto-entrepreneur', 'indépendant', 'freelance',
-      'individual', 'sole trader', 'without company', 'without a company', 'no company', 'no registered company', 'not registered', 'don’t have a company', 'without being a company', 'not a company', 'unregistered', 'no business registration',
+      'particulier', 'personne physique', 'sans société', 'sans entreprise', 'sans rccm', 'pas d’entreprise', 'pas de société', 'pas de rccm', 'pas enregistré', 'sans être une société', 'sans être une entreprise', 'pas une société', 'pas encore d’entreprise', 'pas encore de société', 'sans registre de commerce', 'pas de registre de commerce', 'sans papiers d’entreprise', 'non enregistré', 'à titre personnel', 'à mon compte', 'activité informelle', 'informelle', 'informel', 'étudiant', 'auto-entrepreneur', 'micro-entrepreneur', 'indépendant', 'freelance',
+      'individual', 'sole trader', 'sole proprietor', 'self-employed', 'freelancer', 'student', 'without company', 'without a company', 'no company', 'no registered company', 'not registered', 'don’t have a company', 'without being a company', 'not a company', 'unregistered', 'no business registration',
     ],
     section: 'onboarding',
     test: ({ onboarding }) => onboarding.individuals_allowed?.value === true,

@@ -1,5 +1,5 @@
 import { quoteFee } from '../lib/fee-quote';
-import { bestMatches, methodKey } from '../lib/offer-match';
+import { answersWish, bestMatches, methodKey } from '../lib/offer-match';
 import type { MethodChoice, OfferWish } from '../lib/offer-types';
 import type { Answer, AssistantService, Criteria, Findings, MethodQuote, Placement } from './types';
 
@@ -9,17 +9,20 @@ const DECIDING = 2;
 const UNKNOWN: Answer = 'unknown';
 
 /**
- * The services for a visitor's conditions, in three groups. Country and methods decide: a service
- * that does not take them is left out. When none takes every method, those taking the most stay,
- * `methodsMet` says how many, and each one lacking a method is partial. The other conditions only rank, and an unknown answer moves a
- * service to `toConfirm`, never out of the answer.
+ * The services for a visitor's conditions, in three groups. Country and methods decide who is in,
+ * and so does `individuals`: a visitor without a company never sees a service whose sheet says it
+ * requires one. When none of the remaining services takes every method, those taking the most stay,
+ * `methodsMet` says how many, and each one lacking a method is partial. The other conditions only
+ * rank, and an unknown answer moves a service to `toConfirm`, never out of the answer.
  */
 export function findServices(services: readonly AssistantService[], criteria: Criteria): Findings {
   if (criteria.country === null) return emptyFindings(criteria);
 
   const wishes = wishesOf(criteria.country, criteria);
   const items = services.map((service) => ({ service, offers: service.offers, individuals: true }));
-  const { matches, answered } = bestMatches(items, wishes, 'company');
+  const open = items.filter(({ service }) => !refuses(service, criteria));
+  const refused = items.filter(({ service }) => refuses(service, criteria));
+  const { matches, answered } = bestMatches(open, wishes, 'company');
   const methodsMet = criteria.methods.length === 0 ? 0 : answered;
   const placements = matches.map(({ service }) => place(service, criteria)).sort(byRank);
 
@@ -27,20 +30,42 @@ export function findServices(services: readonly AssistantService[], criteria: Cr
     candidates: matches.length,
     methodsAsked: criteria.methods.length,
     methodsMet,
+    companiesOnly: leftOutOf(refused, wishes, answered),
     all: placements.filter((row) => groupOf(row) === 'all'),
     toConfirm: placements.filter((row) => groupOf(row) === 'toConfirm'),
     partial: placements.filter((row) => groupOf(row) === 'partial'),
   };
 }
 
+/**
+ * Refused services that would have been listed at the method level the visitor's answer keeps.
+ * When nothing is left at that level, the level is the refused services' own, as it would be alone.
+ */
+function leftOutOf(
+  refused: ReadonlyArray<{ readonly offers: readonly string[]; readonly individuals: boolean }>,
+  wishes: readonly OfferWish[],
+  answered: number,
+): number {
+  if (answered === 0 && wishes.length > 0) return bestMatches(refused, wishes, 'company').matches.length;
+
+  return refused.filter((item) => wishes.filter((wish) => answersWish(item.offers, wish)).length >= answered).length;
+}
+
 function emptyFindings(criteria: Criteria): Findings {
-  return { candidates: 0, methodsAsked: criteria.methods.length, methodsMet: 0, all: [], toConfirm: [], partial: [] };
+  return { candidates: 0, methodsAsked: criteria.methods.length, methodsMet: 0, companiesOnly: 0, all: [], toConfirm: [], partial: [] };
 }
 
 function wishesOf(country: string, criteria: Criteria): OfferWish[] {
   if (criteria.methods.length === 0) return [{ country, method: null }];
 
   return criteria.methods.map((method) => ({ country, method }));
+}
+
+/** A visitor without a company never sees a service whose sheet says it needs one. An unknown stays. */
+function refuses(service: AssistantService, criteria: Criteria): boolean {
+  if (!criteria.wanted.includes('individuals')) return false;
+
+  return service.answers[criteria.country ?? '']?.individuals === 'no';
 }
 
 function place(service: AssistantService, criteria: Criteria): Placement {

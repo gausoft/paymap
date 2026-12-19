@@ -1,14 +1,19 @@
 import type { Answer, ConditionDeclaration } from './types';
 
 /**
- * Every condition the assistant can rank on. To add one: an id in `CONDITION_IDS`, an entry here,
+ * Every condition the assistant asks about. To add one: an id in `CONDITION_IDS`, an entry here,
  * and its labels in the assistant strings. A silent sheet answers `unknown`, never `no`.
  */
 export const CONDITIONS: readonly ConditionDeclaration[] = [
   {
     id: 'individuals',
     features: ['individuals'],
-    answer: ({ onboarding }) => fromBoolean(onboarding.individuals_allowed?.value),
+    answer: ({ onboarding }, country) => {
+      const fact = onboarding.individuals_allowed;
+
+      // The fact holds only where its source speaks: outside the countries it names, it is unknown.
+      return fact?.countries === undefined || fact.countries.includes(country) ? fromBoolean(fact?.value) : 'unknown';
+    },
   },
   {
     id: 'sandbox',
