@@ -1,6 +1,6 @@
 import { FAMILY_ORDER } from '../lib/catalogue-constants';
 import { MAX_LENGTH, MAX_LINKS, STEPS, TOPICS } from './constants';
-import type { Answers, ContributionKind, ErrorCode, FieldError, StepNumber } from './types';
+import type { Answers, ErrorCode, FieldError, StepKind, StepNumber } from './types';
 import { webAddress } from './web-address';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -8,14 +8,14 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 
 /** What is wrong with the answers of one step, in page order. `today` is a day such as `2026-12-03`. */
-export function stepErrors(kind: ContributionKind, step: StepNumber, answers: Answers, today: string): FieldError[] {
+export function stepErrors(kind: StepKind, step: StepNumber, answers: Answers, today: string): FieldError[] {
   const errors = step === 3 ? youErrors(answers) : step === 4 ? consentErrors(answers) : kind === 'report' ? reportErrors(step, answers, today) : suggestErrors(step, answers);
 
   return errors.map(({ field, code }) => ({ field, code: tooLong(answers, field) ? 'too_long' : code })).concat(lengthErrors(answers, errors, STEP_FIELDS[kind][step]));
 }
 
 /** The first step that still has something to fix, or `null` when the form can be sent. */
-export function firstOpenStep(kind: ContributionKind, answers: Answers, today: string): StepNumber | null {
+export function firstOpenStep(kind: StepKind, answers: Answers, today: string): StepNumber | null {
   return STEPS.find((step) => stepErrors(kind, step, answers, today).length > 0) ?? null;
 }
 
@@ -33,7 +33,7 @@ export function first(answers: Answers, field: string): string {
 }
 
 /** Free fields of each step, whose length is checked. */
-const STEP_FIELDS: Readonly<Record<ContributionKind, Readonly<Record<StepNumber, readonly string[]>>>> = {
+const STEP_FIELDS: Readonly<Record<StepKind, Readonly<Record<StepNumber, readonly string[]>>>> = {
   report: { 1: ['value'], 2: ['source'], 3: ['email', 'credit_name'], 4: [] },
   suggest: { 1: ['name', 'website'], 2: ['links'], 3: ['email', 'credit_name'], 4: [] },
 };
@@ -75,7 +75,7 @@ function suggestErrors(step: StepNumber, answers: Answers): FieldError[] {
   return unless(lines.length > 0 && lines.length <= MAX_LINKS && lines.every((line) => webAddress(line) !== null), 'links');
 }
 
-function youErrors(answers: Answers): FieldError[] {
+export function youErrors(answers: Answers): FieldError[] {
   const email = first(answers, 'email');
   const credited = first(answers, 'credit') === 'yes';
 
@@ -86,7 +86,7 @@ function youErrors(answers: Answers): FieldError[] {
   ];
 }
 
-function consentErrors(answers: Answers): FieldError[] {
+export function consentErrors(answers: Answers): FieldError[] {
   return unless(first(answers, 'licence') === 'yes', 'licence');
 }
 
@@ -104,6 +104,6 @@ function isDay(text: string): boolean {
 }
 
 /** A field and its error share their name. */
-function unless(valid: boolean, field: ErrorCode): FieldError[] {
+export function unless(valid: boolean, field: ErrorCode): FieldError[] {
   return valid ? [] : [{ field, code: field }];
 }

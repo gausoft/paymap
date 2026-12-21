@@ -1,4 +1,3 @@
-import { readFileSync } from 'node:fs';
 import { DatabaseSync, type SQLInputValue } from 'node:sqlite';
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -11,6 +10,7 @@ import { review } from '../service/review/review';
 import { ReviewStore } from '../service/review/review-store';
 import type { Issue, ReviewTools } from '../service/review/types';
 import type { Database, Statement } from '../service/types';
+import { migrate } from './helpers/migrations';
 
 const NOW = new Date('2026-12-03T09:20:00Z');
 const ID = '6f1d5f0e-5b0a-4c57-9a3e-0f6f0b1c2d3e';
@@ -25,7 +25,7 @@ let issues: Issue[];
 
 beforeEach(() => {
   sqlite = new DatabaseSync(':memory:');
-  sqlite.exec(readFileSync('service/migrations/0001_contributions.sql', 'utf8'));
+  migrate(sqlite);
   db = database(sqlite);
   issues = [];
 });

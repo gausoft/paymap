@@ -9,9 +9,13 @@ interface Props {
   heading: string;
   again: string;
   againHref: string;
+  /** Said before the steps, for what a visitor must know about what happens next. */
+  note?: string;
+  /** Texts of the last two steps, when they are not the ones of a fact. */
+  steps?: { reviewed: string; reviewedText: string; published: string; publishedText: string };
 }
 
-const { locale, heading, again, againHref } = Astro.props;
+const { locale, heading, again, againHref, note, steps } = Astro.props;
 const t = contributeStrings(locale).common;
 ---
 
@@ -22,10 +26,11 @@ const t = contributeStrings(locale).common;
     <g transform="rotate(-14 28 25)"><circle cx="28" cy="25" r="9" fill="var(--safran)" /><path d="M24.8 25.2l2.2 2.2 4.2-4.6" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
   </svg>
   <h1 tabindex="-1">{heading}</h1>
+  {note !== undefined && <p class="cf-note info">{note}</p>}
   <ol class="cf-tl">
     <li class="ok"><span class="n"><CheckIcon /></span><span><b>{t.received}</b><span data-received></span></span></li>
-    <li><span class="n">2</span><span><b>{t.reviewed}</b><span>{t.reviewedText}</span></span></li>
-    <li><span class="n">3</span><span><b>{t.published}</b><span>{t.publishedText}</span></span></li>
+    <li><span class="n">2</span><span><b>{steps?.reviewed ?? t.reviewed}</b><span>{steps?.reviewedText ?? t.reviewedText}</span></span></li>
+    <li><span class="n">3</span><span><b>{steps?.published ?? t.published}</b><span>{steps?.publishedText ?? t.publishedText}</span></span></li>
   </ol>
   <p class="cf-help">{t.noMail}</p>
   <div class="cf-actions start">

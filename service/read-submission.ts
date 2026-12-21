@@ -1,6 +1,7 @@
 import { z } from 'zod';
 
-import { METHODS, STEPS } from '../src/contribute/constants';
+import { METHODS, PERIODS, PROFILES, RATING_VALUES, STEPS } from '../src/contribute/constants';
+import { experienceErrors } from '../src/contribute/experience-validate';
 import type { Answers, ContributionKind, FieldError, Submission } from '../src/contribute/types';
 import { stepErrors } from '../src/contribute/validate';
 import { MAX_TOKEN } from './constants';
@@ -31,11 +32,31 @@ const suggest = z.strictObject({
   ...you,
 });
 
+const rating = z.array(z.enum(RATING_VALUES)).length(1).optional();
+
+const experience = z.strictObject({
+  service: z.array(z.string().regex(/^[a-z0-9][a-z0-9-]{0,79}$/)).length(1),
+  profile: z.array(z.enum(PROFILES)).length(1).optional(),
+  country: z.array(z.string().regex(/^[A-Z]{2}$/)).length(1).optional(),
+  period: z.array(z.enum(PERIODS)).length(1).optional(),
+  onboarding: rating,
+  docs: rating,
+  sandbox: rating,
+  support: rating,
+  payouts: rating,
+  story: one(2000),
+  proof: one(500),
+  ...you,
+});
+
+const ANSWERS = { report, suggest, experience } as const;
+
 const envelope = { id: z.uuid().toLowerCase(), locale: z.enum(['en', 'fr']), challenge: z.string().min(1).max(MAX_TOKEN) };
 
 const submission = z.discriminatedUnion('kind', [
   z.strictObject({ ...envelope, kind: z.literal('report'), answers: report }),
   z.strictObject({ ...envelope, kind: z.literal('suggest'), answers: suggest }),
+  z.strictObject({ ...envelope, kind: z.literal('experience'), answers: experience }),
 ]);
 
 /** A complete and well-formed submission, or `null`. The rules are those the forms show. */
@@ -51,6 +72,8 @@ export function readSubmission(body: unknown, now: Date): Submission | null {
 
 /** What is wrong with the answers of a whole form. */
 export function answerErrors(kind: ContributionKind, answers: Answers, now: Date): FieldError[] {
+  if (kind === 'experience') return experienceErrors(answers);
+
   // It may already be tomorrow where the visitor is.
   const latest = new Date(now.getTime() + 14 * 3_600_000).toISOString().slice(0, 10);
 
@@ -59,7 +82,7 @@ export function answerErrors(kind: ContributionKind, answers: Answers, now: Date
 
 /** Answers whose fields have the expected shape, or `null`. */
 export function readAnswers(kind: ContributionKind, raw: unknown): Answers | null {
-  const parsed = (kind === 'report' ? report : suggest).safeParse(raw);
+  const parsed = ANSWERS[kind].safeParse(raw);
 
   return parsed.success ? given(parsed.data) : null;
 }

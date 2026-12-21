@@ -29,9 +29,15 @@ export class Store {
     return counted !== null;
   }
 
-  /** Erases what has been kept long enough. */
+  /** Erases what has been kept long enough: the e-mail, and the proof of use with it, as received and as corrected. */
   async erase(now: Date): Promise<void> {
-    await this.db.prepare('UPDATE contributions SET email = NULL WHERE email IS NOT NULL AND (decided_at <= ? OR received_at <= ?)').bind(before(now, EMAIL_LIFE_MS), before(now, UNDECIDED_EMAIL_LIFE_MS)).run();
+    await this.db
+      .prepare(
+        `UPDATE contributions SET email = NULL, answers = json_remove(answers, '$.proof'), edited = json_remove(edited, '$.proof')
+         WHERE (email IS NOT NULL OR json_type(answers, '$.proof') IS NOT NULL OR json_type(edited, '$.proof') IS NOT NULL) AND (decided_at <= ? OR received_at <= ?)`,
+      )
+      .bind(before(now, EMAIL_LIFE_MS), before(now, UNDECIDED_EMAIL_LIFE_MS))
+      .run();
     await this.db.prepare('DELETE FROM attempts WHERE made_at <= ?').bind(before(now, ATTEMPT_LIFE_MS)).run();
   }
 }

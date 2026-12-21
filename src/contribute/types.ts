@@ -1,14 +1,24 @@
 import type { Family } from '../lib/catalogue-types';
-import type { METHODS, TOPICS } from './constants';
+import type { METHODS, PERIODS, PROFILES, RATING_FIELDS, TOPICS } from './constants';
 
-/** The two guided forms. */
-export type ContributionKind = 'report' | 'suggest';
+/** The guided forms. */
+export type ContributionKind = 'report' | 'suggest' | 'experience';
+
+/** The forms that run in four steps, with the shared frame. The experience form has its own flow. */
+export type StepKind = Exclude<ContributionKind, 'experience'>;
 
 export type StepNumber = 1 | 2 | 3 | 4;
 
 export type Topic = (typeof TOPICS)[number];
 
 export type MethodChoice = (typeof METHODS)[number];
+
+export type Profile = (typeof PROFILES)[number];
+
+export type Period = (typeof PERIODS)[number];
+
+/** The five aspects of a provider an experience is rated on. */
+export type RatingField = (typeof RATING_FIELDS)[number];
 
 export type FamilyChoice = Family | 'unknown';
 
@@ -31,6 +41,11 @@ export type ErrorCode =
   | 'email'
   | 'credit_name'
   | 'licence'
+  | 'profile'
+  | 'country'
+  | 'period'
+  | 'rating'
+  | 'story'
   | 'too_long';
 
 export interface FieldError {

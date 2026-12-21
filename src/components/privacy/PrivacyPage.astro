@@ -32,6 +32,10 @@ const structuredData = [breadcrumbData([{ name: trail.home, url: absolute('/') }
       <h2 id="measured">{t.measuredTitle}</h2>
       {t.measured.map((paragraph) => <p>{paragraph}</p>)}
     </section>
+    <section class="body" aria-labelledby="contributions">
+      <h2 id="contributions">{t.contributionsTitle}</h2>
+      <p>{t.contributions}</p>
+    </section>
     {
       import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] && (
         <section class="body" aria-labelledby="assistant">

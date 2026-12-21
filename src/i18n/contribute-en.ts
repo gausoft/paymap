@@ -1,4 +1,5 @@
 import type { ContributeStrings } from './contribute-types';
+import { EXPERIENCE_EN } from './experience-en';
 
 export const CONTRIBUTE_EN: ContributeStrings = {
   choose: {
@@ -9,8 +10,8 @@ export const CONTRIBUTE_EN: ContributeStrings = {
     start: 'Start',
     suggest: { title: 'Suggest a provider', text: 'A payment provider is missing? Its name and one official link are enough.' },
     report: { title: 'Report a fact', text: 'A fee, a country or a licence has changed. Add the official link.' },
-    review: { title: 'Share a review', text: 'Do you use it? For now, reviews go through GitHub and need an account.' },
-    reviewCta: 'Open on GitHub',
+    review: { title: 'Share your experience', text: 'Do you use a provider? Tell how it went, in a few short questions.' },
+    reviewCta: 'Start',
     developer: 'Developer? Contribute on GitHub',
   },
   report: {
@@ -97,6 +98,7 @@ export const CONTRIBUTE_EN: ContributeStrings = {
     done: { heading: 'Thank you, we are reviewing your suggestion', again: 'Suggest another provider' },
     how: 'You fill in',
   },
+  experience: EXPERIENCE_EN,
   common: {
     contribute: 'Contribute',
     stepsLabel: 'Steps',
@@ -162,6 +164,11 @@ export const CONTRIBUTE_EN: ContributeStrings = {
       email: 'This address looks incomplete. Example: you@example.com',
       credit_name: 'Give the name to show.',
       licence: 'Your agreement is needed to send.',
+      profile: 'Choose an answer.',
+      country: 'Choose a country.',
+      period: 'Choose how long you have used it.',
+      rating: 'Choose a note, or “Not concerned”.',
+      story: 'Tell it in a few sentences, 20 characters at least.',
       too_long: 'This answer is too long.',
     },
   },

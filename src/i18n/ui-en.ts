@@ -1,5 +1,5 @@
-import { REPORT_PATH, SUGGEST_PATH } from '../contribute/links';
-import { CONTRIBUTING_URL, EXPERIENCE_URL } from '../lib/site-links';
+import { EXPERIENCE_PATH, REPORT_PATH, SUGGEST_PATH } from '../contribute/links';
+import { CONTRIBUTING_URL } from '../lib/site-links';
 import type { UiStrings } from './ui-types';
 
 export const UI_EN: UiStrings = {
@@ -87,7 +87,7 @@ export const UI_EN: UiStrings = {
       links: [
         { label: 'Suggest a provider', href: SUGGEST_PATH },
         { label: 'Report a fact', href: REPORT_PATH },
-        { label: 'Share a review', href: EXPERIENCE_URL },
+        { label: 'Share a review', href: EXPERIENCE_PATH },
         { label: 'Contribute on GitHub', href: CONTRIBUTING_URL },
       ],
     },

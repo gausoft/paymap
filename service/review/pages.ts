@@ -1,6 +1,7 @@
 import { first } from '../../src/contribute/validate';
 import { STATUSES } from './constants';
 import { moment } from './dates';
+import { experienceAbout, experienceParts, ratingsLine } from './experience-parts';
 import { areaField, choiceField, countriesField, methodsField, nameField, shown, textField, valueField } from './fields';
 import { html, type Html } from './html';
 import { disc, drawing, logo, nameOf, noticeBox } from './parts';
@@ -29,7 +30,7 @@ export function listPage(view: ListView, directory: Directory, links: Links, now
 
 /** One contribution. Every value is corrected where it is read. */
 export function entryPage(entry: Entry, directory: Directory, links: Links, notice: Notice | null): string {
-  const main = entry.kind === 'report' ? reportParts(entry, directory, links) : suggestParts(entry, directory, links);
+  const main = entry.kind === 'report' ? reportParts(entry, directory, links) : entry.kind === 'experience' ? experienceParts(entry, directory, links.siteUrl) : suggestParts(entry, directory, links);
 
   return frame(html`<a class="back" href="/"><i>←</i> ${TEXTS.tabs.pending}</a>${notice && noticeBox(notice)}<form class="grid" method="post" action="/c/${entry.id}" data-form><div class="main">${main}${personParts(entry, directory)}</div>${decision()}</form>`);
 }
@@ -67,6 +68,7 @@ function track(status: Status): Html {
 
 function about(entry: Entry): string {
   if (entry.kind === 'suggest') return `${TEXTS.newProvider} · ${familyOf(entry)}`;
+  if (entry.kind === 'experience') return `${TEXTS.experience} · ${experienceAbout(entry.answers)}`;
 
   return [shown(entry.answers, 'topic'), place(entry)].filter(Boolean).join(' · ');
 }
@@ -77,6 +79,7 @@ function familyOf(entry: Entry): string {
 
 function change(entry: Entry): Html {
   if (entry.kind === 'suggest') return html`${TEXTS.countries(entry.answers['countries']?.length ?? 0)}`;
+  if (entry.kind === 'experience') return html`${ratingsLine(entry.answers)}`;
 
   const before = first(entry.answers, 'shown_rate');
 

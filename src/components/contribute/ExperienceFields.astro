@@ -1,0 +1,142 @@
+---
+import { MAX_LENGTH, PERIODS, PROFILES, RATING_FIELDS } from '../../contribute/constants';
+import { stepOf } from '../../contribute/experience-steps';
+import type { ContributeIconName, ContributeTone } from '../../contribute/icons';
+import type { Period, Profile, RatingField } from '../../contribute/types';
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import type { CountryOption } from '../../contribute/types';
+import ChoiceCard from './ChoiceCard.astro';
+import ChoiceField from './ChoiceField.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import FieldError from './FieldError.astro';
+import PickerBox from './PickerBox.astro';
+import RatingFieldInput from './RatingField.astro';
+import TextField from './TextField.astro';
+
+/** The body of one screen of the experience form, by the name of the screen. */
+interface Props {
+  locale: Locale;
+  id: string;
+  countries: readonly CountryOption[];
+}
+
+const { locale, id, countries } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.experience;
+const c = strings.common;
+
+const PROFILE_LOOK: Readonly<Record<Profile, readonly [ContributeIconName, ContributeTone]>> = {
+  seller: ['shop', 'money'],
+  developer: ['code', 'plain'],
+  agency: ['brief', 'rules'],
+  multinational: ['globe', 'methods'],
+};
+const PERIOD_TONES: readonly ContributeTone[] = ['rose', 'methods', 'actors', 'money'];
+const rating = (RATING_FIELDS as readonly string[]).includes(id) ? (id as RatingField) : null;
+---
+
+{
+  id === 'service' && (
+    <div class="cf-f" data-field="service">
+      <label class="visually-hidden" for="service-search">{t.questions['service']}</label>
+      <input type="hidden" name="service" />
+      <PickerBox id="service-search" label={t.questions['service'] ?? ''} placeholder={t.servicePlaceholder} none={t.serviceNone} describedBy="service-error" />
+      <div class="cf-chosen" data-service-chosen hidden>
+        <span class="cf-logo" data-service-logo />
+        <span class="m"><strong data-service-name /><span class="cf-tag" data-service-family><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" /><span /></span></span>
+        <button type="button" class="cf-link" data-service-change>{t.contextChange}</button>
+      </div>
+      <FieldError field="service" />
+    </div>
+  )
+}
+
+{
+  id === 'profile' && (
+    <ChoiceField name="profile" label={t.questions['profile'] ?? ''} explained>
+      {PROFILES.map((profile) => <ChoiceCard name="profile" value={profile} label={t.profiles[profile]} help={t.profileHelp[profile]}><ContributeIcon name={PROFILE_LOOK[profile][0]} tone={PROFILE_LOOK[profile][1]} /></ChoiceCard>)}
+    </ChoiceField>
+  )
+}
+
+{
+  id === 'country' && (
+    <div class="cf-f" data-field="country">
+      <label class="visually-hidden" for="country">{t.questions['country']}</label>
+      <select id="country" name="country" class="cf-in ex-select" aria-describedby="country-error">
+        <option value="">{t.countryPlaceholder}</option>
+        {countries.map(({ code, name }) => <option value={code}>{name}</option>)}
+      </select>
+      <FieldError field="country" />
+    </div>
+  )
+}
+
+{
+  id === 'period' && (
+    <ChoiceField name="period" label={t.questions['period'] ?? ''} explained>
+      {PERIODS.map((period: Period, index) => <ChoiceCard name="period" value={period} label={t.periods[period]}><ContributeIcon name="clock" tone={PERIOD_TONES[index] ?? 'plain'} /></ChoiceCard>)}
+    </ChoiceField>
+  )
+}
+
+{rating !== null && <RatingFieldInput locale={locale} field={rating} />}
+
+{
+  id === 'story' && (
+    <div class="cf-f" data-field="story">
+      <label class="visually-hidden" for="story">{t.questions['story']}</label>
+      <textarea id="story" name="story" class="cf-in ex-story" rows="8" maxlength={MAX_LENGTH['story']} placeholder={t.storyPlaceholder} aria-describedby="story-help story-error" />
+      <p class="cf-help" id="story-help">{t.storyHelp}</p>
+      <p class="cf-help ex-count" data-story-count aria-live="off" />
+      <FieldError field="story" />
+    </div>
+  )
+}
+
+{
+  id === 'linked' && (
+    <ChoiceField name="linked" label={t.questions['linked'] ?? ''} explained>
+      <ChoiceCard name="linked" value="no" label={c.no} help={t.linkedNo}><ContributeIcon name="user" tone="actors" /></ChoiceCard>
+      <ChoiceCard name="linked" value="yes" label={c.yes} help={t.linkedYes}><ContributeIcon name="brief" tone="methods" /></ChoiceCard>
+    </ChoiceField>
+  )
+}
+
+{id === 'proof' && <TextField locale={locale} name="proof" type="url" label={t.proofLabel} placeholder="https://" help={t.proofHelp} optional />}
+
+{
+  id === 'you' && (
+    <>
+      <TextField locale={locale} name="email" type="email" label={c.email} placeholder={c.emailPlaceholder} help={c.emailHelp} autocomplete="email" optional />
+      <label class="cf-check"><input type="checkbox" name="credit" value="yes" data-credit /><span>{t.credit}</span></label>
+      <div data-credit-name hidden><TextField locale={locale} name="credit_name" label={c.creditName} placeholder={c.creditPlaceholder} autocomplete="nickname" /></div>
+    </>
+  )
+}
+
+{
+  id === 'recap' && (
+    <>
+      <dl class="ex-recap">
+        {['service', 'profile', 'country', 'period', 'notes', 'story', 'linked', 'proof', 'contact'].map((key) => {
+          const field = { service: 'service', profile: 'profile', country: 'country', period: 'period', notes: 'onboarding', story: 'story', linked: 'linked', proof: 'proof', contact: 'email' }[key] ?? 'service';
+
+          return (
+            <div class="ex-row">
+              <dt>{t.recap[key as keyof typeof t.recap]}</dt>
+              <dd data-recap={key} />
+              <button type="button" class="cf-link" data-go={stepOf(field)} aria-label={`${c.edit}: ${t.recap[key as keyof typeof t.recap]}`}>{c.edit}</button>
+            </div>
+          );
+        })}
+      </dl>
+      <p class="cf-note info ex-never"><ContributeIcon name="shield" /><span><b>{t.notAutomatic}</b></span></p>
+      <div data-field="licence">
+        <label class="cf-check"><input type="checkbox" name="licence" value="yes" aria-describedby="licence-error" /><span>{t.licence}</span></label>
+        <FieldError field="licence" />
+      </div>
+    </>
+  )
+}
