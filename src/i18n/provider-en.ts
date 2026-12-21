@@ -10,6 +10,8 @@ export const PROVIDER_EN: ProviderStrings = {
   sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Getting paid', integration: 'Integration', onboarding: 'Opening an account', operations: 'Operations', licences: 'Licences' },
   integrationIntro: 'The six points of the transparency index: what the provider publishes and anyone can check.',
   basedIn: (country) => `Based in ${country}`,
+  summaryMore: 'Show more',
+  summaryLess: 'Show less',
   checkedOn: (date) => `Checked against its sources on ${date}`,
   reportOutdated: 'Report outdated info',
   shareExperience: 'Share your experience',
@@ -85,7 +87,7 @@ export const PROVIDER_EN: ProviderStrings = {
   },
   newTab: '(new tab)',
   sourcesCount: (count) => `Sources (${count})`,
-  notesCount: (count) => (count === 1 ? 'Note (1)' : `Notes (${count})`),
+  notesCount: (count) => (count === 1 ? '1 note' : `${count} notes`),
   prices: {
     intro: 'The price depends on the gateway that processes the payment. Per successful payment, in the countries shown.',
     via: (processor) => `Through ${processor}`,

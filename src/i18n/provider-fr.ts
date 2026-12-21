@@ -10,6 +10,8 @@ export const PROVIDER_FR: ProviderStrings = {
   sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Recevoir votre argent', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
   integrationIntro: 'Les six points de l’indice de transparence : ce que le service publie et que chacun peut vérifier.',
   basedIn: (country) => `Siège : ${country}`,
+  summaryMore: 'Voir plus',
+  summaryLess: 'Voir moins',
   checkedOn: (date) => `Vérifié auprès de ses sources le ${date}`,
   reportOutdated: 'Signaler une info périmée',
   shareExperience: 'Partager votre expérience',
@@ -85,7 +87,7 @@ export const PROVIDER_FR: ProviderStrings = {
   },
   newTab: '(nouvel onglet)',
   sourcesCount: (count) => `Sources (${count})`,
-  notesCount: (count) => (count === 1 ? 'Note (1)' : `Notes (${count})`),
+  notesCount: (count) => (count === 1 ? '1 note' : `${count} notes`),
   prices: {
     intro: 'Le prix dépend de la passerelle qui traite le paiement. Montant par paiement réussi, dans les pays affichés.',
     via: (processor) => `Via ${processor}`,

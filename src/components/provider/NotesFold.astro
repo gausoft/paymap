@@ -8,8 +8,8 @@ import MethodChip from '../MethodChip.astro';
 import NoteText from '../NoteText.astro';
 
 /**
- * The notes of a section or a card, folded behind their number. It looks unlike the sources at
- * the foot of the section: a tinted tab that opens on a tinted list, each note after what it is about.
+ * The notes of a section or a card, folded behind their number. It is as quiet as the
+ * sources at the foot of the section: a line of text with a mark, then the notes, without a panel or a colour.
  */
 interface Props {
   locale: Locale;
@@ -55,14 +55,14 @@ const strings = providerStrings(locale);
 
 <style>
   .notes { margin-top: var(--space-4); }
-  .notes summary { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 36px; padding: 0 var(--space-2) 0 var(--space-3-5); border-radius: var(--radius-pill); background: var(--lagune-50); color: var(--lagune); font-size: var(--text-sm); font-weight: 600; list-style: none; cursor: pointer; }
+  .notes summary { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 32px; border-radius: var(--radius-sm); color: var(--ink); font-size: var(--text-sm); font-weight: 600; list-style: none; cursor: pointer; }
   .notes summary::-webkit-details-marker { display: none; }
-  .notes summary:hover { background: var(--lagune-100); }
+  .notes summary:hover { text-decoration: underline; text-underline-offset: 3px; }
   .notes summary:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
-  .notes-toggle { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); line-height: 1; }
+  .notes-toggle { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--sable-creux); color: var(--ink-2); line-height: 1; }
   .notes-toggle::after { content: '+' / ''; }
   .notes[open] .notes-toggle::after { content: '−' / ''; }
-  .notes ul { display: flex; flex-direction: column; gap: var(--space-3-5); margin: var(--space-2-5) 0 0; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--lagune-50); list-style: none; }
+  .notes ul { display: flex; flex-direction: column; gap: var(--space-3-5); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
   .notes li { font-size: var(--text-sm); line-height: 1.5; color: var(--ink-2); }
   .notes li > strong { display: block; color: var(--ink); }
   .notes p { margin: 0; max-width: 78ch; }
@@ -70,7 +70,8 @@ const strings = providerStrings(locale);
   .notes-method { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
 
   .is-card { margin-top: auto; padding-top: var(--space-2); }
-  .is-card summary { min-height: 30px; padding-left: var(--space-3); font-size: var(--text-xs); }
-  .is-card ul { margin-top: var(--space-2); padding: var(--space-3); }
+  .is-card summary { min-height: 28px; font-size: var(--text-xs); }
+  .is-card ul { margin-top: var(--space-1-5); }
+  .is-card .notes-toggle { background: var(--surface); }
   .is-card li { font-size: var(--text-xs); }
 </style>
