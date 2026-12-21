@@ -1,10 +1,18 @@
 [
   {
     "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 1.95,
+    "vat_included": false,
+    "plan": {"en": "Fixed", "fr": "Fixe"},
+    "source": "pricing"
+  },
+  {
+    "country": "CI",
     "method": {"kind": "mobile_money"},
     "direction": "collection",
-    "percent": 2.5,
-    "fixed": {"amount": 200, "currency": "XOF"},
+    "percent": 1.95,
     "vat_included": false,
     "plan": {"en": "Fixed", "fr": "Fixe"},
     "source": "pricing"
@@ -13,8 +21,8 @@
     "country": "CI",
     "method": {"kind": "card"},
     "direction": "collection",
-    "percent": 4.5,
-    "fixed": {"amount": 250, "currency": "XOF"},
+    "percent": 3.9,
+    "fixed": {"amount": 300, "currency": "XOF"},
     "vat_included": false,
     "plan": {"en": "Fixed", "fr": "Fixe"},
     "note": {
