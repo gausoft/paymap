@@ -1,7 +1,24 @@
+import { readdirSync } from 'node:fs';
+
 import { describe, expect, it } from 'vitest';
+
 import { isLive } from '../src/lib/live-pages';
 
+/** Built for a script or an error, never reached by a link of the menu. */
+const UNLINKED = new Set(['/404', '/assistant-panel']);
+
+/** Every page of a locale as a path, `/countries/[country]` read as `/countries/example`. */
+const ROUTES = (readdirSync('src/pages/[locale]', { recursive: true }) as string[])
+  .filter((file) => file.endsWith('.astro'))
+  .map((file) => `/${file.replace(/\.astro$/, '').replace(/(^|\/)index$/, '').replace(/\[\w+\]/g, 'example')}`)
+  .filter((route) => !UNLINKED.has(route));
+
 describe('isLive', () => {
+  it.each(ROUTES)('knows %s, so its language switch works', (route) => {
+    expect(isLive(route)).toBe(true);
+    expect(isLive(`/fr${route}`)).toBe(true);
+  });
+
   it('keeps the pages that are built', () => {
     expect(isLive('/')).toBe(true);
     expect(isLive('/fr')).toBe(true);

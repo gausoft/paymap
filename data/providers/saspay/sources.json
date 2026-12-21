@@ -2,8 +2,8 @@
   "home": {
     "url": "https://saspay.me",
     "kind": "official_page",
-    "observed_at": "2026-12-03",
-    "note": "Coverage carousel, 4 pages, rates read again 2026-12-03 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Brands read from its operator names: YAS as Mixx by Yas, AirtelTigo as AT Money, Telecel as Telecel Cash, Vodacom as M-Pesa, Movitel as e-Mola, Ethio Telecom as telebirr. Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
+    "observed_at": "2026-12-21",
+    "note": "Coverage carousel, 4 pages, rates read again 2026-12-21 (no mobile money rate shown for Mali): 21 countries plus an international card with Visa, Mastercard and SWIFT transfer. Each country shows one rate, 'the cheapest method available in the country', often prefixed 'from', and card at 5%. A footnote says the fees shown are those of the cheapest payment method available in each country, with the operators listed under each rate, so the page prices one operator only and never says which. The pricing block says 'from 1.75% + 100 FCFA fixed per transaction', for amounts between 200 and 9,999,999 FCFA, without saying which rates the fixed part adds to. Brands read from its operator names: YAS as Mixx by Yas, AirtelTigo as AT Money, Telecel as Telecel Cash, Vodacom as M-Pesa, Movitel as e-Mola, Ethio Telecom as telebirr. Currencies are each country's default currency in the public country catalogue of the API (https://api.saspay.me/api/v1/countries/, read 2026-12-01). Footer: SasPay says it is a technical integration service, not a payment institution, aggregator or PSP."
   },
   "legal-notice": {
     "url": "https://saspay.me/mentions-legales",
@@ -74,6 +74,6 @@
     "url": "https://app.saspay.me",
     "kind": "integrator_evidence",
     "observed_at": "2026-12-04",
-    "note": "Pricing table for Côte d'Ivoire in the SasPay merchant dashboard, behind sign-in and not public, read from a screenshot."
+    "note": "Pricing table for Côte d'Ivoire in the SasPay merchant dashboard, behind sign-in and not public, read from a screenshot. No public page gives payout rates for other countries: the docs page https://docs.saspay.me/api-reference/reference/my-rates (read 2026-12-21) says each merchant gets its rates per network and country from an authenticated call, and its example values are illustrations."
   }
 }

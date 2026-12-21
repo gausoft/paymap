@@ -1,7 +1,7 @@
 [
   {
     "country": "SN",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
     "direction": "collection",
     "percent": 2,
     "source": "pricing",
@@ -12,7 +12,51 @@
   },
   {
     "country": "SN",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing",
+    "note": {
+      "en": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated. Listed as Free Money, shown under its current brand.",
+      "fr": "Présentée sur la page des tarifs comme la commission du client final ; les conditions disent qu’elle est prélevée sur celui qui reçoit d’abord les fonds, puis sur le client final du marchand. TVA non précisée. Listé sous le nom Free Money, affiché sous sa marque actuelle."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 2,
+    "source": "pricing",
+    "note": {
+      "en": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated.",
+      "fr": "Présentée sur la page des tarifs comme la commission du client final ; les conditions disent qu’elle est prélevée sur celui qui reçoit d’abord les fonds, puis sur le client final du marchand. TVA non précisée."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "pricing",
+    "note": {
+      "en": "A separate line named SEND at 0.5% is listed without explanation.",
+      "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 2,
+    "source": "pricing",
+    "note": {
+      "en": "A separate line named SEND at 0.5% is listed without explanation. Listed as Free Money, shown under its current brand.",
+      "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication. Listé sous le nom Free Money, affiché sous sa marque actuelle."
+    }
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
     "direction": "payout",
     "percent": 2,
     "source": "pricing",
@@ -28,8 +72,8 @@
     "percent": 2,
     "source": "pricing",
     "note": {
-      "en": "Fee for sending the balance to a mobile money account.",
-      "fr": "Frais pour envoyer le solde vers un compte mobile money."
+      "en": "Fee for sending the balance to a mobile money account. No line per network: the page names no network for this transfer of the balance to mobile money.",
+      "fr": "Frais pour envoyer le solde vers un compte mobile money. Pas de ligne par réseau : la page ne nomme aucun réseau pour ce transfert du solde vers le mobile money."
     }
   },
   {

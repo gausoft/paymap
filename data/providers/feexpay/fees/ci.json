@@ -140,8 +140,8 @@
     "percent": 1,
     "source": "pricing",
     "note": {
-      "en": "Fee for sending the balance to a mobile money account.",
-      "fr": "Frais pour envoyer le solde vers un compte mobile money."
+      "en": "Fee for sending the balance to a mobile money account. No line per network: the page names no network for this transfer of the balance to mobile money.",
+      "fr": "Frais pour envoyer le solde vers un compte mobile money. Pas de ligne par réseau : la page ne nomme aucun réseau pour ce transfert du solde vers le mobile money."
     }
   },
   {

@@ -8,8 +8,8 @@
   "pricing": {
     "url": "https://feexpay.me/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-14",
-    "note": "Rates per country, read through the country selector of the page. Tax treatment not stated. Header of the collection column: commission per network for the end customer."
+    "observed_at": "2026-12-21",
+    "note": "Rates per country, read through the country selector of the page. Tax treatment not stated. Header of the collection column: commission per network for the end customer. Read again 2026-12-21: the country selector shows one rate per network, named and with its logo, for collection and for payout; the balance transfer to mobile money has one rate per country with no network. Moby Cash (Burkina Faso) uses a Moov logo file; Free Money (Senegal) and Togocom (Togo) are shown under their current brand."
   },
   "terms": {
     "url": "https://feexpay.me/terms-and-conditions",

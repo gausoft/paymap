@@ -1,15 +1,14 @@
 ---
 import FeeCountryCard from './FeeCountryCard.astro';
-import FeeReachList from './FeeReachList.astro';
 import FeeUniformRate from './FeeUniformRate.astro';
-import NoteText from './NoteText.astro';
+import NotesFold from './provider/NotesFold.astro';
 import type { Locale } from '../i18n/locales';
 import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
-import { feeSections } from '../lib/fee-sheet';
+import { feeSectionViews } from '../lib/fee-view';
 import type { Lookups } from '../lib/site-types';
 
-/** Fees by direction, each a grid of one card per country. */
+/** Fees by direction: what every price shares, one card per country, then the notes folded. */
 interface Props {
   locale: Locale;
   provider: Provider;
@@ -18,7 +17,7 @@ interface Props {
 
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
-const sections = feeSections(provider, lookups, strings);
+const sections = feeSectionViews(provider, lookups, strings);
 const currencies = new Map<string, string[]>();
 
 for (const entry of provider.coverage) {
@@ -32,25 +31,17 @@ for (const entry of provider.coverage) {
       <h3 class="fee-dir">
         {strings.directions[section.direction]} <small>{strings.fees.countries(section.cards.length)}</small>
       </h3>
+      {section.facts.length > 0 && <p class="fee-facts">{section.facts.map((fact) => <span>{fact}</span>)}</p>}
       {section.uniform !== null ? (
-        <FeeUniformRate locale={locale} section={section} lookups={lookups} strings={strings} />
+        <FeeUniformRate locale={locale} uniform={section.uniform} note={section.notes.map((note) => note.text).join(' ')} lookups={lookups} strings={strings} />
       ) : (
-        <>
-          {section.shared !== '' && <p class="fee-shared"><NoteText locale={locale} note={section.shared} /></p>}
-          {section.groups.map((group) => (
-            <div class="fee-group">
-              <p class="fee-group-text"><NoteText locale={locale} note={group.note} /></p>
-              <p class="fee-applies">{strings.fees.appliesTo}</p>
-              <FeeReachList locale={locale} methods={group.methods} lookups={lookups} strings={strings} />
-            </div>
+        <div class="fee-countries fluid-cards">
+          {section.cards.map((card) => (
+            <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
           ))}
-          <div class="fee-countries fluid-cards">
-            {section.cards.map((card) => (
-              <FeeCountryCard locale={locale} direction={section.direction} card={card} currencies={currencies.get(card.country) ?? []} lookups={lookups} strings={strings} />
-            ))}
-          </div>
-        </>
+        </div>
       )}
+      {section.uniform === null && <NotesFold locale={locale} notes={section.notes} lookups={lookups} />}
     </section>
   ))
 }
@@ -58,9 +49,7 @@ for (const entry of provider.coverage) {
 <style>
   .fee-dir { margin: var(--space-5) 0 var(--space-1); font: 500 var(--text-xl) var(--display); letter-spacing: 0; }
   .fee-dir small { margin-left: var(--space-1-5); font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
-  .fee-group { margin-top: var(--space-3); }
-  .fee-group-text { margin: 0; font-size: var(--text-sm); color: var(--ink-2); }
-  .fee-applies { margin: var(--space-2) 0 0; font-size: var(--text-sm); color: var(--ink-3); }
-  .fee-shared { margin: var(--space-2-5) 0 0; font-size: var(--text-xs); color: var(--ink-2); }
-  .fee-countries { --card-min: 22rem; --card-gap: var(--space-3-5); margin-top: var(--space-3); }
+  .fee-facts { display: flex; flex-wrap: wrap; gap: var(--space-1-5); margin: var(--space-2) 0 0; }
+  .fee-facts span { padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--sable-creux); font-size: var(--text-xs); font-weight: 500; color: var(--ink-2); }
+  .fee-countries { --card-min: 21rem; --card-gap: var(--space-3); margin-top: var(--space-3); }
 </style>

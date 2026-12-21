@@ -9,8 +9,8 @@
     "plan_is_processor": true,
     "approximate": true,
     "note": {
-      "en": "Gateway rate plus GeniusPay's 1% + 100 XOF; the pricing page gives this total as approximate.",
-      "fr": "Taux de la passerelle plus les 1 % + 100 F de GeniusPay ; la page des tarifs donne ce total comme approximatif."
+      "fr": "Opérateurs annoncés pour pawaPay, tous pays confondus : MTN, Orange, Airtel, M-Pesa, Wave, Vodacom, entre autres.",
+      "en": "Operators announced for pawaPay, all countries together: MTN, Orange, Airtel, M-Pesa, Wave, Vodacom, among others."
     },
     "source": "pricing"
   }

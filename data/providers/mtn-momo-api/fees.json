@@ -1,82 +1,101 @@
 [
   {
     "country": "GH",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "collection",
     "percent": 2,
     "note": {
-      "en": "Default rate; the page says it can be negotiated.",
-      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+      "en": "Default rate; the page says it can be negotiated. Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie. Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
     },
     "source": "fees-gh-collection"
   },
   {
     "country": "GH",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "percent": 1,
-    "source": "fees-gh-disbursement"
+    "source": "fees-gh-disbursement",
+    "note": {
+      "en": "Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
+    }
   },
   {
     "country": "NG",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "collection",
     "percent": 1.5,
     "note": {
-      "en": "Default rate; the page says it can be negotiated.",
-      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+      "en": "Default rate; the page says it can be negotiated. Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie. Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
     },
     "source": "fees-ng-collection"
   },
   {
     "country": "NG",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "percent": 1.5,
-    "source": "fees-ng-disbursement"
+    "source": "fees-ng-disbursement",
+    "note": {
+      "en": "Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
+    }
   },
   {
     "country": "LR",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "collection",
     "percent": 2,
     "note": {
-      "en": "Default rate; the page says it can be negotiated.",
-      "fr": "Taux par défaut ; la page précise qu’il se négocie."
+      "en": "Default rate; the page says it can be negotiated. Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Taux par défaut ; la page précise qu’il se négocie. Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
     },
     "source": "fees-lr-collection"
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "collection",
     "percent": 3,
     "note": {
-      "en": "Published rate; the same page says the percentage is set after negotiation.",
-      "fr": "Taux publié ; la même page précise que le pourcentage est fixé après négociation."
+      "en": "Published rate; the same page says the percentage is set after negotiation. Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Taux publié ; la même page précise que le pourcentage est fixé après négociation. Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
     },
     "source": "fees-ci-collection"
   },
   {
     "country": "CI",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "percent": 0,
-    "note": {"en": "Bulk payments.", "fr": "Paiements groupés."},
+    "note": {
+      "en": "Bulk payments. Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Paiements groupés. Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
+    },
     "source": "fees-ci-disbursement"
   },
   {
     "country": "CM",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "percent": 0,
-    "source": "fees-cm-disbursement"
+    "source": "fees-cm-disbursement",
+    "note": {
+      "en": "Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
+    }
   },
   {
     "country": "ZM",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
     "direction": "payout",
     "fixed": {"amount": 2, "currency": "ZMW"},
-    "source": "fees-zm-disbursement"
+    "source": "fees-zm-disbursement",
+    "note": {
+      "en": "Page of the MTN MoMo developer portal, so the operator is MTN MoMo.",
+      "fr": "Page du portail développeurs MTN MoMo : l’opérateur est donc MTN MoMo."
+    }
   }
 ]

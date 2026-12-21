@@ -1,12 +1,13 @@
 import type { ProviderStrings } from '../i18n/provider-types';
-import { dataText } from '../i18n/translate';
+import { dataText } from '../i18n/data-text';
 import type { Provider } from '../schema/provider';
 import { FEE_DIRECTIONS } from '../schema/constants';
+import { cheaper, feeCost } from './fee-cost';
 import { sayNotesOnce } from './fee-notes';
 import { uniformFees } from './fee-uniform';
 import { methodKey } from './offer-match';
 import { bandText, limitText, rateText } from './site-format';
-import type { FeeBlock, FeeChip, FeeCountry, FeePriceLine, FeeSection } from './fee-sheet-types';
+import type { FeeBlock, FeeChip, FeeCost, FeeCountry, FeePriceLine, FeeSection } from './fee-sheet-types';
 import type { Lookups } from './site-types';
 
 type Fee = Provider['fees'][number];
@@ -20,14 +21,6 @@ interface SheetContext {
   union: string | undefined;
   /** The provider own brand goes without a chip only when it names a single method. */
   ownAlone: boolean;
-}
-
-/** Sort key, cheapest first: free, then percentage, then fixed amount alone. */
-interface Cost {
-  rank: number;
-  percent: number;
-  fixed: number;
-  currency: string | undefined;
 }
 
 /** Payer, VAT and note a whole group of fees shares; what is already said higher up is left out. */
@@ -48,7 +41,10 @@ interface Entry {
   sentences: string[];
   /** The sheet's own note of the fee, the last of `sentences`, or empty. */
   remark: string;
-  cost: Cost;
+  cost: FeeCost;
+  band: string;
+  restriction: string | undefined;
+  starting: boolean;
   tiered: boolean;
   /** The rate carries a band, a floor, a cap, "from", "about" or a restriction. */
   precise: boolean;
@@ -76,12 +72,14 @@ export function feeSections(provider: Provider, lookups: Lookups, strings: Provi
     const lift = directionLift(fees, provider);
     const plans = distinct(fees.map((fee) => fee.plan ?? null));
     const plan = plans.length === 1 ? (plans[0] ?? null) : null;
-    const shared = sentences([plan === null ? undefined : strings.fees.plan(dataText(strings.locale, plan)), ...liftTexts(lift, context)]);
+    const sharedFacts = [...(plan === null ? [] : [strings.fees.plan(dataText(strings.locale, plan))]), ...liftTexts({ ...lift, note: undefined }, context)];
+    const sharedRemark = lift.note === undefined ? '' : dataText(strings.locale, lift.note);
+    const shared = sentences([...sharedFacts, sharedRemark]);
     const cards = countryOrder(fees, provider).map((country) => countryCard(country, fees, { lift, single: plan !== null }, context));
 
     const uniform = uniformFees(fees, provider, cards.map((card) => card.country), strings);
 
-    sections.push(sayNotesOnce({ direction, shared, groups: [], uniform, cards }));
+    sections.push(sayNotesOnce({ direction, shared, sharedFacts, sharedRemark, groups: [], uniform, cards }));
   }
 
   return sections;
@@ -159,9 +157,12 @@ function countryCard(country: string, all: Fee[], section: { lift: Lift; single:
 
   const unpublished = apart === undefined ? '' : sentences([dataText(context.strings.locale, apart)]);
 
-  const remark = own.note === undefined ? {} : { commonRemark: dataText(context.strings.locale, own.note), commonRest: sentences(liftTexts({ ...own, note: undefined }, context)) };
+  return { country, unpublished, common: sentences(liftTexts(own, context)), ...commonParts(own, context), blocks };
+}
 
-  return { country, unpublished, common: sentences(liftTexts(own, context)), ...remark, blocks };
+/** The note of what a card or a plan shares, apart from its payer and VAT; empty when it shares no note. */
+function commonParts(own: Lift, context: SheetContext): { commonRemark?: string; commonRest?: string } {
+  return own.note === undefined ? {} : { commonRemark: dataText(context.strings.locale, own.note), commonRest: sentences(liftTexts({ ...own, note: undefined }, context)) };
 }
 
 /** A plan of several fees says once, under its name, what they all share and the card does not say yet. */
@@ -172,6 +173,7 @@ function planBlock(plan: string | null, fees: Fee[], said: Lift, context: SheetC
   return {
     plan: plan === null ? null : dataText(context.strings.locale, plan),
     common: sentences(liftTexts(own, context)),
+    ...commonParts(own, context),
     lines: priceLines(fees.map((fee) => entry(fee, told, context)), context),
   };
 }
@@ -191,31 +193,16 @@ function entry(fee: Fee, said: Lift, context: SheetContext): Entry {
     note: said.note === fee.note ? undefined : fee.note,
   };
 
-  const rate = rateText(fee, strings);
-  const limits = [bandText(fee, strings), limitText(fee, strings)].filter((part) => part !== '').join(', ');
+  const rate = `${fee.approximate === true ? '≈ ' : ''}${rateText(fee, strings)}`;
+  const band = bandText(fee, strings);
+  const limits = [band, limitText(fee, strings)].filter((part) => part !== '').join(', ');
   const texts = liftTexts(left, context);
 
   const origin = plain ? undefined : fee.card_origin;
 
-  return { key: JSON.stringify([rate, limits, texts]), chip, origin, rate, limits, sentences: texts, remark: left.note === undefined ? '' : dataText(strings.locale, left.note), cost: cost(fee), tiered: fee.band !== undefined, precise: [fee.band, fee.cap, fee.minimum, fee.restricted_to, fee.approximate, fee.starting_rate].some((value) => value !== undefined) };
-}
+  const restriction = fee.restricted_to === undefined ? undefined : strings.fees.restrictions[fee.restricted_to];
 
-/** A fee shown as free (no amount, or zero) ranks first, as `rateText` says it. */
-function cost(fee: Fee): Cost {
-  const percent = fee.percent ?? 0;
-  const fixed = fee.fixed?.amount ?? 0;
-  const rank = percent === 0 && fixed === 0 ? 0 : fee.percent !== undefined && percent > 0 ? 1 : 2;
-
-  return { rank, percent, fixed, currency: fee.fixed?.currency };
-}
-
-/** Fixed amounts are compared only in the same currency; otherwise the data order stays. */
-function cheaper(a: Cost, b: Cost): number {
-  if (a.rank !== b.rank || a.percent !== b.percent) {
-    return a.rank - b.rank || a.percent - b.percent;
-  }
-
-  return a.currency === b.currency ? a.fixed - b.fixed : 0;
+  return { key: JSON.stringify([rate, limits, texts, restriction]), chip, origin, rate, limits, sentences: texts, remark: left.note === undefined ? '' : dataText(strings.locale, left.note), cost: feeCost(fee), band, restriction, starting: fee.starting_rate === true, tiered: fee.band !== undefined, precise: [fee.band, fee.cap, fee.minimum, fee.restricted_to, fee.approximate, fee.starting_rate].some((value) => value !== undefined) };
 }
 
 /** A card without brand is named by where it comes from, and by the monetary union when there is one. */
@@ -266,7 +253,10 @@ function priceLines(entries: Entry[], context: SheetContext): FeePriceLine[] {
     const rest = sentences([originSentence, ...first.sentences.slice(0, first.remark === '' ? undefined : -1)]);
     const remark = first.remark === '' ? {} : { remark: first.remark, rest };
 
-    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false, ...remark, ...(group.some((item) => item.precise) ? { precise: true as const } : {}) }, originSentence);
+    const tier = first.band === '' ? {} : { band: first.band, cost: first.cost };
+    const restricted = { ...(first.restriction === undefined ? {} : { restriction: first.restriction }), ...(first.starting ? { starting: true as const } : {}) };
+
+    return perMethod({ chips, rate: first.rate, limits: first.limits, note: sentences([originSentence, ...first.sentences]), joined: false, ...remark, ...tier, ...restricted, ...(group.some((item) => item.precise) ? { precise: true as const } : {}) }, originSentence);
   });
 }
 

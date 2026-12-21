@@ -1,5 +1,17 @@
 [
   {
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 0,
+    "max": 72,
+    "unit": "hours",
+    "note": {
+      "en": "Mobile money payments become available on the balance the same day; card payments after 72 hours.",
+      "fr": "Les paiements par mobile money sont disponibles sur le solde le jour même ; les paiements par carte, après 72 heures."
+    },
+    "source": "docs-payouts"
+  },
+  {
     "destination": "any",
     "trigger": "on_request",
     "min": 0,
@@ -7,9 +19,9 @@
     "conditional": true,
     "unit": "minutes",
     "note": {
-      "en": "Marchand Pro accounts only: instant payout on request. Other accounts: payouts follow the period the merchant picks: every 3 days, weekly or monthly.",
-      "fr": "Comptes Marchand Pro uniquement : reversement instantané sur demande. Autres comptes : les reversements suivent la période choisie par le marchand, tous les 3 jours, chaque semaine ou chaque mois."
+      "en": "Merchants on the professional offer only, up to 300,000 FCFA a week. Other accounts are paid every 3, 7 or 30 days, or once the balance reaches an amount they set, 50,000 FCFA at least.",
+      "fr": "Marchands de l’offre professionnelle uniquement, jusqu’à 300 000 FCFA par semaine. Les autres comptes sont reversés tous les 3, 7 ou 30 jours, ou dès que le solde atteint un montant choisi, 50 000 FCFA au minimum."
     },
-    "source": "faq-settlement"
+    "source": "docs-payouts"
   }
 ]

@@ -4,13 +4,303 @@
     "method": {"kind": "mobile_money", "brand": "mpesa"},
     "direction": "collection",
     "percent": 1,
-    "starting_rate": true,
     "vat_included": false,
     "payer": "merchant",
     "source": "fees",
+    "band": {
+      "to": {"amount": 100, "currency": "KES"}
+    },
     "note": {
-      "en": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 501 KSH; 10 KSH + 1% below 1,001 KSH; 15 KSH + 1% below 1,501 KSH; 20 KSH + 1% below 2,501 KSH; 25 KSH + 1% below 3,501 KSH; 34 KSH + 1% below 5,001 KSH; 42 KSH + 1% below 7,501 KSH; 48 KSH + 1% below 10,001 KSH; 57 KSH + 1% below 15,001 KSH; 62 KSH + 1% below 20,001 KSH; 67 KSH + 1% below 25,001 KSH; 72 KSH + 1% below 30,001 KSH; 83 KSH + 1% below 35,001 KSH; 99 KSH + 1% below 40,001 KSH; 103 KSH + 1% below 45,001 KSH; 108 KSH + 1% below 150,001 KSH.",
-      "fr": "Barème par tranche de montant : une part fixe plus 1 % : 0 KSH + 1 % sous 101 KSH ; 5 KSH + 1 % sous 501 KSH ; 10 KSH + 1 % sous 1,001 KSH ; 15 KSH + 1 % sous 1,501 KSH ; 20 KSH + 1 % sous 2,501 KSH ; 25 KSH + 1 % sous 3,501 KSH ; 34 KSH + 1 % sous 5,001 KSH ; 42 KSH + 1 % sous 7,501 KSH ; 48 KSH + 1 % sous 10,001 KSH ; 57 KSH + 1 % sous 15,001 KSH ; 62 KSH + 1 % sous 20,001 KSH ; 67 KSH + 1 % sous 25,001 KSH ; 72 KSH + 1 % sous 30,001 KSH ; 83 KSH + 1 % sous 35,001 KSH ; 99 KSH + 1 % sous 40,001 KSH ; 103 KSH + 1 % sous 45,001 KSH ; 108 KSH + 1 % sous 150,001 KSH."
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 5, "currency": "KES"},
+    "band": {
+      "from": {"amount": 101, "currency": "KES"},
+      "to": {"amount": 500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 10, "currency": "KES"},
+    "band": {
+      "from": {"amount": 501, "currency": "KES"},
+      "to": {"amount": 1000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 15, "currency": "KES"},
+    "band": {
+      "from": {"amount": 1001, "currency": "KES"},
+      "to": {"amount": 1500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 20, "currency": "KES"},
+    "band": {
+      "from": {"amount": 1501, "currency": "KES"},
+      "to": {"amount": 2500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 25, "currency": "KES"},
+    "band": {
+      "from": {"amount": 2501, "currency": "KES"},
+      "to": {"amount": 3500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 34, "currency": "KES"},
+    "band": {
+      "from": {"amount": 3501, "currency": "KES"},
+      "to": {"amount": 5000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 42, "currency": "KES"},
+    "band": {
+      "from": {"amount": 5001, "currency": "KES"},
+      "to": {"amount": 7500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 48, "currency": "KES"},
+    "band": {
+      "from": {"amount": 7501, "currency": "KES"},
+      "to": {"amount": 10000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 57, "currency": "KES"},
+    "band": {
+      "from": {"amount": 10001, "currency": "KES"},
+      "to": {"amount": 15000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 62, "currency": "KES"},
+    "band": {
+      "from": {"amount": 15001, "currency": "KES"},
+      "to": {"amount": 20000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 67, "currency": "KES"},
+    "band": {
+      "from": {"amount": 20001, "currency": "KES"},
+      "to": {"amount": 25000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 72, "currency": "KES"},
+    "band": {
+      "from": {"amount": 25001, "currency": "KES"},
+      "to": {"amount": 30000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 83, "currency": "KES"},
+    "band": {
+      "from": {"amount": 30001, "currency": "KES"},
+      "to": {"amount": 35000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 99, "currency": "KES"},
+    "band": {
+      "from": {"amount": 35001, "currency": "KES"},
+      "to": {"amount": 40000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 103, "currency": "KES"},
+    "band": {
+      "from": {"amount": 40001, "currency": "KES"},
+      "to": {"amount": 45000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 108, "currency": "KES"},
+    "band": {
+      "from": {"amount": 45001, "currency": "KES"},
+      "to": {"amount": 150000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
     }
   },
   {
@@ -18,13 +308,87 @@
     "method": {"kind": "mobile_money", "brand": "mpesa"},
     "direction": "payout",
     "percent": 1,
-    "starting_rate": true,
     "vat_included": false,
     "payer": "merchant",
     "source": "fees",
+    "band": {
+      "to": {"amount": 100, "currency": "KES"}
+    },
     "note": {
-      "en": "Tiered by amount: a fixed part plus 1%: 0 KSH + 1% below 101 KSH; 5 KSH + 1% below 1,501 KSH; 9 KSH + 1% below 5,001 KSH; 11 KSH + 1% below 20,001 KSH; 13 KSH + 1% below 150,000 KSH.",
-      "fr": "Barème par tranche de montant : une part fixe plus 1 % : 0 KSH + 1 % sous 101 KSH ; 5 KSH + 1 % sous 1,501 KSH ; 9 KSH + 1 % sous 5,001 KSH ; 11 KSH + 1 % sous 20,001 KSH ; 13 KSH + 1 % sous 150,000 KSH."
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 5, "currency": "KES"},
+    "band": {
+      "from": {"amount": 101, "currency": "KES"},
+      "to": {"amount": 1500, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 9, "currency": "KES"},
+    "band": {
+      "from": {"amount": 1501, "currency": "KES"},
+      "to": {"amount": 5000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 11, "currency": "KES"},
+    "band": {
+      "from": {"amount": 5001, "currency": "KES"},
+      "to": {"amount": 20000, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
+    }
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1,
+    "vat_included": false,
+    "payer": "merchant",
+    "source": "fees",
+    "fixed": {"amount": 13, "currency": "KES"},
+    "band": {
+      "from": {"amount": 20001, "currency": "KES"},
+      "to": {"amount": 149999, "currency": "KES"}
+    },
+    "note": {
+      "en": "The operator's fee at cost, plus 1% charged by PawaPay.",
+      "fr": "Les frais de l’opérateur au prix coûtant, plus 1 % prélevé par PawaPay."
     }
   }
 ]

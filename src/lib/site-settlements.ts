@@ -1,10 +1,10 @@
 import { countryName } from '../i18n/country-names';
 import type { ProviderStrings } from '../i18n/provider-types';
-import { dataText } from '../i18n/translate';
+import { dataText } from '../i18n/data-text';
 import { SETTLEMENT_DESTINATIONS } from '../schema/constants';
 import type { Provider } from '../schema/provider';
 import { sourceLabel } from './site-sources';
-import type { Fact } from './site-types';
+import type { DelayParts, SettlementFact } from './settlement-types';
 
 type Settlement = Provider['settlements'][number];
 
@@ -21,7 +21,7 @@ const WEEKEND_DAYS = 2;
  * same account cannot both be true, each row names its page, and `disputedCountries` says it
  * once above the rows, so the visitor sees every statement instead of one picked for them.
  */
-export function settlementFacts(provider: Provider, strings: ProviderStrings): Fact[] {
+export function settlementFacts(provider: Provider, strings: ProviderStrings): SettlementFact[] {
   const ordered = [...provider.settlements].sort((a, b) => compare(a, b, strings));
 
   return ordered.map((delay) => settlementFact(provider, delay, strings, contradicted(provider.settlements, delay)));
@@ -90,20 +90,26 @@ function overlaps([lowA, highA]: [number, number], [lowB, highB]: [number, numbe
   return lowA <= highB && lowB <= highA;
 }
 
-function settlementFact(provider: Provider, delay: Settlement, strings: ProviderStrings, disputed: boolean): Fact {
+function settlementFact(provider: Provider, delay: Settlement, strings: ProviderStrings, disputed: boolean): SettlementFact {
   const { settlements } = strings;
   const destination = settlements.destinations[delay.destination];
   const country = delay.country === undefined ? undefined : countryName(strings.locale, delay.country);
   const label = country === undefined ? destination : delay.destination === 'any' ? country : `${country} · ${settlements.destinationsAfterCountry[delay.destination]}`;
   const page = provider.sources[delay.source]?.url;
+  const parts = settlements.delay(delay.min, delay.max, delay.unit);
 
-  const notes = [
+  const tags = [
     delay.trigger === undefined ? undefined : settlements.triggers[delay.trigger],
-    delay.note === undefined ? undefined : dataText(strings.locale, delay.note),
+    delay.conditional === true ? settlements.conditional : undefined,
     disputed && page !== undefined ? settlements.per(sourceLabel(page)) : undefined,
   ].filter((part): part is string => part !== undefined);
 
-  const fact: Fact = { label, value: settlements.delay(delay.min, delay.max, delay.unit), pill: delay.max === 0 && delay.conditional !== true ? 'fast' : 'plain', source: delay.source };
+  const fact: SettlementFact = { label, value: delayText(parts), pill: delay.max === 0 && delay.conditional !== true ? 'fast' : 'plain', source: delay.source, country: delay.country, destination, delay: parts, tags };
 
-  return notes.length === 0 ? fact : { ...fact, note: notes.join(' · ') };
+  return delay.note === undefined ? fact : { ...fact, note: dataText(strings.locale, delay.note) };
+}
+
+/** The three parts of a delay as one phrase. */
+function delayText({ lead, figure, unit }: DelayParts): string {
+  return [lead, figure, unit].filter((part) => part !== '').join(' ');
 }

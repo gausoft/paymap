@@ -7,8 +7,8 @@ import { LOCALES } from '../i18n/locales';
  */
 const LIVE_PATHS: ReadonlySet<string> = new Set(['/', '/chat', '/providers', '/countries', '/glossary', '/contribute', '/contribute/report', '/contribute/suggest', '/privacy']);
 
-/** Pages built from a pattern, matched on the path without locale: one sheet per provider. */
-const LIVE_PATTERNS: readonly RegExp[] = [/^\/providers\/[a-z0-9-]+$/];
+/** Pages built from a pattern, matched on the path without locale: one per provider, one per country. */
+const LIVE_PATTERNS: readonly RegExp[] = [/^\/providers\/[a-z0-9-]+$/, /^\/countries\/[a-z0-9-]+$/];
 
 /** Whether a link target has a page. Absolute URLs are always taken as live. */
 export function isLive(href: string): boolean {

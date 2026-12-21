@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { DATA_FR, DATA_FR_BY_PROVIDER } from '../src/i18n/data-fr';
-import { dataText } from '../src/i18n/translate';
+import { dataText } from '../src/i18n/data-text';
 import { displayedTexts } from '../src/lib/data-texts';
 import { textPairs } from '../src/lib/data-translations';
 import { loadDataset } from '../src/lib/load-dataset';
@@ -132,5 +132,11 @@ describe('French versions of data text', () => {
   it('does not take an inherited property of the table for a French version', () => {
     expect(dataText('fr', 'constructor')).toBe('constructor');
     expect(dataText('fr', '__proto__')).toBe('__proto__');
+  });
+});
+
+describe('contributions service', () => {
+  it('imports the page texts without the data files, which only the site build can read', () => {
+    expect(readFileSync('src/i18n/translate.ts', 'utf8')).not.toMatch(/data-fr|import\.meta\.glob/);
   });
 });

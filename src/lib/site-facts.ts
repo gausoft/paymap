@@ -1,6 +1,6 @@
 import type { ProviderStrings } from '../i18n/provider-types';
 import { countryName } from '../i18n/country-names';
-import { dataText } from '../i18n/translate';
+import { dataText } from '../i18n/data-text';
 import type { Provider } from '../schema/provider';
 import type { TransactionLimit } from '../schema/amount-types';
 import { formatMoney } from './site-format';

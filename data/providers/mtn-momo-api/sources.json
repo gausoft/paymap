@@ -28,47 +28,47 @@
   "fees-gh-collection": {
     "url": "https://momodeveloper.mtn.com/Ghana_Collection_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-gh-disbursement": {
     "url": "https://momodeveloper.mtn.com/Ghana_Disbursement_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-ng-collection": {
     "url": "https://momodeveloper.mtn.com/NigeriaCollection_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-ng-disbursement": {
     "url": "https://momodeveloper.mtn.com/Nigeria_Disbursement_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-lr-collection": {
     "url": "https://momodeveloper.mtn.com/Liberia_Collection_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-ci-collection": {
     "url": "https://momodeveloper.mtn.com/IvoryCoast_Collection_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-ci-disbursement": {
     "url": "https://momodeveloper.mtn.com/IvoryCoast_Disbursement_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-cm-disbursement": {
     "url": "https://momodeveloper.mtn.com/Cameroon_Disbursement_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "fees-zm-disbursement": {
     "url": "https://momodeveloper.mtn.com/Zambia_Disbursement_productDetails",
     "kind": "official_docs",
-    "observed_at": "2026-12-01"
+    "observed_at": "2026-12-21"
   },
   "umoa-register-2026-06": {
     "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",

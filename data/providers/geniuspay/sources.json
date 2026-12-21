@@ -8,14 +8,14 @@
   "pricing": {
     "url": "https://geniuspay.ci/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-05",
+    "observed_at": "2026-12-21",
     "confidence": "medium",
-    "note": "1% + 100 XOF per successful transaction, on top of the gateway's rate; no subscription fee. Stripe (cards and wallets 6% + 100 XOF, subscriptions 7% + 100 XOF) and PayPal through PaiementPro (11% + 100 XOF) are priced without a country and are not listed as country fees. A Stripe guide (https://geniuspay.ci/academy/stripe-guide, read 2026-12-05) gives 5% all included. Country counts differ across the site: 24 on the home page (https://geniuspay.ci/), 26+ and 30+ on this page, 23 in the API reference, 12 on the country request page (https://geniuspay.ci/country-waitlist), both read 2026-12-05."
+    "note": "1% + 100 XOF per successful transaction, on top of the gateway's rate; no subscription fee. One price per gateway and way to pay, with the operators named under it: Wave direct 1.5% (Côte d'Ivoire), pawaPay about 3.5% (MTN, Orange, Airtel, M-Pesa, Wave, Vodacom), PAL 3.5% (MTN, Orange, Wave, Moov, Free, EMONEY, MOBICASH), Paystack 3.5% for mobile money (MTN, Orange, Wave, Côte d'Ivoire) and 5% for cards, CinetPay 5% (Orange, MTN, Moov, Free Money), PaiementPro 5% for mobile money and 10% for cards. The page says the merchant chooses among gateways and sets a preferred one in the dashboard; the API takes a gateway or payment method, and without one the hosted checkout lets the customer pick. The operators of a gateway are listed for all its countries together, except Paystack in the detailed table. Stripe (cards and wallets 6% + 100 XOF, subscriptions 7% + 100 XOF) and PayPal through PaiementPro (11% + 100 XOF) are priced without a country and are not listed as country fees. A Stripe guide (https://geniuspay.ci/academy/stripe-guide, read 2026-12-05) gives 5% all included. Country counts differ across the site: 24 on the home page (https://geniuspay.ci/), 26+ and 30+ on this page, 23 in the API reference, 12 on the country request page (https://geniuspay.ci/country-waitlist), both read 2026-12-05."
   },
   "docs-api": {
     "url": "https://geniuspay.ci/docs/api",
     "kind": "official_docs",
-    "observed_at": "2026-12-05",
+    "observed_at": "2026-12-21",
     "note": "Hosted checkout or direct gateway redirect, amounts from 200 XOF, sandbox and live keys. Webhooks signed with HMAC-SHA256 of the timestamp and payload. The pawaPay table lists 12 countries as currently available through that gateway."
   },
   "docs-subscriptions": {

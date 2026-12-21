@@ -7,7 +7,7 @@ export const PROVIDER_FR: ProviderStrings = {
   breadcrumbLabel: 'Fil d’Ariane',
   providers: 'Services',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Reversement', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
+  sections: { coverage: 'Couverture', fees: 'Frais', settlements: 'Recevoir votre argent', integration: 'Intégration', onboarding: 'Ouverture de compte', operations: 'Fonctionnement', licences: 'Licences' },
   integrationIntro: 'Les six points de l’indice de transparence : ce que le service publie et que chacun peut vérifier.',
   basedIn: (country) => `Siège : ${country}`,
   checkedOn: (date) => `Vérifié auprès de ses sources le ${date}`,
@@ -21,7 +21,7 @@ export const PROVIDER_FR: ProviderStrings = {
     texts: {
       coverage: 'Nous n’avons pas encore de source sur les pays et les moyens de paiement de ce service.',
       fees: 'Nous n’avons pas encore de source sur les tarifs de ce service.',
-      settlements: 'Nous n’avons pas encore de source sur les délais de reversement de ce service.',
+      settlements: 'Nous n’avons pas encore de source sur le temps que met votre argent à vous parvenir.',
       onboarding: 'Nous n’avons pas encore de source sur l’ouverture d’un compte.',
       integration: 'Nous n’avons pas encore de source sur les outils développeur de ce service.',
       licences: 'Nous n’avons pas encore de source sur les agréments de ce service.',
@@ -70,18 +70,13 @@ export const PROVIDER_FR: ProviderStrings = {
   coverage: {
     listed: (count, name) => `${count > 1 ? `${count} pays annoncés` : '1 pays annoncé'} par ${name}.`,
     unnamed: (kinds) => `${kinds} : réseaux non précisés`,
-    notes: (count) => `Notes (${count})`,
-    noteAllCountries: 'S’applique à tous les pays listés.',
-    noteCountries: (names) => `S’applique à : ${names}.`,
     country: 'Pays',
     collect: 'Encaisser',
     send: 'Envoyer',
     methods: 'Moyens de paiement',
-    families: { cards: 'Cartes', mobile: 'Mobile money', wallets: 'Portefeuilles', other: 'Autres' },
     unknown: 'Non précisé',
     otherOperator: 'Autre opérateur',
     singleCurrency: (code, name) => `Tous les montants en ${code}, ${name}`,
-    services: 'Services',
     capabilities: {
       bulk_payout: () => 'Envoi en masse',
       refund: (days) => (days === undefined ? 'Remboursement' : `Remboursement sous ${days} ${days > 1 ? 'jours' : 'jour'}`),
@@ -90,17 +85,10 @@ export const PROVIDER_FR: ProviderStrings = {
   },
   newTab: '(nouvel onglet)',
   sourcesCount: (count) => `Sources (${count})`,
+  notesCount: (count) => (count === 1 ? 'Note (1)' : `Notes (${count})`),
   prices: {
-    intro: (fixed) => (fixed === '' ? 'Par paiement réussi, tel qu’annoncé.' : `Par paiement réussi : le taux ci-dessous + ${fixed}, tel qu’annoncé.`),
-    wallet: 'Portefeuille',
-    card: 'Carte',
-    mobileShort: 'Mobile',
-    byProvider: 'Le prix dépend du prestataire qui traite le paiement.',
-    showAll: (count) => (count > 1 ? `Voir les ${count} autres pays` : 'Voir l’autre pays'),
-    showLess: 'Réduire la liste',
-    legend: '≈ approximatif · ? prix non précisé · – non annoncé',
-    unstated: 'Prix non précisé',
-    notOffered: 'Non annoncé',
+    intro: 'Le prix dépend de la passerelle qui traite le paiement. Montant par paiement réussi, dans les pays affichés.',
+    via: (processor) => `Via ${processor}`,
   },
   balance: { held: (name) => `Sur un solde ${name}`, direct: 'Directement sur votre compte' },
   hint: {
@@ -127,28 +115,35 @@ export const PROVIDER_FR: ProviderStrings = {
     range: (from, to) => `${from} à ${to}`,
     upTo: (to) => `Jusqu’à ${to}`,
     from: (from) => `À partir de ${from}`,
-    startingAt: (rate) => `Dès ${rate}`,
+    startingAt: (rate) => `À partir de ${rate}`,
+    byAmount: 'Selon le montant',
+    tiers: (count) => `Voir le barème (${count} tranches)`,
+    tierAmount: 'Montant du paiement',
+    tierFee: 'Frais',
+    restrictions: { in_person: 'En magasin', merchant_app: 'Application marchand', segment: 'Certains marchands' },
+    operatorsNamed: 'Quand le service publie un seul prix « mobile money » pour un pays, il est affiché pour chaque opérateur que le service y annonce.',
+    fromAccount: 'Relevé sur un compte marchand',
+    partlyFromAccount: 'Relevé en partie sur un compte marchand',
     cardOrigins: { local: 'Cartes locales', regional: 'Cartes régionales', international: 'Cartes internationales' },
     payers: { merchant: 'Payés par le marchand', customer: 'Payés par le client', configurable: 'Payeur au choix' },
-    appliesTo: 'S’applique à :',
+    everywhere: 'Le même tarif pour tous les pays et moyens de paiement listés.',
     allCountries: 'tous les pays listés',
   },
   settlements: {
     intro: 'Le temps que met l’argent encaissé à devenir le vôtre, tel que le service l’annonce.',
-    destinations: { balance: 'Crédit sur votre solde chez le service', mobile_money: 'Vers votre compte mobile money', bank_account: 'Vers votre compte bancaire', any: 'Reversement' },
-    destinationsAfterCountry: { balance: 'crédit sur votre solde', mobile_money: 'vers votre compte mobile money', bank_account: 'vers votre compte bancaire', any: 'reversement' },
+    destinations: { balance: 'Crédit sur votre solde chez le service', mobile_money: 'Vers votre compte mobile money', bank_account: 'Vers votre compte bancaire', any: 'Vers votre compte' },
+    destinationsAfterCountry: { balance: 'crédit sur votre solde', mobile_money: 'vers votre compte mobile money', bank_account: 'vers votre compte bancaire', any: 'vers votre compte' },
     triggers: { automatic: 'Automatique', on_request: 'Sur demande' },
     delay: (min, max, unit) => {
-      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['heure', 'heures'], business_hours: ['heure ouvrée', 'heures ouvrées'], days: ['jour', 'jours'], business_days: ['jour ouvré', 'jours ouvrés'] }[unit];
-      if (max === 0) return 'Immédiat';
-      if (min === 0) return `Jusqu’à ${max} ${max > 1 ? many : one}`;
-      return min === max ? `${min} ${min > 1 ? many : one}` : `${min} à ${max} ${many}`;
+      const [one, many] = ({ minutes: ['minute', 'minutes'], hours: ['heure', 'heures'], business_hours: ['heure ouvrée', 'heures ouvrées'], days: ['jour', 'jours'], business_days: ['jour ouvré', 'jours ouvrés'] } satisfies Record<typeof unit, [string, string]>)[unit];
+      if (max === 0) return { lead: '', figure: 'Immédiat', unit: '' };
+      if (min === 0) return { lead: 'Jusqu’à', figure: `${max}`, unit: max > 1 ? many : one };
+      return min === max ? { lead: '', figure: `${min}`, unit: min > 1 ? many : one } : { lead: '', figure: `${min} à ${max}`, unit: many };
     },
+    conditional: 'Sous conditions',
     contradiction: (places) => `Le service n’annonce pas le même délai d’une page à l’autre (${places}). Chaque déclaration est affichée avec sa page.`,
     noCountry: 'sans pays précisé',
     per: (page) => `Selon ${page}`,
-    noteAllRows: 'S’applique à tous les délais listés.',
-    noteRows: (rows) => `S’applique à : ${rows}.`,
   },
   licences: {
     holder: (holder) => `titulaire : ${holder}`,

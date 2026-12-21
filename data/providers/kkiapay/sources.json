@@ -2,64 +2,64 @@
   "pricing": {
     "url": "https://kkiapay.me/tarifs/",
     "kind": "official_page",
-    "observed_at": "2026-11-19",
+    "observed_at": "2026-12-21",
     "confidence": "low",
-    "note": "https://kkiapay.me/pricing redirects here. Contradicts the FAQ on who bears fees and on the country list. The page repeats each country table in a second layout that shows only the TPE column. The first month free is stated for Benin only."
+    "note": "https://kkiapay.me/pricing redirects here. Contradicts the FAQ on who bears fees and on the country list. The page repeats each country table in a second layout that shows only the TPE column. The first month free is stated for Benin only. Mobile money operators are shown as logos, one set per country. The Push Up column is empty for Burkina Faso."
   },
   "faq": {
     "url": "https://kkiapay.me/faq/",
     "kind": "official_page",
-    "observed_at": "2026-11-19",
+    "observed_at": "2026-12-21",
     "confidence": "low",
     "note": "Says only the customer bears transaction fees and that Kkiapay operates in 4 countries (Benin, Togo, Cote d'Ivoire, Senegal); the pricing page shows merchant-borne rates and 6 countries. Also says a registered business is required, while the docs describe an individual consultant account."
   },
   "docs-fees": {
     "url": "https://docs.kkiapay.me/v1/paiements/frais",
     "kind": "official_docs",
-    "observed_at": "2026-11-19",
+    "observed_at": "2026-12-21",
     "note": "Per-country mobile money rates (customer-borne by default) and card rates, same as the Integration plan of the pricing page. Bank settlement costs 7,000 FCFA whatever the amount. No fee for settlement to mobile money is stated on this page."
   },
   "docs-intro": {
     "url": "https://docs.kkiapay.me/v1",
     "kind": "official_docs",
-    "observed_at": "2026-11-19"
+    "observed_at": "2026-12-21"
   },
   "docs-activation": {
     "url": "https://docs.kkiapay.me/v1/compte/activation-de-compte",
     "kind": "official_docs",
-    "observed_at": "2026-11-19"
+    "observed_at": "2026-12-21"
   },
   "umoa-ep-register-2026-08": {
     "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
     "kind": "regulator_register",
-    "observed_at": "2026-11-19",
+    "observed_at": "2026-12-21",
     "note": "UMOA list of licensed payment institutions, as of 2026-08-31."
   },
   "headquarters": {
     "url": "https://kkiapay.me/conditions-generales-dutilisation/?lang=en",
     "kind": "official_page",
-    "observed_at": "2026-11-19",
+    "observed_at": "2026-12-21",
     "note": "Terms of use: OPEN SI, registered office in Cotonou, Benin."
   },
   "push": {
     "url": "https://kkiapay.me/kkiapay-push/",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "docs-transactions": {
     "url": "https://docs.kkiapay.me/v1/paiements/transactions",
     "kind": "official_docs",
-    "observed_at": "2026-11-27"
-  },
-  "faq-settlement": {
-    "url": "https://kkiapay.me/faq/",
-    "kind": "official_page",
-    "observed_at": "2026-12-02"
+    "observed_at": "2026-12-21"
   },
   "pricing-en": {
     "url": "https://kkiapay.me/pricing/?lang=en",
     "kind": "official_page",
-    "observed_at": "2026-12-08",
-    "note": "English version of the pricing page; the Senegal block names the mobile money networks."
+    "observed_at": "2026-12-21",
+    "note": "English version of the pricing page. It differs from the French one: 2.4% for Wave in Senegal, and 1.5% for the Appli mobile plan in Cote d'Ivoire and Senegal, against 1.9% and 1.3%."
+  },
+  "docs-payouts": {
+    "url": "https://docs.kkiapay.me/v1/paiements/remboursements",
+    "kind": "official_docs",
+    "observed_at": "2026-12-21"
   }
 }

@@ -1,4 +1,3 @@
-import { join } from 'node:path';
 import type { APIRoute, InferGetStaticPropsType } from 'astro';
 import { renderShareCard } from '../../lib/share-card-image';
 import { shareCardPages } from '../../lib/share-cards';
@@ -10,7 +9,7 @@ export const getStaticPaths = () => shareCardPages(currentSite()).map(({ path, c
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 export const GET: APIRoute<Props> = async ({ props }) => {
-  const png = await renderShareCard(props.card, join(dataRoot(), 'public'));
+  const png = await renderShareCard(props.card, dataRoot());
 
   return new Response(png, { headers: { 'Content-Type': 'image/png' } });
 };

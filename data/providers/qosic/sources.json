@@ -8,8 +8,8 @@
   "pricing": {
     "url": "https://qosic.com/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-07",
-    "note": "Rates per country, read through the country selector of the page (also in the script file the page loads). The FAQ of the same page gives 1.7% on collection with no country, and two settlement delays. Integration and maintenance are announced as free. Tax treatment not stated."
+    "observed_at": "2026-12-21",
+    "note": "Rates per country, read through the country selector of the page (also in the script file the page loads). The FAQ of the same page gives 1.7% on collection with no country, and two settlement delays. Integration and maintenance are announced as free. Tax treatment not stated. Re-read 2026-12-21, script file included: the Côte d'Ivoire block lists a payment platform named HUBCI, with a generic image, and no operator."
   },
   "merchant-agreement": {
     "url": "https://qosic.com/merchant-service-agreement",

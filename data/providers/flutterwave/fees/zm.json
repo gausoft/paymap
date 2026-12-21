@@ -38,6 +38,10 @@
     "direction": "payout",
     "percent": 2,
     "vat_included": false,
-    "source": "pricing-zm"
+    "source": "pricing-zm",
+    "note": {
+      "en": "No line per operator: the page names no operator for this transfer price.",
+      "fr": "Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
+    }
   }
 ]

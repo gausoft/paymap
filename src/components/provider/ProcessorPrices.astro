@@ -1,0 +1,61 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { providerStrings } from '../../i18n/translate';
+import type { ProcessorPrices } from '../../lib/processor-prices-types';
+import { initial } from '../../lib/site-format';
+import type { Lookups } from '../../lib/site-types';
+import CountryFlag from '../CountryFlag.astro';
+import MethodChip from '../MethodChip.astro';
+import NoteText from '../NoteText.astro';
+import NotesFold from './NotesFold.astro';
+
+/** One card per company that processes the payment: its price in full, for what, and where. */
+interface Props {
+  locale: Locale;
+  prices: ProcessorPrices;
+  lookups: Lookups;
+}
+
+const { locale, prices, lookups } = Astro.props;
+const strings = providerStrings(locale);
+---
+
+<p class="muted section-sub">{strings.prices.intro}</p>
+<ul class="processors fluid-cards" role="list">
+  {
+    prices.processors.map((processor) => (
+      <li class="processor">
+        <h3>
+          {processor.logo === undefined ? <i aria-hidden="true">{initial(processor.name)}</i> : <img src={processor.logo} alt="" />}
+          {strings.prices.via(processor.name)}
+        </h3>
+        {processor.prices.map((price) => (
+          <div class="processor-price">
+            <strong>{price.rate}</strong>
+            {price.reach.map((reach) => (
+              <span class="processor-row">
+                {reach.methods.map((method) => <MethodChip method={method} lookups={lookups} strings={strings} size="small" />)}
+                {reach.countries.map((code) => <CountryFlag locale={locale} code={code} size={20} focusable={false} />)}
+              </span>
+            ))}
+          </div>
+        ))}
+        {processor.remarks.map((remark) => <p><NoteText locale={locale} note={remark} /></p>)}
+      </li>
+    ))
+  }
+</ul>
+<NotesFold locale={locale} notes={prices.notes} lookups={lookups} />
+
+<style>
+  .section-sub { margin: 0; }
+  .processors { --card-min: 21rem; --card-gap: var(--space-3); margin: var(--space-3-5) 0 0; padding: 0; list-style: none; }
+  .processor { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--sable); }
+  .processor h3 { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md) var(--ui); letter-spacing: 0; }
+  .processor h3 :is(img, i) { flex: none; width: 24px; height: 24px; border-radius: var(--radius-sm); object-fit: contain; }
+  .processor h3 i { display: grid; place-items: center; background: var(--sable-creux); font-style: normal; font-size: var(--text-xs); }
+  .processor p { margin: 0; font-size: var(--text-xs); line-height: 1.45; color: var(--ink-2); }
+  .processor-price { display: flex; flex-direction: column; gap: var(--space-2); }
+  .processor-price strong { font: 500 var(--text-2xl)/1.1 var(--display); }
+  .processor-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); }
+</style>

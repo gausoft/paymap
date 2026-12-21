@@ -56,8 +56,8 @@
     "fixed": {"amount": 10, "currency": "NGN"},
     "vat_included": false,
     "note": {
-      "en": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT.",
-      "fr": "Tranche jusqu’à 5 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+      "en": "Band NGN 5,000 and below. Transaction fees are subject to 7.5% VAT. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Tranche jusqu’à 5 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
     },
     "source": "pricing-ng"
   },
@@ -80,8 +80,8 @@
     "fixed": {"amount": 25, "currency": "NGN"},
     "vat_included": false,
     "note": {
-      "en": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT.",
-      "fr": "Tranche de 5 001 à 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+      "en": "Band NGN 5,001 to NGN 50,000. Transaction fees are subject to 7.5% VAT. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Tranche de 5 001 à 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
     },
     "source": "pricing-ng"
   },
@@ -104,8 +104,8 @@
     "fixed": {"amount": 50, "currency": "NGN"},
     "vat_included": false,
     "note": {
-      "en": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT.",
-      "fr": "Tranche au-delà de 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %."
+      "en": "Band above NGN 50,000. Transaction fees are subject to 7.5% VAT. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Tranche au-delà de 50 000 NGN. Les frais de transaction sont soumis à une TVA de 7,5 %. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
     },
     "source": "pricing-ng"
   }

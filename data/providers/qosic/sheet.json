@@ -2,7 +2,7 @@
   "slug": "qosic",
   "name": "QOSIC",
   "status": "verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-21",
   "families": ["aggregator"],
   "website": "https://qosic.com",
   "headquarters": {"value": "BJ", "source": "privacy"},

@@ -1,4 +1,5 @@
 import type { Provider } from '../schema/provider';
+import { checkFeeCoverage } from './check-fee-coverage';
 import { checkGlossary } from './check-glossary';
 import { checkLicencesAgainstRegisters } from './check-licences';
 import { checkBrandLogos, checkLogos, checkMethodLogos, checkProviderMarks } from './check-logos';
@@ -31,6 +32,7 @@ export function checkDataset(dataset: Dataset): Issue[] {
     checkSources(provider, report);
     checkReadableLinks(provider, report);
     checkReferences(provider, { known, report });
+    checkFeeCoverage(provider, report);
     checkLicencesAgainstRegisters(provider, dataset.registers, report);
   }
 

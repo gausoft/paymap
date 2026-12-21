@@ -8,8 +8,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+6 working days from the request; cross-border: T+8.",
-      "fr": "Règlement local : T+6 jours ouvrés depuis la demande ; transfrontalier : T+8."
+      "en": "Cross-border settlement: 8 working days from the request.",
+      "fr": "Règlement transfrontalier : 8 jours ouvrés depuis la demande."
     }
   },
   {
@@ -21,8 +21,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+2 working days from the request; cross-border: T+4.",
-      "fr": "Règlement local : T+2 jours ouvrés depuis la demande ; transfrontalier : T+4."
+      "en": "Cross-border settlement: 4 working days from the request.",
+      "fr": "Règlement transfrontalier : 4 jours ouvrés depuis la demande."
     }
   },
   {
@@ -34,8 +34,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+8 working days from the request; cross-border: T+10.",
-      "fr": "Règlement local : T+8 jours ouvrés depuis la demande ; transfrontalier : T+10."
+      "en": "Cross-border settlement: 10 working days from the request.",
+      "fr": "Règlement transfrontalier : 10 jours ouvrés depuis la demande."
     }
   },
   {
@@ -47,8 +47,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+4 working days from the request; cross-border: T+6.",
-      "fr": "Règlement local : T+4 jours ouvrés depuis la demande ; transfrontalier : T+6."
+      "en": "Cross-border settlement: 6 working days from the request.",
+      "fr": "Règlement transfrontalier : 6 jours ouvrés depuis la demande."
     }
   },
   {
@@ -60,8 +60,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+3 working days from the request; cross-border: T+5.",
-      "fr": "Règlement local : T+3 jours ouvrés depuis la demande ; transfrontalier : T+5."
+      "en": "Cross-border settlement: 5 working days from the request.",
+      "fr": "Règlement transfrontalier : 5 jours ouvrés depuis la demande."
     }
   },
   {
@@ -73,8 +73,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+3 working days from the request; cross-border: T+5.",
-      "fr": "Règlement local : T+3 jours ouvrés depuis la demande ; transfrontalier : T+5."
+      "en": "Cross-border settlement: 5 working days from the request.",
+      "fr": "Règlement transfrontalier : 5 jours ouvrés depuis la demande."
     }
   },
   {
@@ -86,8 +86,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+4 working days from the request; cross-border: T+6.",
-      "fr": "Règlement local : T+4 jours ouvrés depuis la demande ; transfrontalier : T+6."
+      "en": "Cross-border settlement: 6 working days from the request.",
+      "fr": "Règlement transfrontalier : 6 jours ouvrés depuis la demande."
     }
   },
   {
@@ -99,8 +99,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+1 working days from the request; cross-border: T+3.",
-      "fr": "Règlement local : T+1 jours ouvrés depuis la demande ; transfrontalier : T+3."
+      "en": "Cross-border settlement: 3 working days from the request.",
+      "fr": "Règlement transfrontalier : 3 jours ouvrés depuis la demande."
     }
   },
   {
@@ -112,8 +112,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+2 working days from the request; cross-border: T+4.",
-      "fr": "Règlement local : T+2 jours ouvrés depuis la demande ; transfrontalier : T+4."
+      "en": "Cross-border settlement: 4 working days from the request.",
+      "fr": "Règlement transfrontalier : 4 jours ouvrés depuis la demande."
     }
   },
   {
@@ -125,8 +125,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+6 working days from the request; cross-border: T+8.",
-      "fr": "Règlement local : T+6 jours ouvrés depuis la demande ; transfrontalier : T+8."
+      "en": "Cross-border settlement: 8 working days from the request.",
+      "fr": "Règlement transfrontalier : 8 jours ouvrés depuis la demande."
     }
   },
   {
@@ -138,8 +138,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+3 working days from the request; cross-border: T+6.",
-      "fr": "Règlement local : T+3 jours ouvrés depuis la demande ; transfrontalier : T+6."
+      "en": "Cross-border settlement: 6 working days from the request.",
+      "fr": "Règlement transfrontalier : 6 jours ouvrés depuis la demande."
     }
   },
   {
@@ -151,8 +151,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+1 working days from the request; cross-border: T+3.",
-      "fr": "Règlement local : T+1 jours ouvrés depuis la demande ; transfrontalier : T+3."
+      "en": "Cross-border settlement: 3 working days from the request.",
+      "fr": "Règlement transfrontalier : 3 jours ouvrés depuis la demande."
     }
   },
   {
@@ -164,8 +164,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+5 working days from the request; cross-border: T+7.",
-      "fr": "Règlement local : T+5 jours ouvrés depuis la demande ; transfrontalier : T+7."
+      "en": "Cross-border settlement: 7 working days from the request.",
+      "fr": "Règlement transfrontalier : 7 jours ouvrés depuis la demande."
     }
   },
   {
@@ -177,8 +177,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+5 working days from the request; cross-border: T+7.",
-      "fr": "Règlement local : T+5 jours ouvrés depuis la demande ; transfrontalier : T+7."
+      "en": "Cross-border settlement: 7 working days from the request.",
+      "fr": "Règlement transfrontalier : 7 jours ouvrés depuis la demande."
     }
   },
   {
@@ -190,8 +190,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+3 working days from the request; cross-border: T+5.",
-      "fr": "Règlement local : T+3 jours ouvrés depuis la demande ; transfrontalier : T+5."
+      "en": "Cross-border settlement: 5 working days from the request.",
+      "fr": "Règlement transfrontalier : 5 jours ouvrés depuis la demande."
     }
   },
   {
@@ -203,8 +203,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+1 working days from the request; cross-border: T+2.",
-      "fr": "Règlement local : T+1 jours ouvrés depuis la demande ; transfrontalier : T+2."
+      "en": "Cross-border settlement: 2 working days from the request.",
+      "fr": "Règlement transfrontalier : 2 jours ouvrés depuis la demande."
     }
   },
   {
@@ -216,8 +216,8 @@
     "unit": "business_days",
     "source": "settlement-timelines",
     "note": {
-      "en": "Local settlement: T+1 working days from the request; cross-border: T+2.",
-      "fr": "Règlement local : T+1 jours ouvrés depuis la demande ; transfrontalier : T+2."
+      "en": "Cross-border settlement: 2 working days from the request.",
+      "fr": "Règlement transfrontalier : 2 jours ouvrés depuis la demande."
     }
   },
   {
