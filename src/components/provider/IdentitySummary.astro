@@ -1,0 +1,49 @@
+---
+/** What the service is, in two lines at most. The rest unfolds on request, and the button only shows when there is a rest. */
+interface Props {
+  text: string;
+  more: string;
+  less: string;
+}
+
+const { text, more, less } = Astro.props;
+---
+
+<div class="summary" data-summary>
+  <p id="identity-summary" data-summary-text>{text}</p>
+  <button type="button" data-summary-toggle data-more={more} data-less={less} aria-expanded="false" aria-controls="identity-summary" hidden>{more}</button>
+</div>
+<noscript><style>[data-summary-text] { display: block !important; }</style></noscript>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-summary]');
+  const text = root?.querySelector<HTMLElement>('[data-summary-text]');
+  const toggle = root?.querySelector<HTMLButtonElement>('[data-summary-toggle]');
+
+  if (root && text && toggle) {
+    const isOpen = (): boolean => toggle.getAttribute('aria-expanded') === 'true';
+    const measure = (): void => {
+      if (!isOpen()) toggle.hidden = text.scrollHeight <= text.clientHeight + 1;
+    };
+
+    toggle.addEventListener('click', () => {
+      const open = !isOpen();
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = (open ? toggle.dataset['less'] : toggle.dataset['more']) ?? '';
+      root.classList.toggle('is-open', open);
+      measure();
+    });
+    new ResizeObserver(measure).observe(text);
+    void document.fonts.ready.then(measure);
+  }
+</script>
+
+<style>
+  .summary { position: relative; max-width: 78ch; font-size: var(--text-xs); line-height: 1.5; color: var(--ink-2); }
+  .summary p { display: -webkit-box; margin: 0; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+  .summary button { position: absolute; right: 0; bottom: 0; padding: 0 0 0 var(--space-10); border: 0; background: linear-gradient(to right, transparent, var(--surface) var(--space-8)); color: var(--ink); font: 600 var(--text-xs)/1.5 var(--ui); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .summary button::before { content: ''; position: absolute; inset: calc(-1 * var(--space-3)) calc(-1 * var(--space-2)); }
+  .summary button:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .is-open p { display: block; }
+  .is-open button { position: relative; padding-left: 0; background: none; }
+</style>

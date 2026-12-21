@@ -72,12 +72,12 @@ const methods = view.rows.map((row) => methodGroups(row.methods).flatMap((group)
 <style>
   .coverage-currency { margin: 0 0 var(--space-2); }
   .coverage { width: 100%; border-collapse: collapse; }
-  .coverage thead th { padding: 0 var(--space-2-5) var(--space-2-5); border-bottom: 1px solid var(--line); text-align: left; font: 500 var(--text-3xs) var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); }
+  .coverage thead th { padding: 0 var(--space-2-5) var(--space-2-5); border-bottom: 1px solid var(--line); text-align: left; font: 500 var(--text-3xs) var(--ui); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); }
   .coverage tbody :is(th, td) { padding: var(--space-3-5) var(--space-2-5); border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
   .coverage :is(th, td).is-mark { width: 72px; text-align: center; }
   .coverage-country { display: flex; align-items: center; gap: var(--space-2-5); font-weight: 600; white-space: nowrap; }
   .coverage-country img { width: 20px; height: 20px; border-radius: 50%; flex: none; }
-  .coverage-currencies { margin-left: calc(-1 * var(--space-1)); font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
+  .coverage-currencies { margin-left: calc(-1 * var(--space-1)); font: 400 var(--text-2xs) var(--ui); color: var(--ink-3); }
   .coverage-methods { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 
   @media (max-width: 640px) {

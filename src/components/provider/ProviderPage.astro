@@ -6,6 +6,7 @@ import EmptySection from './EmptySection.astro';
 import FactList from '../FactList.astro';
 import FeeTable from '../FeeTable.astro';
 import IdentityBadges from './IdentityBadges.astro';
+import IdentitySummary from './IdentitySummary.astro';
 import Layout from '../Layout.astro';
 import LicenceList from '../LicenceList.astro';
 import LicenceSeal from '../LicenceSeal.astro';
@@ -21,7 +22,7 @@ import { dataText } from '../../i18n/data-text';
 import { localePath, providerStrings } from '../../i18n/translate';
 import type { Provider } from '../../schema/provider';
 import { integrationFacts, onboardingFacts, operationsFacts } from '../../lib/site-facts';
-import { flagUrl, formatDate, initial } from '../../lib/site-format';
+import { flagUrl, formatDate, initial, sourceLink } from '../../lib/site-format';
 import { disputedCountries, settlementFacts } from '../../lib/site-settlements';
 import { settlementNotes } from '../../lib/settlement-notes';
 import { sectionSourceKeys } from '../../lib/site-sources';
@@ -65,6 +66,11 @@ const structuredData = [
 const mark = lookups.marks.get(provider.slug);
 const regulators = ownRegulators(provider);
 const hq = provider.headquarters;
+const hqSource = (source: string): string => {
+  const { label, observedAt } = sourceLink(provider, source, strings);
+
+  return `${label} · ${observedAt}`;
+};
 const transparency = integrationFacts(provider, strings);
 const prices = processorPrices(provider, lookups, strings);
 const compact = collectionOnly(coverageView(provider));
@@ -86,7 +92,7 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
 
 <Layout title={strings.title(provider.name)} structuredData={structuredData} description={providerDescription(locale, provider)}>
   <div class="wrap">
-    <nav class="crumbs label" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
+    <nav class="crumbs" aria-label={strings.breadcrumbLabel}><a href={localePath(locale, '/')}>Paymap</a> / <a href={localePath(locale, '/providers')}>{strings.providers}</a> / {provider.name}</nav>
 
     <header class="card identity">
       {
@@ -102,19 +108,19 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
           {regulators.map((regulator) => <LicenceSeal locale={locale} regulator={regulator} name={lookups.regulators.get(regulator)} size={22} />)}
         </div>
         <IdentityBadges locale={locale} provider={provider} glossary={glossary} />
-        {provider.summary !== undefined && <p class="identity-summary">{dataText(locale, provider.summary)}</p>}
+        {provider.summary !== undefined && <IdentitySummary text={dataText(locale, provider.summary)} more={strings.summaryMore} less={strings.summaryLess} />}
         <p class="identity-meta">
           <a href={provider.website} rel="nofollow noopener">{new URL(provider.website).hostname}</a>
           {
             hq !== undefined && (
               <span class="hq">
-                <img class="flag" src={flagUrl(hq.value)} alt="" /> {strings.basedIn(countryName(locale, hq.value))}
-                <SourceRef locale={locale} provider={provider} source={hq.source} />
+                <img class="flag" src={flagUrl(hq.value)} alt="" />
+                <a href={sourceLink(provider, hq.source, strings).url} rel="nofollow noopener" title={hqSource(hq.source)}>{strings.basedIn(countryName(locale, hq.value))}</a>
               </span>
             )
           }
+          {provider.verified_at !== undefined && <span>{strings.checkedOn(formatDate(provider.verified_at, locale))}</span>}
         </p>
-        {provider.verified_at !== undefined && <p class="src">{strings.checkedOn(formatDate(provider.verified_at, locale))}</p>}
       </div>
       <IdentityActions locale={locale} slug={provider.slug} reportLabel={strings.reportOutdated} experienceLabel={strings.shareExperience} />
     </header>
@@ -213,18 +219,19 @@ const sections = (['coverage', 'fees', 'settlements', 'onboarding', 'operations'
 </script>
 
 <style>
-  .crumbs { margin: var(--space-2) 0 var(--space-5); }
+  .crumbs { margin: var(--space-2) 0 var(--space-5); font-size: var(--text-xs); font-weight: 500; color: var(--ink-2); }
   .crumbs a { color: var(--ink-2); }
-  .identity { display: flex; gap: var(--space-6); align-items: flex-start; flex-wrap: wrap; padding: var(--space-8); }
+  .identity { display: flex; gap: var(--space-5); align-items: flex-start; flex-wrap: wrap; padding: var(--space-6); }
   .badge-lg { width: 72px; height: 72px; border-radius: var(--radius-xl); font-size: var(--text-4xl); }
   .badge-mark { overflow: hidden; padding: var(--space-2); background: var(--surface); box-shadow: inset 0 0 0 1px var(--sable-creux); }
   .badge-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: var(--radius-md); }
   .identity-body { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-1-5); }
   .identity-title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5) var(--space-3-5); }
-  .identity-body h1 { font-size: clamp(var(--text-4xl), 5vw, var(--text-6xl)); line-height: 1.05; }
+  .identity-body h1 { font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl)); line-height: 1.05; }
   .identity-body p { margin: 0; }
-  .identity-summary { max-width: 68ch; line-height: 1.5; color: var(--ink-2); }
-  .identity-meta { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); align-items: center; }
+  .identity-meta { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); align-items: center; font-size: var(--text-xs); line-height: 1.5; color: var(--ink-2); }
+  .identity-meta .flag { width: 16px; height: 16px; }
+  .identity-meta .hq a { color: inherit; }
   .hq { display: inline-flex; align-items: center; gap: var(--space-1-5); flex-wrap: wrap; }
   .toc {
     position: sticky; top: 0; z-index: 5; display: flex; gap: var(--space-2); flex-wrap: wrap;

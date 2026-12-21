@@ -16,6 +16,9 @@ export interface ProviderStrings {
   readonly sections: SectionStrings;
   readonly integrationIntro: string;
   readonly basedIn: (country: string) => string;
+  /** Unfolds, then folds, what the service is. */
+  readonly summaryMore: string;
+  readonly summaryLess: string;
   readonly checkedOn: (date: string) => string;
   readonly reportOutdated: string;
   readonly shareExperience: string;
