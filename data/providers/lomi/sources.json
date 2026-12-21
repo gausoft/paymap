@@ -2,7 +2,7 @@
   "pricing": {
     "url": "https://lomi.africa/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-01",
+    "observed_at": "2026-12-21",
     "note": "Fixed plan shown by default; a Dynamic plan lowers rates as monthly volume grows."
   },
   "payment-methods": {
@@ -34,6 +34,6 @@
   "pricing-settlement": {
     "url": "https://lomi.africa/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-02"
+    "observed_at": "2026-12-21"
   }
 }
