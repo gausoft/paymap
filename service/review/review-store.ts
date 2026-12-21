@@ -10,7 +10,7 @@ const answers = z.string().transform((text) => z.record(z.string(), z.array(z.st
 
 const row = z.object({
   id: z.string(),
-  kind: z.enum(['report', 'suggest']),
+  kind: z.enum(['report', 'suggest', 'experience']),
   locale: z.enum(['en', 'fr']),
   answers,
   edited: answers.nullable(),

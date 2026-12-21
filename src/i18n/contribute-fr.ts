@@ -1,4 +1,5 @@
 import type { ContributeStrings } from './contribute-types';
+import { EXPERIENCE_FR } from './experience-fr';
 
 export const CONTRIBUTE_FR: ContributeStrings = {
   choose: {
@@ -9,8 +10,8 @@ export const CONTRIBUTE_FR: ContributeStrings = {
     start: 'Commencer',
     suggest: { title: 'Référencer une solution', text: 'Une solution de paiement manque\u00a0? Son nom et un lien officiel suffisent.' },
     report: { title: 'Signaler une info', text: 'Un tarif, un pays ou un agrément a changé. Joignez le lien officiel.' },
-    review: { title: 'Donner un avis', text: 'Vous l’utilisez\u00a0? Pour l’instant, les avis passent par GitHub et demandent un compte.' },
-    reviewCta: 'Ouvrir sur GitHub',
+    review: { title: 'Partager votre expérience', text: 'Vous utilisez un service\u00a0? Racontez comment ça s’est passé, en quelques questions courtes.' },
+    reviewCta: 'Commencer',
     developer: 'Développeur\u00a0? Contribuer sur GitHub',
   },
   report: {
@@ -97,6 +98,7 @@ export const CONTRIBUTE_FR: ContributeStrings = {
     done: { heading: 'Merci, on relit votre proposition', again: 'Référencer une autre solution' },
     how: 'Vous renseignez',
   },
+  experience: EXPERIENCE_FR,
   common: {
     contribute: 'Participer',
     stepsLabel: 'Étapes',
@@ -162,6 +164,11 @@ export const CONTRIBUTE_FR: ContributeStrings = {
       email: 'Cette adresse semble incomplète. Exemple\u00a0: vous@exemple.com',
       credit_name: 'Indiquez le nom à afficher.',
       licence: 'Votre accord est nécessaire pour envoyer.',
+      profile: 'Choisissez une réponse.',
+      country: 'Choisissez un pays.',
+      period: 'Choisissez une durée.',
+      rating: 'Choisissez une note, ou «\u00a0Pas concerné\u00a0».',
+      story: 'Racontez en quelques phrases, 20 caractères au moins.',
       too_long: 'Cette réponse est trop longue.',
     },
   },

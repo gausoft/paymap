@@ -1,7 +1,7 @@
 import type { Answers } from './types';
 
 /** Who the visitor is and what they agreed to never stay on the device. */
-const NEVER_KEPT: readonly string[] = ['email', 'credit', 'credit_name', 'licence'];
+const NEVER_KEPT: readonly string[] = ['email', 'credit', 'credit_name', 'licence', 'proof', 'linked'];
 
 /** An unfinished form, kept in this browser only. A browser that refuses storage simply keeps nothing. */
 export class Draft {

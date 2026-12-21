@@ -5,7 +5,7 @@ import { Draft } from './draft';
 import type { WizardHooks, WizardTexts } from './form-types';
 import { receivedAt, today } from './moment';
 import { send } from './send';
-import type { Answers, ContributionKind, FieldError, StepNumber } from './types';
+import type { Answers, StepKind, FieldError, StepNumber } from './types';
 import { stepErrors } from './validate';
 
 /** A guided form: one step at a time, answers checked at each step and kept in the browser until they are sent. */
@@ -26,7 +26,7 @@ export class Wizard {
 
   constructor(
     private readonly root: HTMLElement,
-    private readonly kind: ContributionKind,
+    private readonly kind: StepKind,
     private readonly texts: WizardTexts,
     private readonly hooks: WizardHooks,
   ) {

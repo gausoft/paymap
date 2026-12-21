@@ -1,8 +1,8 @@
 # Contributions service
 
 Receives the guided forms (ADR 0003). It checks each contribution, keeps it
-for a maintainer and erases e-mails 30 days after a decision, 180 days after
-they came at most. It never publishes anything, and the site works without it.
+for a maintainer and erases e-mails and proofs of use 30 days after a decision,
+180 days after they came at most. It never publishes anything, and the site works without it.
 
 The maintainer reads, corrects and decides in the review space, behind
 Cloudflare Access. The service checks the Access token again by itself, and
@@ -28,6 +28,12 @@ forms but cannot send them, so a deployed build always sets it.
 
 The service checks answers with the same rules as the forms. When a rule or a
 list changes, deploy the service first, then the site.
+
+A migration that changes the table (such as `0002`, which lets it keep
+experiences) is applied to the database before the service that needs it is
+deployed, and it is applied once. Export the database first. Once an experience
+has been received, a service older than `0002` can no longer list the
+contributions: fix forward instead of rolling back.
 
 ## Before deploying
 

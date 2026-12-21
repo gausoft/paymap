@@ -20,6 +20,9 @@ export const CONTRIBUTE_ICONS = {
   link: '<path d="M7.5 10.5a3 3 0 0 0 4.3 0l2.6-2.6a3 3 0 0 0-4.3-4.3L9 4.7M10.5 7.5a3 3 0 0 0-4.3 0l-2.6 2.6a3 3 0 0 0 4.3 4.3L9 13.3"/>',
   user: '<circle cx="9" cy="6" r="3"/><path d="M3 15.5c.6-3.4 3-5 6-5s5.4 1.6 6 5"/>',
   brief: '<rect x="2.5" y="5.5" width="13" height="9.5" rx="2"/><path d="M6.5 5.5V4a1.2 1.2 0 0 1 1.2-1.2h2.6A1.2 1.2 0 0 1 11.5 4v1.5M2.5 9.5h13"/>',
+  clock: '<circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/>',
+  flag: '<path d="M4.5 16V3M4.5 4h8.2l-1.7 3 1.7 3H4.5"/>',
+  star: '<path d="M9 2.5l1.9 3.9 4.3.6-3.1 3 .7 4.3L9 12.2l-3.8 2.1.7-4.3-3.1-3 4.3-.6z"/>',
   alert: '<circle cx="9" cy="9" r="6.5"/><path d="M9 5.5v4.200M9 12.300v.1"/>',
 } as const;
 

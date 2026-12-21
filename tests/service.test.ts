@@ -1,4 +1,3 @@
-import { readFileSync } from 'node:fs';
 import { DatabaseSync, type SQLInputValue } from 'node:sqlite';
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -10,6 +9,7 @@ import { receive } from '../service/receive';
 import { senderDigest } from '../service/sender';
 import { Store } from '../service/store';
 import type { Database, Environment, Statement, Tools } from '../service/types';
+import { migrate } from './helpers/migrations';
 
 const NOW = new Date('2026-12-03T09:00:00Z');
 const ID = '6f1d5f0e-5b0a-4c57-9a3e-0f6f0b1c2d3e';
@@ -21,7 +21,7 @@ let env: Environment;
 
 beforeEach(() => {
   sqlite = new DatabaseSync(':memory:');
-  sqlite.exec(readFileSync('service/migrations/0001_contributions.sql', 'utf8'));
+  migrate(sqlite);
   env = { DB: database(sqlite), TURNSTILE_SECRET: 'secret', SENDER_KEY: 'key', CHALLENGE_HOST: 'paymap.africa' };
 });
 
@@ -163,6 +163,20 @@ describe('personal data', () => {
 
     await store.erase(new Date(NOW.getTime() + 180 * 86_400_000));
     expect(rows()).toMatchObject([{ email: null, status: 'pending' }]);
+  });
+
+  it('erases a proof of use with the e-mail, as received and as corrected, and keeps the rest', async () => {
+    await post({ answers: REPORT });
+    const kept = JSON.stringify({ service: ['example'], story: ['Two payouts came late.'] });
+    const full = JSON.stringify({ service: ['example'], story: ['Two payouts came late.'], proof: ['https://example.com/shop'] });
+    sqlite.prepare('UPDATE contributions SET email = NULL, answers = ?, edited = ?').run(full, full);
+    const store = new Store(env.DB);
+
+    await store.erase(new Date(NOW.getTime() + 179 * 86_400_000));
+    expect(rows()).toMatchObject([{ answers: full, edited: full }]);
+
+    await store.erase(new Date(NOW.getTime() + 180 * 86_400_000));
+    expect(rows()).toMatchObject([{ answers: kept, edited: kept }]);
   });
 
   it('refuses a decision without its date, or with a date it cannot compare', async () => {

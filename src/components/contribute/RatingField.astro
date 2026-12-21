@@ -1,0 +1,35 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { contributeStrings } from '../../i18n/translate';
+import type { RatingField } from '../../contribute/types';
+import FieldError from './FieldError.astro';
+
+/** A note from 1 to 5 given by a press, and a way to say the aspect did not concern the visitor. */
+interface Props {
+  locale: Locale;
+  field: RatingField;
+}
+
+const { locale, field } = Astro.props;
+const t = contributeStrings(locale).experience;
+const aspect = t.aspects[field];
+const notes = ['1', '2', '3', '4', '5'];
+---
+
+<fieldset class="cf-f ex-rating" data-field={field} aria-describedby={`${field}-scale ${field}-error`}>
+  <legend class="visually-hidden">{aspect.question}</legend>
+  <div class="ex-notes">
+    {
+      notes.map((note) => (
+        <label class="ex-note">
+          <input type="radio" name={field} value={note} data-label={t.ratingValue.replace('{value}', note)} />
+          <span aria-hidden="true">{note}</span>
+          <span class="visually-hidden">{t.ratingValue.replace('{value}', note)}</span>
+        </label>
+      ))
+    }
+  </div>
+  <div class="ex-scale" id={`${field}-scale`}><span>1 · {aspect.low}</span><span>5 · {aspect.high}</span></div>
+  <label class="cf-radio ex-skip"><input type="radio" name={field} value="na" data-label={t.notConcerned} /><span class="t">{t.notConcerned}</span></label>
+  <FieldError field={field} />
+</fieldset>

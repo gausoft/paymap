@@ -1,4 +1,5 @@
 import type { ErrorCode, Topic } from '../contribute/types';
+import type { ExperienceStrings } from './experience-types';
 import type { Family } from '../lib/catalogue-types';
 
 /** Texts of the guided contribution forms. `{…}` parts are replaced in the browser. */
@@ -101,6 +102,7 @@ export interface ContributeStrings {
     };
     readonly how: string;
   };
+  readonly experience: ExperienceStrings;
   readonly common: {
     readonly contribute: string;
     readonly stepsLabel: string;

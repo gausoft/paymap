@@ -1,3 +1,4 @@
+import { RATING_FIELDS } from '../../src/contribute/constants';
 import { countryName } from '../../src/i18n/country-names';
 import type { Answers } from '../../src/contribute/types';
 import { first } from '../../src/contribute/validate';
@@ -6,6 +7,8 @@ import type { Directory, Entry, Issue } from './types';
 
 /** The public issue of a contribution. It is written field by field, so that nothing private can slip in. */
 export function issueText(entry: Entry, directory: Directory): Issue {
+  if (entry.kind === 'experience') return experienceIssue(entry, directory);
+
   return entry.kind === 'report' ? reportIssue(entry, directory) : suggestIssue(entry);
 }
 
@@ -49,6 +52,27 @@ function suggestIssue({ answers }: Entry): Issue {
       ...person(answers),
     ]),
     labels: ['new provider', 'needs review'],
+  };
+}
+
+/** The proof of use and the e-mail are not here: they stay in the private space. */
+function experienceIssue({ answers }: Entry, directory: Directory): Issue {
+  const strings = contributeStrings('en').experience;
+  const slug = first(answers, 'service');
+  const note = (value: string): string => (value === 'na' ? strings.notConcerned : `${value} out of 5`);
+
+  return {
+    title: `Experience: ${oneLine(directory.get(slug) ?? slug)}`,
+    body: sections([
+      ['Service', slug],
+      ['Written by', strings.profiles[first(answers, 'profile') as keyof typeof strings.profiles] ?? ''],
+      ['Country of the business', countryName('en', first(answers, 'country'))],
+      ['Used for', strings.periods[first(answers, 'period') as keyof typeof strings.periods] ?? ''],
+      ...RATING_FIELDS.map((field): readonly [string, string] => [strings.aspects[field].label, note(first(answers, field))]),
+      ['What happened', first(answers, 'story')],
+      ...person(answers),
+    ]),
+    labels: ['experience', 'needs review'],
   };
 }
 

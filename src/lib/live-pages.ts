@@ -5,7 +5,7 @@ import { LOCALES } from '../i18n/locales';
  * out is shown as "Soon" text instead of a link; adding it here turns every link to
  * it back on.
  */
-const LIVE_PATHS: ReadonlySet<string> = new Set(['/', '/chat', '/providers', '/countries', '/glossary', '/contribute', '/contribute/report', '/contribute/suggest', '/privacy']);
+const LIVE_PATHS: ReadonlySet<string> = new Set(['/', '/chat', '/providers', '/countries', '/glossary', '/contribute', '/contribute/report', '/contribute/suggest', '/contribute/experience', '/privacy']);
 
 /** Pages built from a pattern, matched on the path without locale: one per provider, one per country. */
 const LIVE_PATTERNS: readonly RegExp[] = [/^\/providers\/[a-z0-9-]+$/, /^\/countries\/[a-z0-9-]+$/];

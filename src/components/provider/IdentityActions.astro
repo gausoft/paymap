@@ -1,0 +1,55 @@
+---
+import { experiencePath, reportPath } from '../../contribute/links';
+import { CONTRIBUTE_ICONS } from '../../contribute/icons';
+import type { Locale } from '../../i18n/locales';
+import { localePath } from '../../i18n/translate';
+
+/** The two ways to take part from a sheet: the secondary one first, the main one on the right. Both stay on the site, without an account. */
+interface Props {
+  locale: Locale;
+  slug: string;
+  /** Text of the secondary action, such as `Report an outdated fact`. */
+  reportLabel: string;
+  /** Text of the main action, such as `Share your experience`. */
+  experienceLabel: string;
+}
+
+const { locale, slug, reportLabel, experienceLabel } = Astro.props;
+const experience = localePath(locale, experiencePath(slug));
+---
+
+<div class="identity-actions">
+  <a class="action secondary" href={localePath(locale, reportPath(slug))}>
+    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={CONTRIBUTE_ICONS.clock} />
+    <span>{reportLabel}</span>
+  </a>
+  <a class="action primary" href={experience}>
+    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={CONTRIBUTE_ICONS.star} />
+    <span>{experienceLabel}</span>
+  </a>
+</div>
+
+<style>
+  .identity-actions { display: flex; flex-direction: row; align-items: center; justify-content: flex-end; gap: var(--space-2-5); flex: 0 0 auto; }
+  .action {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2-5);
+    min-height: 48px; padding: 0 var(--space-5); border-radius: var(--radius-md);
+    font: 600 var(--text-md)/1.2 var(--ui); text-decoration: none; text-align: center;
+    transition: background-color 0.2s, box-shadow 0.2s;
+  }
+  .action svg { flex: none; width: 20px; height: 20px; }
+  .secondary { background: var(--lagune-50); color: var(--lagune-deep); }
+  .secondary:hover { background: var(--lagune-100); }
+  .primary { background: var(--safran); color: var(--ink); box-shadow: var(--shadow); }
+  .primary:hover { box-shadow: var(--shadow-pill); filter: brightness(0.97); }
+  .action:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+
+  /* Below the title: the two actions share the row, then stack when the words no longer fit. */
+  @media (max-width: 899px) {
+    .identity-actions { flex: 1 1 100%; }
+  }
+  @media (max-width: 520px) {
+    .identity-actions { flex-direction: column; align-items: stretch; width: 100%; }
+    .action { width: 100%; }
+  }
+</style>

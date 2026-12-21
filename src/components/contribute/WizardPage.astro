@@ -1,5 +1,5 @@
 ---
-import type { ContributionKind } from '../../contribute/types';
+import type { StepKind } from '../../contribute/types';
 import { REPORT_PATH, SUGGEST_PATH } from '../../contribute/links';
 import { STEPS } from '../../contribute/constants';
 import type { Locale } from '../../i18n/locales';
@@ -17,7 +17,7 @@ import '../../styles/contribute.css';
 /** The frame of a guided form: steps on the left, one step at a time, help on the right. Each step is a named slot. */
 interface Props {
   locale: Locale;
-  kind: ContributionKind;
+  kind: StepKind;
   /** What the script of this form needs, written at build time. */
   options: unknown;
 }

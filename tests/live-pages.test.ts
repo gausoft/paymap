@@ -29,6 +29,7 @@ describe('isLive', () => {
     expect(isLive('/fr/privacy')).toBe(true);
     expect(isLive('/contribute')).toBe(true);
     expect(isLive('/fr/contribute/report?provider=some-provider')).toBe(true);
+    expect(isLive('/fr/contribute/experience?service=some-provider')).toBe(true);
     expect(isLive('/en/providers/some-provider')).toBe(true);
     expect(isLive('/fr/providers/some-provider')).toBe(true);
   });

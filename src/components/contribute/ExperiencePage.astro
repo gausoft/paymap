@@ -1,0 +1,99 @@
+---
+import { countryOptions, providerOptions } from '../../contribute/build-options';
+import { EXPERIENCE_PATH } from '../../contribute/links';
+import { EXPERIENCE_STEPS } from '../../contribute/experience-steps';
+import { FAMILY_LOOK } from '../../lib/family-look';
+import type { Family } from '../../lib/catalogue-types';
+import type { Locale } from '../../i18n/locales';
+import { catalogueStrings, contributeStrings, localePath } from '../../i18n/translate';
+import { inlineJson } from '../../lib/inline-json';
+import { EXPERIENCE_URL } from '../../lib/site-links';
+import { currentSite } from '../../lib/site-data';
+import Breadcrumb from '../Breadcrumb.astro';
+import CheckIcon from '../CheckIcon.astro';
+import Layout from '../Layout.astro';
+import ContributeIcon from './ContributeIcon.astro';
+import DonePanel from './DonePanel.astro';
+import ExperienceFields from './ExperienceFields.astro';
+import '../../styles/contribute.css';
+import '../../styles/experience.css';
+
+/** "Share your experience": one short question at a time, a summary to read, then the send. */
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = contributeStrings(locale);
+const t = strings.experience;
+const c = strings.common;
+const trail = catalogueStrings(locale);
+const site = currentSite();
+const families = Object.fromEntries(Object.entries(trail.families).map(([id, { one }]) => [id, { label: one, icon: FAMILY_LOOK[id as Family].icon }]));
+// Fees are the report form's business: the experience form only needs to find a provider.
+const providers = providerOptions(site, locale).map((provider) => ({ ...provider, fees: [] }));
+const countries = countryOptions(site, locale);
+const texts = { errors: c.errors, common: c, experience: t };
+---
+
+<Layout title={t.title} description={t.description} noindex>
+  <div class="shell cf ex" data-experience>
+    <Breadcrumb
+      label={trail.breadcrumbLabel}
+      back={trail.back}
+      items={[{ label: trail.home, href: localePath(locale, '/') }, { label: c.contribute, href: localePath(locale, '/contribute') }, { label: t.heading }]}
+    />
+
+    <div class="cf-page ex-page" data-page>
+      <header class="cf-intro ex-intro">
+        <h1>{t.heading}</h1>
+        <p>{t.intro}</p>
+        <div class="cf-progress" data-progress hidden><span data-progress-text></span><i aria-hidden="true"><b></b></i></div>
+      </header>
+
+      <noscript><p class="cf-note info">{c.noScript} <a href={EXPERIENCE_URL}>GitHub →</a></p></noscript>
+
+      <div class="ex-context" data-context hidden>
+        <span class="cf-logo" data-context-logo></span>
+        <strong data-context-name></strong>
+        <button type="button" class="cf-link" data-go="1">{t.contextChange}</button>
+      </div>
+
+      <form class="cf-form ex-form" novalidate data-form hidden>
+        <div class="cf-note bad" role="alert" tabindex="-1" data-failed hidden><ContributeIcon name="alert" /><span><b>{c.failed}</b>{c.failedText}</span></div>
+        <div class="cf-note bad" role="alert" data-to-fix hidden><ContributeIcon name="alert" /><span><b data-to-fix-count></b>{c.toFixText}</span></div>
+        {
+          EXPERIENCE_STEPS.map(({ id }, index) => (
+            <section data-step={index + 1} hidden>
+              <h2 tabindex="-1">{t.questions[id] ?? t.aspects[id as keyof typeof t.aspects]?.question}</h2>
+              <ExperienceFields locale={locale} id={id} countries={countries} />
+            </section>
+          ))
+        }
+        <div class="cf-challenge" data-challenge={import.meta.env['PUBLIC_TURNSTILE_SITE_KEY'] ?? ''}></div>
+        <div class="cf-actions">
+          <span class="cf-saved" data-saved hidden><CheckIcon />{c.saved}</span>
+          <a class="cf-btn g" href={localePath(locale, '/contribute')} data-back><span aria-hidden="true">←</span>{c.back}</a>
+          <button class="cf-btn p" type="submit" data-next><span data-next-label>{c.next}</span> <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </div>
+
+    <DonePanel
+      locale={locale}
+      heading={t.done.heading}
+      again={t.done.again}
+      againHref={localePath(locale, EXPERIENCE_PATH)}
+      note={t.done.note}
+      steps={{ reviewed: t.done.reviewed, reviewedText: t.done.reviewedText, published: t.done.published, publishedText: t.done.publishedText }}
+    />
+    <script is:inline type="application/json" data-options set:html={inlineJson({ providers, families })} />
+    <script is:inline type="application/json" data-texts set:html={inlineJson(texts)} />
+  </div>
+</Layout>
+
+<script>
+  import { openExperienceForm } from '../../contribute/experience-form';
+
+  openExperienceForm();
+</script>

@@ -11,5 +11,6 @@ export const CLAIM_LIFE_MS = 120_000;
 /** Fields of each form a maintainer may correct. What a person says of themselves is not one, except the name shown. */
 export const EDITABLE = {
   report: ['topic', 'shown', 'value', 'source', 'seen_on', 'credit_name'],
+  experience: ['story', 'credit_name'],
   suggest: ['name', 'website', 'family', 'countries', 'methods', 'links', 'credit_name'],
 } as const;
