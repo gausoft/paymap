@@ -20,8 +20,8 @@
     "percent": 2.5,
     "vat_included": false,
     "note": {
-      "en": "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate.",
-      "fr": "Portefeuilles et mobile money. Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux."
+      "en": "Wallets and mobile money. Customers bear the fee by default; the merchant can change this in the dashboard. Prices exclude VAT and local taxes; the page gives no rate. No line per operator: the page gives one price for wallets and mobile money and names no operator under it.",
+      "fr": "Portefeuilles et mobile money. Par défaut, ce sont les clients qui supportent les frais ; le marchand peut le modifier dans le tableau de bord. Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Pas de ligne par opérateur : la page donne un seul prix pour les portefeuilles et le mobile money, sans nommer d’opérateur."
     },
     "source": "pricing-ci",
     "payer": "configurable"
@@ -72,8 +72,8 @@
     "vat_included": false,
     "source": "pricing-ci",
     "note": {
-      "en": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant.",
-      "fr": "Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un transfert mobile money, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : instantané."
+      "en": "Prices exclude VAT and local taxes; the page gives no rate. Mobile money transfer time, per the transfer-time article in the /us/ section of the help centre (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observed 2026-11-28): instant. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Les prix s’entendent hors TVA et taxes locales ; la page n’indique aucun taux. Délai d’un transfert mobile money, selon l’article sur les délais de transfert de la section /us/ du centre d’aide (https://www.flutterwave.com/us/support/payments/how-long-does-a-transfer-take, observé le 2026-11-28) : instantané. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
     }
   }
 ]

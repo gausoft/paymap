@@ -14,7 +14,10 @@
     "direction": "collection",
     "percent": 2.5,
     "vat_included": false,
-    "note": {"en": "Wallets and mobile money.", "fr": "Portefeuilles et mobile money."},
+    "note": {
+      "en": "Wallets and mobile money. No line per operator: the page gives one price for wallets and mobile money and names no operator under it.",
+      "fr": "Portefeuilles et mobile money. Pas de ligne par opérateur : la page donne un seul prix pour les portefeuilles et le mobile money, sans nommer d’opérateur."
+    },
     "source": "pricing-tz"
   },
   {
@@ -40,7 +43,10 @@
     "direction": "payout",
     "fixed": {"amount": 500, "currency": "TZS"},
     "vat_included": false,
-    "note": {"en": "Transfers below TZS 40,000.", "fr": "Envois de moins de 40 000 TZS."},
+    "note": {
+      "en": "Transfers below TZS 40,000. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Envois de moins de 40 000 TZS. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
+    },
     "source": "pricing-tz"
   },
   {
@@ -49,7 +55,10 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": false,
-    "note": {"en": "Transfers from TZS 40,000 and above.", "fr": "Envois à partir de 40 000 TZS."},
+    "note": {
+      "en": "Transfers from TZS 40,000 and above. No line per operator: the page names no operator for this transfer price.",
+      "fr": "Envois à partir de 40 000 TZS. Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
+    },
     "source": "pricing-tz"
   }
 ]

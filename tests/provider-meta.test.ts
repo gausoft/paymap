@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { dataText, providerStrings } from '../src/i18n/translate';
+import { dataText } from '../src/i18n/data-text';
+import { providerStrings } from '../src/i18n/translate';
 import { DESCRIPTION_MAX, providerDescription } from '../src/lib/provider-description';
 import { loadSite } from '../src/lib/site-data';
 import { providerSchema } from '../src/schema/provider';

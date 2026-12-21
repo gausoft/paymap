@@ -7,7 +7,7 @@ export const PROVIDER_EN: ProviderStrings = {
   breadcrumbLabel: 'Breadcrumb',
   providers: 'Providers',
   sectionsLabel: 'Sections',
-  sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Settlement', integration: 'Integration', onboarding: 'Opening an account', operations: 'Operations', licences: 'Licences' },
+  sections: { coverage: 'Coverage', fees: 'Fees', settlements: 'Getting paid', integration: 'Integration', onboarding: 'Opening an account', operations: 'Operations', licences: 'Licences' },
   integrationIntro: 'The six points of the transparency index: what the provider publishes and anyone can check.',
   basedIn: (country) => `Based in ${country}`,
   checkedOn: (date) => `Checked against its sources on ${date}`,
@@ -70,18 +70,13 @@ export const PROVIDER_EN: ProviderStrings = {
   coverage: {
     listed: (count, name) => `${count > 1 ? `${count} countries` : '1 country'} listed by ${name}.`,
     unnamed: (kinds) => `${kinds}: networks not named`,
-    notes: (count) => `Notes (${count})`,
-    noteAllCountries: 'Applies to all countries listed.',
-    noteCountries: (names) => `Applies to: ${names}.`,
     country: 'Country',
     collect: 'Collect',
     send: 'Send',
     methods: 'Payment methods',
-    families: { cards: 'Cards', mobile: 'Mobile money', wallets: 'Wallets', other: 'Other' },
     unknown: 'Not stated',
     otherOperator: 'Other operator',
     singleCurrency: (code, name) => `All amounts in ${code}, ${name}`,
-    services: 'Services',
     capabilities: {
       bulk_payout: () => 'Bulk payouts',
       refund: (days) => (days === undefined ? 'Refunds' : `Refunds within ${days} ${days > 1 ? 'days' : 'day'}`),
@@ -90,17 +85,10 @@ export const PROVIDER_EN: ProviderStrings = {
   },
   newTab: '(new tab)',
   sourcesCount: (count) => `Sources (${count})`,
+  notesCount: (count) => (count === 1 ? 'Note (1)' : `Notes (${count})`),
   prices: {
-    intro: (fixed) => (fixed === '' ? 'Per successful payment, as announced.' : `Per successful payment: the rate below + ${fixed}, as announced.`),
-    wallet: 'Wallet',
-    card: 'Card',
-    mobileShort: 'Mobile',
-    byProvider: 'The price depends on the provider that processes the payment.',
-    showAll: (count) => (count > 1 ? `Show the other ${count} countries` : 'Show the other country'),
-    showLess: 'Show fewer',
-    legend: '≈ approximate · ? price not stated · – not listed',
-    unstated: 'Price not stated',
-    notOffered: 'Not listed',
+    intro: 'The price depends on the gateway that processes the payment. Per successful payment, in the countries shown.',
+    via: (processor) => `Through ${processor}`,
   },
   balance: { held: (name) => `On a ${name} balance`, direct: 'Straight to your own account' },
   hint: {
@@ -128,27 +116,34 @@ export const PROVIDER_EN: ProviderStrings = {
     upTo: (to) => `Up to ${to}`,
     from: (from) => `From ${from}`,
     startingAt: (rate) => `From ${rate}`,
+    byAmount: 'By amount',
+    tiers: (count) => `See the schedule (${count} bands)`,
+    tierAmount: 'Payment amount',
+    tierFee: 'Fee',
+    restrictions: { in_person: 'In person', merchant_app: 'Merchant app', segment: 'Some merchants' },
+    operatorsNamed: 'When the provider publishes a single mobile money price for a country, it is shown for each operator the provider lists there.',
+    fromAccount: 'Read from a merchant account',
+    partlyFromAccount: 'Partly read from a merchant account',
     cardOrigins: { local: 'Local cards', regional: 'Regional cards', international: 'International cards' },
     payers: { merchant: 'Paid by the merchant', customer: 'Paid by the customer', configurable: 'Payer configurable' },
-    appliesTo: 'Applies to:',
+    everywhere: 'The same price for every country and payment method listed.',
     allCountries: 'all countries listed',
   },
   settlements: {
     intro: 'How long collected money takes to become yours, as the provider states it.',
-    destinations: { balance: 'Credited to your balance with the provider', mobile_money: 'To your mobile money account', bank_account: 'To your bank account', any: 'Settlement' },
-    destinationsAfterCountry: { balance: 'credited to your balance', mobile_money: 'to your mobile money account', bank_account: 'to your bank account', any: 'settlement' },
+    destinations: { balance: 'Credited to your balance with the provider', mobile_money: 'To your mobile money account', bank_account: 'To your bank account', any: 'To your account' },
+    destinationsAfterCountry: { balance: 'credited to your balance', mobile_money: 'to your mobile money account', bank_account: 'to your bank account', any: 'to your account' },
     triggers: { automatic: 'Automatic', on_request: 'On request' },
     delay: (min, max, unit) => {
-      const [one, many] = { minutes: ['minute', 'minutes'], hours: ['hour', 'hours'], business_hours: ['working hour', 'working hours'], days: ['day', 'days'], business_days: ['business day', 'business days'] }[unit];
-      if (max === 0) return 'Instant';
-      if (min === 0) return `Up to ${max} ${max > 1 ? many : one}`;
-      return min === max ? `${min} ${min > 1 ? many : one}` : `${min} to ${max} ${many}`;
+      const [one, many] = ({ minutes: ['minute', 'minutes'], hours: ['hour', 'hours'], business_hours: ['working hour', 'working hours'], days: ['day', 'days'], business_days: ['business day', 'business days'] } satisfies Record<typeof unit, [string, string]>)[unit];
+      if (max === 0) return { lead: '', figure: 'Instant', unit: '' };
+      if (min === 0) return { lead: 'Up to', figure: `${max}`, unit: max > 1 ? many : one };
+      return min === max ? { lead: '', figure: `${min}`, unit: min > 1 ? many : one } : { lead: '', figure: `${min} to ${max}`, unit: many };
     },
+    conditional: 'With conditions',
     contradiction: (places) => `The provider states different delays on different pages (${places}). Each statement is shown with its page.`,
     noCountry: 'no country named',
     per: (page) => `Per ${page}`,
-    noteAllRows: 'Applies to every delay listed.',
-    noteRows: (rows) => `Applies to: ${rows}.`,
   },
   licences: {
     holder: (holder) => `holder: ${holder}`,

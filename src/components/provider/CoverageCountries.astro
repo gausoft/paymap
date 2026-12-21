@@ -2,15 +2,14 @@
 import { countryName } from '../../i18n/country-names';
 import { currencyName } from '../../i18n/currency-names';
 import type { Locale } from '../../i18n/locales';
-import { dataText, providerStrings } from '../../i18n/translate';
+import { providerStrings } from '../../i18n/translate';
 import { coverageView } from '../../lib/site-coverage';
-import { coverageNoteScope } from '../../lib/coverage-note-scope';
+import { coverageNotes } from '../../lib/coverage-notes';
 import { flagUrl } from '../../lib/site-format';
 import type { Lookups } from '../../lib/site-types';
 import type { Provider } from '../../schema/provider';
 import MethodChip from '../MethodChip.astro';
-import CoverageServices from '../CoverageServices.astro';
-import NoteText from '../NoteText.astro';
+import NotesFold from './NotesFold.astro';
 
 /**
  * The coverage of a sheet that only states collection: one line per country, its methods named.
@@ -23,14 +22,10 @@ interface Props {
   lookups: Lookups;
 }
 
-/** Notes up to this many stay in view; a note per country would bury the list and folds. */
-const OPEN_NOTES = 3;
-
 const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const labels = strings.coverage;
 const view = coverageView(provider);
-const noteText = (note: string, index: number): string => [dataText(locale, note), coverageNoteScope(view.scopes[index], view.rows.length, strings)].filter((part) => part !== '').join(' ');
 ---
 
 <p class="muted section-sub">{labels.listed(view.rows.length, provider.name)}</p>
@@ -55,18 +50,7 @@ const noteText = (note: string, index: number): string => [dataText(locale, note
     ))
   }
 </ul>
-{
-  view.notes.length > OPEN_NOTES ? (
-    <details class="countries-notes">
-      <summary>{labels.notes(view.notes.length)}</summary>
-      {view.notes.map((note, n) => <p class="muted"><NoteText locale={locale} note={noteText(note, n)} /></p>)}
-    </details>
-  ) : (
-    view.notes.map((note, n) => <p class="muted countries-notes"><NoteText locale={locale} note={noteText(note, n)} /></p>)
-  )
-}
-
-<CoverageServices locale={locale} provider={provider} />
+<NotesFold locale={locale} notes={coverageNotes(view, locale)} lookups={lookups} />
 
 <style>
   .countries-currency { margin: 0 0 var(--space-2); }
@@ -77,8 +61,6 @@ const noteText = (note: string, index: number): string => [dataText(locale, note
   .countries-name small { font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
   .countries-methods { display: flex; flex-wrap: wrap; gap: var(--space-1-5); }
   .countries-unnamed { font-size: var(--text-sm); color: var(--ink-2); }
-  .countries-notes { margin-top: var(--space-3); font-size: var(--text-xs); }
-  .countries-notes summary { cursor: pointer; color: var(--lagune); font-weight: 600; }
 
   @media (max-width: 640px) {
     .countries li { grid-template-columns: 1fr; gap: var(--space-2); padding: var(--space-2-5); }

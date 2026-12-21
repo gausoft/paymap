@@ -2,7 +2,7 @@
   "pricing": {
     "url": "https://chariow.com/en/pricing",
     "kind": "official_page",
-    "observed_at": "2026-12-07",
+    "observed_at": "2026-12-21",
     "note": "Starter 15% for 0 to 5,000 USD in sales, Growth 10% above 5,000 USD, Scale on request (from 15,000 USD per the help centre). No monthly or setup fee. Earnings transferred within 72 hours after each sale. Withdrawal fees are not mentioned. The page does not say whether the Growth rate applies to all sales or only to those above the threshold."
   },
   "terms": {
@@ -14,8 +14,8 @@
   "coverage": {
     "url": "https://chariow.com/en/coverage",
     "kind": "official_page",
-    "observed_at": "2026-12-10",
-    "note": "Coverage page, read in a browser on 2026-12-10: one line per country with its currency and the logos of the payment methods offered to buyers (local operators by name, card, four cryptocurrencies). Local methods appear in 26 African countries; every other country lists card and cryptocurrencies only."
+    "observed_at": "2026-12-21",
+    "note": "Coverage page, read in a browser on 2026-12-10: one line per country with its currency and the logos of the payment methods offered to buyers (local operators by name, card, four cryptocurrencies). Local methods appear in 26 African countries; every other country lists card and cryptocurrencies only. Re-read 2026-12-21 in a browser: operators are logo files only (for instance sank_money, amanata, zamani_cash, mynita, freemoney, emoney, zamtel); the Burkina Faso and Niger rows also hold a logo file named momo."
   },
   "faq": {
     "url": "https://chariow.com/en/faq",

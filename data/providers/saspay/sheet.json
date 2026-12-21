@@ -2,7 +2,7 @@
   "slug": "saspay",
   "name": "SasPay",
   "status": "verified",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-21",
   "families": ["aggregator"],
   "website": "https://saspay.me",
   "headquarters": {"value": "BJ", "source": "legal-notice"},

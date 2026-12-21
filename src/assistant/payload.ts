@@ -1,6 +1,7 @@
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
-import { dataText, homeStrings, localePath } from '../i18n/translate';
+import { dataText } from '../i18n/data-text';
+import { homeStrings, localePath } from '../i18n/translate';
 import { heroData } from '../lib/hero-data';
 import type { SiteData } from '../lib/site-types';
 import { buildSearchPayload } from '../search/build-payload';

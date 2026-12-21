@@ -8,8 +8,8 @@
     "plan": {"en": "PAL", "fr": "PAL"},
     "plan_is_processor": true,
     "note": {
-      "en": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-      "fr": "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé ; un guide Stripe du même site donne 5 % (https://geniuspay.ci/academy/stripe-guide)."
+      "fr": "Opérateurs annoncés pour PAL, tous pays confondus : MTN, Orange, Wave, Moov, Free, E-Money, MobiCash.",
+      "en": "Operators announced for PAL, all countries together: MTN, Orange, Wave, Moov, Free, E-Money, MobiCash."
     },
     "source": "pricing"
   },
@@ -22,8 +22,8 @@
     "plan": {"en": "PaiementPro", "fr": "PaiementPro"},
     "plan_is_processor": true,
     "note": {
-      "en": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-      "fr": "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé ; un guide Stripe du même site donne 5 % (https://geniuspay.ci/academy/stripe-guide)."
+      "fr": "Opérateurs annoncés pour PaiementPro, tous pays confondus : Orange, MTN, Moov, Wave, Free, Airtel, Togocel, entre autres.",
+      "en": "Operators announced for PaiementPro, all countries together: Orange, MTN, Moov, Wave, Free, Airtel, Togocel, among others."
     },
     "source": "pricing"
   },
@@ -36,8 +36,8 @@
     "plan": {"en": "CinetPay", "fr": "CinetPay"},
     "plan_is_processor": true,
     "note": {
-      "en": "Gateway rate plus GeniusPay's 1% + 100 XOF, as totalled on the pricing page. A card rate through Stripe (6% + 100 XOF) is also announced, without a country; a Stripe guide on the same site gives 5% (https://geniuspay.ci/academy/stripe-guide).",
-      "fr": "Taux de la passerelle plus les 1 % + 100 F de GeniusPay, selon le total affiché sur la page des tarifs. Un prix par carte via Stripe (6 % + 100 F) est aussi annoncé, sans pays précisé ; un guide Stripe du même site donne 5 % (https://geniuspay.ci/academy/stripe-guide)."
+      "fr": "Opérateurs annoncés pour CinetPay, tous pays confondus : Orange, MTN, Moov, Free Money.",
+      "en": "Operators announced for CinetPay, all countries together: Orange, MTN, Moov, Free Money."
     },
     "source": "pricing"
   }

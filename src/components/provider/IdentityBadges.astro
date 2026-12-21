@@ -3,12 +3,13 @@ import type { Locale } from '../../i18n/locales';
 import { catalogueStrings, providerStrings } from '../../i18n/translate';
 import { overallAbility } from '../../lib/ability';
 import { coverageView } from '../../lib/site-coverage';
+import { CAPABILITY_KINDS } from '../../schema/constants';
 import type { Provider } from '../../schema/provider';
 import type { GlossaryGroup } from '../../schema/glossary';
 import FamilyBadge from '../FamilyBadge.astro';
 import FamilyHint from './FamilyHint.astro';
 
-/** Under a sheet's name: its families, then whether it collects and sends, from its sourced coverage. */
+/** Under a sheet's name: its families, whether it collects and sends, then its extra services. */
 interface Props {
   locale: Locale;
   provider: Provider;
@@ -22,6 +23,9 @@ const strings = providerStrings(locale);
 const words = { yes: strings.yes, no: strings.no, unknown: strings.coverage.unknown };
 const symbols = { yes: '✓', no: '✕', unknown: '?' };
 const { rows } = coverageView(provider);
+const services = [...provider.capabilities]
+  .sort((a, b) => CAPABILITY_KINDS.indexOf(a.kind) - CAPABILITY_KINDS.indexOf(b.kind))
+  .map((capability) => strings.coverage.capabilities[capability.kind](capability.within_days));
 const abilities = [
   { label: strings.coverage.collect, answer: overallAbility(rows.map((row) => row.collection)) },
   { label: strings.coverage.send, answer: overallAbility(rows.map((row) => row.payout)) },
@@ -45,6 +49,7 @@ const abilities = [
       </span>
     ))
   }
+  {services.map((service) => <span class="ability is-yes"><span aria-hidden="true">{symbols.yes}</span>{service}</span>)}
 </div>
 
 <style>

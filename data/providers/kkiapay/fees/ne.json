@@ -148,5 +148,17 @@
       "fr": "Payeur par défaut selon la page des frais de la documentation ; le marchand peut demander à prendre les frais à sa charge."
     },
     "source": "docs-fees"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money"},
+    "direction": "subscription",
+    "fixed": {"amount": 10000, "currency": "XOF"},
+    "plan": {"en": "Push Up", "fr": "Push Up"},
+    "note": {
+      "en": "Per month, to send money to many people from an uploaded file. The Push Up page also lists packs valid 30 days: 100 transfers for 7,500 FCFA, 500 for 27,500, 2,000 for 75,000 and 5,000 for 125,000.",
+      "fr": "Par mois, pour envoyer de l’argent à plusieurs personnes à partir d’un fichier. La page Push Up liste aussi des forfaits valables 30 jours : 100 envois pour 7 500 FCFA, 500 pour 27 500, 2 000 pour 75 000 et 5 000 pour 125 000."
+    },
+    "source": "pricing"
   }
 ]

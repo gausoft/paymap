@@ -1,28 +1,28 @@
 [
   {
     "country": "SN",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
     "direction": "collection",
     "percent": 2.5,
     "vat_included": false,
     "payer": "configurable",
     "source": "pricing",
     "note": {
-      "en": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call. Free Money, a network without its own brand entry in the directory.",
-      "fr": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel. Free Money, un réseau sans fiche de marque dans l’annuaire."
+      "en": "Excluding VAT. The merchant pays by default; the fee bearer can be changed per payment link or per call. Listed as Free Money, shown under its current brand.",
+      "fr": "Hors taxe. Le marchand paie par défaut ; le payeur des frais peut être changé par lien de paiement ou par appel. Listé sous le nom Free Money, affiché sous sa marque actuelle."
     }
   },
   {
     "country": "SN",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
     "direction": "payout",
     "percent": 2,
     "vat_included": false,
     "payer": "configurable",
     "source": "pricing",
     "note": {
-      "en": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly. Free Money, a network without its own brand entry in the directory.",
-      "fr": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois. Free Money, un réseau sans fiche de marque dans l’annuaire."
+      "en": "Excluding VAT. Fees are taken from the balance at each payout according to the documentation, while the terms say they are billed monthly. Listed as Free Money, shown under its current brand.",
+      "fr": "Hors taxe. Les frais sont prélevés sur le solde à chaque versement d’après la documentation, alors que les conditions disent qu’ils sont facturés chaque mois. Listé sous le nom Free Money, affiché sous sa marque actuelle."
     }
   },
   {

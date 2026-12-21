@@ -6,8 +6,8 @@
     "percent": 4,
     "starting_rate": true,
     "note": {
-      "en": "Unless stated otherwise, rates are those of the home page, for mobile money that of the cheapest method in the country. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
-      "fr": "Sauf mention, taux de la page d’accueil, celui du moyen le moins cher du pays pour le mobile money. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte."
+      "en": "Unless stated otherwise, rates are those of the home page. For mobile money the page says the rate shown is that of the cheapest payment method in the country, and gives no rate per operator, so no line per operator. The page also states a fixed 100 FCFA without saying which rates it adds to. Check the rate on your account.",
+      "fr": "Sauf mention, taux de la page d’accueil. Pour le mobile money, la page précise que le taux affiché est celui du moyen de paiement le moins cher du pays, sans taux par opérateur : pas de ligne par opérateur. La page cite aussi 100 FCFA fixes sans dire à quels taux ils s’ajoutent. Vérifiez le taux de votre compte."
     },
     "source": "home"
   },

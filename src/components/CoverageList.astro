@@ -1,16 +1,15 @@
 ---
-import NoteText from './NoteText.astro';
+import NotesFold from './provider/NotesFold.astro';
 import { countryName } from '../i18n/country-names';
 import { currencyName } from '../i18n/currency-names';
 import type { Locale } from '../i18n/locales';
-import { dataText, providerStrings } from '../i18n/translate';
+import { providerStrings } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { coverageView } from '../lib/site-coverage';
 import { isOtherOperator, methodGroups } from '../lib/method-groups';
-import { coverageNoteScope } from '../lib/coverage-note-scope';
+import { coverageNotes } from '../lib/coverage-notes';
 import { flagUrl } from '../lib/site-format';
 import type { Lookups } from '../lib/site-types';
-import CoverageServices from './CoverageServices.astro';
 import CoverageMark from './CoverageMark.astro';
 import MethodChip from './MethodChip.astro';
 
@@ -25,7 +24,8 @@ const { locale, provider, lookups } = Astro.props;
 const strings = providerStrings(locale);
 const labels = strings.coverage;
 const view = coverageView(provider);
-const groups = view.rows.map((row) => methodGroups(row.methods));
+/** Cards first, then operators and wallets side by side: a family name on each line said nothing a logo does not. */
+const methods = view.rows.map((row) => methodGroups(row.methods).flatMap((group) => group.methods.map((method) => ({ method, siblings: group.methods }))));
 ---
 
 {view.singleCurrency !== null && <p class="muted coverage-currency">{labels.singleCurrency(view.singleCurrency, currencyName(locale, view.singleCurrency))}</p>}
@@ -55,13 +55,8 @@ const groups = view.rows.map((row) => methodGroups(row.methods));
           <td role="cell" class="is-mark" data-label={labels.send}><CoverageMark locale={locale} answer={row.payout} /></td>
           {view.showMethods && (
             <td role="cell" class="is-methods">
-              <div class="coverage-families">
-                {groups[r]?.map((group) => (
-                  <div class="coverage-family">
-                    <i>{labels.families[group.family]}</i>
-                    {group.methods.map((method) => <MethodChip method={method} lookups={lookups} strings={strings} {...(isOtherOperator(method, group.methods) ? { label: labels.otherOperator } : {})} />)}
-                  </div>
-                ))}
+              <div class="coverage-methods">
+                {methods[r]?.map(({ method, siblings }) => <MethodChip method={method} lookups={lookups} strings={strings} {...(isOtherOperator(method, siblings) ? { label: labels.otherOperator } : {})} />)}
               </div>
             </td>
           )}
@@ -72,8 +67,7 @@ const groups = view.rows.map((row) => methodGroups(row.methods));
 </table>
 )}
 
-{view.notes.map((note, n) => <p class="muted coverage-note"><NoteText locale={locale} note={[dataText(locale, note), coverageNoteScope(view.scopes[n], view.rows.length, strings)].filter((part) => part !== '').join(' ')} /></p>)}
-<CoverageServices locale={locale} provider={provider} />
+<NotesFold locale={locale} notes={coverageNotes(view, locale)} lookups={lookups} />
 
 <style>
   .coverage-currency { margin: 0 0 var(--space-2); }
@@ -84,10 +78,7 @@ const groups = view.rows.map((row) => methodGroups(row.methods));
   .coverage-country { display: flex; align-items: center; gap: var(--space-2-5); font-weight: 600; white-space: nowrap; }
   .coverage-country img { width: 20px; height: 20px; border-radius: 50%; flex: none; }
   .coverage-currencies { margin-left: calc(-1 * var(--space-1)); font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
-  .coverage-families { display: flex; flex-direction: column; gap: var(--space-2); }
-  .coverage-family { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
-  .coverage-family > i { flex: none; width: 92px; font: 500 var(--text-4xs) var(--mono); font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
-  .coverage-note { margin: var(--space-3) 0 0; font-size: var(--text-xs); }
+  .coverage-methods { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 
   @media (max-width: 640px) {
     .coverage thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -97,7 +88,6 @@ const groups = view.rows.map((row) => methodGroups(row.methods));
     .coverage td.is-methods { grid-column: 1 / -1; }
     .coverage td.is-mark { display: flex; align-items: center; gap: var(--space-1); width: auto; font-size: var(--text-3xs); color: var(--ink-3); }
     .coverage td.is-mark::before { content: attr(data-label); }
-    .coverage-family > i { width: 100%; }
     .coverage-country { flex-wrap: wrap; row-gap: var(--space-0-5); white-space: normal; }
     .coverage-currencies { margin-left: 0; }
   }

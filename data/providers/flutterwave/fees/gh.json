@@ -22,7 +22,10 @@
     "direction": "collection",
     "percent": 2,
     "vat_included": false,
-    "note": {"en": "Wallets and mobile money.", "fr": "Portefeuilles et mobile money."},
+    "note": {
+      "en": "Wallets and mobile money. No line per operator: the page gives one price for wallets and mobile money and names no operator under it.",
+      "fr": "Portefeuilles et mobile money. Pas de ligne par opérateur : la page donne un seul prix pour les portefeuilles et le mobile money, sans nommer d’opérateur."
+    },
     "source": "pricing-gh"
   },
   {
@@ -48,6 +51,10 @@
     "direction": "payout",
     "percent": 1.5,
     "vat_included": false,
-    "source": "pricing-gh"
+    "source": "pricing-gh",
+    "note": {
+      "en": "No line per operator: the page names no operator for this transfer price.",
+      "fr": "Pas de ligne par opérateur : la page ne nomme aucun opérateur pour ce prix de transfert."
+    }
   }
 ]

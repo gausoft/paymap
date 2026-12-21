@@ -1,8 +1,10 @@
 import { countryName } from '../i18n/country-names';
 import { LOCALES, type Locale } from '../i18n/locales';
-import { catalogueStrings, countryPageStrings, dataText, glossaryStrings, homeStrings, privacyStrings, providerStrings, ui } from '../i18n/translate';
+import { dataText } from '../i18n/data-text';
+import { catalogueStrings, countryPageStrings, glossaryStrings, homeStrings, privacyStrings, providerStrings, ui } from '../i18n/translate';
 import type { Provider } from '../schema/provider';
 import { countryPageCodes, countryPath, countryView } from './country-page';
+import { providerProfile } from './share-card-profile';
 import type { ShareCardPage } from './share-card-types';
 import { shorten } from './shorten';
 import { activeCountries } from './site-countries';
@@ -92,6 +94,7 @@ function providerCard(locale: Locale, provider: Provider, site: SiteData): Share
       title: provider.name,
       detail: shorten(summary, DETAIL_MAX),
       ...(logo === undefined ? {} : { logo }),
+      profile: providerProfile(locale, provider, site),
     },
   };
 }

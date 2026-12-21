@@ -1,52 +1,40 @@
-import type { ProviderStrings } from '../i18n/provider-types';
-import type { Fact } from './site-types';
-
-/** The delays with the notes that every row repeats taken out, and those notes said once. */
-export interface SettlementRows {
-  facts: Fact[];
-  /** Sentences said above the rows, each closed by who it concerns. */
-  common: string[];
-}
+import type { FoldedNote } from './folded-note-types';
+import type { SettlementFact } from './settlement-types';
 
 /**
- * A note word for word the same on several rows is said once above them: it names the rows it
- * concerns, or says it concerns every delay listed. A row with its own note keeps it, and so do
- * the rows of a label that carries several different notes: the label could not tell them apart.
+ * The notes of the delays, each said once with the delays it explains: by their flags when the
+ * countries alone tell them apart, by name otherwise. A note every delay carries names none.
  */
-export function sayNotesOnce(facts: Fact[], strings: ProviderStrings): SettlementRows {
-  const rows = new Map<string, Fact[]>();
+export function settlementNotes(facts: readonly SettlementFact[]): FoldedNote[] {
+  const inView = unclearDelays(facts);
+
+  return foldedNotes(facts.filter((fact) => !inView.has(fact)), facts);
+}
+
+/** Two delays to the same account on the same terms: only their notes tell them apart, so those stay beside the figures. */
+export function unclearDelays(facts: readonly SettlementFact[]): ReadonlySet<SettlementFact> {
+  const key = (fact: SettlementFact): string => JSON.stringify([fact.country, fact.destination, fact.tags]);
+
+  return new Set(facts.filter((fact) => fact.note !== undefined && facts.some((other) => other !== fact && key(other) === key(fact))));
+}
+
+function foldedNotes(facts: readonly SettlementFact[], all: readonly SettlementFact[]): FoldedNote[] {
+  const carriers = new Map<string, SettlementFact[]>();
 
   for (const fact of facts) {
-    if (fact.note !== undefined) rows.set(fact.note, [...(rows.get(fact.note) ?? []), fact]);
+    if (fact.note !== undefined) carriers.set(fact.note, [...(carriers.get(fact.note) ?? []), fact]);
   }
 
-  const repeated = [...rows].filter(([, carriers]) => carriers.length > 1 && !ambiguous(carriers, facts));
-  const hoisted = new Set(repeated.map(([note]) => note));
-
-  return {
-    facts: facts.map((fact) => (fact.note !== undefined && hoisted.has(fact.note) ? withoutNote(fact) : fact)),
-    common: repeated.map(([note, carriers]) => `${sentence(note)} ${scope(carriers, facts.length, strings)}`),
-  };
+  return [...carriers].map(([text, rows]) => ({ text, ...scope(rows, all) }));
 }
 
-function withoutNote({ note: _note, ...fact }: Fact): Fact {
-  return fact;
-}
+function scope(rows: SettlementFact[], all: readonly SettlementFact[]): Omit<FoldedNote, 'text'> {
+  if (rows.length === all.length) {
+    return {};
+  }
 
-function sentence(text: string): string {
-  return /[.!?…]$/.test(text) ? text : `${text}.`;
-}
+  const countries = rows.flatMap((row) => (row.country === undefined ? [] : [row.country]));
+  const apart = countries.length === rows.length && !all.some((fact) => !rows.includes(fact) && fact.country !== undefined && countries.includes(fact.country));
 
-/**
- * Naming the rows must name exactly the rows that carry the note: when another row has the same
- * label with a different note (or none), the label would point at both, so the notes stay put.
- */
-function ambiguous(carriers: Fact[], facts: Fact[]): boolean {
-  const labels = new Set(carriers.map((fact) => fact.label));
-
-  return facts.some((fact) => labels.has(fact.label) && !carriers.includes(fact));
-}
-
-function scope(carriers: Fact[], listed: number, strings: ProviderStrings): string {
-  return carriers.length === listed ? strings.settlements.noteAllRows : strings.settlements.noteRows(carriers.map((fact) => fact.label).join(', '));
+  return apart ? { countries: [...new Set(countries)] } : { about: rows.map((row) => `${row.label} (${row.value})`).join(', ') };
 }

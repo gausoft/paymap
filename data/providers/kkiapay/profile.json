@@ -38,8 +38,16 @@
       ],
       "source": "docs-activation",
       "note": {
-        "en": "Companies registered in Benin. Scanned documents only.",
-        "fr": "Entreprises immatriculées au Bénin. Documents scannés uniquement."
+        "en": "Companies registered in Benin. In Côte d’Ivoire: RCCM, tax declaration of existence (DFE), taxpayer number (NCC) and identity document of the manager. Scanned documents only.",
+        "fr": "Entreprises immatriculées au Bénin. En Côte d’Ivoire : RCCM, déclaration fiscale d’existence (DFE), numéro de compte contribuable (NCC) et pièce d’identité du dirigeant. Documents scannés uniquement."
+      }
+    },
+    "days": {
+      "value": {"min": 1, "max": 1},
+      "source": "docs-activation",
+      "note": {
+        "en": "The docs and the FAQ say documents are checked in 24 hours.",
+        "fr": "La documentation et la FAQ annoncent une vérification des documents en 24 heures."
       }
     }
   },

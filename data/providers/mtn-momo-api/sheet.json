@@ -3,7 +3,7 @@
   "name": "MTN MoMo Open API",
   "short_name": "MTN",
   "status": "verified",
-  "verified_at": "2026-12-01",
+  "verified_at": "2026-12-21",
   "families": ["operator_api"],
   "website": "https://momodeveloper.mtn.com",
   "summary": {

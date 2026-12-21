@@ -1,0 +1,76 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { providerStrings } from '../../i18n/translate';
+import type { FoldedNote } from '../../lib/folded-note-types';
+import type { Lookups } from '../../lib/site-types';
+import CountryFlag from '../CountryFlag.astro';
+import MethodChip from '../MethodChip.astro';
+import NoteText from '../NoteText.astro';
+
+/**
+ * The notes of a section or a card, folded behind their number. It looks unlike the sources at
+ * the foot of the section: a tinted tab that opens on a tinted list, each note after what it is about.
+ */
+interface Props {
+  locale: Locale;
+  notes: readonly FoldedNote[];
+  lookups: Lookups;
+  /** `card` fits the fold inside a country card. */
+  size?: 'section' | 'card';
+}
+
+const { locale, notes, lookups, size = 'section' } = Astro.props;
+const strings = providerStrings(locale);
+---
+
+{
+  notes.length > 0 && (
+    <details class:list={['notes', `is-${size}`]}>
+      <summary>
+        {strings.notesCount(notes.length)}
+        <span class="notes-toggle" aria-hidden="true"></span>
+      </summary>
+      <ul role="list">
+        {notes.map((note) => (
+          <li>
+            {note.about !== undefined && <strong>{note.about}</strong>}
+            {note.countries !== undefined && <span class="notes-scope">{note.countries.map((code) => <CountryFlag locale={locale} code={code} size={18} focusable={false} />)}</span>}
+            {note.methods !== undefined && note.methods.length > 0 && (
+              <span class="notes-scope">
+                {note.methods.map((reach) => (
+                  <span class="notes-method">
+                    {reach.chip !== null && <MethodChip method={reach.chip.kind === 'card' ? { kind: 'card' } : reach.chip.method} {...(reach.chip.kind === 'card' ? { label: reach.chip.label } : {})} lookups={lookups} strings={strings} size="small" />}
+                    {reach.countries.map((code) => <CountryFlag locale={locale} code={code} size={18} focusable={false} />)}
+                  </span>
+                ))}
+              </span>
+            )}
+            <p><NoteText locale={locale} note={note.text} /></p>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
+<style>
+  .notes { margin-top: var(--space-4); }
+  .notes summary { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 36px; padding: 0 var(--space-2) 0 var(--space-3-5); border-radius: var(--radius-pill); background: var(--lagune-50); color: var(--lagune); font-size: var(--text-sm); font-weight: 600; list-style: none; cursor: pointer; }
+  .notes summary::-webkit-details-marker { display: none; }
+  .notes summary:hover { background: var(--lagune-100); }
+  .notes summary:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
+  .notes-toggle { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); line-height: 1; }
+  .notes-toggle::after { content: '+' / ''; }
+  .notes[open] .notes-toggle::after { content: '−' / ''; }
+  .notes ul { display: flex; flex-direction: column; gap: var(--space-3-5); margin: var(--space-2-5) 0 0; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--lagune-50); list-style: none; }
+  .notes li { font-size: var(--text-sm); line-height: 1.5; color: var(--ink-2); }
+  .notes li > strong { display: block; color: var(--ink); }
+  .notes p { margin: 0; max-width: 78ch; }
+  .notes-scope { display: flex; flex-wrap: wrap; gap: var(--space-1-5) var(--space-3); margin-bottom: var(--space-1-5); }
+  .notes-method { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
+
+  .is-card { margin-top: auto; padding-top: var(--space-2); }
+  .is-card summary { min-height: 30px; padding-left: var(--space-3); font-size: var(--text-xs); }
+  .is-card ul { margin-top: var(--space-2); padding: var(--space-3); }
+  .is-card li { font-size: var(--text-xs); }
+</style>

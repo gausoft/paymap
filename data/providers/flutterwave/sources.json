@@ -2,27 +2,27 @@
   "pricing-ng": {
     "url": "https://flutterwave.com/ng/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-gh": {
     "url": "https://flutterwave.com/gh/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-ke": {
     "url": "https://flutterwave.com/ke/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-mw": {
     "url": "https://flutterwave.com/mw/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-rw": {
     "url": "https://flutterwave.com/rw/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-za": {
     "url": "https://flutterwave.com/za/pricing",
@@ -32,33 +32,34 @@
   "pricing-tz": {
     "url": "https://flutterwave.com/tz/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-ug": {
     "url": "https://flutterwave.com/ug/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-zm": {
     "url": "https://flutterwave.com/zm/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21",
+    "note": "Names Airtel Money, MTN MoMo and Zamtel Money under the collection price only; the transfer line to mobile money names none."
   },
   "pricing-cm": {
     "url": "https://flutterwave.com/cm/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "pricing-ci": {
     "url": "https://flutterwave.com/ci/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-28",
+    "observed_at": "2026-12-21",
     "archived_url": "https://web.archive.org/web/20261104205322/https://flutterwave.com/ci/pricing"
   },
   "pricing-sn": {
     "url": "https://flutterwave.com/sn/pricing",
     "kind": "official_page",
-    "observed_at": "2026-11-27"
+    "observed_at": "2026-12-21"
   },
   "docs-directory": {
     "url": "https://developer.flutterwave.com/docs/directory",

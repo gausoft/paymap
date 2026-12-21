@@ -15,8 +15,8 @@
     ],
     "currencies": ["XOF"],
     "note": {
-      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
-      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow). The page also shows a mobile money logo that names no operator.",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow). La page montre aussi un logo de mobile money qui ne nomme aucun opérateur."
     },
     "source": "coverage"
   },
@@ -249,8 +249,8 @@
     ],
     "currencies": ["XOF"],
     "note": {
-      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow).",
-      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow)."
+      "en": "Cards and cryptocurrencies are accepted in every listed country; cryptocurrencies are not shown as a method. Card brands are named on a help page (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow). The page also shows a mobile money logo that names no operator.",
+      "fr": "Les cartes et les cryptomonnaies sont acceptées dans tous les pays listés ; les cryptomonnaies ne sont pas affichées comme moyen. Les marques de carte sont nommées sur une page d’aide (https://help.chariow.com/en/articles/68-in-which-countries-can-you-sell-with-chariow). La page montre aussi un logo de mobile money qui ne nomme aucun opérateur."
     },
     "source": "coverage"
   },

@@ -1,23 +1,25 @@
 ---
+import FeeTiers from './FeeTiers.astro';
 import MethodChip from './MethodChip.astro';
 import NoteText from './NoteText.astro';
+import NotesFold from './provider/NotesFold.astro';
 import { countryName } from '../i18n/country-names';
 import type { Locale } from '../i18n/locales';
 import type { ProviderStrings } from '../i18n/provider-types';
+import type { FeeBlockView, FeeSectionView, FeeCardView } from '../lib/fee-view-types';
 import { flagUrl } from '../lib/site-format';
-import type { FeeCountry, FeeSection } from '../lib/fee-sheet-types';
 import type { Lookups } from '../lib/site-types';
 
 /**
- * The fees of one country: one line per method, the method on the left, the rate on the right,
- * the conditions written under it. A plan forms its own block. Past the first lines, the rest
- * unfolds on demand so the cards of a grid keep close heights; without script every line shows.
+ * The fees of one country: one line per method, its price on the right. A plan forms its own
+ * block. Schedules by amount and notes stay folded, and past the first lines the rest unfolds on
+ * demand, so the cards of a grid keep close heights; without script every line shows.
  */
 interface Props {
   locale: Locale;
   /** Makes the list id unique when a country appears under several directions. */
-  direction: FeeSection['direction'];
-  card: FeeCountry;
+  direction: FeeSectionView['direction'];
+  card: FeeCardView;
   currencies: string[];
   lookups: Lookups;
   strings: ProviderStrings;
@@ -31,10 +33,10 @@ const total = card.blocks.reduce((sum, block) => sum + block.lines.length, 0);
 const extra = total - FIRST_LINES > 1 ? total - FIRST_LINES : 0;
 const listId = `fees-${direction}-${card.country}`;
 const starts = card.blocks.map((_, b) => card.blocks.slice(0, b).reduce((sum, block) => sum + block.lines.length, 0));
-const lines = card.blocks.flatMap((block) => block.lines);
-// A group of joined lines folds as a whole, so no method is left without the note under its group.
-const head = (index: number): number => (index > 0 && lines[index - 1]?.joined ? head(index - 1) : index);
-const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= FIRST_LINES ? '' : undefined);
+const folded = (index: number): '' | undefined => (extra > 0 && index >= FIRST_LINES ? '' : undefined);
+/** Lines that say the same say it once, under the last one in view: folded or not, the text shows. */
+const closes = (block: FeeBlockView, b: number, l: number): boolean =>
+  block.lines[l]?.text !== block.lines[l + 1]?.text || folded((starts[b] ?? 0) + l) !== folded((starts[b] ?? 0) + l + 1);
 ---
 
 <article class="fee-card" data-fee-card>
@@ -43,40 +45,33 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
     <h4>{countryName(locale, card.country)}</h4>
     {currencies.length > 0 && <small>{currencies.join(', ')}</small>}
   </header>
-  {card.unpublished !== '' && <p class="fee-unpublished"><NoteText locale={locale} note={card.unpublished} /></p>}
-  {(card.commonShown ?? card.common) !== '' && <p class="fee-common">{card.commonShown ?? card.common}</p>}
-  <div id={listId}>
+  {card.fromAccount !== 'none' && <p class="fee-account">{card.fromAccount === 'all' ? strings.fees.fromAccount : strings.fees.partlyFromAccount}</p>}
+  {card.facts !== '' && <p class="fee-facts">{card.facts}</p>}
+  <div id={listId} class="fee-blocks">
     {
       card.blocks.map((block, b) => (
-        <>
+        <div class:list={['fee-block', { 'is-single': block.lines.length === 1 }]}>
           {block.plan !== null && <p class="fee-plan" data-fee-extra={folded(starts[b] ?? 0)}>{block.plan}</p>}
-          {block.common !== '' && <p class="fee-plan-common" data-fee-extra={folded(starts[b] ?? 0)}><NoteText locale={locale} note={block.common} /></p>}
-          <ul class="fee-lines">
+          {block.facts !== '' && <p class="fee-facts" data-fee-extra={folded(starts[b] ?? 0)}>{block.facts}</p>}
+          <ul class="fee-lines" role="list">
             {block.lines.map((line, l) => (
-              <li class:list={['fee-line', { 'is-joined': line.joined, 'is-grouped': line.grouped === true }]} data-fee-extra={folded((starts[b] ?? 0) + l)}>
-                {line.groupNote !== undefined && <p class="fee-group-note"><NoteText locale={locale} note={line.groupNote} /></p>}
-                <div class="fee-what">
-                  {line.chips.length > 0 && (
-                    <div class="fee-chips">
-                      {line.chips.map((chip) =>
-                        chip.kind === 'card' ? (
-                          <MethodChip method={{ kind: 'card' }} label={chip.label} lookups={lookups} strings={strings} size="small" />
-                        ) : (
-                          <MethodChip method={chip.method} lookups={lookups} strings={strings} size="small" />
-                        ),
-                      )}
-                    </div>
-                  )}
-                  {(line.shown ?? line.note) !== '' && <p><NoteText locale={locale} note={line.shown ?? line.note} /></p>}
+              <li class="fee-line" data-fee-extra={folded((starts[b] ?? 0) + l)}>
+                <div class="fee-chips">
+                  {line.chips.map((chip) => (
+                    <MethodChip method={chip.kind === 'card' ? { kind: 'card' } : chip.method} {...(chip.kind === 'card' ? { label: chip.label } : {})} lookups={lookups} strings={strings} size="small" />
+                  ))}
+                  {line.restriction !== undefined && <span class="fee-restriction">{line.restriction}</span>}
                 </div>
                 <div class="fee-price">
                   {line.rate}
                   {line.limits !== '' && <small>{line.limits}</small>}
                 </div>
+                {line.text !== '' && closes(block, b, l) && <p class="fee-text"><NoteText locale={locale} note={line.text} /></p>}
+                {line.tiers.length > 0 && <FeeTiers tiers={line.tiers} strings={strings} />}
               </li>
             ))}
           </ul>
-        </>
+        </div>
       ))
     }
   </div>
@@ -87,6 +82,7 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
       </button>
     )
   }
+  <NotesFold locale={locale} notes={card.notes} lookups={lookups} size="card" />
 </article>
 
 <script>
@@ -99,7 +95,6 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
 
     const show = (open: boolean): void => {
       extras.forEach((item) => (item.hidden = !open));
-      card.querySelectorAll<HTMLElement>('.fee-lines').forEach((list) => list.classList.toggle('is-cut', !open && list.querySelector('[data-fee-extra]') !== null));
       button.setAttribute('aria-expanded', String(open));
       button.textContent = (open ? button.dataset.less : button.dataset.more) ?? '';
     };
@@ -111,33 +106,33 @@ const folded = (index: number): '' | undefined => (extra > 0 && head(index) >= F
 </script>
 
 <style>
-  .fee-card { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-3-5) var(--space-4) var(--space-1-5); background: var(--white); }
-  .fee-card header { display: flex; align-items: center; gap: var(--space-2); padding-bottom: var(--space-1-5); font-weight: 600; font-size: var(--text-md); }
+  .fee-card { display: flex; flex-direction: column; min-width: 0; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--sable); }
+  .fee-card header { display: flex; align-items: center; gap: var(--space-2); padding-bottom: var(--space-2); font-weight: 600; font-size: var(--text-md); }
   .fee-card header img { width: 22px; height: 22px; border-radius: 50%; flex: none; }
   .fee-card h4 { margin: 0; font: inherit; }
   .fee-card header small { margin-left: auto; font: 400 var(--text-2xs) var(--mono); color: var(--ink-3); }
-  .fee-common { margin: 0 0 var(--space-1); font-size: var(--text-2xs); color: var(--ink-3); }
-  .fee-unpublished { margin: 0 0 var(--space-0-5); font-size: var(--text-2xs); color: var(--safran-text); }
-  .fee-plan { margin: var(--space-2-5) 0 0; font: 500 var(--text-4xs) var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--safran-text); }
-  .fee-plan-common { margin: var(--space-1) 0 0; font-size: var(--text-2xs); color: var(--ink-3); }
-  .fee-lines { margin: 0; padding: 0; list-style: none; max-width: var(--card-measure, none); }
-  .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-1) var(--space-5); padding: var(--space-3-5) 0; border-bottom: 1px solid var(--line); }
-  .fee-line.is-joined { border-bottom: 0; padding-bottom: 0; }
-  .fee-line:last-child, .fee-lines.is-cut .fee-line:has(+ [hidden]) { border-bottom: 0; }
+  .fee-facts { margin: 0 0 var(--space-1); font-size: var(--text-xs); color: var(--ink-2); }
+  .fee-account { align-self: flex-start; margin: 0 0 var(--space-1-5); padding: var(--space-0-5) var(--space-2-5); border-radius: var(--radius-pill); background: var(--safran-50); font-size: var(--text-2xs); font-weight: 600; color: var(--safran-text); }
+  .fee-blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: var(--space-10); }
+  .fee-block { grid-column: 1 / -1; min-width: 0; }
+  /* Plans of one price sit side by side in a wide card. */
+  .fee-block.is-single { grid-column: auto; }
+  .fee-plan { margin: var(--space-2) 0 var(--space-0-5); font-size: var(--text-xs); font-weight: 600; color: var(--safran-text); }
+  /* Alone on its row, a card is wide: its lines then share the width in columns. */
+  .fee-lines { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: var(--space-10); margin: 0; padding: 0; list-style: none; }
+  .fee-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-1) var(--space-3); padding: var(--space-1-5) 0; }
   .fee-card [hidden] { display: none; }
-  .fee-what { display: flex; flex-direction: column; gap: var(--space-1-5); min-width: 0; }
-  .fee-chips { display: flex; gap: var(--space-1-5); flex-wrap: wrap; }
-  .fee-group-note { grid-column: 1 / -1; margin: 0; font-size: var(--text-sm); color: var(--ink-2); }
-  .fee-line.is-grouped { padding-inline: var(--space-2-5); background: var(--sable); }
-  .fee-what p { margin: 0; font-size: var(--text-xs); color: var(--ink-2); }
-  .fee-price { align-self: start; font: 500 var(--text-xl) var(--display); text-align: right; white-space: nowrap; }
-  .fee-price small { display: block; font: 400 var(--text-2xs) var(--ui); color: var(--ink-3); }
-  .fee-more { margin: var(--space-0-5) 0 var(--space-2-5); padding: 0; border: 0; background: none; font: 500 var(--text-xs)/1.4 var(--ui); color: var(--lagune); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .fee-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); }
+  .fee-restriction { padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-pill); background: var(--sable-creux); font-size: var(--text-3xs); font-weight: 600; color: var(--ink-2); }
+  .fee-price { font: 500 var(--text-xl)/1.2 var(--display); text-align: right; white-space: nowrap; }
+  .fee-price small { display: block; font: 400 var(--text-2xs) var(--ui); color: var(--ink-2); }
+  .fee-text { grid-column: 1 / -1; margin: 0; font-size: var(--text-xs); color: var(--ink-2); }
+  .fee-more { align-self: flex-start; margin: var(--space-1) 0 0; padding: var(--space-1) 0; border: 0; background: none; font: 600 var(--text-xs)/1.4 var(--ui); color: var(--lagune); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .fee-more:focus-visible { outline: 2px solid var(--lagune); outline-offset: 2px; }
 
   @media (max-width: 640px) {
     .fee-price { font-size: var(--text-lg); }
-    /* A long condition under the price wraps, so the note beside it keeps its width. */
+    /* A long condition under the price wraps, so the method beside it keeps its width. */
     .fee-price small { max-width: 11em; margin-left: auto; white-space: normal; }
   }
 </style>

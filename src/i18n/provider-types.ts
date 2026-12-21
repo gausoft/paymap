@@ -1,5 +1,5 @@
-import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, LICENCE_TYPES, METHOD_KINDS, MONETARY_UNIONS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
-import type { MethodFamily } from '../lib/site-types';
+import type { CAPABILITY_KINDS, CARD_ORIGINS, DELAY_UNITS, FEE_DIRECTIONS, FEE_PAYERS, FEE_RESTRICTIONS, LICENCE_TYPES, METHOD_KINDS, MONETARY_UNIONS, SANDBOX_ACCESS, SETTLEMENT_DESTINATIONS, SETTLEMENT_TRIGGERS, SIGNUP_ROUTES, SOURCE_KINDS, WEBHOOK_SIGNATURES } from '../schema/constants';
+import type { DelayParts } from '../lib/settlement-types';
 import type { Locale } from './locales';
 
 type Names<T extends readonly string[]> = Readonly<Record<T[number], string>>;
@@ -35,6 +35,8 @@ export interface ProviderStrings {
   readonly coverage: CoverageStrings;
   /** The fold that hides a section's sources: `Sources (3)`. */
   readonly sourcesCount: (count: number) => string;
+  /** The fold that hides the notes of a section or a card: `Notes (3)`. */
+  readonly notesCount: (count: number) => string;
   /** Read by screen readers after a link that opens another tab. */
   readonly newTab: string;
   readonly fees: FeeStrings;
@@ -110,42 +112,23 @@ export interface CoverageStrings {
   readonly listed: (count: number, name: string) => string;
   /** A country whose source names no network or card; `kinds` are the ways of paying it states. */
   readonly unnamed: (kinds: string) => string;
-  readonly notes: (count: number) => string;
-  /** Closes a note found on several entries when it concerns every country listed. */
-  readonly noteAllCountries: string;
-  /** Closes a note found on several entries when it concerns only some countries. */
-  readonly noteCountries: (names: string) => string;
   readonly country: string;
   readonly collect: string;
   readonly send: string;
   readonly methods: string;
-  /** Title of each family of methods in a country row, when the sheet has several. */
-  readonly families: Readonly<Record<MethodFamily, string>>;
   readonly unknown: string;
   /** An operator the source does not name, next to operators it names. */
   readonly otherOperator: string;
   /** Shown once above the table when every country uses the same currency. */
   readonly singleCurrency: (code: string, name: string) => string;
-  /** Heading of the row of extra services (bulk payouts, refunds...). */
-  readonly services: string;
   /** `days` is the time limit, when the source gives one. */
   readonly capabilities: Readonly<Record<(typeof CAPABILITY_KINDS)[number], (days: number | undefined) => string>>;
 }
 
-/** The comparison table of fees, for prices that depend on who processes the payment. */
+/** Fees that depend on who processes the payment. */
 export interface PriceStrings {
-  /** `fixed` is the amount added to every rate, empty when there is none. */
-  readonly intro: (fixed: string) => string;
-  readonly wallet: string;
-  readonly card: string;
-  /** Short heading of the mobile money column on phones. */
-  readonly mobileShort: string;
-  readonly byProvider: string;
-  readonly showAll: (count: number) => string;
-  readonly showLess: string;
-  readonly legend: string;
-  readonly unstated: string;
-  readonly notOffered: string;
+  readonly intro: string;
+  readonly via: (processor: string) => string;
 }
 
 /** The definition shown from the family badge of a sheet. */
@@ -180,10 +163,23 @@ export interface FeeStrings {
   readonly upTo: (to: string) => string;
   readonly from: (from: string) => string;
   readonly startingAt: (rate: string) => string;
+  /** Rate of a schedule by amount whose bands cannot be summed up in one figure. */
+  readonly byAmount: string;
+  /** The fold that shows a schedule by amount, with its number of bands. */
+  readonly tiers: (count: number) => string;
+  readonly tierAmount: string;
+  readonly tierFee: string;
+  /** Who a restricted rate is for, next to the method. */
+  readonly restrictions: Names<typeof FEE_RESTRICTIONS>;
+  /** Explains that one mobile money price is shown for each operator the provider lists in the country. */
+  readonly operatorsNamed: string;
+  /** Said on a card whose rates were read from a merchant account. */
+  readonly fromAccount: string;
+  readonly partlyFromAccount: string;
   readonly cardOrigins: Names<typeof CARD_ORIGINS>;
   readonly payers: Names<typeof FEE_PAYERS>;
-  /** Heads the methods and countries a repeated note, or a uniform rate, concerns. */
-  readonly appliesTo: string;
+  /** Beside a rate that is the same for every country and method listed. */
+  readonly everywhere: string;
   /** Stands for every country of the direction, in place of a row of flags. */
   readonly allCountries: string;
 }
@@ -196,17 +192,15 @@ export interface SettlementStrings {
   readonly destinationsAfterCountry: Names<typeof SETTLEMENT_DESTINATIONS>;
   readonly triggers: Names<typeof SETTLEMENT_TRIGGERS>;
   /** `0` to `0` reads as instant, `0` to `n` as up to `n`. */
-  readonly delay: (min: number, max: number, unit: (typeof DELAY_UNITS)[number]) => string;
+  readonly delay: (min: number, max: number, unit: (typeof DELAY_UNITS)[number]) => DelayParts;
+  /** The delay holds only under conditions, which its note gives. */
+  readonly conditional: string;
   /** Said once above the delays when two pages of the provider disagree; `places` lists the countries. */
   readonly contradiction: (places: string) => string;
   /** Stands in the list of places for statements that name no country. */
   readonly noCountry: string;
   /** The page a delay was read on, so two statements that disagree can be told apart. */
   readonly per: (page: string) => string;
-  /** Closes a note said once above the delays when every delay carries it. */
-  readonly noteAllRows: string;
-  /** Closes a note said once above the delays when only some carry it; `rows` are their labels. */
-  readonly noteRows: (rows: string) => string;
 }
 
 export interface LicenceStrings {

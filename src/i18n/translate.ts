@@ -7,7 +7,6 @@ import type { ContributeStrings } from './contribute-types';
 import { COUNTRY_PAGE_EN } from './country-page-en';
 import { COUNTRY_PAGE_FR } from './country-page-fr';
 import type { CountryPageStrings } from './country-page-types';
-import { DATA_FR } from './data-fr';
 import { GLOSSARY_EN } from './glossary-en';
 import { GLOSSARY_FR } from './glossary-fr';
 import type { GlossaryStrings } from './glossary-types';
@@ -72,11 +71,6 @@ export function privacyStrings(locale: Locale): PrivacyStrings {
 /** Provider sheet strings for a locale. */
 export function providerStrings(locale: Locale): ProviderStrings {
   return PROVIDER[locale];
-}
-
-/** Free text from provider data in a locale. Data is written in English; a text without a French version stays in English. */
-export function dataText(locale: Locale, text: string): string {
-  return locale === 'fr' && Object.hasOwn(DATA_FR, text) ? (DATA_FR[text] ?? text) : text;
 }
 
 /** Locale of a request path: `/fr/...` is French, `/en/...` English, anything else the default. */

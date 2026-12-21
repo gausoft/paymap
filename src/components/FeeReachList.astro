@@ -25,6 +25,9 @@ interface Props {
 
 const { locale, methods, lookups, strings, flags = false } = Astro.props;
 
+/** Flags that fit in half the width; a longer row takes the whole of it. */
+const SHORT_ROW = 8;
+
 /** What a screen reader says for a row: the method, then its countries in words. */
 function spoken(reach: FeeReach): string {
   const names = reach.countries.map((code) => countryName(locale, code)).join(', ');
@@ -50,7 +53,7 @@ function spoken(reach: FeeReach): string {
           <span class="fee-reach-all">{strings.fees.allCountries}</span>
         </li>
       ) : (
-        <li>
+        <li class:list={{ 'is-long': reach.countries.length > SHORT_ROW }}>
           <details class="fee-reach-more">
             <summary class="fee-reach-row" aria-label={spoken(reach)}>
               {chip}
@@ -67,8 +70,9 @@ function spoken(reach: FeeReach): string {
 </ul>
 
 <style>
-  .fee-reach { display: flex; flex-direction: column; gap: var(--space-2); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
+  .fee-reach { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: var(--space-2); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
   .fee-reach > li { border-radius: var(--radius-lg); background: var(--sable); }
+  .is-long { grid-column: 1 / -1; }
   .fee-reach-row { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: var(--space-2-5) var(--space-4); align-items: center; padding: var(--space-2-5) var(--space-3-5); }
   .fee-reach-row > :first-child:last-child { grid-column: 1 / -1; }
   .fee-reach-row > :global(.method-chip) { justify-self: start; }

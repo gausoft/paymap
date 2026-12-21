@@ -56,7 +56,7 @@ describe('settlementFacts', () => {
       PROVIDER_EN,
     );
 
-    expect(facts.map((fact) => fact.note)).toEqual(['Automatic · Per help.two.example/payouts', 'Per two.example/pricing']);
+    expect(facts.map((fact) => fact.tags)).toEqual([['Automatic', 'Per help.two.example/payouts'], ['Per two.example/pricing']]);
   });
 });
 

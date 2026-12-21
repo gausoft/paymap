@@ -7,6 +7,9 @@ export interface FeeSection {
   direction: Fee['direction'];
   /** What every fee of the direction shares, said once under its title. */
   shared: string;
+  /** The parts of `shared` that qualify the price (plan, payer, VAT), and its note apart. */
+  sharedFacts: string[];
+  sharedRemark: string;
   /** Notes that several countries repeat, said once here with the methods and countries they concern. */
   groups: FeeGroupNote[];
   /** Set when every fee of the direction is one and the same rate: it is then said once, with no card. */
@@ -58,6 +61,9 @@ export interface FeeBlock {
   plan: string | null;
   /** What every fee of the plan shares, said once under its name. */
   common: string;
+  /** The part of `common` that comes from the sheet itself, and `common` without it. */
+  commonRemark?: string;
+  commonRest?: string;
   lines: FeePriceLine[];
 }
 
@@ -69,6 +75,13 @@ export interface FeePriceLine {
   limits: string;
   /** The conditions of the line, in full sentences. */
   note: string;
+  /** The amount band of a tiered fee, and what it costs, to sum its schedule up. */
+  band?: string;
+  cost?: FeeCost;
+  /** The source says "from": the lowest price, not the price of each method. */
+  starting?: true;
+  /** Who a restricted rate is for. */
+  restriction?: string;
   /** The next line is another method of the same group: no separator between them. */
   joined: boolean;
   /** Said once above the first line of a group of lines that carry the same note. */
@@ -83,6 +96,14 @@ export interface FeePriceLine {
   rest?: string;
   /** Set when the remark is said elsewhere (above the cards, or under its group): the text to print instead of `note`, which stays whole as data. */
   shown?: string;
+}
+
+/** Sort key of a fee, cheapest first: free, then percentage, then fixed amount alone. */
+export interface FeeCost {
+  rank: number;
+  percent: number;
+  fixed: number;
+  currency: string | undefined;
 }
 
 /** A card without brand is named by its origin; any other method shows its own chip. */

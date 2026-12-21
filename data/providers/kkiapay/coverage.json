@@ -2,7 +2,11 @@
   {
     "country": "BJ",
     "collection": true,
+    "payout": true,
     "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -12,7 +16,10 @@
   {
     "country": "TG",
     "collection": true,
+    "payout": true,
     "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
@@ -22,47 +29,70 @@
   {
     "country": "CI",
     "collection": true,
+    "payout": true,
     "methods": [
-      {"kind": "card", "brand": "visa"},
-      {"kind": "card", "brand": "mastercard"}
-    ],
-    "currencies": ["XOF"],
-    "source": "pricing"
-  },
-  {
-    "country": "SN",
-    "collection": true,
-    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wave"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
     "note": {
-      "en": "The page names Mixx by Yas by its former name, Free Money.",
-      "fr": "La page nomme Mixx by Yas par son ancien nom, Free Money."
+      "en": "The pricing page puts Wave in the same rate as mobile money.",
+      "fr": "La page des tarifs applique à Wave le même taux qu’au mobile money."
     },
-    "source": "pricing-en"
+    "source": "pricing"
   },
   {
-    "country": "NE",
+    "country": "SN",
     "collection": true,
+    "payout": true,
     "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "wallet", "brand": "wave"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
+    "note": {
+      "en": "The English version of the pricing page calls Mixx by Yas by its former name, Free Money.",
+      "fr": "La version anglaise de la page des tarifs nomme Mixx by Yas par son ancien nom, Free Money."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "nita"},
+      {"kind": "card", "brand": "visa"},
+      {"kind": "card", "brand": "mastercard"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Country on the pricing page and the home page; the FAQ names only Benin, Togo, Côte d’Ivoire and Senegal. The Nita logo is on the French pricing page only.",
+      "fr": "Pays présent sur la page des tarifs et l’accueil ; la FAQ ne cite que le Bénin, le Togo, la Côte d’Ivoire et le Sénégal. Le logo Nita figure seulement sur la page des tarifs en français."
+    },
     "source": "pricing"
   },
   {
     "country": "BF",
     "collection": true,
     "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
       {"kind": "card", "brand": "visa"},
       {"kind": "card", "brand": "mastercard"}
     ],
     "currencies": ["XOF"],
+    "note": {
+      "en": "Country on the pricing page and the home page; the FAQ names only Benin, Togo, Côte d’Ivoire and Senegal. Moov Money is the only mobile money logo shown.",
+      "fr": "Pays présent sur la page des tarifs et l’accueil ; la FAQ ne cite que le Bénin, le Togo, la Côte d’Ivoire et le Sénégal. Moov Money est le seul logo de mobile money affiché."
+    },
     "source": "pricing"
   }
 ]

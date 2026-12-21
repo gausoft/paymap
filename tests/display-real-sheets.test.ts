@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { providerStrings } from '../src/i18n/translate';
 import { feeSections } from '../src/lib/fee-sheet';
-import { sayNotesOnce } from '../src/lib/settlement-notes';
+import { settlementNotes, unclearDelays } from '../src/lib/settlement-notes';
 import { settlementFacts } from '../src/lib/site-settlements';
 import { dataRoot, loadSite } from '../src/lib/site-data';
 
@@ -42,18 +42,14 @@ describe('notes said once, on the published sheets', () => {
 });
 
 describe('settlement notes, on the published sheets', () => {
-  it.each(['seerbit', 'novasend', 'pawapay'])('never names a label that another note shares, in %s', (slug) => {
-    for (const locale of LOCALES) {
-      const strings = providerStrings(locale);
-      const facts = settlementFacts(sheet(slug), strings);
-      const { facts: kept } = sayNotesOnce(facts, strings);
-      const moved = facts.filter((_, index) => kept[index]?.note === undefined && facts[index]?.note !== undefined);
+  it('keeps every note of every sheet, each said once', () => {
+    for (const provider of site.published) {
+      const facts = settlementFacts(provider, providerStrings('fr'));
+      const written = new Set(facts.flatMap((fact) => (fact.note === undefined ? [] : [fact.note])));
 
-      for (const fact of moved) {
-        const others = facts.filter((other) => other.label === fact.label && other.note !== fact.note);
+      const inView = [...unclearDelays(facts)].map((fact) => fact.note);
 
-        expect(others).toEqual([]);
-      }
+      expect(new Set([...settlementNotes(facts).map((note) => note.text), ...inView])).toEqual(written);
     }
   });
 });

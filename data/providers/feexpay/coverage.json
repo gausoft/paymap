@@ -55,12 +55,13 @@
     "payout": true,
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "wallet", "brand": "wave"}
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
     ],
     "currencies": ["XOF"],
     "note": {
-      "en": "Orange, Wave and Free Money, as listed on the pricing page and in the documentation.",
-      "fr": "Orange, Wave et Free Money, selon la page des tarifs et la documentation."
+      "en": "Orange, Wave and Free Money, as listed on the pricing page and in the documentation. Free Money is shown under its current brand, Mixx by Yas.",
+      "fr": "Orange, Wave et Free Money, selon la page des tarifs et la documentation. Free Money est affiché sous sa marque actuelle, Mixx by Yas."
     },
     "source": "pricing"
   },
@@ -84,12 +85,13 @@
     "payout": true,
     "methods": [
       {"kind": "mobile_money", "brand": "orange-money"},
-      {"kind": "wallet", "brand": "wave"}
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
     ],
     "currencies": ["XOF"],
     "note": {
-      "en": "The pricing page lists Orange, Wave and Moby Cash; the documentation lists Moov, Orange and Wave.",
-      "fr": "La page des tarifs cite Orange, Wave et Moby Cash ; la documentation cite Moov, Orange et Wave."
+      "en": "The pricing page lists Orange, Wave and Moby Cash, whose logo is Moov's; the documentation lists Moov, Orange and Wave.",
+      "fr": "La page des tarifs cite Orange, Wave et Moby Cash, dont le logo est celui de Moov ; la documentation cite Moov, Orange et Wave."
     },
     "source": "pricing"
   },

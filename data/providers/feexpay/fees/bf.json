@@ -1,7 +1,7 @@
 [
   {
     "country": "BF",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
     "direction": "collection",
     "percent": 3.2,
     "source": "pricing",
@@ -12,13 +12,57 @@
   },
   {
     "country": "BF",
-    "method": {"kind": "mobile_money"},
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 3.2,
+    "source": "pricing",
+    "note": {
+      "en": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated.",
+      "fr": "Présentée sur la page des tarifs comme la commission du client final ; les conditions disent qu’elle est prélevée sur celui qui reçoit d’abord les fonds, puis sur le client final du marchand. TVA non précisée."
+    }
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.2,
+    "source": "pricing",
+    "note": {
+      "en": "Listed on the pricing page as the commission for the end customer; the terms say it is taken from whoever receives the funds first, then from the merchant's end customer. Tax treatment not stated. Listed as Moby Cash; its logo file is Moov's and the documentation lists Moov for this country.",
+      "fr": "Présentée sur la page des tarifs comme la commission du client final ; les conditions disent qu’elle est prélevée sur celui qui reçoit d’abord les fonds, puis sur le client final du marchand. TVA non précisée. Listé sous le nom Moby Cash ; son fichier de logo est celui de Moov et la documentation cite Moov pour ce pays."
+    }
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
     "direction": "payout",
     "percent": 2.2,
     "source": "pricing",
     "note": {
       "en": "A separate line named SEND at 0.5% is listed without explanation.",
       "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication."
+    }
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 2.2,
+    "source": "pricing",
+    "note": {
+      "en": "A separate line named SEND at 0.5% is listed without explanation.",
+      "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication."
+    }
+  },
+  {
+    "country": "BF",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2.2,
+    "source": "pricing",
+    "note": {
+      "en": "A separate line named SEND at 0.5% is listed without explanation. Listed as Moby Cash; its logo file is Moov's and the documentation lists Moov for this country.",
+      "fr": "Une ligne distincte nommée SEND à 0,5 % est listée sans explication. Listé sous le nom Moby Cash ; son fichier de logo est celui de Moov et la documentation cite Moov pour ce pays."
     }
   },
   {

@@ -2,8 +2,8 @@
   "pricing": {
     "url": "https://monniz.shop/tarifs",
     "kind": "official_page",
-    "observed_at": "2026-12-06",
-    "note": "Public pricing page. Prices shown tax included. Free plan without subscription; Pro plan at 4,900 XOF per month or 49,000 XOF per year."
+    "observed_at": "2026-12-21",
+    "note": "Public pricing page. Prices shown tax included. Free plan without subscription; Pro plan at 4,900 XOF per month or 49,000 XOF per year. Re-read 2026-12-21: the page also lists Benin, Senegal, Burkina Faso, Togo, Cameroon, Congo-Brazzaville, Congo-Kinshasa and other countries, each with a rate per network; this sheet holds Côte d'Ivoire only."
   },
   "home": {
     "url": "https://monniz.shop/",
