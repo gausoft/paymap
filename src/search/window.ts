@@ -2,12 +2,13 @@ import { reportSearch } from '../lib/analytics';
 import { OVERLAY_EVENT } from '../lib/disclosure';
 import { badge, noteLine } from './elements';
 import type { SearchPayload } from './payload-types';
+import { RecentSearches, type RecentStrings } from './recent-searches';
 import { renderResults } from './render-results';
 import { fill, searchView } from './view';
 import type { EmptyView, SearchNote, SearchView, ViewStrings } from './view-types';
 
 /** Sentences of the window, as the page embeds them. */
-export interface WindowStrings extends ViewStrings {
+export interface WindowStrings extends ViewStrings, RecentStrings {
   readonly providers: string;
   readonly glossary: string;
   readonly found: { readonly one: string; readonly other: string };
@@ -26,6 +27,7 @@ export class SearchWindow {
   private readonly input: HTMLInputElement;
   private readonly list: HTMLElement;
   private readonly strings: WindowStrings;
+  private readonly recent: RecentSearches;
   private payload: SearchPayload | null = null;
   private loading: Promise<void> | null = null;
   private failed = false;
@@ -38,6 +40,7 @@ export class SearchWindow {
     this.list = this.find('[data-search-list]');
     this.strings = JSON.parse(this.find('[data-search-strings]').textContent ?? '{}') as WindowStrings;
 
+    this.recent = new RecentSearches(this.find('[data-search-recent]'), this.strings, (term) => this.reuse(term));
     this.input.addEventListener('input', () => this.changed());
     this.input.addEventListener('keydown', (event) => this.onKey(event));
     this.find('[data-search-clear]').addEventListener('click', () => this.clear());
@@ -56,6 +59,7 @@ export class SearchWindow {
     this.input.focus();
     this.input.select();
     this.showLogos();
+    this.recent.show();
     this.render();
     void this.load();
   }
@@ -97,6 +101,13 @@ export class SearchWindow {
     this.unfolded = false;
     this.list.scrollTop = 0;
     this.render();
+  }
+
+  /** A search from the recent list runs again in the field. */
+  private reuse(term: string): void {
+    this.input.value = term;
+    this.input.focus();
+    this.changed();
   }
 
   private clear(): void {
@@ -180,9 +191,15 @@ export class SearchWindow {
     const option = optionOf(event);
     if (option === null) return;
 
-    if ('searchMore' in option.dataset) this.unfold();
+    if ('searchMore' in option.dataset) {
+      this.unfold();
+      return;
+    }
+
+    this.recent.remember(this.input.value);
+
     // A section of the page already open only scrolls: the window has to leave.
-    else if (!event.metaKey && !event.ctrlKey && !event.shiftKey) this.dialog.close();
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey) this.dialog.close();
   }
 
   private onHover(event: MouseEvent): void {
