@@ -1,0 +1,50 @@
+{
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-04",
+    "note": "UMOA list of e-money and payment institutions as of 2026-06-29. No entry named Horus."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-04",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. No entry named Horus."
+  },
+  "docs-methods": {
+    "url": "https://docs.horuspay.africa/payment-methods",
+    "kind": "official_docs",
+    "observed_at": "2026-12-04",
+    "note": "Collection table: 4 countries, 8 methods, XOF. A second list without redirection names Benin (MTN, Moov, Celtiis), Togo (Moov, Mixx by Yas), Cote d'Ivoire (MTN), Niger (Airtel) and Senegal (Free). The home page shows 3 flags."
+  },
+  "docs-accounts": {
+    "url": "https://docs.horuspay.africa/account-types",
+    "kind": "official_docs",
+    "observed_at": "2026-12-04",
+    "note": "Account types: NGO, freelancer, business, government, marketplace. Only the business account is detailed on this page."
+  },
+  "docs-signup": {
+    "url": "https://docs.horuspay.africa/create-account",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Sign up, e-mail confirmation, test mode, then account activation with the documents for each account type (NGO, freelancer, business, government)."
+  },
+  "pricing": {
+    "url": "https://horuspay.africa/tarif",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "No rate published. Commission on successful transactions only, no setup or monthly fee. A map lists the networks of Benin (Moov, MTN), Burkina Faso (Moov, Orange Money) and Togo (Mixx by Yas, Moov), each tagged Payment and Transfer."
+  },
+  "dashboard": {
+    "url": "https://horuspay.africa/dashboard",
+    "kind": "integrator_evidence",
+    "observed_at": "2026-12-16",
+    "note": "Merchant dashboard of an account of the individual type, behind sign-in and not public, read by an integrator: fees shown per country, seven payment methods active, two documents asked, no withdrawal account registered at first."
+  },
+  "live-use": {
+    "url": "https://horuspay.africa/dashboard",
+    "kind": "integrator_evidence",
+    "observed_at": "2026-12-19",
+    "note": "Live use by an integrator between 2026-12-04 and 2026-12-19 with real money on small amounts: collections, one payout, webhooks, and exchanges with HorusPay support."
+  }
+}

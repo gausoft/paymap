@@ -1,0 +1,26 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "collection",
+    "percent": 1.7,
+    "payer": "configurable",
+    "note": {
+      "en": "Rate shown in the merchant dashboard for the country. By default the payer pays it on a collection and the recipient on a payout; an account setting lets the merchant pay it instead. A live Mixx collection added 1.7% to the amount charged to the payer.",
+      "fr": "Taux affiché dans le tableau de bord marchand pour ce pays. Par défaut, le payeur le paie à l'encaissement et le destinataire au paiement sortant ; un réglage du compte permet au marchand de le prendre à sa charge. Un encaissement Mixx réel a ajouté 1,7 % au montant débité du payeur."
+    },
+    "source": "dashboard"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money"},
+    "direction": "payout",
+    "percent": 1.7,
+    "payer": "configurable",
+    "note": {
+      "en": "Rate shown in the merchant dashboard for the country. By default the payer pays it on a collection and the recipient on a payout; an account setting lets the merchant pay it instead.",
+      "fr": "Taux affiché dans le tableau de bord marchand pour ce pays. Par défaut, le payeur le paie à l'encaissement et le destinataire au paiement sortant ; un réglage du compte permet au marchand de le prendre à sa charge."
+    },
+    "source": "dashboard"
+  }
+]
