@@ -64,6 +64,10 @@ export interface SearchStrings {
   readonly glossary: string;
   readonly idleTitle: string;
   readonly idle: string;
+  /** Title of the searches this device ran before, the button that forgets them all, and one row's button (`{term}`). */
+  readonly recent: string;
+  readonly clearRecent: string;
+  readonly forgetRecent: string;
   /** Read out by screen readers after each keystroke; `{count}` is replaced in the browser. */
   readonly found: { readonly one: string; readonly other: string };
   /** `{shown}` of `{total}` providers, above a shortened list. */
