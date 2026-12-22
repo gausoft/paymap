@@ -1,0 +1,47 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-methods"},
+    "sandbox": {
+      "value": "self_serve",
+      "source": "docs-signup",
+      "note": {
+        "en": "Test mode announced right after e-mail confirmation.",
+        "fr": "Mode test annoncé juste après la confirmation de l'e-mail."
+      }
+    },
+    "public_pricing": {"value": false, "source": "pricing"},
+    "docs_url": "https://docs.horuspay.africa/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "docs-signup"},
+    "individuals_allowed": {
+      "value": true,
+      "source": "docs-accounts",
+      "note": {
+        "en": "A freelancer account type exists.",
+        "fr": "Un type de compte pour travailleur indépendant existe."
+      }
+    },
+    "documents": {
+      "value": [
+        {
+          "en": "Business: trade register or equivalent, tax number where applicable, legal representative ID, signature and company contact details",
+          "fr": "Entreprise : registre de commerce ou équivalent, numéro fiscal le cas échéant, pièce d'identité du représentant légal, signature et coordonnées de l'entreprise"
+        },
+        {
+          "en": "Freelancer: valid ID, proof of activity if available, signature",
+          "fr": "Indépendant : pièce d'identité valide, justificatif d'activité si disponible, signature"
+        },
+        {
+          "en": "NGO: statutes or founding document, legal representative ID, official contact details",
+          "fr": "ONG : statuts ou document de création, pièce d'identité du représentant légal, coordonnées officielles"
+        },
+        {
+          "en": "Government: founding or mandate document, authorised manager ID, institution contact details",
+          "fr": "Gouvernement : document de création ou de mandat, pièce d'identité du responsable autorisé, coordonnées de l'institution"
+        }
+      ],
+      "source": "docs-signup"
+    }
+  }
+}

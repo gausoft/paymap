@@ -1,0 +1,12 @@
+{
+  "slug": "horuspay",
+  "name": "HorusPay",
+  "status": "verified",
+  "verified_at": "2026-12-22",
+  "families": ["aggregator"],
+  "website": "https://horuspay.africa",
+  "summary": {
+    "en": "Young payment aggregator for mobile money in West Africa, with a documented API and a test mode. No rates, company or licence are published.",
+    "fr": "Jeune agrégateur de paiement par mobile money en Afrique de l'Ouest, avec une API documentée et un mode test. Ni tarifs, ni société, ni agrément ne sont publiés."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "not_found_in": [
+    {"regulator": "bceao", "checked_at": "2026-12-04", "source": "umoa-register-2026-06"},
+    {"regulator": "bceao", "checked_at": "2026-12-04", "source": "umoa-ep-register-2026-08"}
+  ]
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "country": "BJ",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Collection table of the methods page. A deposits table lists the same methods for these four countries; the page does not say what a deposit is.",
+      "fr": "Tableau des encaissements de la page des méthodes. Un tableau des dépôts liste les mêmes méthodes pour ces quatre pays ; la page ne dit pas ce qu'est un dépôt."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Collection table of the methods page. A deposits table lists the same methods for these four countries; the page does not say what a deposit is.",
+      "fr": "Tableau des encaissements de la page des méthodes. Un tableau des dépôts liste les mêmes méthodes pour ces quatre pays ; la page ne dit pas ce qu'est un dépôt."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "methods": [
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Collection table of the methods page. A deposits table lists the same methods for these four countries; the page does not say what a deposit is.",
+      "fr": "Tableau des encaissements de la page des méthodes. Un tableau des dépôts liste les mêmes méthodes pour ces quatre pays ; la page ne dit pas ce qu'est un dépôt."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Collection table of the methods page. A deposits table lists the same methods for these four countries; the page does not say what a deposit is.",
+      "fr": "Tableau des encaissements de la page des méthodes. Un tableau des dépôts liste les mêmes méthodes pour ces quatre pays ; la page ne dit pas ce qu'est un dépôt."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "BJ",
+    "methods": [
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Celtiis appears only in the list without redirection, not in the main table.",
+      "fr": "Celtiis apparaît seulement dans la liste sans redirection, pas dans le tableau principal."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "CI",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "MTN appears only in the list without redirection, not in the main table.",
+      "fr": "MTN apparaît seulement dans la liste sans redirection, pas dans le tableau principal."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "NE",
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Airtel appears only in the list without redirection, not in the main table.",
+      "fr": "Airtel apparaît seulement dans la liste sans redirection, pas dans le tableau principal."
+    },
+    "source": "docs-methods"
+  },
+  {
+    "country": "SN",
+    "methods": [
+      {"kind": "mobile_money", "brand": "free-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Free appears only in the list without redirection, not in the main table.",
+      "fr": "Free apparaît seulement dans la liste sans redirection, pas dans le tableau principal."
+    },
+    "source": "docs-methods"
+  }
+]
