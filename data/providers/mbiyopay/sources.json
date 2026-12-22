@@ -1,0 +1,50 @@
+{
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-30",
+    "note": "UMOA list of e-money and payment institutions as of 2026-06-29. No entry named Mbiyopay or Mbiyo."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-11-30",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. No entry named Mbiyopay or Mbiyo."
+  },
+  "docs-payin": {
+    "url": "https://dashboard.mbiyo.africa/docs/en/reference/merchant/payin",
+    "kind": "official_docs",
+    "observed_at": "2026-11-30",
+    "note": "Supported networks by country and currency, transaction limits, OTP rules. The payout page lists the same table."
+  },
+  "docs-sandbox": {
+    "url": "https://dashboard.mbiyo.africa/docs/en/guide/sandbox",
+    "kind": "official_docs",
+    "observed_at": "2026-11-30",
+    "note": "Separate sandbox with test numbers; test keys available at once. No sandbox for cards, balances or swaps."
+  },
+  "docs-webhook": {
+    "url": "https://dashboard.mbiyo.africa/docs/en/guide/webhook",
+    "kind": "official_docs",
+    "observed_at": "2026-11-30",
+    "note": "Signature header: HMAC-SHA256 of the payload when a webhook secret is configured."
+  },
+  "pricing": {
+    "url": "https://mbiyopay.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-11-30",
+    "note": "Consumer transfer calculator only. No merchant rate table."
+  },
+  "kyc": {
+    "url": "https://mbiyopay.com/kyc",
+    "kind": "official_page",
+    "observed_at": "2026-11-30",
+    "note": "KYC policy: documents asked from businesses."
+  },
+  "home": {
+    "url": "https://mbiyopay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-11-30",
+    "note": "Footer gives a Kinshasa address. The site says it is a fintech, not a bank, with unnamed licensed partners."
+  }
+}

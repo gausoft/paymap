@@ -1,0 +1,24 @@
+[
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "Afrimoney. Public price, same in test and live mode.",
+      "fr": "Afrimoney. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gambia"
+  },
+  {
+    "country": "GM",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "payout",
+    "percent": 3,
+    "note": {
+      "en": "Afrimoney. Public price, same in test and live mode.",
+      "fr": "Afrimoney. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gambia"
+  }
+]

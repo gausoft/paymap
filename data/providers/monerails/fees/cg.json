@@ -1,0 +1,46 @@
+[
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 4.5,
+    "note": {
+      "en": "MTN MoMo. Public price, same in test and live mode.",
+      "fr": "MTN MoMo. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-congo-brazzaville"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 3,
+    "note": {
+      "en": "MTN MoMo. Public price, same in test and live mode.",
+      "fr": "MTN MoMo. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-congo-brazzaville"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 5.5,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-congo-brazzaville"
+  },
+  {
+    "country": "CG",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 3,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-congo-brazzaville"
+  }
+]

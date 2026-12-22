@@ -1,0 +1,90 @@
+[
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Orange Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Orange Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3.5,
+    "note": {
+      "en": "Orange Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Orange Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Wave. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Wave. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "payout",
+    "percent": 3.5,
+    "note": {
+      "en": "Wave. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Wave. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Mixx by Yas. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Mixx by Yas. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 3.5,
+    "note": {
+      "en": "Mixx by Yas. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Mixx by Yas. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "e-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "E-money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "E-money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "SN",
+    "method": {"kind": "mobile_money", "brand": "e-money"},
+    "direction": "payout",
+    "percent": 3.5,
+    "note": {
+      "en": "E-money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "E-money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  }
+]

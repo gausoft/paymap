@@ -1,0 +1,90 @@
+[
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 4,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "M-Pesa. Public price, same in test and live mode.",
+      "fr": "M-Pesa. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 4,
+    "note": {
+      "en": "M-Pesa. Public price, same in test and live mode.",
+      "fr": "M-Pesa. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 4,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Afrimoney. Public price, same in test and live mode.",
+      "fr": "Afrimoney. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CD",
+    "method": {"kind": "mobile_money", "brand": "afrimoney"},
+    "direction": "payout",
+    "percent": 4,
+    "note": {
+      "en": "Afrimoney. Public price, same in test and live mode.",
+      "fr": "Afrimoney. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-dr-congo"
+  }
+]

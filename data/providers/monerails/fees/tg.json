@@ -1,0 +1,46 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 4.5,
+    "note": {
+      "en": "Mixx by Yas. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Mixx by Yas. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "Mixx by Yas. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Mixx by Yas. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 4.5,
+    "note": {
+      "en": "Moov Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Moov Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "Moov Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Moov Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  }
+]

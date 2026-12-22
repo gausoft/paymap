@@ -1,0 +1,318 @@
+[
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "coris-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["USD", "CDF"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Vodacom and Africell, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Vodacom et Africell, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "GM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "afrimoney"},
+      {"kind": "mobile_money", "brand": "qmoney"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "aps"}
+    ],
+    "currencies": ["GMD"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["GNF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "free-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Togocom, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Togocom, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Vodacom, Tigo and Halotel, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Vodacom, Tigo et Halotel, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Networks as named by the docs table. Safaricom is listed as the M-Pesa network.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Safaricom est donné comme réseau M-Pesa."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "vodafone-cash"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Tigo, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Tigo, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "NG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Glo and 9mobile, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Glo et 9mobile, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "ZM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "zamtel-kwacha"}
+    ],
+    "currencies": ["ZMW", "USD"],
+    "note": {
+      "en": "Networks as named by the docs table.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "MZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"}
+    ],
+    "currencies": ["MZN"],
+    "note": {
+      "en": "Networks as named by the docs table. Also Vodacom, with no brand in the reference list.",
+      "fr": "Réseaux tels que nommés par le tableau de la documentation. Aussi Vodacom, sans marque dans le référentiel."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "ZA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": {
+      "en": "The docs name the network as EFT.",
+      "fr": "La documentation nomme le réseau « EFT »."
+    },
+    "source": "docs-payin"
+  },
+  {
+    "country": "EG",
+    "collection": true,
+    "payout": true,
+    "methods": [],
+    "currencies": ["EGP"],
+    "note": {
+      "en": "The docs name the network as a wallet, with no brand.",
+      "fr": "La documentation nomme le réseau « wallet », sans marque."
+    },
+    "source": "docs-payin"
+  }
+]

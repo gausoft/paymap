@@ -1,0 +1,24 @@
+[
+  {
+    "country": "CF",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 5.5,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-central-african-republic"
+  },
+  {
+    "country": "CF",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 4.5,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-central-african-republic"
+  }
+]

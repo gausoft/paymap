@@ -1,0 +1,46 @@
+[
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gabon"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 2,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gabon"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Moov Money. Public price, same in test and live mode.",
+      "fr": "Moov Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gabon"
+  },
+  {
+    "country": "GA",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2,
+    "note": {
+      "en": "Moov Money. Public price, same in test and live mode.",
+      "fr": "Moov Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-gabon"
+  }
+]

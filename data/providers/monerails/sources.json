@@ -1,0 +1,200 @@
+{
+  "home": {
+    "url": "https://monerails.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Mobile money API and cards for Africa. 22 African markets, 50 mobile money operators announced. No subscription, no setup fees. Names no regulator or partner."
+  },
+  "pricing": {
+    "url": "https://monerails.com/pricing",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Price list with a selector for all 22 countries (collection and payout per country, per operator where they differ). The page does not mark individual countries as public; the FAQ says countries marked Public rates apply the shown fees and elsewhere they are indicative. Virtual USD card $1, funding free, 1.5% to withdraw to the cards balance. Plans: Sandbox $0, Business $0 per month, Scale custom. Prices indicative except in countries marked Public rates."
+  },
+  "terms": {
+    "url": "https://monerails.com/terms",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operated by Rollo Technologies Inc. Not a bank, e-money institution or payment institution. Legally registered businesses only. KYB of business, directors and beneficial owners before live mode. Updated 2026-11-03."
+  },
+  "aml-policy": {
+    "url": "https://monerails.com/aml-policy",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Cites FATF, COBAC/CEMAC, BCEAO/UEMOA, GIABA, ESAAMLG, OFAC and states this does not mean the company is licensed, registered or supervised by them. KYB documents list."
+  },
+  "developers": {
+    "url": "https://monerails.com/developers",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "REST API, bearer key, signed webhooks, idempotency keys. Test mode free, live once the business is verified."
+  },
+  "docs-webhooks": {
+    "url": "https://docs.monerails.com/webhooks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Monerail-Signature header, HMAC-SHA256 of timestamp and raw body, 5 minute tolerance, eight retries over about 42 hours."
+  },
+  "docs-client-libraries": {
+    "url": "https://docs.monerails.com/client-libraries",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "No official SDK. Clients generated from the OpenAPI file; Postman collection available."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-22",
+    "note": "UMOA list of e-money and payment institutions as of 2026-06-29. No entry named Monerails or Rollo Technologies."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-22",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. No entry named Monerails or Rollo Technologies."
+  },
+  "country-cameroon": {
+    "url": "https://monerails.com/coverage/cameroon",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-gabon": {
+    "url": "https://monerails.com/coverage/gabon",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-chad": {
+    "url": "https://monerails.com/coverage/chad",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-congo-brazzaville": {
+    "url": "https://monerails.com/coverage/congo-brazzaville",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-central-african-republic": {
+    "url": "https://monerails.com/coverage/central-african-republic",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-dr-congo": {
+    "url": "https://monerails.com/coverage/dr-congo",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-cote-divoire": {
+    "url": "https://monerails.com/coverage/cote-divoire",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-senegal": {
+    "url": "https://monerails.com/coverage/senegal",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-benin": {
+    "url": "https://monerails.com/coverage/benin",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-togo": {
+    "url": "https://monerails.com/coverage/togo",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-burkina-faso": {
+    "url": "https://monerails.com/coverage/burkina-faso",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-ghana": {
+    "url": "https://monerails.com/coverage/ghana",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-guinea": {
+    "url": "https://monerails.com/coverage/guinea",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-guinea-bissau": {
+    "url": "https://monerails.com/coverage/guinea-bissau",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-gambia": {
+    "url": "https://monerails.com/coverage/gambia",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-mali": {
+    "url": "https://monerails.com/coverage/mali",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-niger": {
+    "url": "https://monerails.com/coverage/niger",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and public per-operator prices (collection, payout), same in test and live mode."
+  },
+  "country-kenya": {
+    "url": "https://monerails.com/coverage/kenya",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-uganda": {
+    "url": "https://monerails.com/coverage/uganda",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-tanzania": {
+    "url": "https://monerails.com/coverage/tanzania",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "country-rwanda": {
+    "url": "https://monerails.com/coverage/rwanda",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Operators and services. The page refers to the price list for fees."
+  },
+  "payouts": {
+    "url": "https://monerails.com/payouts",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Payouts to 16 destination countries from 12 departure countries. Mobile money in Cameroon, DR Congo, Cote d'Ivoire, Senegal, Benin, Togo, Burkina Faso, Mali; bank transfer in Nigeria, Kenya, Uganda, Tanzania, Zambia, Malawi, Botswana, South Africa. Bulk sending from one file."
+  },
+  "status": {
+    "url": "https://monerails.com/status",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Status page with all services operational. States that a detailed incident history will be published with live mode."
+  },
+  "country-nigeria": {
+    "url": "https://monerails.com/coverage/nigeria",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Bank transfer payouts, MTN MoMo and Airtel payouts. Collections coming soon."
+  }
+}

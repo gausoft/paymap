@@ -1,0 +1,436 @@
+[
+  {
+    "country": "CM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Orange Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Orange Money."
+    },
+    "source": "country-cameroon"
+  },
+  {
+    "country": "GA",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Operators named on the page: Airtel Money, Moov Money.",
+      "fr": "Opérateurs cités sur la page : Airtel Money, Moov Money."
+    },
+    "source": "country-gabon"
+  },
+  {
+    "country": "TD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Operators named on the page: Airtel Money, Moov Money.",
+      "fr": "Opérateurs cités sur la page : Airtel Money, Moov Money."
+    },
+    "source": "country-chad"
+  },
+  {
+    "country": "CG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Airtel Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Airtel Money."
+    },
+    "source": "country-congo-brazzaville"
+  },
+  {
+    "country": "CF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XAF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money.",
+      "fr": "Opérateurs cités sur la page : Orange Money."
+    },
+    "source": "country-central-african-republic"
+  },
+  {
+    "country": "CD",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "afrimoney"}
+    ],
+    "currencies": ["CDF", "USD"],
+    "note": {
+      "en": "Operators named on the page: Airtel Money, M-Pesa, Orange Money, Afrimoney, Vodacom. The price list shows the currencies CDF and USD.",
+      "fr": "Opérateurs cités sur la page : Airtel Money, M-Pesa, Orange Money, Afrimoney, Vodacom. The price list shows the currencies CDF and USD. La liste de prix montre les devises CDF et USD."
+    },
+    "source": "country-dr-congo"
+  },
+  {
+    "country": "CI",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "wallet", "brand": "djamo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money, MTN MoMo, Moov Money, Wave, Djamo.",
+      "fr": "Opérateurs cités sur la page : Orange Money, MTN MoMo, Moov Money, Wave, Djamo."
+    },
+    "source": "country-cote-divoire"
+  },
+  {
+    "country": "SN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "wallet", "brand": "wave"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "e-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money, Wave, Mixx by Yas, E-money.",
+      "fr": "Opérateurs cités sur la page : Orange Money, Wave, Mixx by Yas, E-money."
+    },
+    "source": "country-senegal"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "celtiis-cash"},
+      {"kind": "wallet", "brand": "coris-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Moov Money, Celtiis Cash, Coris Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Moov Money, Celtiis Cash, Coris Money."
+    },
+    "source": "country-benin"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Mixx by Yas, Moov Money.",
+      "fr": "Opérateurs cités sur la page : Mixx by Yas, Moov Money."
+    },
+    "source": "country-togo"
+  },
+  {
+    "country": "BF",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "wallet", "brand": "wave"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money, Moov Money, Wave.",
+      "fr": "Opérateurs cités sur la page : Orange Money, Moov Money, Wave."
+    },
+    "source": "country-burkina-faso"
+  },
+  {
+    "country": "GH",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "telecel-cash"},
+      {"kind": "mobile_money", "brand": "at-money"}
+    ],
+    "currencies": ["GHS"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Telecel Cash, AirtelTigo Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Telecel Cash, AirtelTigo Money."
+    },
+    "source": "country-ghana"
+  },
+  {
+    "country": "GN",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["GNF"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Orange Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Orange Money."
+    },
+    "source": "country-guinea"
+  },
+  {
+    "country": "GW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money.",
+      "fr": "Opérateurs cités sur la page : Orange Money."
+    },
+    "source": "country-guinea-bissau"
+  },
+  {
+    "country": "GM",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "afrimoney"}
+    ],
+    "currencies": ["GMD"],
+    "note": {
+      "en": "Operators named on the page: Afrimoney.",
+      "fr": "Opérateurs cités sur la page : Afrimoney."
+    },
+    "source": "country-gambia"
+  },
+  {
+    "country": "ML",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Orange Money, Moov Money.",
+      "fr": "Opérateurs cités sur la page : Orange Money, Moov Money."
+    },
+    "source": "country-mali"
+  },
+  {
+    "country": "NE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "amanata"},
+      {"kind": "mobile_money", "brand": "nita"},
+      {"kind": "mobile_money", "brand": "zamani-cash"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Operators named on the page: Airtel Money, Moov Money, Amanata, Nita, Zamani Cash.",
+      "fr": "Opérateurs cités sur la page : Airtel Money, Moov Money, Amanata, Nita, Zamani Cash."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "KE",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Operators named on the page: M-Pesa, Airtel Money.",
+      "fr": "Opérateurs cités sur la page : M-Pesa, Airtel Money."
+    },
+    "source": "country-kenya"
+  },
+  {
+    "country": "UG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Airtel Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Airtel Money."
+    },
+    "source": "country-uganda"
+  },
+  {
+    "country": "TZ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mpesa"},
+      {"kind": "mobile_money", "brand": "airtel-money"},
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "Operators named on the page: Vodacom M-Pesa, Airtel Money, Mixx by Yas, Halotel.",
+      "fr": "Opérateurs cités sur la page : Vodacom M-Pesa, Airtel Money, Mixx by Yas, Halotel."
+    },
+    "source": "country-tanzania"
+  },
+  {
+    "country": "RW",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["RWF"],
+    "note": {
+      "en": "Operators named on the page: MTN MoMo, Airtel Money.",
+      "fr": "Opérateurs cités sur la page : MTN MoMo, Airtel Money."
+    },
+    "source": "country-rwanda"
+  },
+  {
+    "country": "NG",
+    "collection": false,
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"},
+      {"kind": "mobile_money", "brand": "mtn-momo"},
+      {"kind": "mobile_money", "brand": "airtel-money"}
+    ],
+    "currencies": ["NGN"],
+    "note": {
+      "en": "Collections coming soon on the country page.",
+      "fr": "Encaissements « bientôt disponibles » sur la page du pays."
+    },
+    "source": "country-nigeria"
+  },
+  {
+    "country": "KE",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["KES"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "UG",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["UGX"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "TZ",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["TZS"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "ZM",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZMW"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "MW",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["MWK"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "BW",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["BWP"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  },
+  {
+    "country": "ZA",
+    "payout": true,
+    "methods": [
+      {"kind": "bank_transfer"}
+    ],
+    "currencies": ["ZAR"],
+    "note": {
+      "en": "Bank payout destination listed on the payouts page.",
+      "fr": "Destination de paiement bancaire listée sur la page des paiements sortants."
+    },
+    "source": "payouts"
+  }
+]
