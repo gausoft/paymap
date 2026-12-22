@@ -1,0 +1,15 @@
+[
+  {
+    "conditional": true,
+    "destination": "balance",
+    "trigger": "automatic",
+    "min": 14,
+    "max": 14,
+    "unit": "hours",
+    "note": {
+      "en": "Measured by an integrator on collections of 2026-12-16 and 2026-12-17: collected money is shown as in transit, then becomes available after about 14 hours. HorusPay did not answer when asked for the delay, and a first payout waited for the balance to be released.",
+      "fr": "Mesuré par un intégrateur sur des encaissements des 2026-12-16 et 2026-12-17 : l'argent encaissé apparaît « en transit », puis devient disponible après environ 14 heures. HorusPay n'a pas répondu quand on lui a demandé le délai, et un premier paiement sortant a attendu la libération du solde."
+    },
+    "source": "live-use"
+  }
+]

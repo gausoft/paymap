@@ -56,6 +56,48 @@
   },
   {
     "country": "BJ",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The pricing map tags these networks Payment and Transfer.",
+      "fr": "La carte des tarifs marque ces réseaux « Paiement » et « Transfert »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BF",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"},
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The pricing map tags these networks Payment and Transfer.",
+      "fr": "La carte des tarifs marque ces réseaux « Paiement » et « Transfert »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "TG",
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"},
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The pricing map tags these networks Payment and Transfer.",
+      "fr": "La carte des tarifs marque ces réseaux « Paiement » et « Transfert »."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
     "methods": [
       {"kind": "mobile_money", "brand": "celtiis-cash"}
     ],
@@ -101,5 +143,43 @@
       "fr": "Free apparaît seulement dans la liste sans redirection, pas dans le tableau principal."
     },
     "source": "docs-methods"
+  },
+  {
+    "country": "BJ",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mtn-momo"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "One MTN collection and one MTN payout completed with real money in production on 2026-12-19. Three other collections of the same days ended cancelled before payment.",
+      "fr": "Un encaissement MTN et un paiement sortant MTN ont abouti avec de l'argent réel en production le 2026-12-19. Trois autres encaissements des mêmes jours se sont terminés annulés avant paiement."
+    },
+    "source": "live-use"
+  },
+  {
+    "country": "BF",
+    "methods": [
+      {"kind": "mobile_money", "brand": "orange-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Orange Money Burkina needs a payer code: the payer dials *144*4*6*amount# and the SMS code must be sent with the payment. Without it the payment was refused (HTTP 422) and declined on 2026-12-19. HorusPay support confirmed the code is required.",
+      "fr": "Orange Money Burkina exige un code du payeur : le payeur compose *144*4*6*montant# et le code reçu par SMS doit être transmis avec le paiement. Sans lui, le paiement a été refusé (HTTP 422) puis décliné le 2026-12-19. Le support de HorusPay a confirmé que le code est obligatoire."
+    },
+    "source": "live-use"
+  },
+  {
+    "country": "TG",
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Three live collections with Mixx by Yas (2026-12-04, 2026-12-12, 2026-12-16) did not complete and HorusPay gave no reason. On 2026-12-16 the payer got the prompt and the operator answered that the secret code was wrong, although the same code worked elsewhere. A Moov Togo collection was refused at creation with a server error on 2026-12-16.",
+      "fr": "Trois encaissements réels avec Mixx by Yas (2026-12-04, 2026-12-12, 2026-12-16) n'ont pas abouti et HorusPay n'a donné aucun motif. Le 2026-12-16, le payeur a reçu la demande et l'opérateur a répondu que le code secret était faux, alors que le même code fonctionnait ailleurs. Un encaissement Moov Togo a été refusé dès la création avec une erreur serveur le 2026-12-16."
+    },
+    "source": "live-use"
   }
 ]

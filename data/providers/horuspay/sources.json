@@ -21,18 +21,30 @@
     "url": "https://docs.horuspay.africa/account-types",
     "kind": "official_docs",
     "observed_at": "2026-12-04",
-    "note": "Account types: NGO, freelancer, business, government, marketplace, with the documents for each."
+    "note": "Account types: NGO, freelancer, business, government, marketplace. Only the business account is detailed on this page."
   },
   "docs-signup": {
     "url": "https://docs.horuspay.africa/create-account",
     "kind": "official_docs",
-    "observed_at": "2026-12-04",
-    "note": "Sign up, e-mail confirmation, test mode, then account activation with documents for live mode."
+    "observed_at": "2026-12-22",
+    "note": "Sign up, e-mail confirmation, test mode, then account activation with the documents for each account type (NGO, freelancer, business, government)."
   },
   "pricing": {
     "url": "https://horuspay.africa/tarif",
     "kind": "official_page",
-    "observed_at": "2026-12-04",
-    "note": "No rate published. Commission on successful transactions only, no setup or monthly fee."
+    "observed_at": "2026-12-22",
+    "note": "No rate published. Commission on successful transactions only, no setup or monthly fee. A map lists the networks of Benin (Moov, MTN), Burkina Faso (Moov, Orange Money) and Togo (Mixx by Yas, Moov), each tagged Payment and Transfer."
+  },
+  "dashboard": {
+    "url": "https://horuspay.africa/dashboard",
+    "kind": "integrator_evidence",
+    "observed_at": "2026-12-16",
+    "note": "Merchant dashboard of an account of the individual type, behind sign-in and not public, read by an integrator: fees shown per country, seven payment methods active, two documents asked, no withdrawal account registered at first."
+  },
+  "live-use": {
+    "url": "https://horuspay.africa/dashboard",
+    "kind": "integrator_evidence",
+    "observed_at": "2026-12-19",
+    "note": "Live use by an integrator between 2026-12-04 and 2026-12-19 with real money on small amounts: collections, one payout, webhooks, and exchanges with HorusPay support."
   }
 }

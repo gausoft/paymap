@@ -6,7 +6,7 @@
   "families": ["aggregator"],
   "website": "https://horuspay.africa",
   "summary": {
-    "en": "Young payment aggregator for mobile money in West Africa, with a documented API and a test mode. No rates, company or licence are published.",
-    "fr": "Jeune agrégateur de paiement par mobile money en Afrique de l'Ouest, avec une API documentée et un mode test. Ni tarifs, ni société, ni agrément ne sont publiés."
+    "en": "Young payment aggregator for mobile money in West Africa, with a documented API. Fees are not published; an integrator reads them in its dashboard. No company or licence is published.",
+    "fr": "Jeune agrégateur de paiement par mobile money en Afrique de l'Ouest, avec une API documentée. Les tarifs ne sont pas publiés ; un intégrateur les lit dans son tableau de bord. Ni société ni agrément ne sont publiés."
   }
 }

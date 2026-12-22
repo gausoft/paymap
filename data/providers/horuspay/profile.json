@@ -5,8 +5,16 @@
       "value": "self_serve",
       "source": "docs-signup",
       "note": {
-        "en": "Test mode announced right after e-mail confirmation.",
-        "fr": "Mode test annoncé juste après la confirmation de l'e-mail."
+        "en": "Test mode documented right after e-mail confirmation. An integrator found the sandbox host failing (HTTP 525) on 2026-12-16 and saw an operation created through the development API host appear in production data.",
+        "fr": "Mode test documenté juste après la confirmation de l'e-mail. Un intégrateur a trouvé le serveur de bac à sable en erreur (HTTP 525) le 2026-12-16 et a vu une opération créée via le serveur d'API de développement apparaître dans les données de production."
+      }
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "live-use",
+      "note": {
+        "en": "Signature header made of a timestamp and an HMAC-SHA256 of the timestamp and body; events arrived within a second. No event is sent for a refused transaction, so a refusal is learned by reading the status.",
+        "fr": "En-tête de signature composé d'un horodatage et d'un HMAC-SHA256 de l'horodatage et du corps ; les événements sont arrivés en moins d'une seconde. Aucun événement n'est envoyé pour une transaction refusée : un refus ne se connaît qu'en lisant le statut."
       }
     },
     "public_pricing": {"value": false, "source": "pricing"},
@@ -42,6 +50,29 @@
         }
       ],
       "source": "docs-signup"
+    }
+  },
+  "operations": {
+    "merchant_balance": {
+      "value": true,
+      "source": "live-use",
+      "note": {
+        "en": "Collected money lands on a HorusPay balance shown as available and in transit.",
+        "fr": "L'argent encaissé arrive sur un solde HorusPay affiché comme disponible et en transit."
+      }
+    },
+    "payout_requirements": {
+      "value": [
+        {
+          "en": "An available balance: collected money stays in transit for some hours before a payout can use it",
+          "fr": "Un solde disponible : l'argent encaissé reste en transit quelques heures avant qu'un paiement sortant puisse l'utiliser"
+        },
+        {
+          "en": "A customer record for each recipient: customers are matched by e-mail address and a new phone number replaces the old one, so give each recipient its own e-mail",
+          "fr": "Une fiche client par destinataire : les clients sont reconnus par leur adresse e-mail et un nouveau numéro remplace l'ancien, donc donnez à chaque destinataire sa propre adresse e-mail"
+        }
+      ],
+      "source": "live-use"
     }
   }
 }

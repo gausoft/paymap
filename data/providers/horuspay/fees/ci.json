@@ -1,0 +1,14 @@
+[
+  {
+    "country": "CI",
+    "method": {"kind": "wallet", "brand": "wave"},
+    "direction": "collection",
+    "percent": 4.5,
+    "payer": "configurable",
+    "note": {
+      "en": "Rate shown in the merchant dashboard for the country. By default the payer pays it on a collection and the recipient on a payout; an account setting lets the merchant pay it instead. Shown for Wave.",
+      "fr": "Taux affiché dans le tableau de bord marchand pour ce pays. Par défaut, le payeur le paie à l'encaissement et le destinataire au paiement sortant ; un réglage du compte permet au marchand de le prendre à sa charge. Affiché pour Wave."
+    },
+    "source": "dashboard"
+  }
+]
