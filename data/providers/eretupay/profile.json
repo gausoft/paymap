@@ -1,0 +1,83 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-payments"},
+    "public_pricing": {
+      "value": true,
+      "source": "home",
+      "note": {
+        "en": "Indicative rates on the network pages; the terms say the scale is shown in the merchant area.",
+        "fr": "Tarifs indicatifs sur les pages des réseaux ; les conditions disent que le barème est affiché dans l'espace marchand."
+      }
+    },
+    "webhook_signature": {
+      "value": "hmac",
+      "source": "docs-callbacks",
+      "note": {
+        "en": "The signature is optional: the merchant activates it in the profile.",
+        "fr": "La signature est facultative : le marchand l'active dans son profil."
+      }
+    },
+    "docs_url": "https://eretupay.com/docs"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "register"},
+    "documents": {
+      "value": [
+        {
+          "en": "Representative identity and company details (name, description, address, legal identifier, phone)",
+          "fr": "Identité du représentant et informations de l'entreprise (nom, description, adresse, identifiant légal, téléphone)"
+        },
+        {"en": "Website or application concerned", "fr": "Site ou application concerné"},
+        {
+          "en": "On request: trade register, representative ID, proof of the activity",
+          "fr": "Sur demande : registre du commerce, pièce d'identité du représentant, preuve de l'activité"
+        }
+      ],
+      "source": "terms"
+    }
+  },
+  "operations": {
+    "payout_requirements": {
+      "value": [
+        {
+          "en": "Cash-out channel enabled on the account type",
+          "fr": "Canal de paiement sortant activé sur le type de compte"
+        },
+        {
+          "en": "Server IP addresses can be restricted to a trusted list; cash-out calls from another address are then refused",
+          "fr": "Les adresses IP des serveurs peuvent être limitées à une liste de confiance ; les appels de paiement sortant depuis une autre adresse sont alors refusés"
+        }
+      ],
+      "source": "docs-cashout"
+    },
+    "prohibited_activities": {
+      "value": [
+        {
+          "en": "Illegal activity under Togolese law or the merchant's country",
+          "fr": "Activité illégale selon le droit togolais ou celui du pays du marchand"
+        },
+        {
+          "en": "Sale of narcotics, weapons, counterfeits or stolen goods",
+          "fr": "Vente de stupéfiants, d'armes, de contrefaçons ou de biens volés"
+        },
+        {
+          "en": "Unauthorised gambling, pyramid schemes and false promises of gains",
+          "fr": "Jeux d'argent non autorisés, schémas pyramidaux et fausses promesses de gains"
+        },
+        {
+          "en": "Money laundering, terrorist financing or sanctions evasion",
+          "fr": "Blanchiment de capitaux, financement du terrorisme ou contournement de sanctions"
+        },
+        {
+          "en": "Hateful or violent content or content exploiting minors",
+          "fr": "Contenus haineux, violents ou exploitant des mineurs"
+        },
+        {
+          "en": "Collecting on behalf of a third party not declared to EretuPay",
+          "fr": "Encaissement pour le compte d'un tiers non déclaré à EretuPay"
+        }
+      ],
+      "source": "terms"
+    }
+  }
+}
