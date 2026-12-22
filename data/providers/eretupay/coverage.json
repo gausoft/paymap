@@ -1,0 +1,39 @@
+[
+  {
+    "country": "TG",
+    "collection": true,
+    "payout": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "mixx-by-yas"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The site names no country; Togo is read from the Togo operators, the 228 prefix and the Togolese law of the terms. Cash-out is on for this network; its fee is listed at 0% although the cash-out page says the beneficiary receives the amount minus fees.",
+      "fr": "Le site ne nomme aucun pays ; le Togo se déduit des opérateurs togolais, du préfixe 228 et du droit togolais des conditions. Le paiement sortant est actif sur ce réseau ; ses frais sont affichés à 0 % alors que la page du paiement sortant dit que le bénéficiaire reçoit le montant moins les frais."
+    },
+    "source": "docs-mixx"
+  },
+  {
+    "country": "TG",
+    "methods": [],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "The privacy policy names Mixx by Yas (TMoney), Moov Africa Flooz (via PayGate) and MTN MoMo as the operators receiving transaction data.",
+      "fr": "La politique de confidentialité nomme Mixx by Yas (TMoney), Moov Africa Flooz (via PayGate) et MTN MoMo comme les opérateurs qui reçoivent les données des transactions."
+    },
+    "source": "privacy"
+  },
+  {
+    "country": "TG",
+    "collection": true,
+    "methods": [
+      {"kind": "mobile_money", "brand": "moov-money"}
+    ],
+    "currencies": ["XOF"],
+    "note": {
+      "en": "Flooz cash-out is marked off on the network page, while the home page and the cash-out page example show it working. The terms also name MTN MoMo, which the documentation does not list.",
+      "fr": "Le paiement sortant Flooz est marqué désactivé sur la page du réseau, alors que l'accueil et l'exemple de la page du paiement sortant le montrent en fonctionnement. Les conditions nomment aussi MTN MoMo, que la documentation ne liste pas."
+    },
+    "source": "docs-flooz"
+  }
+]

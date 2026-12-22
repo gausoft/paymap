@@ -1,0 +1,68 @@
+{
+  "home": {
+    "url": "https://eretupay.com/",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Collect and pay out over Mixx By Yas (TMoney) and Flooz through a REST API v2, hosted checkout and scheduled bulk transfers. Payment fee 2.50% shown for each network. Free sign-up, no subscription. Names no company or address; footer links the terms and the privacy policy."
+  },
+  "terms": {
+    "url": "https://eretupay.com/conditions-generales",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Terms updated 2026-12-13: a technical payment intermediation platform, neither a bank nor a telephone operator; networks Mixx by Yas (TMoney), Moov Africa Flooz and MTN MoMo depending on those open on the account; withdrawals to mobile money or, when offered, to a bank account; fees as a percentage per the scale in the merchant area; prohibited activities; Togolese law and OHADA uniform acts, courts of Lome."
+  },
+  "privacy": {
+    "url": "https://eretupay.com/politique-de-confidentialite",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Privacy policy updated 2026-12-13: names Mixx by Yas (TMoney), Moov Africa Flooz (via PayGate) and MTN MoMo as the operators receiving transaction data."
+  },
+  "docs-mixx": {
+    "url": "https://eretupay.com/docs/networks/mixx-by-yas",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Network code tmoney, cash-in and cash-out on. Indicative rates: cash-in 1.5% network and 1% EretuPay, cash-out 0%."
+  },
+  "docs-flooz": {
+    "url": "https://eretupay.com/docs/networks/flooz",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Network code flooz, cash-in on, cash-out marked off. Indicative rates: cash-in 2.5% network and 0% EretuPay, cash-out 0%."
+  },
+  "docs-payments": {
+    "url": "https://eretupay.com/docs/payments",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Cash-in API v2: amounts in XOF, 8-digit phone number with optional 228 prefix. Fees are taken at confirmation and the merchant is credited the amount minus fees; rates are set per account type or account."
+  },
+  "docs-cashout": {
+    "url": "https://eretupay.com/docs/cashout",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Cash-out API v2: channel enabled on the account type, optional list of trusted server IP addresses. Fees: the merchant is debited the amount and the beneficiary receives the amount minus fees; the example response (Flooz, 5,000 XOF) shows a fee of 75, against 0% on the network pages."
+  },
+  "docs-callbacks": {
+    "url": "https://eretupay.com/docs/callbacks",
+    "kind": "official_docs",
+    "observed_at": "2026-12-22",
+    "note": "Merchant callbacks by HTTPS POST with retries. Optional signature once activated: header X-Eretupay-Signature with a timestamp and an HMAC-SHA256 of the timestamp and raw body, 5-minute tolerance, two signatures for 24 hours after a secret change."
+  },
+  "register": {
+    "url": "https://eretupay.com/register",
+    "kind": "official_page",
+    "observed_at": "2026-12-22",
+    "note": "Online sign-up form: website, e-mail, password, anti-robot check, acceptance of the terms and the privacy policy."
+  },
+  "umoa-register-2026-06": {
+    "url": "https://www.cb-umoa.org/sites/default/files/Liste%20%20des%20EME%20ET%20EP%20de%20l%27UMOA%202026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-04",
+    "note": "UMOA list of e-money and payment institutions as of 2026-06-29. No entry for EretuPay (brand name only, no legal entity published)."
+  },
+  "umoa-ep-register-2026-08": {
+    "url": "https://www.bceao.int/sites/default/files/2026-10/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGR%C3%89%C3%89S_DANS_L-UMOA_au_31_ao%C3%BBt_2026.pdf",
+    "kind": "regulator_register",
+    "observed_at": "2026-12-04",
+    "note": "UMOA list of licensed payment institutions as of 2026-08-31. No entry for EretuPay (brand name only, no legal entity published)."
+  }
+}

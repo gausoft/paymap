@@ -1,0 +1,26 @@
+[
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "mixx-by-yas"},
+    "direction": "collection",
+    "percent": 2.5,
+    "payer": "merchant",
+    "note": {
+      "en": "Indicative: 1.5% network and 1% EretuPay, taken from the collected amount.",
+      "fr": "Indicatif : 1,5 % réseau et 1 % EretuPay, prélevés sur le montant encaissé."
+    },
+    "source": "docs-mixx"
+  },
+  {
+    "country": "TG",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "payer": "merchant",
+    "note": {
+      "en": "Indicative: 2.5% network and 0% EretuPay, taken from the collected amount.",
+      "fr": "Indicatif : 2,5 % réseau et 0 % EretuPay, prélevés sur le montant encaissé."
+    },
+    "source": "docs-flooz"
+  }
+]
