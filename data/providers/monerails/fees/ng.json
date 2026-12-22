@@ -1,0 +1,14 @@
+[
+  {
+    "country": "NG",
+    "method": {"kind": "bank_transfer"},
+    "direction": "payout",
+    "percent": 1.5,
+    "fixed": {"amount": 50, "currency": "NGN"},
+    "note": {
+      "en": "Indicative price from the price list: payout to a wallet or a bank account, 1.5% plus 50 NGN.",
+      "fr": "Prix indicatif de la liste de prix : paiement vers un portefeuille ou un compte bancaire, 1,5 % plus 50 NGN."
+    },
+    "source": "pricing"
+  }
+]

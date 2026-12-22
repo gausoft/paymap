@@ -1,0 +1,40 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "developers"},
+    "sandbox": {"value": "self_serve", "source": "developers"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhooks"},
+    "official_sdks": {
+      "value": [],
+      "source": "docs-client-libraries"
+    },
+    "public_pricing": {
+      "value": true,
+      "source": "pricing",
+      "note": {
+        "en": "Applied rates only in countries marked Public rates; indicative elsewhere.",
+        "fr": "Tarifs appliqués seulement dans les pays marqués « Public rates » ; indicatifs ailleurs."
+      }
+    },
+    "status_page": {"value": "https://monerails.com/status", "source": "status"},
+    "docs_url": "https://docs.monerails.com/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "home"},
+    "individuals_allowed": {"value": false, "source": "terms"},
+    "documents": {
+      "value": [
+        {"en": "Business registration number", "fr": "Numéro d'immatriculation de l'entreprise"},
+        {"en": "Registered address", "fr": "Adresse du siège social"},
+        {"en": "Articles of association", "fr": "Statuts"},
+        {"en": "Trade register extract", "fr": "Extrait du registre du commerce"},
+        {"en": "Tax identifier", "fr": "Identifiant fiscal"},
+        {"en": "Directors' identity documents", "fr": "Pièces d'identité des dirigeants"},
+        {
+          "en": "Beneficial owners holding 25% or more",
+          "fr": "Bénéficiaires effectifs détenant 25 % ou plus"
+        }
+      ],
+      "source": "aml-policy"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "country": "GW",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "collection",
+    "percent": 4,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-guinea-bissau"
+  },
+  {
+    "country": "GW",
+    "method": {"kind": "mobile_money", "brand": "orange-money"},
+    "direction": "payout",
+    "percent": 3,
+    "note": {
+      "en": "Orange Money. Public price, same in test and live mode.",
+      "fr": "Orange Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-guinea-bissau"
+  }
+]

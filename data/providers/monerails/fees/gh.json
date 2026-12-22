@@ -1,0 +1,68 @@
+[
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "Telecel Cash. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Telecel Cash. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "telecel-cash"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "Telecel Cash. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "Telecel Cash. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "AirtelTigo Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "AirtelTigo Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "GH",
+    "method": {"kind": "mobile_money", "brand": "at-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "AirtelTigo Money. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "AirtelTigo Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  }
+]

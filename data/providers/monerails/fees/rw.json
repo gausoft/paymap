@@ -1,0 +1,46 @@
+[
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 2,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "Airtel Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Airtel Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "RW",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 2,
+    "note": {
+      "en": "Airtel Money. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "Airtel Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  }
+]

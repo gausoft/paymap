@@ -1,0 +1,112 @@
+[
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 2.5,
+    "note": {
+      "en": "Airtel Money. Public price, same in test and live mode.",
+      "fr": "Airtel Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Moov Money. Public price, same in test and live mode.",
+      "fr": "Moov Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 4.5,
+    "note": {
+      "en": "Moov Money. Public price, same in test and live mode.",
+      "fr": "Moov Money. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "amanata"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Amanata. Public price, same in test and live mode.",
+      "fr": "Amanata. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "amanata"},
+    "direction": "payout",
+    "percent": 4.5,
+    "note": {
+      "en": "Amanata. Public price, same in test and live mode.",
+      "fr": "Amanata. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "nita"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Nita. Public price, same in test and live mode.",
+      "fr": "Nita. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "nita"},
+    "direction": "payout",
+    "percent": 4.5,
+    "note": {
+      "en": "Nita. Public price, same in test and live mode.",
+      "fr": "Nita. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "zamani-cash"},
+    "direction": "collection",
+    "percent": 5,
+    "note": {
+      "en": "Zamani Cash. Public price, same in test and live mode.",
+      "fr": "Zamani Cash. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  },
+  {
+    "country": "NE",
+    "method": {"kind": "mobile_money", "brand": "zamani-cash"},
+    "direction": "payout",
+    "percent": 4.5,
+    "note": {
+      "en": "Zamani Cash. Public price, same in test and live mode.",
+      "fr": "Zamani Cash. Prix public, identique en mode test et en mode live."
+    },
+    "source": "country-niger"
+  }
+]

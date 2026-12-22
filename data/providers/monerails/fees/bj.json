@@ -1,0 +1,90 @@
+[
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "mtn-momo"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "MTN MoMo. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "MTN MoMo. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Moov Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Moov Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "moov-money"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "Moov Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Moov Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Celtiis Cash. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Celtiis Cash. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "mobile_money", "brand": "celtiis-cash"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "Celtiis Cash. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Celtiis Cash. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "wallet", "brand": "coris-money"},
+    "direction": "collection",
+    "percent": 3.5,
+    "note": {
+      "en": "Coris Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Coris Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "BJ",
+    "method": {"kind": "wallet", "brand": "coris-money"},
+    "direction": "payout",
+    "percent": 2.75,
+    "note": {
+      "en": "Coris Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Coris Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  }
+]

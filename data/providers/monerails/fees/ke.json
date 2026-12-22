@@ -1,0 +1,46 @@
+[
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "M-Pesa. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "M-Pesa. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "mpesa"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "M-Pesa. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "M-Pesa. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "collection",
+    "percent": 2.5,
+    "note": {
+      "en": "Airtel Money. Indicative price from the price list; the page says prices are confirmed in the contract.",
+      "fr": "Airtel Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat."
+    },
+    "source": "pricing"
+  },
+  {
+    "country": "KE",
+    "method": {"kind": "mobile_money", "brand": "airtel-money"},
+    "direction": "payout",
+    "percent": 1.5,
+    "note": {
+      "en": "Airtel Money. Indicative price from the price list; the page says prices are confirmed in the contract. The price list words it as a payout to a wallet or a bank account.",
+      "fr": "Airtel Money. Prix indicatif de la liste de prix ; la page indique que les prix sont confirmés dans le contrat. La liste de prix le formule comme un paiement vers un portefeuille ou un compte bancaire."
+    },
+    "source": "pricing"
+  }
+]

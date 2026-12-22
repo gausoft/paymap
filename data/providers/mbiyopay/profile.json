@@ -1,0 +1,33 @@
+{
+  "integration": {
+    "public_docs": {"value": true, "source": "docs-payin"},
+    "sandbox": {"value": "self_serve", "source": "docs-sandbox"},
+    "webhook_signature": {"value": "hmac", "source": "docs-webhook"},
+    "public_pricing": {
+      "value": false,
+      "source": "pricing",
+      "note": {
+        "en": "Only a consumer transfer calculator; no merchant rate table.",
+        "fr": "Seulement un calculateur de transferts pour particuliers ; pas de grille de tarifs marchands."
+      }
+    },
+    "docs_url": "https://dashboard.mbiyo.africa/docs/en/"
+  },
+  "onboarding": {
+    "signup": {"value": "online", "source": "kyc"},
+    "documents": {
+      "value": [
+        {"en": "Certificate of registration", "fr": "Certificat d'immatriculation"},
+        {"en": "Articles of association", "fr": "Statuts"},
+        {"en": "RCCM or equivalent", "fr": "RCCM ou équivalent"},
+        {"en": "Registered office address", "fr": "Adresse du siège"},
+        {"en": "Beneficial owners", "fr": "Bénéficiaires effectifs"}
+      ],
+      "source": "kyc",
+      "note": {
+        "en": "Business plan and sector licence where relevant.",
+        "fr": "Plan d'affaires et licence sectorielle le cas échéant."
+      }
+    }
+  }
+}

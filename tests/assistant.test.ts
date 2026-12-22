@@ -103,7 +103,7 @@ describe('finding services', () => {
   const listed = [...findings.all, ...findings.toConfirm, ...findings.partial];
 
   it('answers the case shown in the design', () => {
-    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['digitalpaye', 'genuka-pay', 'afribapay'], ['feexpay', 'jeko', 'joonapay', 'monniz', 'chariow', 'paydunya']]);
+    expect([slugs(findings.all), slugs(findings.toConfirm), slugs(findings.partial)]).toEqual([['saspay'], ['digitalpaye', 'genuka-pay', 'afribapay'], ['feexpay', 'jeko', 'joonapay', 'monerails', 'monniz', 'chariow', 'paydunya']]);
   });
 
   it('lists only services taking every method in the country', () => {
@@ -124,7 +124,7 @@ describe('finding services', () => {
 
   it('counts country and methods as met', () => {
     expect(findings.all.map((row) => `${row.met}/${row.total}`)).toEqual(['4/4']);
-    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '3/4', '3/4', '3/4', '3/4', '2/4']);
+    expect(findings.partial.map((row) => `${row.met}/${row.total}`)).toEqual(['3/4', '3/4', '3/4', '3/4', '3/4', '3/4', '2/4']);
   });
 
   it('prices each method from the published fees only', () => {
